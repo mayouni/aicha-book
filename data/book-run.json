@@ -1,7 +1,7 @@
 {
   "run": {
     "date": "29 November 2026",
-    "stamp": "2026-11-29 10:16 UTC+01:00",
+    "stamp": "2026-11-29 10:26 UTC+01:00",
     "aicha": {
       "commit": "302421bbf70cc97a6dd9a4e1a7a0334e365e511a",
       "short": "302421b"
@@ -290,6 +290,158 @@
       "kept": 4,
       "ran": "29 November 2026",
       "stamp": "2026-11-29 10:16 UTC+01:00"
+    },
+    "en/09-a-language-of-the-domain": {
+      "blocks": [
+        {
+          "hash": "5951da1178a8",
+          "command": "aicha ask samples/market \"What is the weather today?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "495151c2f0a0",
+          "command": "aicha ask samples/market \"who RUNS the SPICE STALL\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "2be76d2ec323",
+          "command": "aicha goldens campaign/makhbaza",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "2a89457d573f",
+          "command": "aicha ask samples/market \"Tell me about Fatouma\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 4,
+      "kept": 4,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:26 UTC+01:00"
+    },
+    "en/10-the-words-people-use": {
+      "blocks": [
+        {
+          "hash": "90b836178f67",
+          "command": "aicha ask samples/market \"Please tell me, who runs the cloth stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "01dd568451c2",
+          "command": "aicha ask samples/market \"Who runs bakery?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "895bf41ef7e1",
+          "command": "aicha ask samples/market \"Who runs the spice stalls?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "540e8f4ff9bf",
+          "command": "aicha ask samples/market \"Does Fatouma run the spice stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "d274c0b5dbb7",
+          "command": "aicha ask samples/market \"Who is running the spice stall?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "bbbd285a8c43",
+          "command": "aicha ask samples/market \"Does Amina run the spice stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "a6a3f8a8a97e",
+          "command": "aicha ask samples/market \"Who owns the cloth stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "7356211ef998",
+          "command": "aicha ask samples/market \"Who runs the bakeries?\"",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 8,
+      "kept": 8,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:26 UTC+01:00"
+    },
+    "en/11-a-language-is-data": {
+      "blocks": [
+        {
+          "hash": "015c5c0dc7e4",
+          "command": "aicha ask samples/marche \"Qui s'occupe de la boulangerie ?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "f6bcbe93787b",
+          "command": "aicha ask samples/marche \"Quel temps fait-il ?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "28a7bdfb06c2",
+          "command": "aicha goldens campaign/farmacia",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "ab7a80f1684e",
+          "command": "aicha ask campaign/makhbaza \"من يدير المخبزة؟\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "fb70fbf0af35",
+          "command": "aicha ask samples/marche \"Est-ce que la boulangerie fait partie du village de Zindara ?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:26 UTC+01:00"
+    },
+    "en/12-texts-quoted-whole": {
+      "blocks": [
+        {
+          "hash": "ee9cd1da98b0",
+          "command": "aicha ask samples/market \"When do the elders announce the feast days?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "63ed29929aee",
+          "command": "aicha ask samples/market \"What about the pit?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "5f35f9fb2c57",
+          "command": "aicha ask samples/market \"Can a price be asked that is not on the board?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 3,
+      "kept": 3,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:26 UTC+01:00"
     }
   }
 }
