@@ -18,7 +18,7 @@ Every page is a **draft** until its author has read it; the reader says so on ea
 
 | path | what it is |
 |---|---|
-| `src/structure.yaml` | the title block, the seven parts, the chapters, the appendices |
+| `src/structure.yaml` | the title block, the eight parts, the chapters, the appendices |
 | `src/en/` | the chapters, in Markdown, in the fixed shape `CLAUDE.md` describes |
 | `en/index.html` | the reader, built and committed: one self-contained page |
 | `assets/cover/` | the front and the back cover on three grounds, and the figure they are drawn from |

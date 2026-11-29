@@ -1,10 +1,10 @@
 {
   "run": {
     "date": "29 November 2026",
-    "stamp": "2026-11-29 13:49 UTC+01:00",
+    "stamp": "2026-11-29 14:50 UTC+01:00",
     "aicha": {
-      "commit": "d771cfb56032627c5ea84eaf0aacf808dee6a725",
-      "short": "d771cfb"
+      "commit": "754bb8b0c101eae393b5f9927b003e3c5d559538",
+      "short": "754bb8b"
     },
     "haro": {
       "sha256": "21317660327e7241"
@@ -53,7 +53,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -109,7 +109,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -147,7 +147,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/04-sentences-cut-in-three": {
       "blocks": [
@@ -185,7 +185,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/05-three-laws-on-relations": {
       "blocks": [
@@ -229,7 +229,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/06-the-knowledge-compiles": {
       "blocks": [
@@ -261,7 +261,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/07-the-graph-answers": {
       "blocks": [
@@ -287,7 +287,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/08-a-semantic-layer": {
       "blocks": [
@@ -319,7 +319,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/09-a-language-of-the-domain": {
       "blocks": [
@@ -351,7 +351,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/10-the-words-people-use": {
       "blocks": [
@@ -407,7 +407,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/11-a-language-is-data": {
       "blocks": [
@@ -445,7 +445,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/12-texts-quoted-whole": {
       "blocks": [
@@ -471,7 +471,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/13-the-model-comes-last": {
       "blocks": [
@@ -509,7 +509,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/14-the-court-of-a-folder": {
       "blocks": [
@@ -523,7 +523,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/15-routing-among-folders": {
       "blocks": [
@@ -561,7 +561,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/16-algorithms-before-models": {
       "blocks": [
@@ -581,7 +581,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/17-nothing-before-the-yes": {
       "blocks": [
@@ -631,7 +631,7 @@
       "runnable": 7,
       "kept": 7,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/18-the-agent-is-a-file": {
       "blocks": [
@@ -663,14 +663,14 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/19-the-declared-stack": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/20-sovereignty-in-six-megabytes": {
       "blocks": [
@@ -690,7 +690,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/21-wise-coding": {
       "blocks": [
@@ -704,7 +704,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/22-designing-an-agent-in-a-day": {
       "blocks": [
@@ -730,7 +730,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/23-hearing-speaking-serving": {
       "blocks": [
@@ -750,9 +750,137 @@
       "runnable": 2,
       "kept": 2,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
-    "en/24-guards-and-deliberate-faults": {
+    "en/24-an-agent-that-knows-softanza": {
+      "blocks": [
+        {
+          "hash": "1239e7e8ef97",
+          "command": "aicha check samples/softanza",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "e9fd7146733b",
+          "command": "aicha ask samples/softanza \"How do I remove the spaces of a string?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "09330ada112a",
+          "command": "aicha ask samples/softanza \"How do I reverse a string?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "b406bad36fdf",
+          "command": "aicha ask samples/softanza \"Can you write a program for me?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "241956c55e12",
+          "command": "aicha ask samples/softanza \"How do I make a string lowercase?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 14:48 UTC+01:00"
+    },
+    "en/25-judges-for-coding-agents": {
+      "blocks": [
+        {
+          "hash": "0c8312c113b6",
+          "command": "aicha check samples/broken",
+          "verdict": "kept",
+          "exit": 2
+        },
+        {
+          "hash": "8767491297b3",
+          "command": "aicha compile lessons/disagree",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "e56b1f6801b7",
+          "command": "aicha compile samples/market",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 3,
+      "kept": 3,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 14:48 UTC+01:00"
+    },
+    "en/26-the-answer-as-data": {
+      "blocks": [
+        {
+          "hash": "1c103a5ed64d",
+          "command": "aicha data samples/amina \"What does millet cake cost?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "5d858029ca83",
+          "command": "aicha data samples/market \"What is the weather tomorrow?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "fa39fcfa9ed0",
+          "command": "aicha data samples/softanza \"Can you write a program for me?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "262dc6ef50c0",
+          "command": "aicha data samples/market \"note a price\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "477cebe1badb",
+          "command": "aicha data samples/market \"ginger is 900 francs\"",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 14:49 UTC+01:00"
+    },
+    "en/27-from-one-agent-to-a-fleet": {
+      "blocks": [
+        {
+          "hash": "f07f5e9728f9",
+          "command": "aicha check samples/market",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "d6c8cb578fee",
+          "command": "aicha ask samples/market \"Who runs the cloth stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "71924cfe3816",
+          "command": "aicha check samples/market",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 3,
+      "kept": 3,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 14:49 UTC+01:00"
+    },
+    "en/28-guards-and-deliberate-faults": {
       "blocks": [
         {
           "hash": "4848df421a06",
@@ -764,9 +892,9 @@
       "runnable": 1,
       "kept": 1,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
-    "en/25-the-campaign-in-four-languages": {
+    "en/29-the-campaign-in-four-languages": {
       "blocks": [
         {
           "hash": "aa51782a1a17",
@@ -808,21 +936,21 @@
       "runnable": 6,
       "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
-    "en/26-what-the-measures-say": {
+    "en/30-what-the-measures-say": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/a1-the-folder-contract": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/a2-the-steps-and-the-refusals": {
       "blocks": [
@@ -842,7 +970,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/a3-the-commands": {
       "blocks": [
@@ -862,14 +990,14 @@
       "runnable": 2,
       "kept": 2,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     },
     "en/a4-glossary": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:47 UTC+01:00"
+      "stamp": "2026-11-29 14:48 UTC+01:00"
     }
   }
 }

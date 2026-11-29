@@ -16,6 +16,7 @@ This appendix lists the commands of the program, each with what it does and the 
 | `aicha graph <folder>` | prints the relations of the graph, each with its edges and its law | 5 |
 | `aicha graph <folder> "<name>"` | prints one node, with the edges that leave it and those that reach it | 7 |
 | `aicha ask <folder> "<question>"` | answers one question, with its reason and its step | 1 |
+| `aicha data <folder> "<question>"` | answers one question as one line of data, with each fact, its place and its source | 26 |
 | `aicha talk <folder> [as <name>]` | holds a conversation at the keyboard, in which acts may be done | 17 |
 | `aicha goldens <folder>` | asks every golden question and compares each answer to the letter | 6 |
 | `aicha court <folder>` | hears the folder's model on the folder's lines, and writes the verdict | 14 |

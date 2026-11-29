@@ -157,4 +157,4 @@ Because a speech model for French already knows the words of French. "Boulangeri
 
 The unfinished part is the largest of this book, and I will not dress it. Everything in this chapter was checked by programs, and this chapter is about the two senses that programs do not have. The recordings were heard by a model, and the page was judged as a declaration. The court this chapter still owes is a person who sits at the page, says a line aloud, and tells me whether the agent heard them and whether they would listen to its voice. Read this chapter as the report of the instruments, which is what it is.
 
-The next part lays out the evidence for everything before it: the guards, the faults, the campaign and the measures.
+The next part sets the agent among other agents: the ones that write programs, the programs that ask it, and the fleets a house runs.

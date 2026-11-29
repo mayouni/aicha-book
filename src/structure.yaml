@@ -17,12 +17,12 @@ series: Fourth of the AYOUNI books
 cover_ground: white
 cover_subtitle_width: 560
 
-# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13 and 17).
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13, 17, 24 and 26).
 back_blurb:
   - "An enterprise that puts AI to work is asked to hand what it knows to a large AI model. The model writes the likeliest answer, and the answer has no line to point to."
   - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** A house writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
   - "## What Aicha is"
-  - "**Aicha is the governed AI agent of the Softanza platform: one program of a few megabytes and one folder of text.** A small language model, admitted by a court on the house's own lines, comes last and only names. The agent writes nothing before a person says yes, and it runs on the house's own machine."
+  - "**Aicha is the governed AI agent of the Softanza platform: one program of a few megabytes and one folder of text.** A small language model, admitted by a court on the house's own lines, comes last and only names. The agent writes nothing before a person says yes, and it runs on the house's own machine. It answers a programmer on the Softanza library with a definition and an example it ran, and it answers another program with data: each fact, its place and its source."
   - "## Who it is for"
   - "Whoever must put AI into an enterprise or a critical system and answer for it: the architect, the knowledge engineer, the crafter who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
 back_runs: "Every conversation in this book was run, and the agent's answer is printed as it gave it."
@@ -78,11 +78,18 @@ parts:
       - [22, Designing an agent in a day]
       - [23, "Hearing, speaking, serving"]
   - number: 7
+    title: Coding and Agentic Systems
+    chapters:
+      - [24, An agent that knows Softanza]
+      - [25, Judges for coding agents]
+      - [26, The answer as data]
+      - [27, From one agent to a fleet]
+  - number: 8
     title: The Evidence
     chapters:
-      - [24, Guards and deliberate faults]
-      - [25, The campaign in four languages]
-      - [26, What the measures say]
+      - [28, Guards and deliberate faults]
+      - [29, The campaign in four languages]
+      - [30, What the measures say]
 
 appendices:
   - [A, The folder contract]

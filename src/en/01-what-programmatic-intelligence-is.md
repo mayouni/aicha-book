@@ -118,7 +118,7 @@ A reader in a hurry would say yes. The program does not: `is-next-to` is declare
 
 **Wise Coding** is what the person practises, and Part VI carries it. The same document sets it against the practice of prompting a model until something works: "Guessing is replaced by asking; vibes are replaced by governance. WISE CODING, not vibe coding."
 
-Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
+Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII sets the agent among other agents: the ones that write programs on the Softanza library, the programs that ask it for data, and the fleets that a house runs. Part VIII is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
 
 ## What I refused
 

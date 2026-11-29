@@ -110,7 +110,7 @@ That sameness is the plainest form of sovereignty, and the least discussed. A ho
 
 **I refused the report home.** The program sends nothing: no count of questions, no error, no version. What a house wants to know of its agent is in the transcripts, on its disk.
 
-**I refused the open door for products.** A product needs the house's key, gets answers and no acts, and is refused when it comes from a browser. Each of the three was a line to write, and a fault to plant in chapter 24.
+**I refused the open door for products.** A product needs the house's key, gets answers and no acts, and is refused when it comes from a browser. Each of the three was a line to write, and a fault to plant in chapter 28.
 
 ## The court
 

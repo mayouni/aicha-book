@@ -1,7 +1,7 @@
 ---
 id: guards-and-deliberate-faults
-part: 7
-number: 24
+part: 8
+number: 28
 title: Guards and deliberate faults
 subject: guards
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "faults written by someone who did not write the guards; the fault run started by every change of the program, with no person asking"
   next: "the guards and the faults read by an auditor of a house that runs the agent"
 status: draft
-research: research/ch24.md
+research: research/ch28.md
 ---
 
 Guards are the programs that hold this agent to what this book says of it. In this chapter I show what a guard is and what it cannot prove. Then I show the method that tests the guards themselves: deliberate faults, each a small break made in a copy of the program, to see whether any guard notices. I give the count, and four things the fault run found that no guard was looking for.

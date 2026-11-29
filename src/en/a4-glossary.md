@@ -19,10 +19,13 @@ This glossary gives the words of the book, each in one or two sentences, with th
 | **compilation** | The check, the building of the graph, and the asking of the golden questions, in one command. | 6 |
 | **court** | The sitting that decides whether a folder's model may be asked: the folder's own lines, the program alone against the program with the model, an exact test. | 14 |
 | **crafter** | The person who builds an agent by writing its folder. | 21 |
+| **data** | An answer given to a program as one line: the step, the sentence, each fact with its place and its source, and the words that were not read. | 26 |
 | **deliberate fault** | One small break made in a copy of the program, to see whether a guard notices. | 24 |
 | **Domain Language Model** | The language of one house, written down: its names, its relations, people's words, the agent's sentences, the golden questions. | 9 |
+| **door** | The part of the Softanza library made for agents: it finds a definition, lists what a class can do, and runs an example. | 24 |
 | **edge** | A fact, in the graph: it leaves its subject, reaches its object, and bears its relation. | 7 |
 | **fact** | A sentence of three parts: a subject, a relation, an object. | 4 |
+| **fleet** | Several agents at work on one body of work, each with its own part and its own limits, under supervision. | 27 |
 | **folder** | Everything an agent is: twelve entries of plain text, two of them required. | 3 |
 | **golden question** | A question kept with the answer it must get, to the letter. | 6 |
 | **guard** | A program that asks the agent something and compares the result with what was written. | 24 |
@@ -36,6 +39,7 @@ This glossary gives the words of the book, each in one or two sentences, with th
 | **notice** | Something true and lawful that the check tells the owner, and that refuses nothing. | 3 |
 | **ontology** | The section of a knowledge file that gives each relation its law. | 4 |
 | **owner** | The person of a house who writes the folder and answers for the agent. | 3 |
+| **pack** | An agentic solution as it is delivered: its agents, their capabilities and their composition in one signed folder. | 27 |
 | **passage** | A paragraph of the house's texts, quoted whole with its place. | 12 |
 | **persona** | The name people read, the greeting, and the sentences the agent says. | 3 |
 | **pin** | The commit of the program that this book was built against. | 1 |
