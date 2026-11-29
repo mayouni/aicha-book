@@ -1,10 +1,10 @@
 {
   "run": {
     "date": "29 November 2026",
-    "stamp": "2026-11-29 10:06 UTC+01:00",
+    "stamp": "2026-11-29 10:16 UTC+01:00",
     "aicha": {
-      "commit": "4bce41d50b0831604858bf010f0d42604eb4fb56",
-      "short": "4bce41d"
+      "commit": "302421bbf70cc97a6dd9a4e1a7a0334e365e511a",
+      "short": "302421b"
     },
     "haro": {
       "sha256": "21317660327e7241"
@@ -47,7 +47,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:06 UTC+01:00"
+      "stamp": "2026-11-29 10:16 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -85,7 +85,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:06 UTC+01:00"
+      "stamp": "2026-11-29 10:16 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -117,7 +117,179 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:06 UTC+01:00"
+      "stamp": "2026-11-29 10:16 UTC+01:00"
+    },
+    "en/04-sentences-cut-in-three": {
+      "blocks": [
+        {
+          "hash": "7f00f2bc1b94",
+          "command": "aicha ask samples/market \"What does the spice stall sell?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "6ee7ef8d0e8c",
+          "command": "aicha ask samples/market \"What is ginger?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "7751dc835907",
+          "command": "aicha ask samples/market \"Tell me about the spice stall\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "7077bcbfeae0",
+          "command": "aicha ask samples/market \"When does the market open?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "c08f4dff9aac",
+          "command": "aicha ask samples/amina \"What does the drought rule say?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:16 UTC+01:00"
+    },
+    "en/05-three-laws-on-relations": {
+      "blocks": [
+        {
+          "hash": "72a11c80f211",
+          "command": "aicha ask samples/market \"What is part of Zindara Village?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "721ab1421267",
+          "command": "aicha ask samples/market \"Is the bakery next to the spice stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "cfdc23b21a28",
+          "command": "aicha ask samples/market \"What does Fatouma run?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "1af99e7bda15",
+          "command": "aicha check lessons/unsound",
+          "verdict": "kept",
+          "exit": 2
+        },
+        {
+          "hash": "aa8aa7bbb96f",
+          "command": "aicha ask samples/market \"Is the well part of the market?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "7c460cc86137",
+          "command": "aicha graph samples/market",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 6,
+      "kept": 6,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:16 UTC+01:00"
+    },
+    "en/06-the-knowledge-compiles": {
+      "blocks": [
+        {
+          "hash": "006f470f99de",
+          "command": "aicha compile samples/market",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "a191752b6918",
+          "command": "aicha check lessons/unsound",
+          "verdict": "kept",
+          "exit": 2
+        },
+        {
+          "hash": "9cbbbc99d429",
+          "command": "aicha compile lessons/disagree",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "07ece48b68d3",
+          "command": "aicha goldens samples/market",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 4,
+      "kept": 4,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:16 UTC+01:00"
+    },
+    "en/07-the-graph-answers": {
+      "blocks": [
+        {
+          "hash": "4f3964d60dcb",
+          "command": "aicha graph samples/market \"the bakery\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "67e6f2ae1417",
+          "command": "aicha graph samples/market \"zindara village\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "6cbd0ecce1a0",
+          "command": "aicha ask samples/market \"Who runs the stall that sells ginger?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 3,
+      "kept": 3,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:16 UTC+01:00"
+    },
+    "en/08-a-semantic-layer": {
+      "blocks": [
+        {
+          "hash": "7732913ba3e3",
+          "command": "aicha ask samples/market \"What is the price of indigo cloth?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "139bee257baf",
+          "command": "aicha ask samples/market \"Who keeps the bread stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "e5280e4a4704",
+          "command": "aicha ask samples/market \"What happens when a weight is short?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "8afc4d197974",
+          "command": "aicha ask samples/market \"When is the market shut?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 4,
+      "kept": 4,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:16 UTC+01:00"
     }
   }
 }
