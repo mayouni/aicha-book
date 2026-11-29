@@ -1,28 +1,47 @@
 # Aicha: the book
 
-*Aicha · A programmable assistant made of text files, and the discipline that keeps her answers true.* By Mansour Ayouni. The fourth of the AYOUNI books.
+*Aicha: Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents.* By Mansour Ayouni. The fourth of the AYOUNI books.
 
-Aicha is the assistant of the Softanza family: a folder of text files and one small program. This book builds her from the first fact to the last guard. Every conversation printed in it was copied from what she answered, and every figure was measured on the day the program was finished, 29 November 2026.
+Aicha is a governed AI agent made of one program of a few megabytes and one folder of text. This book is about what it
+stands for: **Programmatic Intelligence**, where a program computes the answer from knowledge a person wrote and a model
+proposes and never decides; the **Domain Language Model**, the governed language of one house; and **Wise Coding**, the
+practice of whoever builds with them. It is written for the person who must put AI into an enterprise or a critical
+system and answer for it.
 
-Every chapter is a **draft**: it was drafted by the desk that built the program, an AI model working at the author's request, and each chapter says so until the author has read it.
+The book runs. Every command line a chapter prints is given to the program when the book is built, and a page whose
+answer differs by one word stops the build. Every count is read from the program's own files, and every measure carries
+its day.
 
-## Build
-
-```bash
-python tools/build_book.py
-python tools/make_cover.py
-```
-
-The first writes `en/index.html`, one self-contained reader, from `src/en/*.md`. It refuses a chapter with no title, a status the house does not know, a chapter with no "Where it stands", and a sentence of the class the house's voice rule refuses. It needs Python 3 and the `markdown` package. The second draws the two covers and needs Pillow.
+Every page is a **draft** until its author has read it; the reader says so on each page.
 
 ## Layout
 
 | path | what it is |
 |---|---|
-| `src/en/` | the chapters, in Markdown, each with its number, its title and its status |
-| `en/index.html` | the reader, built and committed |
-| `assets/cover/` | the front and the back cover |
-| `tools/` | the two build programs |
+| `src/structure.yaml` | the title block, the seven parts, the chapters, the appendices |
+| `src/en/` | the chapters, in Markdown, in the fixed shape `CLAUDE.md` describes |
+| `en/index.html` | the reader, built and committed: one self-contained page |
+| `assets/cover/` | the front and the back cover on three grounds, and the figure they are drawn from |
+| `data/` | what the last build read and ran: the facts, and the verdict of each run |
+| `reader/` | the house's reader shell, as the press carries it |
+| `tools/` | the build: the runs, the facts, the pages, the covers |
+| `research/` | the briefs of the chapters, and the first draft that this book replaced |
+| `DECISIONS.md` | the decisions on the book, each with the author's words where he gave them |
+| `FORMAT.md` | where the reader and the tools come from |
+
+## Build
+
+Three variables name what is on the machine: `AICHA_REPO`, the folder of the Aicha repository; `HARO`, the runtime that
+runs the program; and `AYOUNI_INVITE_MAIL`, the address of the reader's invitation. No path and no address is written in
+a file of this repository.
+
+```bash
+python tools/book_facts.py      # the counts and the measures, read from Aicha at the pin
+python tools/build_book.py      # runs every plate, then writes en/index.html
+python tools/make_cover.py      # draws the covers on the three grounds
+```
+
+The build needs Python 3 with PyYAML; the covers need Pillow, numpy, segno and OpenCV.
 
 ## Licence
 

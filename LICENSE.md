@@ -7,7 +7,7 @@ page for all books: <https://mayouni.github.io/ayouni/licence/>.
 
 ## Text
 
-The text of *Aicha: A programmable assistant made of text files, and the discipline that keeps her answers true* is released under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+The text of *Aicha: Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents* is released under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
 International License** (`CC BY-NC-ND 4.0`).
 
 You are free to:

@@ -1,0 +1,92 @@
+# The book's contents. The builder reads this file for the cover, the contents page, the navigation and the spine.
+#
+# What the author ruled on 2026-11-29, in the words quoted in DECISIONS.md (TITLE-01, SCOPE-01): the book is about
+# Programmatic Intelligence and the Domain Language Model that Aicha proposes, and about Wise Coding as what its user
+# practises; the first subtitle ("A programmable assistant made of text files...") is withdrawn.
+# What is a working proposal until he rules: the subtitle and the tagline below, every part and chapter title (a title is
+# the author's call), the order of the chapters, and the spine. A chapter with a source file in src/en/ is drafted; the
+# others are listed as in writing.
+
+title: Aicha
+subtitle: Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents
+tagline: Write the knowledge. The model proposes. A governed actor commits.
+author: Mansour Ayouni
+series: Fourth of the AYOUNI books
+
+# The covers (tools/make_cover.py): three grounds drawn for the author to choose from; cover.png and back.png are this one.
+cover_ground: noir
+cover_subtitle_width: 560
+
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3 and 13).
+back_blurb:
+  - "Enterprises are told to hand their knowledge to a large AI model and to hope that it answers well. The model guesses, the retrieval around it is improvised, and the answer cannot say where it comes from."
+  - "**This book is about Programmatic Intelligence: intelligence that is written, compiled and governed.** A domain's knowledge is a text file of sentences cut in three, under three laws. It compiles into a graph. Rules read a question, the graph answers it, and each answer shows the fact it rests on."
+  - "## What Aicha is"
+  - "**Aicha is the governed AI agent of the Softanza platform: a program of a few megabytes on a folder of text.** Small language models, curated and routed by a court, come last and only name; graph, optimisation and learning algorithms do the rest. It commits no act before a yes."
+  - "## Who it is for"
+  - "Whoever must put AI into an enterprise or a critical system and answer for it: the architect, the knowledge engineer, the programmer who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
+back_runs: "Every conversation in this book was run, and the agent's answer is printed as it gave it."
+back_author_note: "He wrote his first program at ten, with pen and paper, in Regueb, a village in the centre of Tunisia that had no electricity. Programming then took him from Tunisia to Niger and to Canada, building software for law offices, banks and nuclear waste management, and leading teams of three cultures. He designed Softanza, and Aicha is its agent."
+back_category: "Artificial intelligence · AI governance"
+back_licence: "Proof copy · CC BY-NC-ND 4.0"
+back_free: "Free to read, in every form"
+back_url: "https://mayouni.github.io/ayouni/books/aicha/en/"
+
+# The spine: the chapters that can be read alone, one from each part (proposed).
+spine: [1, 4, 9, 13, 17, 20]
+
+parts:
+  - number: 1
+    title: The Wrong Way
+    chapters:
+      - [1, What Programmatic Intelligence is]
+      - [2, The model that guesses]
+      - [3, An agent in one folder]
+  - number: 2
+    title: Knowledge Engineering
+    chapters:
+      - [4, Sentences cut in three]
+      - [5, Three laws on relations]
+      - [6, The knowledge compiles]
+      - [7, The graph answers]
+      - [8, "A semantic layer, where retrieval was"]
+  - number: 3
+    title: The Domain Language Model
+    chapters:
+      - [9, A language of the domain]
+      - [10, The words people use]
+      - [11, A language is data]
+      - [12, Texts quoted whole]
+  - number: 4
+    title: Small Models Under a Court
+    chapters:
+      - [13, The model comes last]
+      - [14, The court of a folder]
+      - [15, Routing among folders]
+      - [16, Algorithms before models]
+  - number: 5
+    title: Governance
+    chapters:
+      - [17, Nothing before the yes]
+      - [18, The agent is a file]
+      - [19, The declared stack]
+      - [20, Sovereignty in six megabytes]
+  - number: 6
+    title: Wise Coding
+    chapters:
+      - [21, Wise Coding against vibe coding]
+      - [22, Designing an agent in a day]
+      - [23, "Hearing, speaking, serving"]
+  - number: 7
+    title: The Evidence
+    chapters:
+      - [24, Guards and deliberate faults]
+      - [25, The campaign in four languages]
+      - [26, What the measures say]
+
+appendices:
+  - [A, The folder contract]
+  - [B, The refusals in full]
+  - [C, The file formats]
+  - [D, The measures]
+  - [E, Glossary]

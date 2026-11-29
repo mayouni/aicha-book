@@ -1,0 +1,123 @@
+{
+  "run": {
+    "date": "29 November 2026",
+    "stamp": "2026-11-29 10:06 UTC+01:00",
+    "aicha": {
+      "commit": "4bce41d50b0831604858bf010f0d42604eb4fb56",
+      "short": "4bce41d"
+    },
+    "haro": {
+      "sha256": "21317660327e7241"
+    }
+  },
+  "chapters": {
+    "en/01-what-programmatic-intelligence-is": {
+      "blocks": [
+        {
+          "hash": "65bee85f6932",
+          "command": "aicha ask samples/market \"Who runs the spice stall?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "0030ff918a06",
+          "command": "aicha ask samples/market \"Is the bakery part of Zindara Village?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "5951da1178a8",
+          "command": "aicha ask samples/market \"What is the weather today?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "f2580d650d90",
+          "command": "aicha ask samples/market \"Is the spice stall next to the well?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "cc19efdfbd0f",
+          "command": "aicha ask samples/market \"How much is ginger?\"",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:06 UTC+01:00"
+    },
+    "en/02-the-model-that-guesses": {
+      "blocks": [
+        {
+          "hash": "694f0abd9393",
+          "command": "aicha ask samples/market \"Should I buy ginger or dried pepper?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "324324451b63",
+          "command": "aicha ask samples/market \"Who runs the spice stal?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "ff061a1cb446",
+          "command": "aicha ask samples/market \"Can you change the price of ginger?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "f5eacbb0fc4f",
+          "command": "aicha ask samples/depot \"who looks after the paint shelf\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "867eb164d7a6",
+          "command": "aicha ask samples/market \"Who runs the cloth stall and when does the market open?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:06 UTC+01:00"
+    },
+    "en/03-an-agent-in-one-folder": {
+      "blocks": [
+        {
+          "hash": "8b451ebd4100",
+          "command": "aicha check samples/amina",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "62ab928a54e9",
+          "command": "aicha check samples/market",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "2173ab1646be",
+          "command": "aicha ask samples/market \"Hello\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "c1fb9f2c490c",
+          "command": "aicha check samples/broken",
+          "verdict": "kept",
+          "exit": 2
+        }
+      ],
+      "runnable": 4,
+      "kept": 4,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 10:06 UTC+01:00"
+    }
+  }
+}
