@@ -8,16 +8,16 @@ A program that says "I have no fact that answers this" is making a promise about
 
 ## Guards
 
-A guard is a small program that uses her and fails loudly. There are fifteen, one or two for each stage of her building, and together they hold 877 assertions. An assertion is one line of this shape: a question and the exact sentence she must give, or a broken folder and the exact refusal.
+A guard is a small program that uses her and fails loudly. There are sixteen, one or two for each stage of her building and one for what the test campaign changed, and together they hold 915 assertions. An assertion is one line of this shape: a question and the exact sentence she must give, or a broken folder and the exact refusal.
 
 ```
 Say("Is the market part of the bakery?", "partial",
     "I have no fact that says so. What I know: The bakery is part of the market.")
 ```
 
-Most guards load her program into their own process and call her functions, so thirteen of them run in about a second each. Two start her as a server and call her over the network of the machine, the way a page and a product do. The whole set runs before every commit, in about 45 seconds.
+Most guards load her program into their own process and call her functions, so fourteen of them run in about a second each. Two start her as a server and call her over the network of the machine, the way a page and a product do. The whole set runs before every commit, in under a minute.
 
-A sixteenth, the *live* guard, loads the real language model, the real speech model, the machine's real voice and the real library, and checks thirty things end to end. It runs alone, and a scene whose model is absent from the machine is printed as skipped, by name: a skipped check must never look like a check that passed.
+One more, the *live* guard, loads the real language model, the real speech model, the machine's real voice and the real library, and checks thirty things end to end. It runs alone, and a scene whose model is absent from the machine is printed as skipped, by name: a skipped check must never look like a check that passed.
 
 ## Golden questions
 
@@ -42,7 +42,7 @@ A fault is three lines in a file: what goes wrong, the text of the program to br
 + elseif YesNoShape(tQ) and tMissing = ""
 ```
 
-There are 207. Each is a mistake a tired programmer could make: a condition dropped, a law not applied, a check that always passes, a file left on the disk. The run plants each one in a copy and stops at the first guard that notices. A fault that no guard notices is printed **not noticed**, and that is a hole in a guard, to be closed before the work is committed.
+There are 211. Each is a mistake a tired programmer could make: a condition dropped, a law not applied, a check that always passes, a file left on the disk. The run plants each one in a copy and stops at the first guard that notices. A fault that no guard notices is printed **not noticed**, and that is a hole in a guard, to be closed before the work is committed.
 
 The holes it found are the proof that it earns its fifteen minutes. A few of them:
 
@@ -50,7 +50,9 @@ The holes it found are the proof that it earns its fifteen minutes. A few of the
 - No guard gave a slot more than eight fitting names, so the rule that she then asks for a name without listing them could be removed unseen.
 - A rule on small letters was a second check of something already guaranteed. The fault run showed that removing it changed nothing, and it was removed for good.
 
-Each hole became an assertion. On the last full run before this book, 185 of 185 faults were caught, and the 22 added since for the two newest stages were on their first run as these lines were written.
+Each hole became an assertion. On the run made as this book was written, 211 of 211 faults were caught, each by a named failing check.
+
+The fault run tested itself once, too. A fault in the newest stage made a guard start a server and wait on it, and the run hung. A second fault then appeared to be caught when the guard had merely stopped halfway, on a file that was absent. A guard that stops is counted as having caught the fault, which is safe and can flatter. The guard was rewritten so that it always reaches its last line, and the verdict for each of those faults is now a check that fails by name.
 
 ## The campaign
 
@@ -68,7 +70,7 @@ They do not show that a baker finds her useful at six in the morning. A page can
 
 ## Where it stands
 
-**Built.** Fifteen guards with 877 assertions, a live guard of 30, 207 deliberate faults, 49 golden questions, a campaign of 105 lines in four languages.
+**Built.** Sixteen guards with 915 assertions, a live guard of 30, 211 deliberate faults, 49 golden questions, a campaign of 105 lines in four languages.
 
 **Designed.** The transcript as a test: a real conversation an owner marks as right becomes a golden sitting.
 
