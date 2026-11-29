@@ -1,7 +1,7 @@
 ---
 id: the-campaign-in-four-languages
-part: 8
-number: 29
+part: 9
+number: 32
 title: The campaign in four languages
 subject: campaign
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "a campaign written by people of four real houses, in their own words"
   next: "the first house that uses the agent for a month, and its own list of findings"
 status: draft
-research: research/ch29.md
+research: research/ch32.md
 ---
 
 The campaign was the day this agent left the folders it had grown up with. Guards test what their author thought of. In this chapter I tell what happened when four new folders were written, for a school, a farmers' cooperative, a pharmacy and a bakery, in English, Spanish and Arabic, and a whole conversation was held with each. It found eleven things. I show six of them on the program as it now stands, and I say what each one changed.
@@ -146,7 +146,7 @@ The five others, in a line each. A stray file in a folder is refused, as the con
 
 ## From finding to guard
 
-Every finding ended the same way. The program was changed, and a guard was written that holds the change: the campaign has a guard of its own, which holds the four sittings again, line by line, against what was read and accepted. Deliberate faults were then written for the new rules, and chapter 28's run includes them.
+Every finding ended the same way. The program was changed, and a guard was written that holds the change: the campaign has a guard of its own, which holds the four sittings again, line by line, against what was read and accepted. Deliberate faults were then written for the new rules, and chapter 31's run includes them.
 
 So the campaign's eleven findings are eleven things a house will not meet, and a guard that says so at every run.
 

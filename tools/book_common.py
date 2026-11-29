@@ -28,13 +28,13 @@ DATA = ROOT / "data"
 CACHE = ROOT / ".cache"
 # THE PIN: the commit of the Aicha repository this book runs against. A commit, never a branch. Moving the pin is a
 # decision with a row in DECISIONS.md, followed by a full run.
-PIN = "754bb8b0c101eae393b5f9927b003e3c5d559538"
+PIN = "9cb67c428ff50b3fa253a045300f5ba761d90f07"
 
 FENCE = re.compile(r"(?ms)^```([^\n]*)\n(.*?)^```[ \t]*$")
 RUN_TAG = "aicha"
-VERBS = ("check", "compile", "graph", "ask", "data", "talk", "goldens", "among", "heads", "court", "hear", "say")
+VERBS = ("check", "compile", "graph", "ask", "data", "talk", "goldens", "among", "heads", "court", "hear", "read", "say")
 # what a run may need of the machine, and the variable that names it; a run that names none is given none of them
-NEEDS = {"model": "STZ_MODELS_DIR", "ear": "STZ_MODELS_DIR", "door": "STZ_DOOR_DIR"}
+NEEDS = {"model": "STZ_MODELS_DIR", "ear": "STZ_MODELS_DIR", "door": "STZ_DOOR_DIR", "eye": "STZ_ENGINE_DIR"}
 OFF = ("STZ_MODELS_DIR", "STZ_DOOR_DIR", "STZ_ENGINE_DIR", "AICHA_SERVICE_KEY")
 
 
@@ -101,7 +101,7 @@ def run_blocks(body):
     For `talk`, each further line that begins `> ` is a line the person types. Every other line is a line the program
     must print, in that order; `â€¦` inside a line stands for any run of characters, a line that is only `â€¦` for some lines
     left out, and a last line `exit: N` for the exit code. After `aicha`, the info string may say what the run needs of the
-    machine: needs=model, needs=ear, needs=door (several with commas). A block's hash covers its text and its needs."""
+    machine: needs=model, needs=ear, needs=eye, needs=door (several with commas). A block's hash covers its text and its needs."""
     out = []
     for m in FENCE.finditer(body):
         info = m.group(1).strip().split()

@@ -2,17 +2,17 @@
 id: hearing-speaking-serving
 part: 6
 number: 23
-title: "Hearing, speaking, serving"
+title: "Hearing, reading, speaking, serving"
 subject: hearing
 stage:
-  built: "an ear: a speech model on the house's machine turns a recording into a line, which is shown before it is answered; the folder's own names given to the ear first; a voice of the machine that says an answer into a sound file; a chat page with a line to type, a button to speak and a button to listen, served on the machine's own address"
+  built: "an ear: a speech model on the house's machine turns a recording into a line, which is shown before it is answered; the folder's own names given to the ear first; an eye: the machine's own reader turns a picture of text into a line, shown the same way; a voice of the machine that says an answer into a sound file; a chat page with a line to type, a button to speak and a button to listen, served on the machine's own address"
   designed: "the page's own words in the folder's language; a voice chosen and judged by the people who will hear it"
   next: "a named person who speaks to the agent, listens to it, and says what they heard"
 status: draft
 research: research/ch23.md
 ---
 
-Hearing is the first of three ways this chapter gives the agent to meet a person without a keyboard and a command line. The second is speaking, and the third is a page. I show a recording turned into a question and answered. I show what the folder gives the ear so that it hears the house's own names. I describe the page a person uses, and what it does with a spoken line before anything is sent. And I say plainly what an instrument can report of all this, and what only a person can.
+Hearing is the first of four ways this chapter gives the agent to meet a person without a keyboard and a command line. The second is reading a picture, the third is speaking, and the fourth is a page. I show a recording turned into a question and answered. I show what the folder gives the ear so that it hears the house's own names. I show a note in a picture, read the same way. I describe the page a person uses, and what it does with a spoken line before anything is sent. And I say plainly what an instrument can report of all this, and what only a person can.
 
 [AUTHOR: the ear and the voice are yours to judge. When you have spoken to the agent and listened to it, your words on what you heard, with the date, belong in "Where it stands".]
 
@@ -26,9 +26,9 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**What the agent hears is shown as a line before it is answered, and what it says aloud is the same sentence it would have printed.**
+**What the agent hears, or reads in a picture, is shown as a line before it is answered, and what it says aloud is the same sentence it would have printed.**
 
-The ear and the voice are two more doors into the same agent. Nothing that passes through them skips a step of the earlier chapters: a line that was heard is read by the rules of chapter 10, answered in the order of chapter 13, and an act that it starts waits for the yes of chapter 17.
+The ear, the eye and the voice are three more doors into the same agent. Nothing that passes through them skips a step of the earlier chapters: a line that was heard or read in a picture is read by the rules of chapter 10, answered in the order of chapter 13, and an act that it starts waits for the yes of chapter 17.
 
 ## An ear on the machine
 
@@ -90,6 +90,47 @@ The list has a cost, and the check states it. A list given to the ear is read by
 
 The size of that figure must be said. The recordings were spoken by a voice of the machine, a synthetic one, in a quiet file. The figure says that the path works, from a sound file to an answer. How the agent hears the people of a house, in their rooms and with their accents, is a measure that belongs to the house.
 
+## An eye on the machine
+
+A question does not always come as a sound. It comes as a note left on a counter, a label, a line of a form held up to a camera. The French market's folder names a reader of pictures beside its ear.
+
+```file samples/marche/models/use.txt 3-4
+```
+
+One word, `platform`: the reader is the one the machine already has. Nothing is downloaded for it, and the picture stays on the house's disk. The command below gives the agent a picture in place of a typed line.
+
+::: plate A note in a picture, read and answered
+```aicha needs=eye
+> aicha read samples/marche guards/pictures/note-fr.png
+read: Combien coûte le pain ?
+Aïcha · marché
+Q: Combien coûte le pain ?
+A: Le pain coûte 150 francs.
+why:
+  - le pain | coûte | 150 francs   (knowledge/marche.zknw, ligne 21; source: l'ardoise d'Amina)
+step: knowledge
+exit: 0
+```
+In words: The French market's agent is given a picture of a note. It prints the line it read, "Combien coûte le pain ?", then answers that question as it answers a typed one: bread costs 150 francs, with the fact, its line and its source.
+:::
+
+Read! The first line is the eye's whole work, as `heard:` was the ear's: `read:` and the words. Everything after it is the agent of the earlier chapters. The reader is asked in the folder's own language, French here, and it holds the languages that the machine's owner installed.
+
+A folder that names no reader reads nothing, and its refusal says which line would give it one.
+
+::: plate A folder with no eye
+```aicha
+> aicha read samples/market guards/pictures/note-fr.png
+Nothing was read: the folder names no reader of pictures (models/use.txt, a line 'eye: platform').
+exit: 2
+```
+In words: The English market's folder names no reader of pictures. Given the same picture, the agent reads nothing, names the file and the line that would give it a reader, and the run ends with exit code 2.
+:::
+
+The same form of sentence refuses a picture that is not there, a file that is no picture, and a file too heavy to be a note. On this desk, reading the note took {{n:eye.milliseconds}} milliseconds.
+
+The library measured the machine's reader before the agent used it: {{n:stack.reading.platform}} on {{n:stack.reading.platform.pages}} pages of printed text, on {{n:stack.reading.day}}. A note of one line is the easy case of that measure, and a page of a form is the hard one.
+
 ## A voice of the machine
 
 In the other direction, the agent can say its answer. It uses a voice that the machine already has, chosen by the folder's language or by a name the folder gives, and writes the sentence into a sound file.
@@ -114,9 +155,9 @@ This page is the one that Zayn's verifier judged in chapter 19. Its declaration 
 
 ## What I refused
 
-**I refused to act on a sound.** A heard line is shown first, at the command line and on the page. The ear proposes, like the model of chapter 13, and a person or the reading rules dispose.
+**I refused to act on a sound, or on a picture.** A line that was heard or read in a picture is shown first, at the command line and on the page. The ear and the eye propose, like the model of chapter 13, and a person or the reading rules dispose.
 
-**I refused the ear in the cloud.** A recording of a person's voice in a house is among the most personal data that house holds. The speech model is a file on its disk.
+**I refused the ear and the eye in the cloud.** A recording of a person's voice in a house is among the most personal data that house holds, and a photographed document is close behind. The speech model is a file on its disk, and the reader is the machine's own.
 
 **I refused the long word list.** Every name added slows every hearing. The check counts the bytes and prints the cost.
 
@@ -128,11 +169,15 @@ The ear is held by a guard that works with no speech model on the machine: a rec
 
 The deliberate faults break the path: a file that is not a sound file is taken, a recording at another rate is taken, a folder that names no ear hears all the same, the long word list's cost is not said. Each was noticed.
 
+The eye has a guard of its own, which works with no reader on the machine: a folder that names no eye, a picture that is not there, a file that is no picture, a picture too heavy, each with its sentence, and the path from a read line to an answer. Its deliberate faults were noticed too: a folder with no eye reads all the same, a file that is no picture is taken, the line that was read is hidden.
+
 The plates of this page were run with {{n:ear.model}} on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
 ## Where the field leads
 
 The field leads on hearing people. Its services were trained on years of human speech, in rooms and streets, and hear through noise and accent. The ear of this chapter was measured on fifteen clean recordings of a synthetic voice.
+
+The field leads on reading. Its services read handwriting, tables and whole pages, in a hundred scripts. The eye of this chapter reads lines of printed text, in the languages the machine's reader holds.
 
 The field leads on the voice. Its speech sounds like a person and carries feeling. The agent uses a voice the machine came with.
 
@@ -142,7 +187,7 @@ Aicha leads on where the sound goes, which is nowhere. It leads on the names of 
 
 ## Where it stands
 
-The agent hears, speaks and serves a page, on the house's machine, and each of the three passes through every step of the earlier chapters. The instruments have reported what instruments can: a recording becomes the right line, a sentence becomes a sound file, the page's declaration is judged clean. A named person who speaks to the agent and listens to it is the next court, and its verdict will be printed here in their words.
+The agent hears, reads a picture, speaks and serves a page, on the house's machine, and each of the four passes through every step of the earlier chapters. The instruments have reported what instruments can: a recording becomes the right line, a picture of a note becomes the right line, a sentence becomes a sound file, the page's declaration is judged clean. A named person who speaks to the agent and listens to it is the next court, and its verdict will be printed here in their words.
 
 ## In your hands
 

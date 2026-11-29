@@ -19,7 +19,7 @@ The folder contract is given here entry by entry: what each entry of an agent's 
 | `skills/` | `*.zpia`: one file for each thing the agent may do | the owner | 18 |
 | `dialogues/` | `*.txt`: one file for each act | the owner | 17 |
 | `goldens/` | `*.txt`: questions with their answers; `intents.txt` for a model | the owner | 6, 14 |
-| `models/` | `use.txt`; `court.txt`, written by the court | the owner and the court | 13, 14 |
+| `models/` | `use.txt`; `court.txt`, written by the court | the owner and the court | 13, 14, 23 |
 | `charter.pset` | one file: what the agent must never become | the owner | 18 |
 | `memory/` | `told.zknw`: what the agent was told, one fact for each yes | the agent | 17 |
 | `transcripts/` | one file a day: every exchange, with its hour and its step | the agent | 20 |
@@ -87,6 +87,11 @@ A line `Q:`, then a line `A:` with the answer the question must get, to the lett
 ## A model, and its verdict
 
 ```file samples/depot/models/use.txt 3-6
+```
+
+The same file names what the agent hears with and what it reads a picture with: an ear, and an eye.
+
+```file samples/marche/models/use.txt
 ```
 
 ```file samples/depot/models/court.txt 2-12

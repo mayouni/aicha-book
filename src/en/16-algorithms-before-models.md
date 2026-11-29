@@ -115,7 +115,7 @@ That agent is designed. What is built is the place for it: a folder already decl
 
 ## The court
 
-Each method of the table has its assertions in the guard of its chapter, and its deliberate faults: the index loses its keys when it grows, a run of words inside a longer run is counted as a second find, a walk takes an edge that reaches a node for one that leaves it, the court upholds on gains alone. Chapter 28 gives the whole list and its result.
+Each method of the table has its assertions in the guard of its chapter, and its deliberate faults: the index loses its keys when it grows, a run of words inside a longer run is counted as a second find, a walk takes an edge that reaches a node for one that leaves it, the court upholds on gains alone. Chapter 31 gives the whole list and its result.
 
 The plates of this page were run against the program at commit {{n:pin.short}}, and the figures are those of {{n:measures.day}}.
 

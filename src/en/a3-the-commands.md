@@ -23,12 +23,13 @@ This appendix lists the commands of the program, each with what it does and the 
 | `aicha among <folder of folders> "<question>"` | sends one line to the folder that reads the most of it | 15 |
 | `aicha heads <folder of folders>` | measures the head on every golden question of the folders | 15 |
 | `aicha hear <folder> <recording>` | turns a recording into a line, shows it, and answers it | 23 |
+| `aicha read <folder> <picture>` | reads the text of a picture into a line, shows it, and answers it | 23 |
 | `aicha say <folder> "<question>" <sound file>` | answers a question and says the answer into a sound file | 23 |
 | `aicha serve <folder> [port <number>] [as <name>]` | serves the chat page on the machine's own address | 20, 23 |
 
 ## What a command reads from the machine
 
-Three variables, and nothing else. One names the folders where models are kept. One names the folder of the Softanza library's door, for an agent that answers on the library. One holds the key of a product, and makes `serve` a service for that product. A folder that needs none of the three is run with none set, and every plate of this book that is not marked otherwise was run so.
+Four variables, and nothing else. One names the folders where models are kept. One names the folder of the library's engine, through which the ear, the eye and the voice are called. One names the folder of the Softanza library's door, for an agent that answers on the library. One holds the key of a product, and makes `serve` a service for that product. A folder that needs none of the four is run with none set, and every plate of this book that is not marked otherwise was run so.
 
 ## The smallest session
 

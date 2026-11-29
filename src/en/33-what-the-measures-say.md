@@ -1,7 +1,7 @@
 ---
 id: what-the-measures-say
-part: 8
-number: 30
+part: 9
+number: 33
 title: What the measures say
 subject: measures
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "the same figures taken by a house on its own machine, with its own folder and its own people; a figure for each claim of this book that today rests on a design"
   next: "a second edition of this page, in which the column of bounds is shorter because others have measured"
 status: draft
-research: research/ch30.md
+research: research/ch33.md
 ---
 
 The measures of this book are few, and this chapter sets every one of them on a single page. For each I give three things: the figure, how it was taken, and where it stops being true. A reader who has skipped to this chapter will find the book's whole evidence here. A reader who has come the long way will find nothing new, and that is the point: no figure was kept for the end.

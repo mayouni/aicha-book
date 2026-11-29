@@ -18,6 +18,7 @@ put AI into an enterprise or a critical system and answer for it.
   `PIN`), in a fresh copy of its folders, and every line printed under the command must be among what the program
   printed, in order. A run that does not answer as printed fails the build.
 - No file of Aicha is typed in a chapter: a `file` fence names the file and its lines, and the build reads them at the pin.
+- A picture is a figure (`DECISIONS.md`, FIGURE-01): `::: figure <file of assets/figures>`, a line `alt: ...` that says what it shows, its caption, `:::`. The build embeds it; a figure with no `alt` or no caption fails the build.
 - No count is typed: a count is a token, `{{n:key}}`, read from `data/facts.json`, which `tools/book_facts.py` reads from
   the pin (counts) and from Aicha's own `doc/measures.json` (measures, with their day).
 - A sentence of the record is quoted with its source and its date, never reused as prose.
@@ -57,7 +58,7 @@ hold), `stage` (`built`, `designed`, `next`), `status: draft`, `research`.
 - Fill an `[AUTHOR: …]` marker with a plausible particular. At most three markers per chapter; they stay visible.
 - Invent a name, a date, a place, a memory or a sentence of the author's.
 - Move a page beyond `draft`: only the author does.
-- Name a customer, a partner, or anything read in a customer's project.
+- Name a customer, a partner, or anything read in a customer's project, beyond what the author released in his own words (`DECISIONS.md`, NAMES-01: IRIS and its chief executive, DIKO as an NGO from Niger, Marbooha; chapter 28 only).
 - Type a count, a file of the program, or the program's answer.
 
 ## Working

@@ -153,7 +153,7 @@ The first half is chapter 17, built and held by guards. The second half is the d
 
 ## The court
 
-Each part of this chapter has its own court, and I give each at its size. The paradigm was measured in the library: a plan of {{n:agentic.proposed}} operations proposed, none committed. The Foundry is held by its own guards, {{n:foundry.guards}} of {{n:foundry.guards}} on the day I read it. In this program, the conversation and its yes are held by a guard of 128 assertions, the head over several folders by one of 32, and the deliberate faults of chapter 28 include a product's line that may start an act and any word at the summary counting as a yes. Each was noticed.
+Each part of this chapter has its own court, and I give each at its size. The paradigm was measured in the library: a plan of {{n:agentic.proposed}} operations proposed, none committed. The Foundry is held by its own guards, {{n:foundry.guards}} of {{n:foundry.guards}} on the day I read it. In this program, the conversation and its yes are held by a guard of 128 assertions, the head over several folders by one of 32, and the deliberate faults of chapter 31 include a product's line that may start an act and any word at the summary counting as a yes. Each was noticed.
 
 The join between them has no court, and I say so in "Where it stands".
 
@@ -183,4 +183,4 @@ The first agent answers questions and has no act of paying, so the line is no ac
 
 The unfinished part is the join, and it is the largest of this part of the book. Three things described in this chapter were each built and each judged by their own guards, in three repositories. Their meeting, an Aicha folder inside a pack, run as a fleet, with one agent confirming another's act, is the run this chapter owes. Read the chapter as a map of ground that is built on three sides and open in the middle.
 
-The next part lays out the evidence for everything before it: the guards, the faults, the campaign and the measures.
+The next part goes back to where this agent comes from: three real projects, the agents of the field, and the research behind it.

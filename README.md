@@ -18,10 +18,11 @@ Every page is a **draft** until its author has read it; the reader says so on ea
 
 | path | what it is |
 |---|---|
-| `src/structure.yaml` | the title block, the eight parts, the chapters, the appendices |
+| `src/structure.yaml` | the title block, the nine parts, the chapters, the appendices |
 | `src/en/` | the chapters, in Markdown, in the fixed shape `CLAUDE.md` describes |
 | `en/index.html` | the reader, built and committed: one self-contained page |
 | `assets/cover/` | the front and the back cover on three grounds, and the figure they are drawn from |
+| `assets/figures/` | the pictures a chapter shows, embedded in the reader by the build |
 | `data/` | what the last build read and ran: the facts, and the verdict of each run |
 | `reader/` | the house's reader shell, as the press carries it |
 | `tools/` | the build: the runs, the facts, the pages, the covers |

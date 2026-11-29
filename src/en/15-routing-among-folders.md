@@ -55,7 +55,7 @@ Then the chosen folder answers, exactly as if it had been asked alone: under its
 
 ## Other houses, other languages
 
-The same head stands over the four folders of chapter 29's campaign: a school and a cooperative in English, a pharmacy in Spanish, a bakery in Arabic.
+The same head stands over the four folders of chapter 32's campaign: a school and a cooperative in English, a pharmacy in Spanish, a bakery in Arabic.
 
 ::: plate A line in Spanish, among folders in three languages
 ```aicha

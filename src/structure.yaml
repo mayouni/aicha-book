@@ -76,7 +76,7 @@ parts:
     chapters:
       - [21, Wise Coding against vibe coding]
       - [22, Designing an agent in a day]
-      - [23, "Hearing, speaking, serving"]
+      - [23, "Hearing, reading, speaking, serving"]
   - number: 7
     title: Coding and Agentic Systems
     chapters:
@@ -85,11 +85,17 @@ parts:
       - [26, The answer as data]
       - [27, From one agent to a fleet]
   - number: 8
+    title: Roots and Field
+    chapters:
+      - [28, Born in three real projects]
+      - [29, "An agent, part by part"]
+      - [30, "The research, dated"]
+  - number: 9
     title: The Evidence
     chapters:
-      - [28, Guards and deliberate faults]
-      - [29, The campaign in four languages]
-      - [30, What the measures say]
+      - [31, Guards and deliberate faults]
+      - [32, The campaign in four languages]
+      - [33, What the measures say]
 
 appendices:
   - [A, The folder contract]

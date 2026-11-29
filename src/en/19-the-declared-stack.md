@@ -32,7 +32,7 @@ On 29 November 2026 I wrote the five names in one sentence, as typed: "security 
 
 The program of this book is one file written in Haro, the foundational language of the Softanza family. A world is declared in Haro, a court made from that declaration judges every sentence, and a refusal is named. The runtime that runs the program is one file, of {{n:runtime.megabytes}} megabytes.
 
-For the agent, that means three things a house can check. The program is text, {{n:program.lines}} lines of it, and can be read. It needs nothing installed beside its runtime. And every guard of chapter 28 is itself a Haro program that calls the agent's own functions.
+For the agent, that means three things a house can check. The program is text, {{n:program.lines}} lines of it, and can be read. It needs nothing installed beside its runtime. And every guard of chapter 31 is itself a Haro program that calls the agent's own functions.
 
 ## The machine: Harobanda
 
@@ -95,7 +95,7 @@ The court ends its report with a sentence I leave as it stands: "trial: none rec
 
 ## The court
 
-This chapter is its own court: five programs, five verdicts, one day. Harobanda's checker: judged, no refusal. Zayn's verifier, in two implementations: clean on the chat page and on the site's menu. Prosa's court: no error and no warning on the site and on the chapters of this book. Minwel's court: twenty of twenty-one mechanical rules on Part I, one place excused. The agent's own guards and faults are the subject of chapter 28.
+This chapter is its own court: five programs, five verdicts, one day. Harobanda's checker: judged, no refusal. Zayn's verifier, in two implementations: clean on the chat page and on the site's menu. Prosa's court: no error and no warning on the site and on the chapters of this book. Minwel's court: twenty of twenty-one mechanical rules on Part I, one place excused. The agent's own guards and faults are the subject of chapter 31.
 
 The files of this page were read from the program's repository at commit {{n:pin.short}}.
 

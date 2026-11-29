@@ -140,7 +140,7 @@ The folder of this book is a small picture of why. A change to a folder is one f
 
 The benchmark is this chapter's court, and the runtime is its judge: a task is passed when the program the agent wrote gives the expected value. The reference answers pass every task, which is what makes a failure the agent's.
 
-The three judges of the folder are held by the guards of chapters 3 and 6 and by the deliberate faults of chapter 28: a check that ends with exit code 0 on a refused folder, a compilation that passes when a golden question is answered differently, a compilation that does not ask the golden questions. Each was noticed.
+The three judges of the folder are held by the guards of chapters 3 and 6 and by the deliberate faults of chapter 31: a check that ends with exit code 0 on a refused folder, a compilation that passes when a golden question is answered differently, a compilation that does not ask the golden questions. Each was noticed.
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 

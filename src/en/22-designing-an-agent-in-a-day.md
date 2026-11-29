@@ -129,7 +129,7 @@ I put this stage last because it is the one an owner most wants to do first. A n
 
 The market's folder, at the end, is eleven files. The check of chapter 3 lists what is in them: eighteen facts, four laws, nine words of the lexicon, six passages, one act, nine golden questions.
 
-The nine folders of this book that compile were each written this way, and four of them on one day: the school, the cooperative, the pharmacy and the bakery of chapter 29's campaign, in three languages. They were written at the desk that built the program, by someone who knew its rules. That is the true size of the figure. What a house's own people need for their first folder is this chapter's next measure, and I would rather print it when I have it than guess it now.
+The nine folders of this book that compile were each written this way, and four of them on one day: the school, the cooperative, the pharmacy and the bakery of chapter 32's campaign, in three languages. They were written at the desk that built the program, by someone who knew its rules. That is the true size of the figure. What a house's own people need for their first folder is this chapter's next measure, and I would rather print it when I have it than guess it now.
 
 ## What I refused
 

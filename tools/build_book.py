@@ -71,7 +71,7 @@ UI = {
     "colophon": "Copyright © 2026 Mansour Ayouni. Free to read and share under CC BY-NC-ND 4.0; code under the MIT licence.",
     "offer_url": "https://mayouni.github.io/ayouni/offer/", "licence_url": "https://mayouni.github.io/ayouni/licence/",
     "pdf_public": "../book.pdf", "pdf_local": "../print/aicha-en.pdf",
-    "appendix": "Appendix", "appendices": "Appendices",
+    "appendix": "Appendix", "appendices": "Appendices", "figure": "Figure",
   },
 }
 
@@ -349,6 +349,12 @@ pre .c-verb{color:var(--code-verb);font-weight:600;}
 .plate-h{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font-family:var(--sans);margin:0 4px 12px;}
 .plate-n{font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--bookmark-text);}
 .plate-h{font-style:normal;}
+.book-table td.one{white-space:nowrap;}
+.book-table a{color:var(--bookmark-text);text-decoration:underline;text-underline-offset:2px;}
+.book-figure{margin:2.2em -14px;}
+.book-figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px;background:var(--card-bg);}
+.book-figure figcaption{font-family:var(--sans);font-size:0.8em;line-height:1.5;color:var(--ink);margin:12px 4px 0;font-style:normal;text-align:left;}
+.book-figure .plate-n{margin-right:8px;}
 .plate-t{font-weight:600;color:var(--ink);line-height:1.3;}
 .plate .code-cell{margin:0;}
 .plate .code-cell + .sketch{margin-top:14px;}
@@ -580,7 +586,11 @@ def plain(text):
 
 def render_table(rows, cls="book-table", head=None):
     th = "".join(f"<th>{c}</th>" for c in head) if head else ""
-    trs = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
+    # a short first cell (a date, a name) stays on one line: its column has the room
+    def cell(k, c):
+        one = k == 0 and 0 < len(re.sub(r"<[^>]+>|&[a-z]+;", "", c)) <= 20
+        return f'<td class="one">{c}</td>' if one else f"<td>{c}</td>"
+    trs = "".join("<tr>" + "".join(cell(k, c) for k, c in enumerate(r)) + "</tr>" for r in rows)
     return f'<table class="{cls}">' + (f"<thead><tr>{th}</tr></thead>" if th else "") + f"<tbody>{trs}</tbody></table>"
 
 
@@ -636,6 +646,28 @@ def file_cell(info, snap, ui, where, errors):
             + f"<pre><code>{html.escape(chr(10).join(lines), quote=False)}</code></pre></div>")
 
 
+def figure_cell(name, alt, caption, number, k, ui, where, errors):
+    """A picture of assets/figures, embedded so the reader stays one file: ::: figure <file>, a line 'alt: ...', its caption."""
+    import base64, io
+    from PIL import Image
+    path = ROOT / "assets" / "figures" / name
+    if not name or not path.is_file():
+        errors.append(f"{where}: the figure '{name}' is not in assets/figures")
+        return ""
+    if not alt or not caption:
+        errors.append(f"{where}: the figure '{name}' needs a line 'alt: ...' and a caption")
+        return ""
+    im = Image.open(path).convert("RGB")
+    if im.width > 1500:
+        im = im.resize((1500, round(im.height * 1500 / im.width)), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "WEBP", quality=80, method=6)
+    data = base64.b64encode(buf.getvalue()).decode("ascii")
+    return (f'<figure class="book-figure" id="figure-{number}-{k}">'
+            f'<img src="data:image/webp;base64,{data}" width="{im.width}" height="{im.height}" loading="lazy" alt="{html.escape(alt)}">'
+            f'<figcaption><span class="plate-n">{ui["figure"]} {number}.{k}</span> {inline(caption)}</figcaption></figure>')
+
+
 TOKEN = re.compile(r"\{\{n:([a-z0-9_.\-]+)\}\}")
 
 
@@ -672,7 +704,7 @@ def convert_body(body, meta, ui, run_rec, snap, errors, where):
     out, para, n = [], [], len(lines)
     recs = (run_rec or {}).get("blocks", [])
     src_blocks = run_blocks(body)
-    k_run, k_plate = 0, 0
+    k_run, k_plate, k_figure = 0, 0, 0
     current, decision_open, in_plate = None, False, False
     number = meta.get("appendix") or meta["number"]
 
@@ -704,6 +736,21 @@ def convert_body(body, meta, ui, run_rec, snap, errors, where):
                 out.append(f'<figure class="plate" id="plate-{number}-{k_plate}"><figcaption class="plate-h">'
                            f'<span class="plate-n">{ui["plate"]} {number}.{k_plate}</span>'
                            f'<span class="plate-t">{inline(title)}</span></figcaption>')
+            elif rest.lower().startswith("figure"):
+                # a picture of assets/figures: its file, a line "alt: ..." that says what it shows, then its caption
+                k_figure += 1
+                name, alt, caption = rest[6:].strip(), "", []
+                i += 1
+                while i < n and lines[i].strip() != ":::":
+                    line = lines[i].strip()
+                    if line.lower().startswith("alt:"):
+                        alt = line[4:].strip()
+                    elif line:
+                        caption.append(line)
+                    i += 1
+                if i == n:
+                    errors.append(f"{where}: the figure '{name}' is not closed")
+                out.append(figure_cell(name, alt, " ".join(caption), number, k_figure, ui, where, errors))
             elif rest == "":
                 if not in_plate:
                     errors.append(f"{where}: ':::' closes a plate that was not opened")

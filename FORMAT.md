@@ -38,7 +38,7 @@ A run stands inside a plate and is followed by one sentence that says it in word
 
 The first line is the command as a person types it. Every other line is a line the program must print, in that order;
 `…` stands for anything, and a line that is only `…` for lines left out. `exit: N` is the exit code. For `talk`, each
-further line that begins with `> ` is a line the person types. After `aicha`, `needs=model`, `needs=ear` or `needs=door`
+further line that begins with `> ` is a line the person types. After `aicha`, `needs=model`, `needs=ear`, `needs=eye` or `needs=door`
 says what the run needs of the machine.
 
 A file of Aicha is never typed: ` ```file samples/market/aicha.zpia 2-11 ` reads those lines at the pin.
