@@ -207,7 +207,7 @@ In words: The program checks a folder with ten planted faults. It refuses the ag
 
 Four refusals came from the five lines. Did you find all four? A word that is no word of the format. A name with a capital and a space. No coverage. And nothing under `refuses`: an agent that does not say what it does not do is refused, because an agent with no stated limit is the kind this book is written against.
 
-Each refusal has three parts: a code, a place, and a sentence that says what to do. Now the unfinished part. Six refusals are left behind the two lines marked `…`, in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry. A person repairing a folder may want the one that hides others first, and the check does not yet say which that is.
+Each refusal has three parts: a code, a place, and a sentence that says what to do. Now the unfinished part. Six refusals are left behind the two lines marked `…`, in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry. A person repairing a folder may want the one that hides others first. Ordering the refusals that way is designed; today their order is the order of the entries, and where to begin is yours to choose.
 
 Two more exercises close this part.
 

@@ -12,7 +12,7 @@ status: draft
 research: research/ch06.md
 ---
 
-The knowledge compiles: before the first question, one command judges every entry of the folder, builds the graph and asks the questions the owner wrote down. In this chapter I run that command on three folders. The first compiles. The second is refused for seven faults, and I read each. The third is accepted and does not compile, because the knowledge and the owner's questions disagree. I end on what the compilation does not yet see.
+The knowledge compiles: before the first question, one command judges every entry of the folder, builds the graph and asks the questions the owner wrote down. In this chapter I run that command on three folders. The first compiles. The second is refused for seven faults, and I read each. The third is accepted and does not compile, because the knowledge and the owner's questions disagree. I end on what the compilation leaves to the crafter's own eye.
 
 [AUTHOR: compilation as a discipline. You have built languages and you hold that an error should be refused before a program runs: is there a sentence of yours on why the same must hold for knowledge?]
 
@@ -202,6 +202,6 @@ Read the nine against the file of chapter 4. Which facts does no question touch?
 
 The last question is the weather. Its written answer is the refusal. A golden question may hold what the agent must not answer, and that is as much a part of the conversation as the rest.
 
-So how many golden questions are enough? One for each fact is too many to keep, and nine for eighteen left a closing day unguarded. The program does not yet print the facts that no question reaches. Until it does, the list above and the file are yours to compare by hand.
+So how many golden questions are enough? One for each fact is too many to keep, and nine for eighteen left a closing day unguarded. A list of the facts that no question reaches is designed. Today the list above and the file are yours to compare by hand.
 
 The next chapter opens the second stage: the graph, and how a question is answered from it without reading a single line of text.

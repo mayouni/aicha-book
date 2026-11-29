@@ -17,14 +17,14 @@ series: Fourth of the AYOUNI books
 cover_ground: noir
 cover_subtitle_width: 560
 
-# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3 and 13).
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13 and 17).
 back_blurb:
-  - "Enterprises are told to hand their knowledge to a large AI model and to hope that it answers well. The model guesses, the retrieval around it is improvised, and the answer cannot say where it comes from."
-  - "**This book is about Programmatic Intelligence: intelligence that is written, compiled and governed.** A domain's knowledge is a text file of sentences cut in three, under three laws. It compiles into a graph. Rules read a question, the graph answers it, and each answer shows the fact it rests on."
+  - "An enterprise that puts AI to work is asked to hand what it knows to a large AI model. The model writes the likeliest answer, and the answer has no line to point to."
+  - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** A house writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
   - "## What Aicha is"
-  - "**Aicha is the governed AI agent of the Softanza platform: a program of a few megabytes on a folder of text.** Small language models, curated and routed by a court, come last and only name; graph, optimisation and learning algorithms do the rest. It commits no act before a yes."
+  - "**Aicha is the governed AI agent of the Softanza platform: one program of a few megabytes and one folder of text.** A small language model, admitted by a court on the house's own lines, comes last and only names. The agent writes nothing before a person says yes, and it runs on the house's own machine."
   - "## Who it is for"
-  - "Whoever must put AI into an enterprise or a critical system and answer for it: the architect, the knowledge engineer, the programmer who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
+  - "Whoever must put AI into an enterprise or a critical system and answer for it: the architect, the knowledge engineer, the crafter who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
 back_runs: "Every conversation in this book was run, and the agent's answer is printed as it gave it."
 back_author_note: "He wrote his first program at ten, with pen and paper, in Regueb, a village in the centre of Tunisia that had no electricity. Programming then took him from Tunisia to Niger and to Canada, building software for law offices, banks and nuclear waste management, and leading teams of three cultures. He designed Softanza, and Aicha is its agent."
 back_category: "Artificial intelligence · AI governance"
@@ -86,7 +86,6 @@ parts:
 
 appendices:
   - [A, The folder contract]
-  - [B, The refusals in full]
-  - [C, The file formats]
-  - [D, The measures]
-  - [E, Glossary]
+  - [B, The steps and the refusals]
+  - [C, The commands]
+  - [D, Glossary]

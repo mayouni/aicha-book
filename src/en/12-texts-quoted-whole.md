@@ -141,6 +141,6 @@ The passage says no in so many words: "cannot be asked". The agent does not. It 
 
 Is that right? For this question, a person would have liked "No", then the passage. Think of another: "Can a stall stay shut for two days?" The rules speak of three days in a row, and a no drawn from that passage would be false. To say yes or no from a text, a program must understand the text, and the understanding of prose is exactly what this book has kept out of the path of an answer.
 
-So the unfinished part is a narrow one. Where a passage states a rule in a form the program can check, a "cannot" or a "must", should the agent say the no and then quote? I have designed it and not built it, because I do not yet know how to keep it from the two-days case. Until then the agent quotes, and the person reads.
+So the unfinished part is a narrow one. Where a passage states a rule in a form the program can check, a "cannot" or a "must", should the agent say the no and then quote? I have designed it and held it back, because the two-days case must be kept out of it first. Until then the agent quotes, and the person reads.
 
 The next part opens the one place where this program lets a model speak: last, on one task, and under a court.

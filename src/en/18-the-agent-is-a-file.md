@@ -111,7 +111,7 @@ The check holds a skill as it holds the agent: a version, a name that is the fil
 
 ## The charter
 
-A folder may hold one more file of limits: `charter.pset`. The market's has two lines.
+A folder may hold one more file that bounds the agent: `charter.pset`. The market's has two lines.
 
 ```file samples/market/charter.pset
 ```
@@ -172,6 +172,6 @@ Here is why. The program finds a refusal by the act it names, and reads that act
 
 The repair is the owner's, and it is small: one refusal on each line. With "sells nothing" and "takes no order" on two lines, the same question gets the answer: "That is something I do not do: takes no order." It was run so, on a copy of the folder.
 
-The unfinished part is the rule. One act for each line is easy to teach, and the check does not yet refuse a line that holds two. Should it? A line with "and" in it is not always two refusals. I have left the check silent and the rule in this chapter, until a house shows me which way its owners write.
+The unfinished part is the rule. One act for each line is easy to teach, and the check accepts a line that holds two. Should it refuse one? A line with "and" in it is not always two refusals. I have left the check silent and the rule in this chapter, until a house shows me which way its owners write.
 
 The next chapter leaves the folder for the machine it runs on, and the four other declarations that stand around an agent.

@@ -159,7 +159,7 @@ Measure the market's language yourself. It has sixteen names and eight relations
 
 Do not multiply sixteen by eight. Most pairs of a name and a relation have no edge: the well sells nothing. Count from the file of chapter 4 instead: each of the eighteen facts answers a question from its subject and another from its object. Then add what the laws derive, and the questions that begin with "is".
 
-Now the unfinished part. The program can print the graph, and it does not yet print the language: the list of the questions it would answer with a fact, and those it would answer with a refusal. An owner would read that list in five minutes and see what is missing. It would be the truest description of the model, and it is designed.
+Now the unfinished part. The program prints the graph. Printing the language is the step after: the list of the questions it would answer with a fact, and those it would answer with a refusal. An owner would read that list in five minutes and see what is missing. It would be the truest description of the model, and it is designed.
 
 Here is one line of that list, to check your reading of the border.
 

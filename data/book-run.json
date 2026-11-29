@@ -1,10 +1,10 @@
 {
   "run": {
     "date": "29 November 2026",
-    "stamp": "2026-11-29 13:07 UTC+01:00",
+    "stamp": "2026-11-29 13:49 UTC+01:00",
     "aicha": {
-      "commit": "d7d52ab36d3e1050daa95ec6b17cf8d2649618e8",
-      "short": "d7d52ab"
+      "commit": "d771cfb56032627c5ea84eaf0aacf808dee6a725",
+      "short": "d771cfb"
     },
     "haro": {
       "sha256": "21317660327e7241"
@@ -53,7 +53,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:06 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -109,7 +109,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:06 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -147,7 +147,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 13:06 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/04-sentences-cut-in-three": {
       "blocks": [
@@ -185,7 +185,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/05-three-laws-on-relations": {
       "blocks": [
@@ -229,7 +229,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/06-the-knowledge-compiles": {
       "blocks": [
@@ -261,7 +261,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/07-the-graph-answers": {
       "blocks": [
@@ -287,7 +287,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/08-a-semantic-layer": {
       "blocks": [
@@ -319,7 +319,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/09-a-language-of-the-domain": {
       "blocks": [
@@ -351,7 +351,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/10-the-words-people-use": {
       "blocks": [
@@ -407,7 +407,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/11-a-language-is-data": {
       "blocks": [
@@ -445,7 +445,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/12-texts-quoted-whole": {
       "blocks": [
@@ -471,7 +471,117 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/13-the-model-comes-last": {
+      "blocks": [
+        {
+          "hash": "f5eacbb0fc4f",
+          "command": "aicha ask samples/depot \"who looks after the paint shelf\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "98bbac9d07aa",
+          "command": "aicha ask samples/depot \"who looks after the paint shelf\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "eb9d52cd5953",
+          "command": "aicha ask samples/depot \"what will a bag of cement set me back\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "360df05b37ea",
+          "command": "aicha talk samples/depot as Salif",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "014d312ee94b",
+          "command": "aicha ask samples/depot \"tell me a story about paint\"",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/14-the-court-of-a-folder": {
+      "blocks": [
+        {
+          "hash": "cbfc66ec8129",
+          "command": "aicha court samples/depot",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 1,
+      "kept": 1,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/15-routing-among-folders": {
+      "blocks": [
+        {
+          "hash": "b33ac4fc67e5",
+          "command": "aicha among samples \"How much is white paint?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "81f87b812953",
+          "command": "aicha among campaign \"¿Cuánto cuesta el jarabe?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "2d6864678267",
+          "command": "aicha among samples \"What is the weather today?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "26efc08f0c3d",
+          "command": "aicha heads campaign",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "e271e67ccf9c",
+          "command": "aicha heads samples",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 5,
+      "kept": 5,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/16-algorithms-before-models": {
+      "blocks": [
+        {
+          "hash": "651066b87877",
+          "command": "aicha graph samples/depot \"cement\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "8e0442f78723",
+          "command": "aicha ask samples/depot \"Tell me about cement\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/17-nothing-before-the-yes": {
       "blocks": [
@@ -521,7 +631,7 @@
       "runnable": 7,
       "kept": 7,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     },
     "en/18-the-agent-is-a-file": {
       "blocks": [
@@ -553,7 +663,213 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/19-the-declared-stack": {
+      "blocks": [],
+      "runnable": 0,
+      "kept": 0,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/20-sovereignty-in-six-megabytes": {
+      "blocks": [
+        {
+          "hash": "6848242280d2",
+          "command": "aicha check samples/depot",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "ca1397dff0a2",
+          "command": "aicha ask samples/depot \"What does cement cost?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/21-wise-coding": {
+      "blocks": [
+        {
+          "hash": "37d0f01fce4d",
+          "command": "aicha talk samples/market as Fatouma",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 1,
+      "kept": 1,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/22-designing-an-agent-in-a-day": {
+      "blocks": [
+        {
+          "hash": "be55603280d0",
+          "command": "aicha compile samples/amina",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "9c1da8333554",
+          "command": "aicha ask samples/amina \"What does Amina sell?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "4169ba2446e1",
+          "command": "aicha ask samples/amina \"How much is bread?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 3,
+      "kept": 3,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/23-hearing-speaking-serving": {
+      "blocks": [
+        {
+          "hash": "0449bb4f3b8e",
+          "command": "aicha hear samples/depot guards/recordings/q1.wav",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "cf43561590bf",
+          "command": "aicha hear samples/depot guards/recordings/q5.wav",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/24-guards-and-deliberate-faults": {
+      "blocks": [
+        {
+          "hash": "4848df421a06",
+          "command": "aicha goldens samples/depot",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 1,
+      "kept": 1,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/25-the-campaign-in-four-languages": {
+      "blocks": [
+        {
+          "hash": "aa51782a1a17",
+          "command": "aicha compile campaign/school",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "cb9fedfcd225",
+          "command": "aicha ask campaign/school \"What is the uniform?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "4eaa81cef937",
+          "command": "aicha ask campaign/school \"When does school finish?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "0feb57413ae9",
+          "command": "aicha ask campaign/cooperative \"Lend me 5000 francs\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "1321de68130e",
+          "command": "aicha ask campaign/farmacia \"¿El mostrador forma parte del barrio del Olivo?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "b9a880ddde86",
+          "command": "aicha ask campaign/makhbaza \"كم ثمن الخبز؟\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 6,
+      "kept": 6,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/26-what-the-measures-say": {
+      "blocks": [],
+      "runnable": 0,
+      "kept": 0,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/a1-the-folder-contract": {
+      "blocks": [],
+      "runnable": 0,
+      "kept": 0,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/a2-the-steps-and-the-refusals": {
+      "blocks": [
+        {
+          "hash": "bcca3a7dc095",
+          "command": "aicha check samples/broken",
+          "verdict": "kept",
+          "exit": 2
+        },
+        {
+          "hash": "a191752b6918",
+          "command": "aicha check lessons/unsound",
+          "verdict": "kept",
+          "exit": 2
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/a3-the-commands": {
+      "blocks": [
+        {
+          "hash": "f8b3327de395",
+          "command": "aicha compile samples/amina",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "aba8f13672ef",
+          "command": "aicha ask samples/amina \"What does millet cake cost?\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
+    },
+    "en/a4-glossary": {
+      "blocks": [],
+      "runnable": 0,
+      "kept": 0,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 13:47 UTC+01:00"
     }
   }
 }
