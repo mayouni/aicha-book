@@ -1,10 +1,10 @@
 {
   "run": {
     "date": "29 November 2026",
-    "stamp": "2026-11-29 10:26 UTC+01:00",
+    "stamp": "2026-11-29 12:57 UTC+01:00",
     "aicha": {
-      "commit": "302421bbf70cc97a6dd9a4e1a7a0334e365e511a",
-      "short": "302421b"
+      "commit": "d7d52ab36d3e1050daa95ec6b17cf8d2649618e8",
+      "short": "d7d52ab"
     },
     "haro": {
       "sha256": "21317660327e7241"
@@ -47,7 +47,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -85,7 +85,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -117,7 +117,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/04-sentences-cut-in-three": {
       "blocks": [
@@ -155,7 +155,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/05-three-laws-on-relations": {
       "blocks": [
@@ -199,7 +199,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/06-the-knowledge-compiles": {
       "blocks": [
@@ -231,7 +231,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/07-the-graph-answers": {
       "blocks": [
@@ -257,7 +257,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/08-a-semantic-layer": {
       "blocks": [
@@ -289,7 +289,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:16 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/09-a-language-of-the-domain": {
       "blocks": [
@@ -321,7 +321,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:26 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/10-the-words-people-use": {
       "blocks": [
@@ -377,7 +377,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:26 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/11-a-language-is-data": {
       "blocks": [
@@ -415,7 +415,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:26 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     },
     "en/12-texts-quoted-whole": {
       "blocks": [
@@ -441,7 +441,89 @@
       "runnable": 3,
       "kept": 3,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 10:26 UTC+01:00"
+      "stamp": "2026-11-29 12:57 UTC+01:00"
+    },
+    "en/17-nothing-before-the-yes": {
+      "blocks": [
+        {
+          "hash": "327dd34409b1",
+          "command": "aicha talk samples/market as Fatouma",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "261110ca0816",
+          "command": "aicha ask samples/market \"How much is ginger?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "c85750099935",
+          "command": "aicha talk samples/market as Fatouma",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "7558322d09c1",
+          "command": "aicha talk samples/market as Fatouma",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "8cdc041735d1",
+          "command": "aicha talk samples/market as Fatouma",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "f6f074935a5b",
+          "command": "aicha talk samples/market as Idrissa",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "7ed5d1fa2c78",
+          "command": "aicha among samples \"count the stock\"",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 7,
+      "kept": 7,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 12:57 UTC+01:00"
+    },
+    "en/18-the-agent-is-a-file": {
+      "blocks": [
+        {
+          "hash": "a6b312081207",
+          "command": "aicha ask samples/depot \"Can you promise a delivery date?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "8bb1daf50fce",
+          "command": "aicha ask samples/softanza \"Can you run this code for me?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "65b8e200fd2c",
+          "command": "aicha check lessons/unsound",
+          "verdict": "kept",
+          "exit": 2
+        },
+        {
+          "hash": "c06a2060cd26",
+          "command": "aicha ask samples/depot \"Will you take my order?\"",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 4,
+      "kept": 4,
+      "ran": "29 November 2026",
+      "stamp": "2026-11-29 12:57 UTC+01:00"
     }
   }
 }
