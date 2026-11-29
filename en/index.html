@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aicha: A programmable assistant made of text files, and the discipline that keeps her answers true</title>
+<meta name="description" content="Aicha. A programmable assistant made of text files, and the discipline that keeps her answers true. Fourth of the AYOUNI books, by Mansour Ayouni.">
+<meta name="author" content="Mansour Ayouni">
+<style>
+:root{--paper:#f6f1e7;--card:#fffdf8;--ink:#1c2430;--soft:#4d5968;--line:#d8cfbf;--accent:#0f5c7a;--mark:#f3c74f}
+*{box-sizing:border-box}html{font-size:18px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+a{color:var(--accent)}a:focus-visible,summary:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.shell{display:grid;grid-template-columns:19rem 1fr;min-height:100vh}
+aside{background:var(--card);border-right:1px solid var(--line);padding:1.2rem 1rem;position:sticky;top:0;height:100vh;overflow-y:auto;font:0.86rem/1.4 system-ui,"Segoe UI",Arial,sans-serif}
+aside .book{font:700 1.3rem/1.2 Georgia,serif;margin:0 0 .2rem}aside .by{color:var(--soft);margin:0 0 1rem}
+aside ol{list-style:none;margin:0;padding:0}aside li{margin:0}
+aside a{display:block;padding:.32rem .4rem;border-radius:.3rem;text-decoration:none;color:var(--ink)}
+aside a:hover{background:#efe8d9}aside .n{display:inline-block;width:1.7rem;color:var(--soft)}
+main{max-width:44rem;padding:2rem 1.4rem 5rem;margin:0 auto;width:100%}
+.cover{min-height:70vh;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid var(--line);margin-bottom:3rem}
+.cover h1{font-size:4rem;line-height:1;margin:0 0 .6rem}.cover .sub{font-size:1.35rem;color:var(--soft);max-width:30ch;margin:0 0 2rem}
+.cover .who{font:600 1rem system-ui,"Segoe UI",Arial,sans-serif;margin:0}.cover .series{color:var(--soft);font:0.9rem system-ui,"Segoe UI",Arial,sans-serif;margin:.2rem 0 0}
+section.chapter{padding-top:2.5rem;margin-top:2.5rem;border-top:1px solid var(--line)}
+.kicker{font:700 .8rem system-ui,"Segoe UI",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0}
+h2.title{font-size:2.1rem;line-height:1.15;margin:.2rem 0 .8rem}
+h3{font-size:1.25rem;margin:2rem 0 .4rem}h4{font:700 .95rem system-ui,"Segoe UI",Arial,sans-serif;margin:1.4rem 0 .3rem}
+.status-banner{display:inline-block;font:600 .78rem system-ui,"Segoe UI",Arial,sans-serif;background:#fbf1cf;border:1px solid #e3c96a;border-radius:1rem;padding:.1rem .7rem;margin:0 0 1rem}
+pre{background:#18222d;color:#e9eef3;padding:.9rem 1rem;border-radius:.5rem;overflow-x:auto;font:.8rem/1.5 ui-monospace,"Cascadia Mono",Consolas,monospace}
+code{font:.86em ui-monospace,"Cascadia Mono",Consolas,monospace;background:#ece5d6;padding:.05em .3em;border-radius:.25em}pre code{background:none;padding:0;font-size:1em}
+blockquote{margin:1rem 0;padding:.2rem 1rem;border-left:4px solid var(--accent);background:var(--card);color:var(--soft)}
+table{border-collapse:collapse;width:100%;margin:1rem 0;background:var(--card);font:.9rem/1.45 system-ui,"Segoe UI",Arial,sans-serif}
+th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border:1px solid var(--line)}th{background:#efe8d9}
+.stands{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:.2rem 1.1rem 1rem;margin-top:2rem}
+.colophon{margin-top:4rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--soft);font:.85rem system-ui,"Segoe UI",Arial,sans-serif}
+@media(max-width:60rem){.shell{display:block}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}.cover h1{font-size:3rem}}
+@media print{aside{display:none}.shell{display:block}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside><p class="book">Aicha</p><p class="by">Mansour Ayouni</p><nav id="contents" aria-label="Contents"><ol><li><a href="#00-note"><span class="n"></span>How this book was written</a></li><li><a href="#01-a-folder-that-answers"><span class="n">1</span>A folder that answers</a></li><li><a href="#02-programmatic-intelligence"><span class="n">2</span>Intelligence you can program</a></li><li><a href="#03-who-she-is"><span class="n">3</span>Who she is, and what she refuses</a></li><li><a href="#04-what-she-knows"><span class="n">4</span>What she knows</a></li><li><a href="#05-reading-a-question"><span class="n">5</span>Reading a question</a></li><li><a href="#06-the-house-s-texts"><span class="n">6</span>The house&#x27;s own texts</a></li><li><a href="#07-acts-and-the-yes"><span class="n">7</span>Acts, and the yes</a></li><li><a href="#08-her-language-is-data"><span class="n">8</span>Her language is data</a></li><li><a href="#09-a-model-and-its-court"><span class="n">9</span>A model, and the court that judges it</a></li><li><a href="#10-her-ear-and-her-voice"><span class="n">10</span>Her ear and her voice</a></li><li><a href="#11-where-she-lives"><span class="n">11</span>Where she lives</a></li><li><a href="#12-tested-to-be-trusted"><span class="n">12</span>Tested to be trusted</a></li><li><a href="#13-make-your-own"><span class="n">13</span>Make your own</a></li></ol></nav></aside>
+<main>
+<div class="cover"><h1>Aicha</h1><p class="sub">A programmable assistant made of text files, and the discipline that keeps her answers true</p><p class="who">Mansour Ayouni</p><p class="series">Fourth of the AYOUNI books · AYOUNI Press</p></div>
+<section class="chapter" id="00-note"><p class="kicker">A note before the book</p><h2 class="title">How this book was written</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>This book was drafted in one sitting, on 29 November 2026, on the day the program it describes was finished. The author asked for it in these words: "write an outstanding book to it and publish on the AYOUNI Press site". The draft was written by the desk that built Aicha, an AI model working at the author's request inside his own project, from the project's records: the design document, the guards, the measures of that day.</p>
+<p>That is why every chapter carries the word <em>Draft</em>. In this house a chapter moves to <em>In review</em> and then to <em>Published</em> by the author's hand alone. Until he has read a chapter, read it as a careful report from the workshop: every example in it was run, every figure in it was measured, and the sentences are waiting for their author.</p>
+<p>Three habits of the book follow from the program it describes.</p>
+<p><strong>Every claim has its number.</strong> When the book says she answers, it says how many questions, in which folders, counted how. When a count is small, the small count is printed.</p>
+<p><strong>Every example ran.</strong> The conversations in these pages are copied from her transcripts. The folders they come from are invented places: a village market, a builder's depot, a school, a cooperative, a pharmacy, a bakery. They name nobody who lives.</p>
+<p><strong>Each chapter ends with where it stands.</strong> Three lines: what is built, what is designed, what comes next. A reader who wants only the state of the work can read those thirteen boxes and close the book.</p>
+<p>The names used throughout: <strong>Softanza</strong> is the library family Aicha belongs to. <strong>Haro</strong> is the language she is written in and the small runtime that runs her. <strong>Harobanda</strong> is the declared operating system of the same family. A <strong>folder</strong> is the whole of one assistant. A <strong>guard</strong> is a program that checks her and fails loudly.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Thirteen chapters, drafted from the records of the day the last rung was finished.</p>
+<p><strong>Designed.</strong> The author's reading of each chapter, which moves it from Draft to In review.</p>
+<p><strong>Next.</strong> A French edition, and the chapters that a person's first real conversations with her will add.</p></div></section><section class="chapter" id="01-a-folder-that-answers"><p class="kicker">Chapter 1</p><h2 class="title">A folder that answers</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>Here is a whole assistant. It is two text files.</p>
+<pre><code>my-shop/
+  aicha.zpia
+  knowledge/shop.zknw
+</code></pre>
+<p>The first file says who she is:</p>
+<pre><code>pia: 3
+name: shop-guide
+kind: pi
+coverage: answers questions about my shop, from its knowledge base
+reversibility: reversible
+refuses:
+  - sells nothing and holds no money
+</code></pre>
+<p>The second says what she knows:</p>
+<pre><code>knowledge &quot;shop&quot;
+
+facts
+    the shop | opens-at | 9 in the morning
+    amina | runs | the shop
+    the shop | sells | bread
+</code></pre>
+<p>Now ask her.</p>
+<pre><code>&gt; aicha ask my-shop &quot;Who runs the shop?&quot;
+Shop-guide · shop
+Q: Who runs the shop?
+A: Amina runs the shop.
+why:
+  - amina | runs | the shop   (knowledge/shop.zknw, line 5)
+step: knowledge
+</code></pre>
+<p>Four things happened, and the rest of this book is those four things made deep.</p>
+<p>She <strong>judged the folder</strong> before she spoke. Had the first file lacked the line that says what she refuses, she would have said so, named the file, and stopped. She <strong>read the question</strong> by rule: she found a name she knows, <em>the shop</em>, and a relation she knows, <em>runs</em>, as whole words. She <strong>answered from a fact</strong>, and printed that fact with its file and its line. And she <strong>said which step</strong> gave the answer: <code>knowledge</code>.</p>
+<p>Ask her something else.</p>
+<pre><code>&gt; aicha ask my-shop &quot;What is the weather today?&quot;
+A: That is outside the 'shop' domain (I know 4 names and 3 relations).
+step: outside
+</code></pre>
+<p>She did not try. That sentence is the most important one she says, and a large part of the work in this book went into the cases where she must say it, or something close to it, instead of a fluent guess.</p>
+<h3>What Aicha is</h3>
+<p>Aicha is the assistant of the Softanza family. The definition the project works from has five parts. She ships with the foundation. Anyone can ship her in a product by giving her a knowledge base, and call her by another name. She is the conversational face of the library and of the applications built on it. She is programmable: her behaviour is written, not trained. And she is sovereign: text files, a folder, and one small program on the machine of the person who owns her.</p>
+<p>The small program is real and it is small: the runtime that runs her is a single file of 6.4 MB, and she herself is one text file of source that the runtime reads. No library is loaded to answer a question from her facts. No model is loaded either, unless the folder names one and a court has judged it, which is the subject of chapter 9.</p>
+<h3>The order of trust</h3>
+<p>She is built on one ordering, and every chapter leans on it:</p>
+<ol>
+<li><strong>Rules</strong> read the question.</li>
+<li><strong>Knowledge</strong> answers it, one fact at a time.</li>
+<li><strong>Texts</strong> of the house are quoted when no fact answers.</li>
+<li><strong>A model</strong> comes last, and only names a choice among things she already has.</li>
+</ol>
+<p>A model that comes last and only names cannot invent a price, a person or a promise. What the person reads is always a line of the folder. The project's phrase for this is short: <em>a model proposes, a governed actor commits.</em> In Aicha the governed actor is a few thousand lines of readable program and a folder of text.</p>
+<h3>Why a folder</h3>
+<p>A folder can be read by its owner. A shopkeeper can open <code>shop.zknw</code> and see that the opening hour is wrong, and correct it with the editor already on the machine. A folder can be copied, kept in version control, compared with last month's, sent to a colleague. A folder can be judged file by file, with a sentence for each fault. And a folder draws a clean line around what the assistant is: when she says "outside my domain" she means outside this folder, and anyone can check.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> The two-file folder above runs as printed. Eight folders in four languages answer 49 of their 49 golden questions as written.</p>
+<p><strong>Designed.</strong> Packaging her so that a person who has only the folder and one download starts her with a double click.</p>
+<p><strong>Next.</strong> The first conversations with people who own a real shop, a real school, a real office.</p></div></section><section class="chapter" id="02-programmatic-intelligence"><p class="kicker">Chapter 2</p><h2 class="title">Intelligence you can program</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>There are two ways to get a useful answer out of a machine. One is to train a very large model on a very large part of what people have written, and ask it. The other is to write down what is known, write down how to reason over it, and run that. The first way is fluent and wide. The second is exact and narrow. Aicha begins from the second and lets the first in through one guarded door.</p>
+<p>The Softanza project calls the second way <strong>programmatic intelligence</strong>. The idea is older than the name: when the knowledge of a trade is small, stable and owned by someone, the right place for it is a file that person can read, and the right engine is one whose every step can be shown.</p>
+<h3>What a small domain needs</h3>
+<p>Think of what a village market's assistant must know. Who runs which stall. What each stall sells. What a thing costs. When the market opens. A few rules of the market, written on a board. That is forty facts and a page of text. A model with billions of weights knows none of it, and the forty facts fit on one screen.</p>
+<p>What such an assistant must do with the facts is also small, and it can be listed:</p>
+<ul>
+<li>find the name and the relation a question speaks of;</li>
+<li>follow a relation that chains (<em>the bakery is part of the market, the market is part of the village</em>);</li>
+<li>read a relation from both sides when it has two (<em>is next to</em>);</li>
+<li>hold one value where only one is allowed (<em>costs</em>);</li>
+<li>say yes only when the chain of facts is complete;</li>
+<li>say which words of the question it did not read.</li>
+</ul>
+<p>Each of those is a rule a programmer can write and a guard can check. None of them needs a statistic.</p>
+<h3>What the rules buy</h3>
+<p><strong>The answer is the same tomorrow.</strong> The same question on the same folder gives the same sentence, byte for byte. That is what lets a folder carry <em>golden questions</em>: questions written with the answer she must give, asked again after every change.</p>
+<p><strong>The answer shows its reason.</strong> A fact that answers is printed with its file and line. A person who doubts the answer opens the file.</p>
+<p><strong>A wrong answer has an address.</strong> When she says the cloth costs 4,000 francs and it costs 4,500, the fault is one line of one file, and the owner corrects it. Nothing is retrained.</p>
+<p><strong>Refusal is cheap and exact.</strong> Outside the folder she says "outside", with the count of what she knows. A fluent system must be taught to hold its tongue; a rule-based one must be given a reason to speak.</p>
+<h3>Where the model belongs</h3>
+<p>People do not speak in the words of a knowledge file. The fact says <code>keeps</code>; the customer says "who looks after the paint shelf". For the common cases the folder's owner writes a line: <em>looks after means keeps</em>. For the uncommon ones, a small language model on the same machine is good at exactly this: reading a loose sentence and saying which of five listed things it means.</p>
+<p>So the model gets a narrow job. It is shown the person's line and a short list of lettered choices drawn from the folder itself, and it writes one letter. Then the rules take over again and the answer comes from a fact. Chapter 9 shows the court that judges whether a given model is good enough at that job for a given folder.</p>
+<p>The project measured why the door must be narrow. On tasks that ask small local models to <em>write</em> code for the Softanza library, they pass between 1 and 7 of 38. On the closed choice among a folder's own relations, the small model used in this book names 14 of 14 lines as written. Same class of model, two very different jobs. Aicha gives it the second.</p>
+<h3>The lineage</h3>
+<p>Aicha gathers work the Softanza project did under other names, and it is worth saying which.</p>
+<p>From the library's knowledge work she takes the <strong>knowledge file</strong>: facts as subject, relation, object, with laws on relations and a source for each fact. From its work on natural language she takes the habit of reading <strong>whole words against a declared vocabulary</strong>. From its agent work she takes the <strong>agent file</strong>, where an assistant states what it covers and what it refuses, and the <strong>court</strong>, a judge that compares a new piece against a floor on golden cases and upholds it only when the gain is real. From the declared-machine work of Harobanda she takes the house she can live in: a machine written as a file, with no network unless the file declares one. And from the project's testing discipline she takes guards, golden answers, and deliberate faults.</p>
+<p>She adds little that is new as an idea. What she adds is the joining: one folder, one program, one order of trust.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Rules, knowledge, texts and a judged model, in that order, in one program. The model's job is a closed choice.</p>
+<p><strong>Designed.</strong> A cascade of several small readers, each a rule set, that settle on one reading together.</p>
+<p><strong>Next.</strong> A model trained on the library's own vocabulary, measured by the same court.</p></div></section><section class="chapter" id="03-who-she-is"><p class="kicker">Chapter 3</p><h2 class="title">Who she is, and what she refuses</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>An assistant that does not know its own edges will be pushed past them. Aicha's edges are the first file of her folder.</p>
+<pre><code>pia: 3
+name: market-guide
+kind: pi
+coverage: answers questions about the stalls of Zindara Village's market, from its knowledge base
+reversibility: reversible
+speaks: en
+refuses:
+  - sells nothing and holds no money
+  - changes no stall's price
+  - gives no advice on what to buy
+</code></pre>
+<p><code>pia</code> is the version of the format. <code>name</code> names files, so it is small letters and hyphens; the name people call her is elsewhere, in <code>persona/</code>. <code>kind: pi</code> says she is programmatic intelligence. <code>coverage</code> is one sentence on what she answers about; the chat page prints it under her name, and when several folders stand side by side it tells a model what each one is for. <code>reversibility</code> says that what she does can be undone: she writes only into her own memory file, one fact at a time, and a person can delete the line.</p>
+<p>And <code>refuses</code>. The list is required. A folder whose assistant refuses nothing is refused:</p>
+<pre><code>[zpia-refuses @ refuses] an agent must say WHAT IT DOES NOT DO: a line 'refuses:' and under
+it one line '- ...' for each thing.
+</code></pre>
+<p>The reason is practical. The moment an assistant is useful, people ask it for the next thing: to change the price, to promise a delivery, to lend money. The owner has thought about that at a calm moment and written the answer down. The page shows the list to the person under "What she does not do". And when a request names the act of one of those lines, she answers with the line:</p>
+<pre><code>&gt; lend me 5000 francs
+Dado: That is something I do not do: lends no money.
+</code></pre>
+<h3>Judged before she speaks</h3>
+<p>The verb <code>check</code> reads the whole folder and gives a verdict on each entry.</p>
+<pre><code>&gt; aicha check samples/market
+Aicha folder: samples/market
+  aicha.zpia     accepted  market-guide, kind pi, refuses 3 things
+  knowledge/     accepted  files: 1, facts: 18, laws: 4, sources: 1
+  persona/       accepted  called Kadi
+  lexicon/       accepted  files: 2, words for her ear: 5, words she reads as others: 9
+  texts/         accepted  files: 2, passages: 6
+  skills/        kept      files: 1; she runs no skill at this rung
+  charter.pset   kept      not enforced at this rung
+  goldens/       accepted  files: 1, questions: 9
+  dialogues/     accepted  acts: 1
+Refusals: 0
+The folder is accepted.
+</code></pre>
+<p>Every other verb runs the same judgement first. A folder that <code>check</code> refuses is never answered from: <code>ask</code> on it prints the refusal and gives no answer at all.</p>
+<p>A refusal is a sentence made of four parts: a short code, the place, what is wrong, and what to write instead.</p>
+<pre><code>[folder-unknown @ notes.md] 'notes.md' is not an entry of an Aicha folder. Her entries:
+aicha.zpia, knowledge/, texts/, lexicon/, skills/, dialogues/, persona/, charter.pset,
+goldens/, models/, memory/, transcripts/. Move it out.
+</code></pre>
+<p>That one caught the project's own tests. During the test campaign a script file was dropped into four folders for convenience; she refused all four. The rule held against its author, which is what a rule is for.</p>
+<p>The sample folder named <code>broken</code> holds ten planted faults, one per kind of entry, and she names all ten in one pass: she does not stop at the first, because a person correcting a folder wants the whole list.</p>
+<h3>Why strict</h3>
+<p>A lenient reader that skips what it does not understand feels friendly on the first day. On the hundredth day the owner adds a line with a typing slip, the reader skips it without a word, and the assistant answers from the old fact. Strictness moves that cost to the moment of writing, where the person is looking at the file and the sentence tells them the line.</p>
+<p>There are two softer levels, used with care. A <strong>notice</strong> is printed and does not refuse: for instance a model the folder names is absent from this machine, so she answers without it. And an entry she <strong>keeps</strong> without using is said to be kept.</p>
+<h3>The persona</h3>
+<p><code>persona/persona.txt</code> holds what people see of her: the name they call her, her greeting, her tone.</p>
+<pre><code>called: Kadi
+languages: en
+tone: short and plain
+greeting: Good morning. Ask me about the market.
+</code></pre>
+<p>One program, and she is Kadi at the market, Awa at the depot, Nima at the school. A product that ships her gives her its own name here. The name <code>Aicha</code> stays the name of the program and of the folder's contract.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> The agent file, the judgement of every entry with a sentence per fault, the refusal that quotes her own line, the persona.</p>
+<p><strong>Designed.</strong> A signed charter (<code>charter.pset</code>) that binds her, enforced at each act. Today the file is read and kept.</p>
+<p><strong>Next.</strong> Reading the same agent file by the Softanza library's own tools, which already accept the <code>.zpia</code> ending.</p></div></section><section class="chapter" id="04-what-she-knows"><p class="kicker">Chapter 4</p><h2 class="title">What she knows</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>Her knowledge is a list of sentences cut in three.</p>
+<pre><code>knowledge &quot;market&quot;
+
+ontology
+    is-part-of | transitive
+    is-next-to | symmetric
+    opens-at | unique
+    costs | unique
+
+facts
+    the market | is-part-of | zindara village
+    the bakery | is-part-of | the market
+    amina | runs | the bakery
+    the spice stall | sells | ginger
+    indigo cloth | costs | 4000 francs a length
+    the bakery | is-next-to | the well
+    the market | opens-at | 7 in the morning
+
+provenance
+    the market | opens-at | 7 in the morning | source | text | the market's board
+</code></pre>
+<p>A fact is a <strong>subject</strong>, a <strong>relation</strong> and an <strong>object</strong>, with a bar between them. The relation is written with hyphens and read as words: <code>is-part-of</code> is said "is part of". When she answers she puts the three parts back together and adds a capital and a full stop: <em>The bakery is part of the market.</em></p>
+<p>That is the whole of her grammar for speaking facts, and it is enough because the owner chose the words. Write the relation as you would say it, and her sentences sound like yours.</p>
+<h3>Three laws</h3>
+<p>The <code>ontology</code> part gives a relation a law. There are three, and each changes what a question can find.</p>
+<p><strong>Transitive.</strong> <em>Is the bakery part of Zindara Village?</em> No fact says so. Two facts chain to it, and she follows the chain:</p>
+<pre><code>A: Yes. The bakery is part of the market. The market is part of zindara village.
+why:
+  - the bakery | is-part-of | the market   (knowledge/market.zknw, line 11)
+  - the market | is-part-of | zindara village   (knowledge/market.zknw, line 10)
+</code></pre>
+<p>She gives the yes <em>and the chain</em>. A yes without its facts would ask to be believed.</p>
+<p><strong>Symmetric.</strong> <em>What is next to the well?</em> The fact has the well on the right. A symmetric relation is read from both sides, so the bakery is found.</p>
+<p><strong>Unique.</strong> <code>costs</code> holds one value for a subject. Two facts that give two prices for the cloth make the folder refused, with both lines named. And later, when a person tells her a new price for something the house's knowledge already prices, she refuses to write it. Chapter 7 shows that.</p>
+<h3>A yes is earned</h3>
+<p>The hardest rule in this chapter is when to say yes. She says it when every word of the question that carries meaning was read, the question has the shape of a yes-or-no question, and a complete chain of facts links the names in the direction asked.</p>
+<p>When the facts run the other way she says so. <em>Is the market part of the bakery?</em></p>
+<pre><code>A: I have no fact that says so. What I know: The bakery is part of the market.
+step: partial
+</code></pre>
+<p>An early version said "Yes" here: it found the two names and a relation between them and did not look at the direction. The guard that now holds this case has 103 assertions, and that one was the first written after a person read three of her answers and found one beside the question.</p>
+<h3>The source of a fact</h3>
+<p>The <code>provenance</code> part says where a fact comes from. It is printed with the answer:</p>
+<pre><code>why:
+  - cement | costs | 5500 francs a bag   (knowledge/depot.zknw, line 23; source: the price board)
+</code></pre>
+<p>A fact she was told in conversation carries a source too, written by her: who said it, the day, the hour.</p>
+<h3>Names</h3>
+<p>The names she knows are the subjects and objects of her facts. She finds a name in a question as it is written, without its article (<em>bakery</em> for <em>the bakery</em>), and with a final <em>s</em>. A name inside a longer name is one find, the longer.</p>
+<p>Capitals are lowered for reading and kept for writing: <code>Zindara Village</code> in a fact is found when a person types <code>zindara village</code>, and an object is printed as the owner wrote it.</p>
+<h3>How much she can hold</h3>
+<p>On the laptop used for this book: a question on a folder of 1,000 facts takes 0.2 seconds. On 5,000 facts, 1.7 seconds. At 20,000 facts she takes 25 seconds, because she searches her lists of names from end to end; an index is the plain remedy, and it is the kind of change her guards make safe.</p>
+<p>Most houses that want an assistant of this kind have hundreds of facts. A folder with twenty thousand is a database, and the better design there is a folder per department and a head that chooses among them, which is chapter 11.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Facts, three laws, sources, the yes with its chain, the honest "what I know" when the chain does not close.</p>
+<p><strong>Designed.</strong> Rules inside the knowledge file (<em>if a stall sells food, it closes at noon on Friday</em>), read by the library's own engine.</p>
+<p><strong>Next.</strong> An index of names, for folders past five thousand facts.</p></div></section><section class="chapter" id="05-reading-a-question"><p class="kicker">Chapter 5</p><h2 class="title">Reading a question</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>She reads a question the way a careful clerk reads a form: she looks for what she knows, and notes what she could not place.</p>
+<p>Take <em>How much is the indigo cloth at the cloth stall?</em> She makes the line plain (small letters, marks removed) and looks for three kinds of thing.</p>
+<p><strong>Names.</strong> <code>indigo cloth</code> and <code>the cloth stall</code> are subjects or objects of her facts. <code>cloth</code> alone, inside the longer names, is not a third find.</p>
+<p><strong>Relations.</strong> No relation is written in the question as the facts write it. The folder's file of the words people use has a line for that:</p>
+<pre><code># lexicon/says.txt
+price | how much = costs
+keeps | owner of | owns = runs
+the baker's | the bread stall = the bakery
+</code></pre>
+<p>So <code>how much</code> is read as <code>costs</code>.</p>
+<p><strong>Small words.</strong> <em>is, the, at</em> carry no meaning for her and are passed over.</p>
+<p>Every remaining word is one she <strong>did not read</strong>. Here there is none. Had the person written <em>How much is the indigo cloth today?</em>, the answer would come with a line under it:</p>
+<pre><code>A: Indigo cloth costs 4000 francs a length.
+not read: 'today'
+step: partial
+</code></pre>
+<p>That line is a small thing with a large effect. The person sees at once that "today" played no part in the answer, and can judge whether it mattered.</p>
+<h3>From what was read to an answer</h3>
+<p>What she does next depends only on the count of names and relations.</p>
+<table>
+<thead>
+<tr>
+<th>she read</th>
+<th>she does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one name, one relation</td>
+<td>gives the fact: the side the name stands on decides which way she reads first</td>
+</tr>
+<tr>
+<td>a relation alone</td>
+<td>gives every fact of that relation, when every word was read</td>
+</tr>
+<tr>
+<td>a name alone, asked "what is" or "tell me about"</td>
+<td>gives what the thing is, or all she knows of it</td>
+</tr>
+<tr>
+<td>several names and a relation</td>
+<td>looks for the chain that links them, and says yes only when it closes</td>
+</tr>
+<tr>
+<td>nothing she knows</td>
+<td>says the question is outside her domain</td>
+</tr>
+</tbody>
+</table>
+<p><em>Who sells ginger?</em> and <em>What does the spice stall sell?</em> use the same relation from its two ends. The name before the relation is its subject, the name after is its object; if that reading finds nothing she tries the other.</p>
+<h3>Never beside the question</h3>
+<p>The rule that cost the most work is a refusal: she does not answer <em>beside</em> the question. When she knows the names and no fact answers, she says exactly that.</p>
+<pre><code>&gt; What is the price of bread?
+A: I know 'bread', and I have no fact that answers this.
+not read: 'price'
+step: no-fact
+</code></pre>
+<p>The first version of the program answered this with what the bakery sells. It was a true fact about bread and it was not an answer. A person who asks a price and is told who sells the thing has been given noise in a confident voice. The author's instruction on reading three such answers was to repair them and then test the rung "in depth and more systematically to build on solid ground", and that sentence became the rule for every rung after it.</p>
+<p>When a word she did not read is close to a name she knows, she offers the name:</p>
+<pre><code>&gt; When does school finish?
+A: I have no fact that answers this. Close to your words, I also know 'the lower school',
+'the upper school', 'baobab primary school' and 'the school day'.
+</code></pre>
+<h3>The owner's lever</h3>
+<p>When a real person's wording is not read, the remedy is one line in <code>says.txt</code>. The test campaign's Arabic folder shows why this file matters beyond synonyms. Arabic verbs change with who acts: the fact says the bakery <em>sells</em> in the feminine, and a person asks who sells in the masculine. One line maps the forms:</p>
+<pre><code>يبيع | يباع = تبيع
+</code></pre>
+<p>The Spanish folder needed the plural of <em>costs</em> the same way. The program stays ignorant of grammar; the folder's owner, who knows the language, writes the few forms that people use.</p>
+<h3>Yes-or-no, in any language</h3>
+<p>English opens such a question with <em>is, does, can</em>. French has <em>est-ce que</em>. Spanish and spoken English often have nothing but the mark at the end: <em>¿El mostrador forma parte del barrio?</em>, or <em>The bakery is part of the market?</em> A line that ends with a question mark and holds none of the words that ask <em>who, what, where</em> wants a yes or a no. The Spanish folder taught her that; before it, such a question got its facts and no "Sí".</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Reading by names, relations, the words people use, with the unread words printed; the five shapes of answer; the refusal to answer beside.</p>
+<p><strong>Designed.</strong> A reader that conjugates and declines for the languages that need it, as data.</p>
+<p><strong>Next.</strong> A view for the owner of the questions that ended in "no fact", gathered from the transcripts, since each one is a line someone could add.</p></div></section><section class="chapter" id="06-the-house-s-texts"><p class="kicker">Chapter 6</p><h2 class="title">The house&#x27;s own texts</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>Some of what a house knows is prose: the rules of the market on a board, the school's rules for parents, a page on water and waste. Cutting such a page into facts would lose its wording, and the wording is often the point. So she keeps texts as texts, in <code>texts/</code>, and <strong>quotes</strong> them.</p>
+<pre><code>&gt; Can a pupil keep a phone in a lesson?
+Nima: I found this in &quot;The rules of the school&quot; (texts/rules.md, line 7): Phones stay in the
+bag during lessons. A phone seen in a lesson is kept at the office until the end of the day.
+not read: 'pupil' and 'keep'
+step: text
+</code></pre>
+<p>Three properties of that answer are deliberate.</p>
+<p><strong>The passage is shown whole and unchanged.</strong> She does not summarise, shorten or rephrase. A guard checks that what she shows stands, character for character, in the file. A summary can be wrong in a way its reader cannot see; a quotation can only be beside the point, and the reader sees that at once.</p>
+<p><strong>It says where it stands.</strong> The title of the text, the file, the line. On the chat page the passage is drawn as a quotation card with its source under it.</p>
+<p><strong>It says what it did not cover.</strong> The words of the question that are neither in the passage nor in its title are printed, as with facts.</p>
+<h3>Passages and headings</h3>
+<p>A text is cut into passages at its empty lines. The first line of the file is its title. A line that begins with <code>#</code> is the heading of what follows it.</p>
+<pre><code># The rules of the school
+
+A pupil who arrives after the bell waits at the gate until a teacher lets them in.
+
+## The uniform
+
+The uniform is a blue shirt and brown shorts or a brown skirt. Sandals are allowed.
+</code></pre>
+<p>The passage shown is the one that holds the most of the question's words that carry meaning, a word counting with or without its final <em>s</em>.</p>
+<h3>When a text counts</h3>
+<p>One word in common is not enough to show a text; nearly every question shares one word with some page. The rule is in three parts.</p>
+<ol>
+<li>A passage counts from <strong>two</strong> of the question's words in it.</li>
+<li>Or from one word in the passage and one in its title or heading, <strong>when she read no relation in the question</strong>.</li>
+<li>Or when <strong>every</strong> word of the question stands in the heading above it: <em>What is the uniform?</em> asks for what is under "The uniform".</li>
+</ol>
+<p>The second part has a history. In its first form it had no condition, and the test campaign found this:</p>
+<pre><code>&gt; When does school finish?
+Nima: I found this in &quot;The rules of the school&quot; (texts/rules.md, line 5): A pupil who is
+ill stays at home, and a parent tells the school the same morning.
+</code></pre>
+<p>The word <em>school</em> stood in the passage and in the file's title, and that was enough. The answer is a true quotation and it has nothing to do with the question. What the person asked for was a fact: the folder's words file reads <em>finish</em> as the relation <code>ends-at</code>. So the condition was added: a question in which she read a relation asks for a fact, and one shared word is then too little to put a text in a fact's place. She now says she has no such fact and names what she knows that is close, <em>the school day</em> among them.</p>
+<p>The third part came from the same sitting. <em>What is the uniform?</em> was answered "outside my domain" while the rules had a part with that very heading.</p>
+<p>Both corrections were made the same hour and are held by the campaign's expected conversations, so they cannot quietly come back.</p>
+<h3>Facts first</h3>
+<p>A fact is preferred to a text. If the knowledge file answers, no passage is shown, even when a passage holds every word of the question. The order of trust from chapter 1 is at work: a fact was written to be an answer; a passage happens to share words.</p>
+<h3>What she does not do with texts</h3>
+<p>She finds a passage by its <strong>words</strong>. <em>What happens if my child is sick?</em> shares no word with "A pupil who is ill stays at home", and that passage is passed over. The remedy today is the owner's: the words people use, in <code>says.txt</code>, work for texts' own words as they do for names. Finding by meaning needs a small embedding model, the library has one of 24 MB, and joining it here under the same kind of court is designed.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Passages cut at empty lines, headings read, the best passage quoted whole with its place, the three-part rule for when a text counts.</p>
+<p><strong>Designed.</strong> Finding a passage by meaning with a small local embedding model, judged against the word rule on the folder's golden questions.</p>
+<p><strong>Next.</strong> Texts in other formats the library already reads, turned to plain passages when the folder is judged.</p></div></section><section class="chapter" id="07-acts-and-the-yes"><p class="kicker">Chapter 7</p><h2 class="title">Acts, and the yes</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>So far she only answers. An assistant becomes part of a house's work when people can <em>tell</em> it things: the price of the day, a delivery, an absence. That is also the moment it becomes dangerous, because now it changes something. Aicha's answer is a small, fixed ceremony.</p>
+<p>An act is a text file in <code>dialogues/</code>:</p>
+<pre><code># One act: a member brings a crop to the shed, and she records the weight.
+when: record a delivery | new delivery | i bring
+ask member: Which member? | one of: binta, lamine, sira
+ask crop: Which crop? | known: is-a crop
+ask weight: How many kilos? | number
+say: I record that {member} delivered {weight} kilos of {crop}.
+write: {member} | delivered | {weight} kilos of {crop}
+</code></pre>
+<p><code>when</code> gives the words that start the act. Each <code>ask</code> names a slot, the question that fills it, and its kind. <code>say</code> is the sentence she shows before writing. <code>write</code> is the fact, with the slots in place.</p>
+<h3>The ceremony</h3>
+<pre><code>&gt; record a delivery
+Dado: Which member? ('binta', 'lamine' and 'sira')
+&gt; sira
+Dado: Which crop? ('millet', 'maize', 'groundnuts', 'tomatoes' and 'onions')
+&gt; tomatoes
+Dado: How many kilos?
+&gt; 120
+Dado: I record that sira delivered 120 kilos of tomatoes. Shall I write it?
+      (yes, no, or change and what)
+&gt; no
+Dado: Nothing is written.
+</code></pre>
+<p>She asks for one missing thing at a time. She offers the choices when they are few. She shows the whole sheet. And she <strong>writes nothing before the yes</strong>. After a <em>no</em>, the folder is as it was, to the byte; a guard compares.</p>
+<p>A person who says it all at once is not made to repeat it:</p>
+<pre><code>&gt; I bring 80 kilos of millet, I am Binta
+Dado: I record that binta delivered 80 kilos of millet. Shall I write it?
+&gt; yes
+Dado: Written: binta | delivered | 80 kilos of millet (memory/told.zknw).
+</code></pre>
+<p>A slot is filled from the line only when the words leave no doubt: one member named, one crop named, one figure. Two crops in the line, and she asks which.</p>
+<h3>Five kinds of slot</h3>
+<table>
+<thead>
+<tr>
+<th>kind</th>
+<th>what fills it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>one of: a, b, c</code></td>
+<td>one of the listed choices</td>
+</tr>
+<tr>
+<td><code>known: is-a crop</code></td>
+<td>a name her facts know, of that kind</td>
+</tr>
+<tr>
+<td><code>amount</code></td>
+<td>a figure with the unit said with it: <em>350 francs a kilo</em></td>
+</tr>
+<tr>
+<td><code>number</code></td>
+<td>the figure alone</td>
+</tr>
+<tr>
+<td><code>text</code></td>
+<td>whatever the person writes, when she asked for it</td>
+</tr>
+</tbody>
+</table>
+<p><code>number</code> exists because of a defect the campaign found. The act's sentence said "{weight} kilos", the person said "80 kilos", and an amount keeps its unit: she recorded <em>80 kilos kilos of millet</em>. The fix was a kind that takes the figure alone.</p>
+<h3>Her memory is her own</h3>
+<p>What she is told goes into <code>memory/told.zknw</code>, a knowledge file she writes and a person may read. This one is from a sitting at the depot, where the author gave his name at the start:</p>
+<pre><code>facts
+    cement | has-in-stock | 38
+
+provenance
+    cement | has-in-stock | 38 | source | text | told by Mansour, 2026-11-29 02:52
+</code></pre>
+<p>Each fact keeps who said it and when. From the next line on she answers with it, and its place is printed like any other.</p>
+<p>She never writes into the house's <code>knowledge/</code>. That folder is the owner's. The line between the two shows when they disagree:</p>
+<pre><code>&gt; note a price
+Dado: Which crop?
+&gt; millet
+Dado: What is its price?
+&gt; 320
+Dado: I cannot write that. The knowledge base says: Millet sells for 300 francs a kilo.
+      (knowledge/coop.zknw, line 20). It is the house's knowledge, and I change nothing
+      in it. Nothing is written.
+</code></pre>
+<p><code>sells-for</code> is a unique relation, and the house has spoken. What she was merely <em>told</em>, she may be told again: a second price for groundnuts replaces the first in her memory, and the sheet says so before the yes: <em>This replaces what I was told: Groundnuts sells for 350 francs a kilo.</em></p>
+<h3>Small rules that protect people</h3>
+<p><strong>A question never starts an act.</strong> <em>Is there a new price?</em> holds the starting words "new price". A line that ends with a question mark is a question. The first version opened the act and began asking for a product.</p>
+<p><strong>Changing one's mind is one word.</strong> At the sheet, <em>change weight</em> empties that slot and asks again. <em>Stop</em> or <em>never mind</em> ends the act with nothing written.</p>
+<p><strong>The page shows the sheet as a card.</strong> On the chat page the facts to be written are drawn in a card titled "What I will write", with three buttons: <em>Write it</em>, <em>Leave it</em>, and <em>Change</em> for each slot. A unique fact that would replace another shows the old one under it.</p>
+<h3>What an act is not</h3>
+<p>An act writes facts. It sends no message, pays nothing, and calls no other system. That is narrow on purpose: every effect she has is one line in one file that a person can read and delete. Acts that reach outside her folder are the next step, and they will pass through the same sheet and the same yes.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Acts as text files, five kinds of slot, the sheet, the yes, her memory with who and when, the refusal to write over the house's knowledge.</p>
+<p><strong>Designed.</strong> Acts that call a product's own function after the yes, each declared in the agent file and undone by a declared reverse.</p>
+<p><strong>Next.</strong> A page for the owner that lists what she was told this week, to move the lasting facts into the house's knowledge.</p></div></section><section class="chapter" id="08-her-language-is-data"><p class="kicker">Chapter 8</p><h2 class="title">Her language is data</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>The author of this project lives between Arabic, French and English, and the people an assistant like this is for speak those and a dozen more. An assistant that reads only English would be a demonstration. So the question was asked early: what, in her, is English? The answer was collected into two lists, and the two lists were moved out of the program into the folder.</p>
+<p><strong>What she reads</strong> is <code>lexicon/reading.txt</code>: the small words she passes over, the words that open a yes-or-no question, the words that ask who, what and where, the articles, and the words for yes, no, stop, change, hello and goodbye.</p>
+<pre><code># Les mots qu'elle lit en français.
+small: le la les un une des du de à au en et ou est sont que qui quoi où quand comment ...
+what-is: qu est ce que | c est quoi | qui est
+articles: le | la | les | l | un | une | des
+ask-first: est est-ce y sont peut a ont
+yes: oui | d accord | ok | vas y | écris le
+no: non
+cancel: annule | stop | laisse tomber
+is-a: est-un | est-une
+hello: bonjour | bonsoir | salut
+</code></pre>
+<p><strong>What she says</strong> is <code>persona/sentences.txt</code>: each of her sentences, with numbered places for what she knows.</p>
+<pre><code>outside: Cela sort du domaine « {1} » (je connais {2} noms et {3} relations).
+know-no-fact: Je connais {1}, et je n'ai aucun fait qui réponde à cela.
+shall: Je l'écris ?
+written: Écrit :
+cannot-write: Je ne peux pas écrire cela. La base de connaissances dit : {1} ({2}). ...
+</code></pre>
+<p>The agent file says <code>speaks: fr</code>. A folder that names a language other than English and gives her only one of the two files is refused: she will not read French and answer in English.</p>
+<p>The facts need nothing special. They are written in the language of the house:</p>
+<pre><code>Amina | tient | la boulangerie
+le pain | coûte | 150 francs
+la boulangerie | fait-partie-de | le marché
+</code></pre>
+<p>And the conversation follows:</p>
+<pre><code>&gt; Combien coûte le pain ?
+Aïcha : Le pain coûte 150 francs.
+&gt; Est-ce que la boulangerie fait partie du village de Zindara ?
+Aïcha : Oui. La boulangerie fait partie de le marché. Le marché fait partie de le village
+de Zindara.
+</code></pre>
+<p>That last answer shows what she does not do: she writes <em>de le marché</em>, where French contracts to <em>du marché</em>. She joins the three parts of a fact as they are written. A French reader understands and winces. It is printed here because it is what she says.</p>
+<h3>A third language in an hour</h3>
+<p>The test of an idea like this is a language nobody planned for. During the campaign a Spanish folder was written: a neighbourhood pharmacy, sixteen facts, the two language files, one act. The program was not opened.</p>
+<p>Four of its six golden questions were answered as written on the first run. The two that were not showed two things the program had assumed about sentences.</p>
+<p>The first was the mark <code>¿</code>. It was glued to the first word, so <em>¿El</em> was a word she did not know. She now reads past the marks of Spanish sentences, and of Arabic ones.</p>
+<p>The second was the yes-or-no question with no opening word, told in chapter 5. After those two corrections, both general, the folder answered six of six, held an act in Spanish, and refused in Spanish to write over the house's price.</p>
+<h3>Arabic</h3>
+<p>Then a bakery in Arabic. Three things could have gone wrong: the script runs right to left; the article is joined to its noun; verbs change with who acts.</p>
+<p>The first run refused the folder, for a reason nobody had foreseen: the act's slots were named in Arabic, and a slot's name had to be Latin letters. A slot's name is a word people say (<em>change price</em>), so it belongs to their language; the rule was widened to any script. After that:</p>
+<pre><code>&gt; من يدير المخبزة؟
+عائشة: أمينة تدير المخبزة.
+&gt; هل المخبزة جزء من قرية الزيتونة؟
+عائشة: نعم. المخبزة جزء من السوق. السوق جزء من قرية الزيتونة.
+</code></pre>
+<p>Six golden questions of six. The joined article needed nothing, because the facts and the questions both carry it. The verb forms needed the owner's lever from chapter 5: four lines in <code>says.txt</code>. And a whole act was held in Arabic, including the refusal to write a price over the house's own, said in the sentence the folder gave her.</p>
+<p>The chat page turns itself right to left when the folder speaks Arabic.</p>
+<h3>What stays English</h3>
+<p>Two things, both small and both known. The comment she writes at the head of her memory file is English in every folder. And her way of lowering capitals is her own for Latin letters; scripts with no capitals need none.</p>
+<h3>Why this matters more than it looks</h3>
+<p>Moving the language into data was the correction of a design mistake as much as a feature. A program that holds its own English words holds, without saying so, a view of who its users are. A folder that carries its own words can be written by a teacher in Sfax or a pharmacist in Seville, and judged by the same guards.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Reading and speaking as two files of the folder; English built in; French, Spanish and Arabic folders that answer all their golden questions and hold acts.</p>
+<p><strong>Designed.</strong> Contractions and agreements as data (<em>de le</em> to <em>du</em>), so that her sentences are well formed in each language.</p>
+<p><strong>Next.</strong> A folder in Hausa and one in Tunisian Arabic, written with people who speak them.</p></div></section><section class="chapter" id="09-a-model-and-its-court"><p class="kicker">Chapter 9</p><h2 class="title">A model, and the court that judges it</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>The fact says <code>keeps</code>. The customer says <em>who looks after the paint shelf</em>. The owner can add <em>looks after</em> to the words file, and should. But people will always find a wording nobody wrote down, and for that last stretch a small language model is the right tool, on one condition: that its job is made so narrow that its mistakes are cheap and visible.</p>
+<h3>The job</h3>
+<p>The model is asked only when her rules, her facts and her texts read nothing. It is shown the person's line and a list of lettered choices, and it writes <strong>one letter</strong>.</p>
+<pre><code>What the person says: who looks after the paint shelf
+
+Choices:
+A. the person wants to: count the stock (count the stock)
+B. the person asks: the paint shelf is part of what?
+C. the person asks: who or what keeps the paint shelf?
+D. the person asks: the paint shelf holds what?
+E. none of these
+
+The letter:
+</code></pre>
+<p>The choices are made from the folder: her acts, and the relations borne by a name the person said. The model sees no fact's other side: not <em>Salif</em>, not a price. It can repeat only what it was shown.</p>
+<p>Then her rules take over.</p>
+<pre><code>&gt; who looks after the paint shelf
+Awa: I read this as: keeps. Salif keeps the paint shelf.
+    why: salif | keeps | the paint shelf   (knowledge/depot.zknw, line 12)
+step: named
+</code></pre>
+<p>She says what the model named, in the open, before the answer. If it named wrongly the person sees <em>I read this as: holds</em> and knows what happened. When it names an act, the act opens, and still waits for its yes. When it writes <em>none</em>, or a letter that is no choice, she says what she would have said without it.</p>
+<p>A question is never offered an act as a choice, and a line said outside a conversation never opens one.</p>
+<h3>The court</h3>
+<p>Which model? The folder decides, and proves it. <code>goldens/intents.txt</code> holds lines people say that her rules do not read, each with what it means:</p>
+<pre><code>Q: who looks after the paint shelf
+A: ask keeps
+Q: I have just counted what is on the shelves
+A: do count-the-stock
+Q: is the cement any good
+A: none
+</code></pre>
+<p><code>aicha court &lt;folder&gt;</code> gives every line to the model the folder names and sets its choice beside the one written.</p>
+<ul>
+<li>A <strong>gain</strong> is a line the model names as written. Without the model she read nothing there.</li>
+<li>A <strong>loss</strong> is a line where the model names something else. She would then answer beside the question, which is the one thing she is built not to do.</li>
+<li>A line it leaves at <em>none</em> when it meant something is neither: she is where she was.</li>
+</ul>
+<p>The model is <strong>upheld</strong> when gains outnumber losses and an exact sign test says the difference is no accident: the chance of that many gains among the lines that differ, if gain and loss were equally likely, is 1 in 20 or less. Four gains of four is 1 chance in 16 and is refused. Five of five is 1 in 32 and is upheld.</p>
+<p>The verdict is a file in the folder, and it names the model file and a mark of the intents it was given on. Name another model, or change one line of the intents, and the verdict no longer counts: she answers without the model until the court sits again. A guard holds each of those.</p>
+<h3>What was measured</h3>
+<p>The model in this book is Granite 4.0 1B, a file of 1.7 GB, run on a laptop's processor through the Softanza engine.</p>
+<table>
+<thead>
+<tr>
+<th>lines</th>
+<th>named as written</th>
+<th>gained</th>
+<th>lost</th>
+<th>chance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the depot's own 14</td>
+<td>14</td>
+<td>12</td>
+<td>0</td>
+<td>1 in 4,096</td>
+</tr>
+<tr>
+<td>16 fresh lines, measured once</td>
+<td>14</td>
+<td>11</td>
+<td>2</td>
+<td>92 in 8,192</td>
+</tr>
+</tbody>
+</table>
+<p>Both rows matter, and the second matters more. The wording of the choices was changed once while looking at the first fourteen lines: written as bare relation names the model named 9 of 14, written as questions it named 14. Lines used to tune a wording cannot then be its fair measure. So sixteen new lines were written and judged one single time.</p>
+<p>The two losses there are instructive. <em>Who do I see about trowels on the tool wall</em> names two things she knows, and the model chose what the wall holds. <em>White paint, what is the damage</em> is an idiom for price that a model of this size does not know.</p>
+<p>It takes 1.3 seconds a line, and about 20 seconds to load the model the first time.</p>
+<h3>Why a court and not a setting</h3>
+<p>It would be simpler to let the owner switch a model on. The court exists because "this model is good" is not a property of a model. It is a property of a model <strong>on a folder</strong>. A model that names the depot's lines well may confuse a clinic's. The folder's own lines are the only fair exam, and writing them down is an hour of the owner's time that also documents how the house's people actually speak.</p>
+<p>The court also gives the owner a way to say no. A larger model that loses three lines and gains ten is refused by arithmetic, and the smaller one stays.</p>
+<h3>The size of the door</h3>
+<p>The same engine could let a model write the whole answer. The project chose the narrow door, and one of its own measures says why: asked to write Softanza code, small local models pass 1 to 7 of 38 tasks. Asked for one letter among a folder's own choices, this one names 14 of 16 unseen lines. The work was in finding the job that a small, private, offline model does well.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> The closed choice, the letter, "I read this as", the court with its exact test, the verdict bound to the model and the intents. One model upheld on one folder.</p>
+<p><strong>Designed.</strong> A second kind of help from the model: choosing which known name a misspelt or half-said name means.</p>
+<p><strong>Next.</strong> The court sitting on folders in French and Arabic, with the models that read those languages.</p></div></section><section class="chapter" id="10-her-ear-and-her-voice"><p class="kicker">Chapter 10</p><h2 class="title">Her ear and her voice</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>In many of the places this assistant is meant for, typing is the slow way. A stall owner with flour on her hands will speak. So she hears, and she speaks, and both are kept inside the same discipline as the rest.</p>
+<h3>Hearing</h3>
+<p>The folder names a speech model in the same file that names a language model:</p>
+<pre><code># models/use.txt
+ear: ggml-small.bin
+</code></pre>
+<p>and she hears a recording:</p>
+<pre><code>&gt; aicha hear samples/depot question.wav
+heard: Who keeps the paint shelf?
+Awa · depot
+Q: Who keeps the paint shelf?
+A: Salif keeps the paint shelf.
+why:
+  - salif | keeps | the paint shelf   (knowledge/depot.zknw, line 12)
+step: knowledge
+</code></pre>
+<p>The first line is the part to notice: <strong>she prints what she heard.</strong> From there on, what she heard is a line like any other. It is read by her rules and answered from her facts. Hearing adds no new way of being wrong downstream; it adds one upstream, and that one is shown.</p>
+<p>The speech model is Whisper small, run on the same machine by the Softanza engine. Before it listens it is given the folder's short list of names, <code>lexicon/words.txt</code>:</p>
+<pre><code>Salif
+Mariam
+Oumar
+Tamba Depot
+</code></pre>
+<p>so that a name it hears is spelled as the folder spells it. Her facts say <em>tamba depot</em>; a speech model left alone might write <em>Tambah Deppo</em>, and her reading by whole words would then find nothing. The list is kept short on purpose: the library's own measures show that a list of 82 bytes costs 1.4 times the plain hearing time and one of 515 bytes costs 2.9 times. She says so when the list grows.</p>
+<p>A recording must be a sound file of the plain kind, at 16,000 samples a second on one channel, and of two minutes at most. Anything else is refused with its reason: <em>the recording is 22050 Hz on 1 channels; her ear takes 16000 Hz on 1 channel.</em></p>
+<h3>On the page</h3>
+<p>The chat page has a <strong>Speak</strong> button. The browser records the microphone, the page brings the sound to the form her ear takes, and sends it to her. She answers with what she heard and nothing else, and the page puts it <strong>in the line</strong>.</p>
+<p>The person reads it, corrects it if it is wrong, and sends it.</p>
+<p>That small design carries a large guarantee. A mis-heard word is caught by the one person who knows what was said, before anything is done with it. And an act still has its sheet and its yes after that. Between a spoken sentence and a fact written in her memory there are two moments where a person looks.</p>
+<h3>What was measured</h3>
+<p>Fifteen recordings were made: ten questions in English about the depot, five in French about the market, each spoken by a voice of the computer itself.</p>
+<ul>
+<li>14 of the 15 were heard word for word.</li>
+<li>The fifteenth was a French question in which <em>vend</em> (sells) was heard as <em>vent</em> (wind). She answered: <em>Je connais 'la boulangerie', et je n'ai aucun fait qui réponde à cela.</em> A mis-hearing became "I have no fact", and the person would have seen the wrong word in the line first.</li>
+<li>Hearing takes about 4.7 seconds a question at the command line, most of it loading the speech model.</li>
+</ul>
+<p>A computer's voice is the easiest speaker there is: steady, close, with no market behind it. Fourteen of fifteen says the path from sound to answer is sound. It is the floor. The measure that matters is a person in the place the assistant is for, saying twenty sentences of their own, and it belongs to the first people who use her.</p>
+<p>The French <em>vent</em> has a one-line remedy in the owner's hands, the same file as always: <code>vent = vend</code>. A mis-hearing that recurs is a word people use.</p>
+<h3>Speaking</h3>
+<p>Her voice is the machine's. At the command line:</p>
+<pre><code>&gt; aicha say samples/marche &quot;Combien coûte le pain ?&quot; answer.wav
+A: Le pain coûte 150 francs.
+said: answer.wav (Microsoft Hortense Desktop - French)
+</code></pre>
+<p>She chooses the first voice of the machine that names the folder's language, or the one whose name the folder gives. On the chat page each of her answers has a <strong>Listen</strong> button, and the browser's own voice says it in the folder's language.</p>
+<p>What she says aloud is the short form of her answer. A long list of sources is for the eye; the ear gets the sentence.</p>
+<h3>The choice not made</h3>
+<p>She could have been built voice-first, with a model that listens and talks and decides in one piece. Such systems are impressive and opaque: when they answer wrongly nobody can say at which step. Here the steps stay separate and each leaves a trace. The ear writes a line. The rules read it. A fact answers. The voice says the sentence. Any of the four can be replaced by a better one without touching the others, and each has its own guard.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Hearing a recording with the folder's names given first; the Speak button that puts what she heard in the line; her answer said into a sound file and by the browser.</p>
+<p><strong>Designed.</strong> Listening as a conversation, with her answer spoken as soon as it is ready and a pause that waits for the yes.</p>
+<p><strong>Next.</strong> Twenty sentences said by a person in each of three languages, with every mis-heard term counted.</p></div></section><section class="chapter" id="11-where-she-lives"><p class="kicker">Chapter 11</p><h2 class="title">Where she lives</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>The folder is the same everywhere. What changes is the door through which people reach it. There are six.</p>
+<h3>The command line</h3>
+<p><code>ask</code> for one question, <code>talk</code> for a conversation, <code>check</code>, <code>goldens</code>, <code>court</code>. This is where a folder is written and corrected. Her exit code says what happened: 0 when she answered, 1 when she had no answer, 2 when the folder or the call was refused, so that a script can use her.</p>
+<h3>A page on your own machine</h3>
+<pre><code>&gt; aicha serve samples/market as Amina
+Kadi is at http://127.0.0.1:8377/  -- open it in a browser on this machine.
+</code></pre>
+<p>The page is one file with no outside request. It shows her answers as bubbles, her sources under each, a quotation card for a text, a sheet card for an act with its <em>Write it</em> and <em>Leave it</em> buttons.</p>
+<p>She listens on this machine only, and three checks stand between her and any other page open in the same browser. A request must carry a word that only her page was given; it must come for her address; and it must come from her page. That word has a story. It must be impossible to guess, and the first version drew it from a source of chance that turned out to give the same numbers at every run: every page in the world would have carried the same word. It was found by reading the word on a running page; the guard had checked only its length. The word is now drawn by the operating system, and without it she declines to listen.</p>
+<h3>A service a product calls</h3>
+<p>A product that wants her inside its own screens starts her with a key held in a variable of the machine:</p>
+<pre><code>&gt; aicha serve samples/depot port 8393
+Awa is a service at http://127.0.0.1:8393/ask  -- for the product that holds the key of
+AICHA_SERVICE_KEY.
+</code></pre>
+<p>The product sends a question with the key and receives her answer as data: the words, the step, the facts with their places, the passage, the words she did not read. One process is a person's page or a product's service, never both. A request that carries a browser's origin is refused, since a page is not a product. And a product's line never starts an act, so nothing is ever written at a product's word.</p>
+<p>She prints the name of the variable that holds the key; the key itself stays in the variable.</p>
+<p>This is also the chapter's plainest demonstration of <em>another name, the same program</em>: the guard for this door starts two of her side by side, Kadi on the market and Awa on the depot, asks each the other's question, and checks that each says it is outside her domain.</p>
+<h3>Several folders, one head</h3>
+<p>Put folders side by side and ask one question of all of them.</p>
+<pre><code>&gt; aicha among samples &quot;What does cement cost?&quot;
+head: amina 2, broken refused, depot 5, marche 0, market 2, softanza 0  -&gt;  depot
+Awa · depot
+A: Cement costs 5500 francs a bag.
+</code></pre>
+<p>Each folder reads the question with her own reading: 3 for each name it knows, 2 for each relation, 4 for a line that starts one of its acts, 2 for a passage that counts. The folder that reads the most answers. Every score is printed. A folder with a fault is named and never chosen, and a tie is said.</p>
+<p>On the 24 golden questions of six folders, this head sent 23 to the folder they belong to. The one other question is read equally by two folders that describe the same village. The head is her own reading reused, which is why it costs half a second for all 24 and needs no training. A model can be set beside it and measured on the same questions with one command.</p>
+<h3>The library's door</h3>
+<p>One folder is about the Softanza library itself. The library has a door for programming agents: a search over its 45,572 definitions and 13,488 narrated examples, and a runner. A folder that carries the skill <code>library-door</code> passes a question nothing else answered to that search, as plain words, and then does something a search page does not: she <strong>runs the example before she gives it</strong>.</p>
+<pre><code>&gt; How do I trim the spaces of a text?
+Aicha: In the Softanza library, Q(&quot;  hi  &quot;).Trimmed() gives &quot;hi&quot;. I ran it now. It rests on
+stzString def Trim(): Removes the spaces and other whitespace surrounding the text, at both
+ends, in place. (and the definition's file and line)
+step: library
+</code></pre>
+<p>She runs only code the library gave her as its own example. She runs no words of a person.</p>
+<p>Twenty questions a beginner asks were put to her. Two were answered with an example she ran, both right. Sixteen were answered with the fitting definition, its file and its line. Two were left as outside her domain. The reason for the small first number is known and concrete: most of the library's narrated examples continue from a variable set earlier in their file, and she gives only examples that stand alone. More stand-alone examples in the library's index raise it directly.</p>
+<h3>A declared machine</h3>
+<p>The last door is a whole machine. Harobanda, the declared operating system of the family, describes a machine in one file, and its court refuses any part that does not say why it is there. Hers reads:</p>
+<pre><code>DEFINE SERVICE aicha AS (
+  RUN [&quot;/app/haro&quot;, &quot;/app/aicha.haro&quot;, &quot;talk&quot;, &quot;/aicha&quot;],
+  RESTART always,
+  NEEDS [filesystem, inference],
+  MEMORY 2048,
+  CPU 200
+) RATIONALE &quot;she talks with the person at the box; with no network block there is no network at all&quot;
+</code></pre>
+<p>One disk for her folder, two permissions, one service, and no network block, which on such a machine means no network exists. The court judged the file with no refusal, and its plan prints the limits she would start under. Booting that machine is the Harobanda team's part, and the file is ready for them.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> The command line, the page, the service, the head among folders, the library's door, and a declared machine judged by its court.</p>
+<p><strong>Designed.</strong> A phone as a door: her ear and her page on a handset, the folder on the handset too.</p>
+<p><strong>Next.</strong> A product of another team calling the service, and the first boot of her declared machine.</p></div></section><section class="chapter" id="12-tested-to-be-trusted"><p class="kicker">Chapter 12</p><h2 class="title">Tested to be trusted</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>A program that says "I have no fact that answers this" is making a promise about every answer it does give. This chapter is about what stands behind that promise. It has four layers, and the fourth is the one most projects skip.</p>
+<h3>Guards</h3>
+<p>A guard is a small program that uses her and fails loudly. There are fifteen, one or two for each stage of her building, and together they hold 877 assertions. An assertion is one line of this shape: a question and the exact sentence she must give, or a broken folder and the exact refusal.</p>
+<pre><code>Say(&quot;Is the market part of the bakery?&quot;, &quot;partial&quot;,
+    &quot;I have no fact that says so. What I know: The bakery is part of the market.&quot;)
+</code></pre>
+<p>Most guards load her program into their own process and call her functions, so thirteen of them run in about a second each. Two start her as a server and call her over the network of the machine, the way a page and a product do. The whole set runs before every commit, in about 45 seconds.</p>
+<p>A sixteenth, the <em>live</em> guard, loads the real language model, the real speech model, the machine's real voice and the real library, and checks thirty things end to end. It runs alone, and a scene whose model is absent from the machine is printed as skipped, by name: a skipped check must never look like a check that passed.</p>
+<h3>Golden questions</h3>
+<p>Every folder can carry the questions it must go on answering, with the answer written under each.</p>
+<pre><code>Q: What does Sira grow?
+A: Sira grows tomatoes. Sira grows onions.
+</code></pre>
+<p><code>aicha goldens &lt;folder&gt;</code> asks them and compares, to the letter. Golden questions are the owner's guard. They do not test the program; they test that the folder still says what its owner means, after a month of small edits. Across the eight folders of this book there are 49, and she gives 49 as written.</p>
+<h3>Deliberate faults</h3>
+<p>Here is the layer that is usually missing. A test that passes proves little until you know it <em>can fail</em>. So the program is broken on purpose, one fault at a time, and the guards are run against each broken copy.</p>
+<p>A fault is three lines in a file: what goes wrong, the text of the program to break, and what it becomes.</p>
+<pre><code>= a yes is given when a word was not read
+- elseif YesNoShape(tQ) and bAllRead and tMissing = &quot;&quot;
++ elseif YesNoShape(tQ) and tMissing = &quot;&quot;
+</code></pre>
+<p>There are 207. Each is a mistake a tired programmer could make: a condition dropped, a law not applied, a check that always passes, a file left on the disk. The run plants each one in a copy and stops at the first guard that notices. A fault that no guard notices is printed <strong>not noticed</strong>, and that is a hole in a guard, to be closed before the work is committed.</p>
+<p>The holes it found are the proof that it earns its fifteen minutes. A few of them:</p>
+<ul>
+<li>No guard told <em>the passage that holds the most words</em> from <em>the last passage that counts</em>. The cases all happened to put the best passage last.</li>
+<li>No guard gave a slot more than eight fitting names, so the rule that she then asks for a name without listing them could be removed unseen.</li>
+<li>A rule on small letters was a second check of something already guaranteed. The fault run showed that removing it changed nothing, and it was removed for good.</li>
+</ul>
+<p>Each hole became an assertion. On the last full run before this book, 185 of 185 faults were caught, and the 22 added since for the two newest stages were on their first run as these lines were written.</p>
+<h3>The campaign</h3>
+<p>Guards are written by the person who wrote the program, and they share that person's blind spots. So when every stage was built, she was used in ways no stage had planned: a school, a cooperative, a Spanish pharmacy, an Arabic bakery, questions shouted in capitals, a line of markup, a database command typed as a question, knowledge bases of twenty thousand facts.</p>
+<p>The campaign's conversations are plain text, one line a turn, held as one sitting. Each answer was read. It found eleven things, told across this book: the Spanish and Arabic marks, the yes-or-no question with no opening word, the slot named in Arabic, the weight that said its unit twice, the text shown beside the question, the heading she did not read, the refusal she could have quoted.</p>
+<p>One finding deserves its own paragraph, because it is a correction of a correction. The rule that lets her quote her own refusal ("That is something I do not do: lends no money") was first written to match any word of a refusal. Within a minute the guards showed it telling a person who asked <em>the price of bread</em> that she "sets no price". The person had asked for a price; she had refused to set one. The rule now matches the <strong>act</strong> of the refusal alone. New rules are where new errors come from, and the old guards are what catches them.</p>
+<h3>What a person adds</h3>
+<p>Every number in this book was produced by a program checking a program. That is what such numbers can be, and they are worth having: they show that she is consistent, that her refusals hold, that a planted fault is seen.</p>
+<p>They do not show that a baker finds her useful at six in the morning. A page can pass every check and be hard to read at a phone's width. A voice can be understood by a speech model and tire the ear. The project's rule for work that reaches a person through a sense is that it is finished when a named person has perceived it and what they said is written down. The first of those lines are the author's to write.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Fifteen guards with 877 assertions, a live guard of 30, 207 deliberate faults, 49 golden questions, a campaign of 105 lines in four languages.</p>
+<p><strong>Designed.</strong> The transcript as a test: a real conversation an owner marks as right becomes a golden sitting.</p>
+<p><strong>Next.</strong> The record of the first named people who used her, and what they said.</p></div></section><section class="chapter" id="13-make-your-own"><p class="kicker">Chapter 13</p><h2 class="title">Make your own</h2><p class="status-banner st-draft">Draft: the author reads this chapter before it is final</p><p>This last chapter is a path. It takes an owner from an empty folder to an assistant a house can rely on, in the order that experience suggests. Each step is small, and after each one she works.</p>
+<h3>1. Say who she is</h3>
+<p>Write <code>aicha.zpia</code>. Spend most of the time on two lines: <code>coverage</code>, one honest sentence on what she answers about, and <code>refuses</code>, the three or four things people will ask that she must decline. Writing the refusals first is the best design exercise in the whole folder: it is where an owner decides what kind of help this is.</p>
+<h3>2. Write twenty facts</h3>
+<p>Open <code>knowledge/&lt;name&gt;.zknw</code> and write what a new employee would need on the first day. Who is in charge of what. What is where. What costs what. When things open.</p>
+<p>Write relations as you would say them: <code>is-in-charge-of</code>, <code>opens-at</code>, <code>costs</code>. Keep one way of naming each thing. Then give the laws: which relations chain, which read from both sides, which hold one value.</p>
+<p>Run <code>aicha check</code>. Read each refusal; each one names its line.</p>
+<h3>3. Ask her, and write down what she must say</h3>
+<p>Ask the ten questions people really ask. For each good answer, put the question and the answer in <code>goldens/</code>. For each "I have no fact", decide: is it a fact to add, a word people use, or truly outside?</p>
+<p>This is the loop the whole folder grows by, and it never ends: <strong>a question, her answer, one line added.</strong></p>
+<h3>4. Add the words people use</h3>
+<p>Whenever a person's wording was not read, add a line to <code>lexicon/says.txt</code>. Synonyms, the other forms of a verb, the name everyone actually uses for the back room. Five to twenty lines cover most of a small house.</p>
+<h3>5. Give her the house's papers</h3>
+<p>Put the rules, the notice, the page for newcomers in <code>texts/</code>, as plain text with headings. She will quote them, with their place. Read each file once with her eyes: is every paragraph a passage that can stand alone?</p>
+<h3>6. Let people tell her things</h3>
+<p>Write one act in <code>dialogues/</code>, for the thing people most often need noted. Choose the kinds of slot with care: <code>one of</code> when the choices are few, <code>known</code> when her facts list them, <code>number</code> for a figure, <code>amount</code> for a figure with its unit. Read the sentence of the sheet aloud; it is what a person agrees to.</p>
+<p>Look at <code>memory/told.zknw</code> each week. What she was told and still holds true belongs in the house's knowledge; move it there.</p>
+<h3>7. Open the page</h3>
+<p><code>aicha serve &lt;folder&gt; as &lt;your name&gt;</code>. Use it on a phone-sized window. Give it to one colleague and watch without helping. What they type that she does not read is your next ten lines of <code>says.txt</code>.</p>
+<h3>8. Only then, a model</h3>
+<p>If people keep finding wordings you could not list, write them in <code>goldens/intents.txt</code> with what each means, name a small local model in <code>models/use.txt</code>, and run <code>aicha court</code>. If the court upholds it, she will use it for the lines nothing else reads, and say so each time. If it refuses, you have lost nothing and you have a written list of how people speak.</p>
+<h3>9. A voice, where hands are busy</h3>
+<p>Name a speech model, write the house's names in <code>lexicon/words.txt</code>, and try the Speak button. Listen to her answers. The names are where hearing fails first; the list is the remedy.</p>
+<h3>What to resist</h3>
+<p><strong>Resist the wide folder.</strong> An assistant for the market that also knows the bus timetable and the school calendar reads every question three ways. Make three folders and let her head choose.</p>
+<p><strong>Resist facts you cannot keep true.</strong> A price that changes daily belongs in her memory, told to her each morning by an act, with its date. The house's knowledge is for what the house decides.</p>
+<p><strong>Resist the model as a first step.</strong> Each line of <code>says.txt</code> is free, exact and yours. The model is for what remains.</p>
+<p><strong>Resist silence about limits.</strong> Her "outside my domain" is a service to the person asking. A folder whose assistant always has something to say is a folder nobody can trust.</p>
+<h3>What you have at the end</h3>
+<p>A folder that a person can read from top to bottom in an hour. Every answer she gives can be traced to one of its lines. Every change to it can be checked by the questions it must still answer. It runs on the machine it sits on, with nothing sent anywhere, and it will run the same in five years, because it is text and a small program.</p>
+<p>That is the claim of this book, stated once and plainly: for the knowledge a house owns, an assistant can be <strong>written</strong>. Written things can be read, corrected, tested and kept. A model has its place in such an assistant, at the far end, behind a court, naming one letter.</p><div class="stands"><h3>Where it stands</h3><p><strong>Built.</strong> Every step of this chapter runs today, on the folders that ship with her.</p>
+<p><strong>Designed.</strong> A first-folder assistant: she asks an owner ten questions and writes the folder's first files, each line shown before it is kept.</p>
+<p><strong>Next.</strong> The folders that readers of this book will write, and the questions those folders will put to her design.</p></div></section>
+<p class="colophon">Copyright © 2026 Mansour Ayouni. Free to read and share under CC BY-NC-ND 4.0; code under the MIT licence.</p>
+</main>
+</div>
+</body>
+</html>
