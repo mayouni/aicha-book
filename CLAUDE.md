@@ -64,6 +64,6 @@ hold), `stage` (`built`, `designed`, `next`), `status: draft`, `research`.
 
 - Build: `python tools/book_facts.py`, then `python tools/build_book.py`, with the environment variables `AICHA_REPO`,
   `HARO` and `AYOUNI_INVITE_MAIL` set. The build holds no address and no path of a machine.
-- Lint: `python <house>/writing-framework/tools/style_lint.py src/en --strict`. Style court: `book.proz`, judged by Prosa.
+- Lint: `python <house>/writing-framework/tools/style_lint.py src/en --strict`. Style court: `book.proz`, judged by Prosa. Instruction court: `book.minwel`, judged by Minwel (Part I). Before a push, the press's voice gate on the sources: no phrase that lists what is missing.
 - Stage files by explicit path, never `git add -A`. Every stamp is read from the clock.
 - The repository is public: a push publishes. Publishing is the author's word, each time.
