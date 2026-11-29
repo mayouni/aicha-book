@@ -14,7 +14,7 @@ author: Mansour Ayouni
 series: Fourth of the AYOUNI books
 
 # The covers (tools/make_cover.py): three grounds drawn for the author to choose from; cover.png and back.png are this one.
-cover_ground: noir
+cover_ground: white
 cover_subtitle_width: 560
 
 # The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13 and 17).
