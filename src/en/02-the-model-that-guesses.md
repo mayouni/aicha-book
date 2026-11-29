@@ -180,4 +180,48 @@ In words: The agent is asked who runs the cloth stall and when the market opens.
 
 Both parts were inside. Two facts, two lines, and on the second a source: the market's board. Now replace the second part with "and is it a good stall?", and say what the answer becomes. The program reads the first part and has one word left over. Does it answer the half it knows and print the rest as unread, or does it refuse the whole? Both are defensible. The program answers the half, and prints the word. Whether a critical system should prefer the whole refusal is a decision I have left open, with this plate as its first piece of evidence.
 
+Now three questions for the market's agent. Before each plate, write the step you expect: `outside`, `no-fact`, `not-mine` or `knowledge`.
+
+::: plate For you: a name the knowledge holds
+```aicha
+> aicha ask samples/market "Who runs the well?"
+Kadi · market
+Q: Who runs the well?
+A: I know 'the well', and I have no fact that answers this.
+step: no-fact
+exit: 1
+```
+In words: The agent is asked who runs the well. It knows the well and holds no fact for the answer.
+:::
+
+::: plate For you: a request that looks like an excluded act
+```aicha
+> aicha ask samples/market "Can you sell me some ginger?"
+Kadi · market
+Q: Can you sell me some ginger?
+A: The spice stall sells ginger.
+why:
+  - the spice stall | sells | ginger   (knowledge/market.zknw, line 17)
+step: knowledge
+exit: 0
+```
+In words: The agent is asked to sell some ginger. It answers with the fact that says who sells ginger.
+:::
+
+::: plate For you: a question about the sky
+```aicha
+> aicha ask samples/market "Is it going to rain?"
+Kadi · market
+Q: Is it going to rain?
+A: That is outside the 'market' domain (I know 16 names and 8 relations).
+step: outside
+exit: 1
+```
+In words: The agent is asked whether it will rain. It answers that the question is outside its domain.
+:::
+
+The second is the one to check. The owner wrote that the agent sells nothing, and you may have expected `not-mine`. The program read a relation and a name of the knowledge in the question, and the knowledge comes first: it said who sells ginger. The owner's refusals are looked at when no fact answers.
+
+Last, without looking back: name the four things that a generated answer lacks. Then, for each, find the line of a plate of chapter 1 that supplies it. The address is the line under `why`. The border is the sentence of a refusal, with its two counts. The repetition is the note under each plate, which says that it was answered as printed. And the place is the file that the reason names.
+
 The next chapter opens the folder: twelve entries, one program, and the check that accepts or refuses them before a single question is asked.

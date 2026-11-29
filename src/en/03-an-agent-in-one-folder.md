@@ -209,4 +209,27 @@ Four refusals came from the five lines. Did you find all four? A word that is no
 
 Each refusal has three parts: a code, a place, and a sentence that says what to do. Now the unfinished part. Six refusals are left behind the two lines marked `…`, in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry. A person repairing a folder may want the one that hides others first, and the check does not yet say which that is.
 
+Two more exercises close this part.
+
+The folder. Cover the table of the twelve entries, and take the four things that a generated answer lacks, from chapter 2: an address, a border, a repetition, a place. For each, name the entry of the folder that supplies it, and say who writes that entry.
+
+The address is `knowledge/`: each fact is kept with its file and its line. The border is drawn by two entries, `knowledge/` for what the agent knows and `aicha.zpia` for what it does not do. The repetition is held by `goldens/`: the questions and the answers they must get. And the place is the folder itself. The owner writes all four. The agent writes only its memory and its transcripts.
+
+The smallest folder. It knows a bakery, and its knowledge has no relation `runs`. Write the step and the unread word you expect for the question below.
+
+::: plate For you: a question the smallest folder cannot read
+```aicha
+> aicha ask samples/amina "Who runs the bakery?"
+Aicha · bakery
+Q: Who runs the bakery?
+A: I know 'the bakery', and I have no fact that answers this.
+not read: 'runs'
+step: no-fact
+exit: 1
+```
+In words: The smallest agent is asked who runs the bakery. It knows the bakery, does not read "runs", and holds no fact for the answer.
+:::
+
+The same question was answered in chapter 2's market, where a fact says who runs the bakery. Here the word is no relation of the knowledge, so it is printed as unread. One folder's answer is another folder's refusal, and the program is the same.
+
 The next part opens the entry that every other entry leans on: the knowledge, written as sentences cut in three.

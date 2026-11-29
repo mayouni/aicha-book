@@ -1,0 +1,69 @@
+// book.minwel : the first part of the book, declared for Minwel's court.
+// Written by hand from the three chapters of Part I (src/en/01, 02, 03): each chapter is a unit, its fixed
+// sections are its phases, and its exercise "In your hands" is its task. The model is book.model.json.
+//   node <the Minwel repository>/tools/minwel.js check book.minwel --all
+
+DEFINE ARTEFACT aicha_book_part_one (
+  KIND book,
+  AUDIENCE architects,
+  STANCE house,
+  ADAPTER "book.model.json",
+  BRANCHES_ON [],
+  TRIALS none
+)
+
+DEFINE AUDIENCE architects (
+  WHO "whoever must put AI into an enterprise or a critical system and answer for it",
+  LEVEL novice,
+  ASSUMES [what_a_program_is, what_a_file_is, what_an_ai_model_is],
+  EVIDENCE "CLAUDE.md, the section 'What the book is about'"
+)
+
+// The fixed shape of a chapter (DECISIONS.md, SHAPE-01), and the role each section plays.
+DEFINE PHASE opening          (ROLE exposition,  EVIDENCE "CLAUDE.md, the shape of a chapter, element 1")
+DEFINE PHASE the_field        (ROLE exposition,  EVIDENCE "CLAUDE.md, the shape of a chapter, element 2")
+DEFINE PHASE the_principle    (ROLE statement,   EVIDENCE "CLAUDE.md, the shape of a chapter, element 3")
+DEFINE PHASE run_then_read    (ROLE exposition,  EVIDENCE "CLAUDE.md, the shape of a chapter, element 4: run, then read")
+DEFINE PHASE what_i_refused   (ROLE exposition,  EVIDENCE "CLAUDE.md, the shape of a chapter, element 5")
+DEFINE PHASE in_your_hands    (ROLE practice,    EVIDENCE "CLAUDE.md, the shape of a chapter, element 9")
+
+DEFINE STANCE house (
+  HOLDS [order, time_pressure, error_policy, lesson_shape, every_task_answers_an_error]
+)
+
+DEFINE POSITION order (
+  MATTER order, TAKES telling_first,
+  SAYS "A chapter states its principle in one bold sentence before the program is run; each run is then read line by line.",
+  EVIDENCE "CLAUDE.md, the shape of a chapter, elements 3 and 4; DECISIONS.md SHAPE-01"
+)
+
+DEFINE POSITION time_pressure (
+  MATTER time_pressure, TAKES never,
+  SAYS "A book times nothing.",
+  EVIDENCE "the medium"
+)
+
+DEFINE POSITION error_policy (
+  MATTER error_policy,
+  SAYS "An exercise asks the reader to write the answer expected, then prints the program's own answer and says why it is so.",
+  EVIDENCE "src/en/01 to 03, the sections 'In your hands'"
+)
+
+DEFINE POSITION lesson_shape (
+  MATTER lesson_shape,
+  SAYS "Every chapter has the same sections in the same order, checked by the build.",
+  EVIDENCE "tools/build_book.py, check_shape; DECISIONS.md SHAPE-01"
+)
+
+DEFINE RULE every_task_answers_an_error (
+  EVERY task, HAS on_error, CODE TASK_WITHOUT_FEEDBACK, SEVERITY error,
+  SAYS "Every exercise shows the program's answer after the reader's.",
+  EVIDENCE "DECISIONS.md RUN-01: a plate is run by the build"
+)
+
+// One objective of chapter 3 is practised again outside this artefact, which holds Part I only.
+DEFINE ALLOW returns_in_part_two (
+  RULE 22, PLACES [o_predict_check],
+  REASON "It is practised again in chapter 6, where the reader reads the refusals of a shop's folder against its files.",
+  EVIDENCE "src/en/06-the-knowledge-compiles.md, the sections on what a knowledge file may not hold"
+)

@@ -1,0 +1,766 @@
+{
+  "source": "src/en/01 to 03, read by hand on 2026-11-29",
+  "sessions": "many",
+  "features": [],
+  "observable": [],
+  "units": [
+    {
+      "id": "ch01",
+      "title": "What Programmatic Intelligence is",
+      "span": {
+        "file": "src/en/01-what-programmatic-intelligence-is.md",
+        "line": 1
+      },
+      "question": "What is Programmatic Intelligence, and what does an answer computed from knowledge look like?",
+      "reference": "the Softanza library's architecture of intelligence, 13 July 2026",
+      "knowledge": [
+        {
+          "id": "k_pi",
+          "label": "Programmatic Intelligence",
+          "kind": "concept",
+          "reference": "the Softanza library's architecture of intelligence, 13 July 2026",
+          "requires": [
+            "what_a_program_is",
+            "what_an_ai_model_is"
+          ],
+          "misconceptions": [
+            "an AI agent must have a large model at its centre"
+          ]
+        },
+        {
+          "id": "k_fact",
+          "label": "a fact of three parts, with its file and its line",
+          "kind": "concept",
+          "reference": "the program at the pin, samples/market",
+          "requires": [
+            "what_a_file_is"
+          ],
+          "misconceptions": [
+            "the agent's sentence is generated from the fact"
+          ]
+        },
+        {
+          "id": "k_law",
+          "label": "a law that derives a conclusion no line holds",
+          "kind": "concept",
+          "reference": "the program at the pin, samples/market",
+          "requires": [
+            "k_fact"
+          ],
+          "misconceptions": [
+            "every relation chains: the neighbour of a neighbour is a neighbour"
+          ]
+        },
+        {
+          "id": "k_refusal",
+          "label": "a refusal is an answer",
+          "kind": "concept",
+          "reference": "the Softanza library's third law, July 2026",
+          "requires": [
+            "k_fact"
+          ],
+          "misconceptions": [
+            "a refusal is a failure of the agent"
+          ]
+        },
+        {
+          "id": "k_read",
+          "label": "reading an answer: who speaks, the sentence, its reason, its step, its exit code",
+          "kind": "procedure",
+          "reference": "the program at the pin",
+          "requires": [
+            "k_fact"
+          ],
+          "reason": "e_read_why"
+        }
+      ],
+      "objectives": [
+        {
+          "id": "o_pi",
+          "learner_can": "say what Programmatic Intelligence is and where an AI model stands in it",
+          "of": "k_pi"
+        },
+        {
+          "id": "o_read",
+          "learner_can": "read an answer of the program and say what each of its lines is for",
+          "of": "k_read"
+        },
+        {
+          "id": "o_refusal",
+          "learner_can": "predict whether the program answers or refuses a question, and with which step",
+          "of": "k_refusal"
+        },
+        {
+          "id": "o_law",
+          "learner_can": "say why a conclusion is derived or left to the person, from the law of the relation",
+          "of": "k_law"
+        }
+      ],
+      "phases": [
+        {
+          "label": "opening",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_pi",
+              "uses": [
+                "what_a_program_is"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_refusal",
+              "uses": []
+            }
+          ]
+        },
+        {
+          "label": "the_field",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_field",
+              "uses": [
+                "what_an_ai_model_is"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "the_principle",
+          "role": "statement",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "statement",
+              "id": "s_principle_1",
+              "uses": [
+                "k_pi"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "run_then_read",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_fact",
+              "uses": [
+                "what_a_file_is"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "demonstration",
+              "id": "e_read",
+              "teaches": [
+                "k_read"
+              ],
+              "uses": [
+                "k_fact"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_read_why",
+              "uses": [
+                "k_read"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_law",
+              "uses": [
+                "k_fact"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "demonstration",
+              "id": "e_chain",
+              "teaches": [
+                "k_law"
+              ],
+              "uses": [
+                "k_fact"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "demonstration",
+              "id": "e_refusals",
+              "teaches": [
+                "k_refusal"
+              ],
+              "uses": [
+                "k_fact",
+                "k_law"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_three_terms",
+              "uses": [
+                "k_pi"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "what_i_refused",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_refused_1",
+              "uses": [
+                "k_pi",
+                "k_refusal"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "in_your_hands",
+          "role": "practice",
+          "items": [
+            {
+              "type": "task",
+              "kind": "prediction",
+              "id": "t1_price_of_ginger",
+              "serves": [
+                "o_read",
+                "o_refusal"
+              ],
+              "demand": "transfer",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_read",
+                "k_refusal"
+              ],
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            },
+            {
+              "type": "task",
+              "kind": "prediction",
+              "id": "t1_chain_to_predict",
+              "serves": [
+                "o_law"
+              ],
+              "demand": "transfer",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_law",
+                "k_read"
+              ],
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            },
+            {
+              "type": "task",
+              "kind": "own_sentence",
+              "id": "t1_where_a_model_stands",
+              "serves": [
+                "o_pi"
+              ],
+              "demand": "explain",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_pi"
+              ],
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "The model that guesses",
+      "span": {
+        "file": "src/en/02-the-model-that-guesses.md",
+        "line": 1
+      },
+      "question": "Where does a guess come from, and what does the program do at each place where a generated answer lacks something?",
+      "reference": "general knowledge of the field, marked as such; the program at the pin",
+      "knowledge": [
+        {
+          "id": "k_guess",
+          "label": "a generated answer: no address, no border, no repetition, no place",
+          "kind": "concept",
+          "reference": "general knowledge of the field, marked as such",
+          "requires": [
+            "what_an_ai_model_is"
+          ],
+          "misconceptions": [
+            "retrieval gives a generated sentence an address"
+          ]
+        },
+        {
+          "id": "k_unread",
+          "label": "the line that prints the words the program did not read",
+          "kind": "concept",
+          "reference": "the program at the pin",
+          "requires": [
+            "k_read"
+          ],
+          "misconceptions": [
+            "an answer to half a question is an answer to the question"
+          ]
+        },
+        {
+          "id": "k_three_refusals",
+          "label": "three refusals a product can tell apart: outside, no fact, not the agent's to do",
+          "kind": "concept",
+          "reference": "the program at the pin",
+          "requires": [
+            "k_refusal"
+          ],
+          "misconceptions": [
+            "one sentence of refusal is enough for every case"
+          ]
+        }
+      ],
+      "objectives": [
+        {
+          "id": "o_costs",
+          "learner_can": "name what a generated answer lacks, and what each lack costs a house",
+          "of": "k_guess"
+        },
+        {
+          "id": "o_unread",
+          "learner_can": "predict what the program does with a question it reads in part",
+          "of": "k_unread"
+        },
+        {
+          "id": "o_tell_apart",
+          "learner_can": "tell the three refusals apart from the step of an answer",
+          "of": "k_three_refusals"
+        }
+      ],
+      "phases": [
+        {
+          "label": "opening",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_guess",
+              "uses": [
+                "what_an_ai_model_is"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "the_field",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_field_2",
+              "uses": [
+                "what_an_ai_model_is"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "the_principle",
+          "role": "statement",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "statement",
+              "id": "s_principle_2",
+              "uses": [
+                "k_guess"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "run_then_read",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_four_costs",
+              "uses": [
+                "k_guess"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_unread",
+              "uses": [
+                "k_read"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "demonstration",
+              "id": "e_unread",
+              "teaches": [
+                "k_unread"
+              ],
+              "uses": [
+                "k_read"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_three_refusals",
+              "uses": [
+                "k_refusal"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "demonstration",
+              "id": "e_not_mine",
+              "teaches": [
+                "k_three_refusals"
+              ],
+              "uses": [
+                "k_refusal"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "what_i_refused",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_refused_2",
+              "uses": [
+                "k_unread",
+                "k_three_refusals"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "in_your_hands",
+          "role": "practice",
+          "items": [
+            {
+              "type": "task",
+              "kind": "prediction",
+              "id": "t2_two_parts",
+              "serves": [
+                "o_unread",
+                "o_read"
+              ],
+              "demand": "transfer",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_unread",
+                "k_read"
+              ],
+              "returns": "yes",
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            },
+            {
+              "type": "task",
+              "kind": "prediction",
+              "id": "t2_three_steps",
+              "serves": [
+                "o_tell_apart",
+                "o_refusal"
+              ],
+              "demand": "transfer",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_three_refusals",
+                "k_refusal"
+              ],
+              "returns": "yes",
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            },
+            {
+              "type": "task",
+              "kind": "recall_and_link",
+              "id": "t2_four_lacks",
+              "serves": [
+                "o_costs",
+                "o_pi"
+              ],
+              "demand": "compare",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_guess",
+                "k_read"
+              ],
+              "returns": "yes",
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "An agent in one folder",
+      "span": {
+        "file": "src/en/03-an-agent-in-one-folder.md",
+        "line": 1
+      },
+      "question": "What is an agent made of, and what is judged before it answers its first question?",
+      "reference": "the program at the pin: the folder of twelve entries and its check",
+      "knowledge": [
+        {
+          "id": "k_folder",
+          "label": "the folder: twelve entries, two of them required, ten the owner's and two the agent's",
+          "kind": "concept",
+          "reference": "the program at the pin",
+          "requires": [
+            "what_a_file_is",
+            "k_fact"
+          ],
+          "misconceptions": [
+            "an agent needs a database and a service to hold what it knows"
+          ]
+        },
+        {
+          "id": "k_agent_file",
+          "label": "the agent's file: name, kind, coverage, reversibility, language, refusals",
+          "kind": "concept",
+          "reference": "the program at the pin",
+          "requires": [
+            "k_folder"
+          ],
+          "misconceptions": [
+            "an agent's limits are written as instructions to a model"
+          ]
+        },
+        {
+          "id": "k_check",
+          "label": "the check: each entry accepted, kept, absent or refused, and a refusal in three parts",
+          "kind": "procedure",
+          "reference": "the program at the pin",
+          "requires": [
+            "k_folder"
+          ],
+          "reason": "e_check_why"
+        }
+      ],
+      "objectives": [
+        {
+          "id": "o_folder",
+          "learner_can": "say what each entry of a folder holds and who writes it",
+          "of": "k_folder"
+        },
+        {
+          "id": "o_predict_check",
+          "learner_can": "predict the refusals of the check from an agent's file",
+          "of": "k_check"
+        }
+      ],
+      "phases": [
+        {
+          "label": "opening",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_folder",
+              "uses": [
+                "what_a_file_is"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "the_field",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_field_3",
+              "uses": [
+                "what_an_ai_model_is"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "the_principle",
+          "role": "statement",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "statement",
+              "id": "s_principle_3",
+              "uses": [
+                "k_folder"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "run_then_read",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "definition",
+              "id": "k_agent_file",
+              "uses": [
+                "k_folder"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "demonstration",
+              "id": "e_check",
+              "teaches": [
+                "k_check"
+              ],
+              "uses": [
+                "k_folder",
+                "k_agent_file"
+              ]
+            },
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_check_why",
+              "uses": [
+                "k_check"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "what_i_refused",
+          "role": "exposition",
+          "items": [
+            {
+              "type": "exposition",
+              "kind": "explanation",
+              "id": "e_refused_3",
+              "uses": [
+                "k_folder",
+                "k_check"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "in_your_hands",
+          "role": "practice",
+          "items": [
+            {
+              "type": "task",
+              "kind": "prediction",
+              "id": "t3_five_lines",
+              "serves": [
+                "o_predict_check"
+              ],
+              "demand": "transfer",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_check",
+                "k_agent_file"
+              ],
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            },
+            {
+              "type": "task",
+              "kind": "recall_and_link",
+              "id": "t3_entries_for_the_lacks",
+              "serves": [
+                "o_folder",
+                "o_costs"
+              ],
+              "demand": "compare",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_folder",
+                "k_guess"
+              ],
+              "returns": "yes",
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            },
+            {
+              "type": "task",
+              "kind": "prediction",
+              "id": "t3_smallest_folder",
+              "serves": [
+                "o_unread",
+                "o_tell_apart",
+                "o_law"
+              ],
+              "demand": "transfer",
+              "support": "unaided",
+              "response": "produce",
+              "uses": [
+                "k_unread",
+                "k_three_refusals"
+              ],
+              "returns": "yes",
+              "on_error": {
+                "reveal": "answer",
+                "explanation": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -35,7 +35,7 @@ The market's agent can do one thing besides answering: note a price when a stall
 ```file samples/market/dialogues/note-a-price.txt 2-8
 ```
 
-Seven lines. `when` gives the words that start the act. Each `ask` names one thing the act needs, the question that asks for it, and what kind of answer is accepted: a product that the knowledge knows, a stall that is part of the market, an amount. `say` is what the agent says back. And `write` is what a yes will write: facts of three parts, with the things said in their places.
+Seven lines. `when` gives the words that start the act. Each `ask` names one thing the act needs, the question that asks for it, and which answers are accepted: a product that the knowledge knows, a stall that is part of the market, an amount. `say` is what the agent says back. And `write` is what a yes will write: facts of three parts, with the things said in their places.
 
 Fatouma runs the spice stall. She opens a conversation and gives the price of ginger.
 

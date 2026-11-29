@@ -1,7 +1,7 @@
 {
   "run": {
     "date": "29 November 2026",
-    "stamp": "2026-11-29 12:57 UTC+01:00",
+    "stamp": "2026-11-29 13:07 UTC+01:00",
     "aicha": {
       "commit": "d7d52ab36d3e1050daa95ec6b17cf8d2649618e8",
       "short": "d7d52ab"
@@ -42,12 +42,18 @@
           "command": "aicha ask samples/market \"How much is ginger?\"",
           "verdict": "kept",
           "exit": 1
+        },
+        {
+          "hash": "a27721715322",
+          "command": "aicha ask samples/market \"Is the cloth stall part of Zindara Village?\"",
+          "verdict": "kept",
+          "exit": 0
         }
       ],
-      "runnable": 5,
-      "kept": 5,
+      "runnable": 6,
+      "kept": 6,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:06 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -80,12 +86,30 @@
           "command": "aicha ask samples/market \"Who runs the cloth stall and when does the market open?\"",
           "verdict": "kept",
           "exit": 0
+        },
+        {
+          "hash": "caf4283d2917",
+          "command": "aicha ask samples/market \"Who runs the well?\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "a36838d298cc",
+          "command": "aicha ask samples/market \"Can you sell me some ginger?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "197966b6d2b1",
+          "command": "aicha ask samples/market \"Is it going to rain?\"",
+          "verdict": "kept",
+          "exit": 1
         }
       ],
-      "runnable": 5,
-      "kept": 5,
+      "runnable": 8,
+      "kept": 8,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:06 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -112,12 +136,18 @@
           "command": "aicha check samples/broken",
           "verdict": "kept",
           "exit": 2
+        },
+        {
+          "hash": "0d4e843d5eb0",
+          "command": "aicha ask samples/amina \"Who runs the bakery?\"",
+          "verdict": "kept",
+          "exit": 1
         }
       ],
-      "runnable": 4,
-      "kept": 4,
+      "runnable": 5,
+      "kept": 5,
       "ran": "29 November 2026",
-      "stamp": "2026-11-29 12:57 UTC+01:00"
+      "stamp": "2026-11-29 13:06 UTC+01:00"
     },
     "en/04-sentences-cut-in-three": {
       "blocks": [

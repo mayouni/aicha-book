@@ -68,7 +68,7 @@ A name is found whatever its capitals, and it is said as it was first written. A
 
 ## What a thing is
 
-One relation is read in a way of its own: `is-a`. It says what a thing is.
+One relation has a reading of its own: `is-a`. It says what a thing is.
 
 ::: plate The relation that says what a thing is
 ```aicha

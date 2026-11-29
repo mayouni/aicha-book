@@ -1,0 +1,13 @@
+// book.proz : the declaration of this book's text. Each chapter is judged against the house style of AYOUNI Press,
+// as the Prosa repository carries it (styles/ayouni/ayouni.proz), read here from the sibling folder.
+//   node <the Prosa repository>/tools/prosa/cli.js check book.proz
+// A chapter names its subject term in its front matter; the court asks for it in the title and in the first sentence.
+
+USE "../prosa/styles/ayouni/ayouni.proz"
+
+DEFINE PIECE chapters (
+  FILES "src/en/*.md",
+  FOLLOWS ayouni,
+  FORM titled_chapter,
+  SUBJECT_FROM front_matter
+)

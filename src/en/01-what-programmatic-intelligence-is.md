@@ -172,4 +172,27 @@ In words: The agent is asked the price of ginger. It says that it knows ginger a
 
 A third refusal, and the most useful to an owner: the name is known, the fact is missing. One sentence of three parts would close it. Which sentence? And who has the right to write it: you, the stall's owner, or the agent itself when the owner says the price aloud? That question is unfinished on purpose, and Part V answers it.
 
+Two more, before you turn the page.
+
+The law. The cloth stall is part of the market. Is it part of Zindara Village? Write the facts you expect under `why`, in the order you expect them.
+
+::: plate For you: a chain to predict
+```aicha
+> aicha ask samples/market "Is the cloth stall part of Zindara Village?"
+Kadi · market
+Q: Is the cloth stall part of Zindara Village?
+A: Yes. The cloth stall is part of the market. The market is part of zindara village.
+why:
+  - the cloth stall | is-part-of | the market   (knowledge/market.zknw, line 13)
+  - the market | is-part-of | zindara village   (knowledge/market.zknw, line 10)
+step: knowledge
+exit: 0
+```
+In words: The agent is asked whether the cloth stall is part of the village. It says yes, with the two facts of the chain in the order it followed them.
+:::
+
+Two facts, the stall's first: the walk starts from the name the question asks about. If you wrote the village's fact first, read the chain again as a path from the stall upward.
+
+The principle. Close the page for a minute and write, in one sentence of your own, where an AI model stands in this approach. Then set your sentence against the bold one under "The principle". Yours is right if it says two things: that the answer is computed from written knowledge, and that a model, where there is one, proposes and does not decide.
+
 The next chapter reads what happens when the answer is generated instead: where a guess comes from, and what it costs a house.
