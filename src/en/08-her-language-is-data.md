@@ -67,7 +67,7 @@ The second was the yes-or-no question with no opening word, told in chapter 5. A
 
 Then a bakery in Arabic. Three things could have gone wrong: the script runs right to left; the article is joined to its noun; verbs change with who acts.
 
-The first run refused the folder, for a reason nobody had foreseen: the act's slots were named in Arabic, and a slot's name had to be Latin letters. A slot's name is a word people say (*change price*), so it belongs to their language; the rule was widened to any script. After that:
+The first run refused the folder, for a reason that came as a surprise: the act's slots were named in Arabic, and a slot's name had to be Latin letters. A slot's name is a word people say (*change price*), so it belongs to their language; the rule was widened to any script. After that:
 
 ```
 > من يدير المخبزة؟

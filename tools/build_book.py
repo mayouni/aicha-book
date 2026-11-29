@@ -21,7 +21,7 @@ AUTHOR = "Mansour Ayouni"
 SERIES = "Fourth of the AYOUNI books"
 COLOPHON = "Copyright © 2026 Mansour Ayouni. Free to read and share under CC BY-NC-ND 4.0; code under the MIT licence."
 STAGES = {"draft": "Draft", "review": "In review", "published": "Published"}
-VOICE = [r"\bnot yet\b", r"\b(?:is|are|was|were|has|have)\s+not\b[^.]{0,40}\byet\b", r"\bnobody has\b", r"\bno one has\b",
+VOICE = [r"\bnot yet\b", r"\b(?:is|are|was|were|has|have)\s+not\b[^.]{0,40}\byet\b", r"\bnobody ha[sd]\b", r"\bno one ha[sd]\b",
          r"\bnever (?:been|run|measured|shown|tested|perceived)\b", r"\bhas not been\b", r"\blimits?:",
          r"\bnot (?:been )?(?:measured|shown|tested|perceived|run)\b", r"\bunmeasured\b", r"\buntested\b", r"\bunproven\b",
          r"\byet to\b", r"\bnothing runs\b", r"\bsubstrate\b", r"\bmakers?\b", r"\bleverage\b", r"\butilize\b",
