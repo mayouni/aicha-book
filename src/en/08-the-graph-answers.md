@@ -1,22 +1,22 @@
 ---
 id: the-graph-answers
 part: 2
-number: 7
+number: 8
 title: The graph answers
 subject: graph
 stage:
   built: "the knowledge as a graph: a node for each name, an edge for each fact with its relation, its file and its line; an index written in the program that finds a node, an edge or a law in one lookup; the two commands that show the graph; the measures of this page"
   designed: "two walks joined on a node, for a question that crosses two relations"
-  next: "a house's knowledge of a million facts, measured on its own machine"
+  next: "an organisation's knowledge of a million facts, measured on its own machine"
 status: draft
-research: research/ch07.md
+research: research/ch8.md
 ---
 
 The graph is what the program answers from: a node for each name of the knowledge, and an edge for each fact. In this chapter I open it. I show what a node holds and what an edge holds, how a question finds its node without reading a line of text, and how a law becomes a walk from node to node. I give the measures on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts, and I end on a walk for you to do by hand.
 
 ## The field
 
-The field has two ways to hold what a house knows for an agent. The first is the one most agents use: the documents are cut into pieces, each piece becomes a vector, a list of numbers, and a question is answered from the pieces whose vectors lie closest to its own. The second is the knowledge graph: names as nodes, facts as edges, kept in a graph database with a query language of its own, and served by a team that knows both.
+The field has two ways to hold what an organisation knows for an agent. The first is the one most agents use: the documents are cut into pieces, each piece becomes a vector, a list of numbers, and a question is answered from the pieces whose vectors lie closest to its own. The second is the knowledge graph: names as nodes, facts as edges, kept in a graph database with a query language of its own, and served by a team that knows both.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
@@ -93,11 +93,11 @@ The index is a table of buckets written in the program itself, in Haro. A key is
 
 **I refused the list.** The first version of this program kept its facts in a list and read the list from its first fact to its last at each question. It answered rightly, and on {{n:graph.large.facts}} facts it took {{n:graph.large.before.judge.seconds}} seconds to judge the folder and {{n:graph.large.before.question.seconds}} to answer one question. I read that, and wrote the sentence quoted under the principle. The graph was built the same day, and the two figures became {{n:graph.large.judge.seconds}} and {{n:graph.large.question.seconds}}.
 
-**I refused a database for the graph.** The graph lives in the program's memory and is built from the text at each start. A house has no server to install, no second copy of its knowledge to keep in step with the first, and nothing to back up but a folder.
+**I refused a database for the graph.** The graph lives in the program's memory and is built from the text at each start. An organisation has no server to install, no second copy of its knowledge to keep in step with the first, and nothing to back up but a folder.
 
 **I refused closeness as a way to find a fact.** A node is found by its name, which is a key, and the lookup has two outcomes: the node, or nothing. No fact is returned because it resembles the question.
 
-**I refused a graph the owner cannot see.** The two commands of this chapter print the relations with their laws, and any node with its edges. What the program answers from is on the screen, in the house's own words.
+**I refused a graph the owner cannot see.** The two commands of this chapter print the relations with their laws, and any node with its edges. What the program answers from is on the screen, in the organisation's own words.
 
 ## The court
 
@@ -136,9 +136,9 @@ exit: 0
 In words: The program shows the node of the village: one edge reaches it, from the market.
 :::
 
-Do the walk of "What is part of Zindara Village?" by hand, with the file of chapter 4 open. Start on node 2. Which edges do you take, in which order, and where do you stop? You should cross four edges and stand on five nodes.
+Do the walk of "What is part of Zindara Village?" by hand, with the file of chapter 5 open. Start on node 2. Which edges do you take, in which order, and where do you stop? You should cross four edges and stand on five nodes.
 
-Now the same walk for a question the program refuses to conclude: "Is the well part of the market?" Start on the well. Under `is-part-of`, which edges leave it? None. The walk ends where it began, and the answer of chapter 5 is the honest report of an empty walk.
+Now the same walk for a question the program refuses to conclude: "Is the well part of the market?" Start on the well. Under `is-part-of`, which edges leave it? None. The walk ends where it began, and the answer of chapter 6 is the honest report of an empty walk.
 
 One thing here is unfinished, and the program shows it itself. Ask for the keeper of the stall that sells ginger.
 
@@ -159,4 +159,4 @@ In words: The agent is asked who runs the stall that sells ginger. It gives the 
 
 One walk out of two. The program found ginger, crossed the edge under `sells`, and stopped on the spice stall. The question wanted a second walk from there, under `runs`. The answer is honest: it is marked partial, it prints the word left unread, and the person now has the name to ask the second question with. Joining two walks on a node is the next step on this structure, and it is designed.
 
-The next chapter looks at the same graph from the side of the people who ask: the words they use, and what it means for a house to have fixed their meaning in advance.
+The next chapter looks at the same graph from the side of the people who ask: the words they use, and what it means for an organisation to have fixed their meaning in advance.

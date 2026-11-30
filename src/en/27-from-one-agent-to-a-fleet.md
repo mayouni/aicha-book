@@ -7,7 +7,7 @@ subject: fleet
 stage:
   built: "several folders side by side, with one head that sends each question to the folder that reads the most of it, holds no model and starts no act; a record of every exchange in each folder; the four protections around an agent, measured in the Softanza library; the Foundry, which delivers a pack and runs it as a supervised fleet"
   designed: "an Aicha folder delivered inside a pack of the Foundry; a second agent that the folder names and allows to give the yes"
-  next: "a house whose product runs a fleet behind one door, from the first question of a customer to the record an auditor reads"
+  next: "an organisation whose product runs a fleet behind one door, from the first question of a customer to the record an auditor reads"
 status: draft
 research: research/ch27.md
 ---
@@ -24,9 +24,9 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**The agent proposes, and it does not commit.**
+**One agent can be the door of a product to a fleet of agents, and whichever agent proposes an act, a governed actor commits it: a person, or someone that a person entitled.**
 
-That sentence is the Softanza site's, on its way of building systems of agents, and I take it whole. To commit is to make a change that stays: a price written, a payment sent, a file deleted. The safety of a fleet is in what stands around its agents. An agent that holds no power to commit can be wrong, or fooled, and the world stays as it was.
+The Softanza site says the second half in one line, on its way of building systems of agents: the agent proposes, and it does not commit. I take that line whole. To commit is to make a change that stays: a price written, a payment sent, a file deleted. The safety of a fleet is in what stands around its agents. An agent that holds no power to commit can be wrong, or fooled, and the world stays as it was.
 
 ## The simplest fleet
 
@@ -70,13 +70,13 @@ This time the depot scored 5, and its agent, Awa, answered.
 
 Did an AI model choose between the folders? No. The head holds no model, and no knowledge of its own: every reading is a folder's. And look at the folder marked `refused` on both lines. It is the one that chapter 3 wrote to be refused. A folder that does not pass its check is left out of the fleet, and the head says so each time.
 
-How well does such a head send questions? Chapter 15 measured it on every golden question of these folders: {{n:head.right}} of {{n:head.questions}} went to the folder they belong to, among {{n:head.folders}} folders, in {{n:head.milliseconds}} milliseconds. The one that went astray is a question that two folders read equally well.
+How well does such a head send questions? Chapter 17 measured it on every golden question of these folders: {{n:head.right}} of {{n:head.questions}} went to the folder they belong to, among {{n:head.folders}} folders, in {{n:head.milliseconds}} milliseconds. The one that went astray is a question that two folders read equally well.
 
 So here is your first fleet. No server to install, no framework to learn: folders side by side, and Aicha in front of them.
 
 ## What the door will not do
 
-Your application now has one door, and several agents behind it. Send that door the line that opens an act: the market's agent can note a price, as chapter 17 showed.
+Your application now has one door, and several agents behind it. Send that door the line that opens an act: the market's agent can note a price, as chapter 18 showed.
 
 ::: plate A line that opens an act, put to the head
 ```aicha
@@ -98,7 +98,7 @@ This is the rule of the whole book, kept at every size.
 |---|---|---|
 | One agent | No one | To that agent, in a conversation |
 | Several folders behind the head | The head, with no model | To the agent that will write, in a conversation |
-| A product that holds the house's key | The product | Nowhere: a product gets answers, and starts no act |
+| A product that holds the organisation's key | The product | Nowhere: a product gets answers, and starts no act |
 
 ## Why a fleet can be trusted
 
@@ -118,10 +118,10 @@ You have met all four in this book, at the size of one folder.
 
 | Around an agent | In an Aicha folder | Chapter |
 |---|---|---|
-| A grammar | The words people use and the dialogues: what can be asked, and the only acts that exist | 10, 17 |
-| A workbench | The act said back whole, as the facts it would write, before anything is written | 17 |
-| A court | The check: an agent that does not say what it covers is refused, and so is an act that no file declares | 3, 18 |
-| A governed actor | The person's yes, and the way back | 17 |
+| A grammar | The words people use and the dialogues: what can be asked, and the only acts that exist | 12, 18 |
+| A workbench | The act said back whole, as the facts it would write, before anything is written | 18 |
+| A court | The check: an agent that does not say what it covers is refused, and so is an act that no file declares | 3, 19 |
+| A governed actor | The person's yes, and the way back | 18 |
 
 ## When folders are not enough
 
@@ -151,7 +151,7 @@ Which one is for you? Set them side by side.
 | Before it runs | The check and the golden questions of each folder | The same, and a rehearsal of the whole |
 | While it runs | One head that sends each question | A supervised fleet, at a declared level of freedom |
 | Afterwards | A record of every exchange, in each folder | One record of every run, which a second person can verify |
-| It suits | A house that starts, or a product with a few agents | A house that must answer to an auditor for many agents |
+| It suits | An organisation that starts, or a product with a few agents | An organisation that must answer to an auditor for many agents |
 
 Start on the left. Nothing you write there is lost: a folder stays a folder. Go to the right on the day someone outside your team asks you to prove what your agents did.
 
@@ -159,7 +159,7 @@ Start on the left. Nothing you write there is lost: a folder stays a folder. Go 
 
 My rule for the agent is one sentence, given on 29 November 2026: Aicha never takes an action unless it asks for it and a person answers yes, or unless other agents were declared and authorised to do so.
 
-The first half is chapter 17, and it is built. The second half is the way from one agent to a fleet that acts, and it is designed. An agent that may give the yes is named in the folder, with the acts it may confirm, and the check judges that line as it judges the rest. Its yes is recorded as a person's is: who gave it, and when. An agent that was named for one act and confirms another is refused.
+The first half is chapter 18, and it is built. The second half is the way from one agent to a fleet that acts, and it is designed. An agent that may give the yes is named in the folder, with the acts it may confirm, and the check judges that line as it judges the rest. Its yes is recorded as a person's is: who gave it, and when. An agent that was named for one act and confirms another is refused.
 
 ## What I refused
 
@@ -183,7 +183,7 @@ The field leads on reach. Its frameworks connect agents to hundreds of services,
 
 The field leads on use. Systems of agents built with its frameworks are at work in many companies, and the practice of running them is being learned at that scale.
 
-Softanza leads on where the agent stands: it proposes, a copy rehearses, a court judges, and an actor that a person named commits. And Aicha leads on the smallest case of that, which a house can read in an afternoon: one folder, one declared act, one yes, one record.
+Softanza leads on where the agent stands: it proposes, a copy rehearses, a court judges, and an actor that a person named commits. And Aicha leads on the smallest case of that, which an organisation can read in an afternoon: one folder, one declared act, one yes, one record.
 
 ## Where it stands
 
@@ -201,4 +201,4 @@ And here is the question that I leave with you. Who says the yes? The member who
 
 Write that decision in words: which agent, which act, under which condition. And one more line: what would you want the record to hold on the day a member disputes a payment, a month later?
 
-The next part goes back to where this agent comes from: three real projects, the agents of the field, and the research behind it.
+The next chapter goes back to where this agent comes from: three real projects, which set its rules.

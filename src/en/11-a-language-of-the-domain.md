@@ -1,30 +1,30 @@
 ---
 id: a-language-of-the-domain
 part: 3
-number: 9
+number: 11
 title: A language of the domain
 subject: language of the domain
 stage:
   built: "the Domain Language Model of a folder at its first rung: a closed vocabulary of names and relations, the words people use, the sentences the agent says, the golden questions that test it; every sentence it reads has one meaning, and every other is refused"
   designed: "the second rung: a small neural model taught from the folder's own sentences, each one valid by construction, for fluency only"
-  next: "the Domain Language Model of one house, used by its people for a season and judged by them"
+  next: "the Domain Language Model of one organisation, used by its people for a season and judged by them"
 status: draft
-research: research/ch09.md
+research: research/ch11.md
 ---
 
-A language of the domain is what a folder becomes once it compiles: a closed set of names, relations and words, in which every sentence the agent reads has one meaning. I call it the Domain Language Model of the house. In this chapter I say why a folder of text deserves the name of a model, and what it has that a model trained on text has not. I show its border, its test set, and its two rungs. I end on a count for you to make.
+A language of the domain is what a folder becomes once it compiles: a closed set of names, relations and words, in which every sentence the agent reads has one meaning. I call it the Domain Language Model of the organisation. In this chapter I say why a folder of text deserves the name of a model, and what it has that a model trained on text has not. I show its border, its test set, and its two rungs. I end on a count for you to make.
 
 ## The field
 
-A language model, in the field, is a program that has learned from a great body of text how words follow each other. A large one covers every subject. A small one, of a few billion learned numbers or fewer, runs on one machine. To make a model speak of one house, the field tunes it: the model is trained further on the house's documents, and it then writes more like them.
+A language model, in the field, is a program that has learned from a great body of text how words follow each other. A large one covers every subject. A small one, of a few billion learned numbers or fewer, runs on one machine. To make a model speak of one organisation, the field tunes it: the model is trained further on the organisation's documents, and it then writes more like them.
 
-Tuning needs data, a machine with a graphics card, and a way to tell whether the tuned model is better. What comes out is still a model of how words follow each other. It is more likely to say the house's things, and it has no list of them.
+Tuning needs data, a machine with a graphics card, and a way to tell whether the tuned model is better. What comes out is still a model of how words follow each other. It is more likely to say the organisation's things, and it has no list of them.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**The language model of a house is its own language written down: its names, its relations, its words, its sentences and its questions. It holds no learned number, and outside its language it refuses.**
+**The language model of an organisation is its own language written down, its names, its relations, its words, its sentences and its questions: nothing in it was learned by training, and outside its language it refuses.**
 
 My ruling of 13 July 2026, in the library's architecture of intelligence, named it and made a promise: "Any Softanza project that supplies a knowledgebase can ship its DLM FREE to the users of its knowledge-based domain -- the domain gains its own governed voice at zero cost." DLM stands for Domain Language Model.
 
@@ -90,7 +90,7 @@ The same answer as the first plate of this book, to the letter. The sentence bel
 
 ## The test set
 
-A model is judged on a test set. The Domain Language Model of a folder carries its own: the golden questions. Chapter 6 asked the market's nine. Here are those of a bakery whose language is Arabic.
+A model is judged on a test set. The Domain Language Model of a folder carries its own: the golden questions. Chapter 7 asked the market's nine. Here are those of a bakery whose language is Arabic.
 
 ::: plate The golden questions of a folder in Arabic
 ```aicha
@@ -123,11 +123,11 @@ In Aicha the first rung is built and is the whole of what answers. Where a folde
 
 ## What I refused
 
-**I refused to train.** A house that writes its knowledge has its model the same day, on any machine, with nothing to buy. Nothing drifts, because nothing was learned: the model changes when a file changes, and the change is a line that can be read.
+**I refused to train.** An organisation that writes its knowledge has its model the same day, on any machine, with nothing to buy. Nothing drifts, because nothing was learned: the model changes when a file changes, and the change is a line that can be read.
 
-**I refused a model as the place of the knowledge.** In a tuned model, what the house knows is spread over numbers that nobody can open. Here it is a folder, and the model is what the program makes of the folder at each start.
+**I refused a model as the place of the knowledge.** In a tuned model, what the organisation knows is spread over numbers that nobody can open. Here it is a folder, and the model is what the program makes of the folder at each start.
 
-**I refused fluency as the first goal.** The first rung speaks in the house's sentences, plainly. A house that needs a warmer voice writes warmer sentences in its persona. Fluency that could say an untrue thing waits behind the gate.
+**I refused fluency as the first goal.** The first rung speaks in the organisation's sentences, plainly. An organisation that needs a warmer voice writes warmer sentences in its persona. Fluency that could say an untrue thing waits behind the gate.
 
 **I refused the score.** A golden question is answered as written or the folder does not compile. There is no ninety per cent.
 
@@ -139,13 +139,13 @@ The plates of this page were run against the program at commit {{n:pin.short}}.
 
 ## Where the field leads
 
-The field leads on fluency. A tuned model writes a paragraph in the house's tone, and rephrases on request. The first rung says the fact.
+The field leads on fluency. A tuned model writes a paragraph in the organisation's tone, and rephrases on request. The first rung says the fact.
 
 The field leads on what was never written. A model answers a question nobody foresaw, from what it absorbed. The folder answers what its language holds.
 
 The field leads on reading. A model understands a long, tangled sentence. The program reads names, relations and listed words, and prints what is left over.
 
-Aicha leads on the cost, which is the writing of the folder and nothing else. It leads on ownership: the model is a set of files, and the house can read, correct and carry every one. And it leads on the border, which the model itself states in figures.
+Aicha leads on the cost, which is the writing of the folder and nothing else. It leads on ownership: the model is a set of files, and the organisation can read, correct and carry every one. And it leads on the border, which the model itself states in figures.
 
 ## Where it stands
 
@@ -155,7 +155,7 @@ The first rung is built: a folder that compiles is a Domain Language Model, test
 
 Measure the market's language yourself. It has sixteen names and eight relations, and its lexicon adds nine ways of saying. How many different questions can it answer with a fact?
 
-Do not multiply sixteen by eight. Most pairs of a name and a relation have no edge: the well sells nothing. Count from the file of chapter 4 instead: each of the eighteen facts answers a question from its subject and another from its object. Then add what the laws derive, and the questions that begin with "is".
+Do not multiply sixteen by eight. Most pairs of a name and a relation have no edge: the well sells nothing. Count from the file of chapter 5 instead: each of the eighteen facts answers a question from its subject and another from its object. Then add what the laws derive, and the questions that begin with "is".
 
 Now the unfinished part. The program prints the graph. Printing the language is the step after: the list of the questions it would answer with a fact, and those it would answer with a refusal. An owner would read that list in five minutes and see what is missing. It would be the truest description of the model, and it is designed.
 

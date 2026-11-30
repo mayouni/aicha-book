@@ -7,40 +7,40 @@ subject: model that guesses
 stage:
   built: "the steps of an answer that end in a refusal, each with its own sentence: outside the domain, a name with no fact, an act the agent does not do; the line that names the words the program did not read; the runs of this page"
   designed: "a refusal that proposes the nearest question the folder does answer"
-  next: "the same four refusals measured on the questions of a house at work, beside a large model given the same documents"
+  next: "the same four refusals measured on the questions of an organisation at work, beside a large model given the same documents"
 status: draft
 research: research/ch02.md
 ---
 
-A model that guesses stands at the centre of the agent the field builds, and this chapter reads what a house pays for it. I say where a guess comes from. I name four things that a generated answer lacks, and I show the program at each of the four places: the word it did not read, the name almost said, the act it does not do. I end on the place where the field is ahead, shown on a run that fails.
+A model that guesses stands at the centre of the agent the field builds, and this chapter reads what an organisation pays for it. I say where a guess comes from. I name four things that a generated answer lacks, and I show the program at each of the four places: the word it did not read, the name almost said, the act it does not do. I end on the place where the field is ahead, shown on a run that fails.
 
 ## The field
 
 A language model computes one thing: given the words so far, how likely each next word is. It writes a likely word, adds it to the words so far, and computes again. It learned those likelihoods from a body of text larger than a person reads in many lives. It holds no register of facts with an address for each, so it has nothing to open when asked where an answer comes from. Asked the same question twice, it may write two answers.
 
-The field calls a fluent answer with nothing under it a hallucination, and it answers with four remedies. Retrieval pastes pieces of the house's documents in front of the question, chosen by their likeness to it. A prompt, the text given to the model before the question, instructs it to stay within those pieces. Safeguards filter what comes out. And reviews, by people or by a second model, sample the answers afterwards. The field has a word for building software by prompting a model until the result looks right: vibe coding.
+The field calls a fluent answer with nothing under it a hallucination, and it answers with four remedies. Retrieval pastes pieces of the organisation's documents in front of the question, chosen by their likeness to it. A prompt, the text given to the model before the question, instructs it to stay within those pieces. Safeguards filter what comes out. And reviews, by people or by a second model, sample the answers afterwards. The field has a word for building software by prompting a model until the result looks right: vibe coding.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**A guess said fluently is the costliest answer a house can receive, so the program answers what the knowledge holds and says where it stops.**
+**A guess said fluently is the costliest answer an organisation can receive, so the program answers what the knowledge holds and says where it stops.**
 
 On 13 July 2026 the library's architecture of intelligence described the practice in one sentence: "the human prompts and the machine guesses. Structure is whatever survives the guessing; the knowledge lives nowhere".
 
 ## Where a guess comes from
 
-A guess is the model working as built. The likeliest next words after a question about a stall's price are the words of a price. Whether the house has that price is a second question, and the model has no step for it.
+A guess is the model working as built. The likeliest next words after a question about a stall's price are the words of a price. Whether the organisation has that price is a second question, and the model has no step for it.
 
-Four things follow, and each is a cost for a house that must answer for what its agent says.
+Four things follow, and each is a cost for an organisation that must answer for what its agent says.
 
 **The answer has no address.** A clerk who is asked "who told you that?" opens a file. A generated sentence has no file and no line. Retrieval adds pieces of documents beside it, and the sentence is still written by the model.
 
-**The knowledge has no border.** The model has words for every subject, so it has no place where it stops knowing. A question about the weather and a question about the house's own rule are written with the same ease.
+**The knowledge has no border.** The model has words for every subject, so it has no place where it stops knowing. A question about the weather and a question about the organisation's own rule are written with the same ease.
 
 **The answer does not repeat.** The same question may be written in two ways on two days, and a small change of wording may change the answer. A procedure cannot be audited on that.
 
-**The knowledge lives nowhere.** After a year of prompts, what the house knows is spread between documents, instructions and the habits of a model that the house does not own. Nobody can read it, correct one sentence of it, or hand it to the next team.
+**The knowledge lives nowhere.** After a year of prompts, what the organisation knows is spread between documents, instructions and the habits of a model that the organisation does not own. Nobody can read it, correct one sentence of it, or hand it to the next team.
 
 The agent of this book takes the four in order. The address was the first chapter's plate: a fact, its file, its line. The border, the repetition and the place are the rest of this chapter.
 
@@ -82,7 +82,7 @@ exit: 1
 In words: The agent is asked who runs "the spice stal". It answers that it has no fact for this, and says that it knows a name close to those words.
 :::
 
-The program saw the near name and offered it. It did not answer for it. The difference matters in a house where two names are one letter apart: two medicines, two account numbers, two clients. The person reads the offer, sees that it is the name meant, and asks again. One more line typed, and no answer given for a question that was not asked.
+The program saw the near name and offered it. It did not answer for it. The difference matters in an organisation where two names are one letter apart: two medicines, two account numbers, two clients. The person reads the offer, sees that it is the name meant, and asks again. One more line typed, and no answer given for a question that was not asked.
 
 Should the program correct in silence when only one name is close? I decided that it does not. The exit code is 1, and a product that calls the agent reads that code before it reads the sentence.
 
@@ -102,13 +102,13 @@ exit: 1
 In words: The agent is asked to change the price of ginger. It answers that this is something it does not do, in the words its owner wrote.
 :::
 
-The second half of the sentence is the owner's line, word for word. The step has its own name, `not-mine`, so that a product reading the answer can tell three refusals apart: the question is outside what the agent knows, the name is known and the fact is missing, or the act is one that its owner excluded. Chapter 18 reads the file where those lines are written.
+The second half of the sentence is the owner's line, word for word. The step has its own name, `not-mine`, so that a product reading the answer can tell three refusals apart: the question is outside what the agent knows, the name is known and the fact is missing, or the act is one that its owner excluded. Chapter 19 reads the file where those lines are written.
 
 ## The same answer, twice
 
 Run any plate of this book again and the answer is the same, to the letter. That is how the book is built: each plate is given to the program when the book is assembled, and a plate whose answer differs stops the build. The first chapter's five plates and this chapter's were answered as printed on the day named under the title.
 
-The program has nothing that draws at random. The same folder and the same question go through the same steps. Change one sentence of the knowledge and the answers that rest on it change; the others stay. A house can keep a list of questions with the answers they must get, and run it every morning. The folders of this book do: they hold {{n:golden.questions}} such questions, and chapter 9 reads them.
+The program has nothing that draws at random. The same folder and the same question go through the same steps. Change one sentence of the knowledge and the answers that rest on it change; the others stay. An organisation can keep a list of questions with the answers they must get, and run it every morning. The folders of this book do: they hold {{n:golden.questions}} such questions, and chapter 11 reads them.
 
 ## What I refused
 
@@ -128,7 +128,7 @@ The plates of this page were run against the program at commit {{n:pin.short}}.
 
 ## Where the field leads
 
-The field leads on free words, and here is the run that shows it. The depot is a second invented house: a builder's store with shelves and keepers. Its knowledge says that Salif keeps the paint shelf. A person does not say "keeps".
+The field leads on free words, and here is the run that shows it. The depot is a second invented organisation: a builder's store with shelves and keepers. Its knowledge says that Salif keeps the paint shelf. A person does not say "keeps".
 
 ::: plate A question in words the folder does not hold
 ```aicha
@@ -149,7 +149,7 @@ There are two repairs, and the book gives a part to each. The owner can write th
 
 The field leads on tone as well. A model softens, encourages, rephrases. The program says the fact.
 
-Aicha leads on the address, the border, the repetition and the place. Every answer has a file and a line. Every refusal says which border was met. The same question gets the same answer. And the knowledge is a folder that the house owns and reads.
+Aicha leads on the address, the border, the repetition and the place. Every answer has a file and a line. Every refusal says which border was met. The same question gets the same answer. And the knowledge is a folder that the organisation owns and reads.
 
 ## Where it stands
 

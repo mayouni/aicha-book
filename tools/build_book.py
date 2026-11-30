@@ -39,7 +39,7 @@ SHAPE = ["The field", "The principle", "What I refused", "The court", "Where the
 # ============================================================================ UI words
 UI = {
   "en": {
-    "lang": "en", "part": "Part", "chapter": "Chapter", "preface": "Preface",
+    "lang": "en", "part": "Part", "chapter": "Chapter", "preface": "Introduction",
     "spine": "Spine", "spine_title": "One of the spine chapters: they carry the whole argument and can be read alone",
     "spine_group": "Which chapters to show", "opt_all": "Every chapter", "opt_spine": "The spine: {n} chapters",
     "draft": "Draft", "review": "In review", "published": "Published",
@@ -448,6 +448,9 @@ body.vm-list .chapter-grid{display:none;}
 body.vm-list .overview-contents{margin-top:24px;}
 .overview-contents h2{font-family:var(--sans);font-weight:800;letter-spacing:-0.3px;margin-bottom:6px;color:var(--ink);}
 .contents-listing .ce-row.is-absent .ce-title{color:var(--soft-2);}
+.contents-listing .ce-says{font-family:var(--serif);font-style:italic;line-height:1.45;color:var(--ink);margin:0 0 14px;max-width:44em;}
+.contents-listing .ce-say{font-family:var(--serif);line-height:1.45;color:var(--ink);margin:-4px 0 10px 46px;max-width:40em;}
+body.spine-only .ce-say:not(.is-spine){display:none;}
 .contents-listing .ce-row a.ce-title:hover{text-decoration:underline;}
 .contents-listing .ce-spine{font-family:var(--sans);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--paper);background:var(--ink);border-radius:3px;padding:1px 6px;margin-left:8px;}
 
@@ -470,7 +473,7 @@ body.vm-list .overview-contents{margin-top:24px;}
 TYPE = {
     # the reader's navigation, in px
     "sidebar_book": 24, "sidebar_part": 20, "sidebar_link": 18.5,
-    "contents_h2": 36, "contents_part": 27, "contents_row": 22, "contents_num": 16, "contents_pg": 15, "contents_badge": 14,
+    "contents_h2": 36, "contents_part": 27, "contents_row": 22, "contents_says": 21, "contents_say": 19, "contents_num": 16, "contents_pg": 15, "contents_badge": 14,
     "card_title": 21, "card_words": 15,
     # inside a chapter page, in em of the reading size (so it follows the font control)
     "section_h3": 1.3, "subsection_h4": 1.12, "body": 1.0, "stage_li": 0.92, "in_words": 0.92,
@@ -488,6 +491,7 @@ def check_type_scale():
             bad.append(f"the type scale: {hi} ({T[hi]}) must be larger than {lo} ({T[lo]})")
     above("sidebar_book", "sidebar_part"); above("sidebar_part", "sidebar_link")
     above("contents_h2", "contents_part"); above("contents_part", "contents_row"); above("contents_row", "contents_num")
+    above("contents_part", "contents_says"); above("contents_row", "contents_say"); above("contents_say", "contents_num")
     above("section_h3", "subsection_h4"); above("subsection_h4", "body")
     above("plate_title", "plate_label"); above("plate_title", "sketch"); above("sketch", "sketch_note")
     above("law_card", "law_card_label")
@@ -519,6 +523,8 @@ def type_css():
         ".sidebar-link .sl-spine{width:9px;height:9px;margin-right:10px;vertical-align:1px;}\n"
         f".contents-listing .ce-part{{font-size:{T['contents_part']}px;font-weight:600;text-transform:none;letter-spacing:0;line-height:1.25;margin:44px 0 12px;}}\n"
         f".contents-listing .ce-row{{font-size:{T['contents_row']}px;padding:11px 0;}}\n"
+        f".contents-listing .ce-says{{font-size:{T['contents_says']}px;}}\n"
+        f".contents-listing .ce-say{{font-size:{T['contents_say']}px;}}\n"
         f".contents-listing .ce-num{{font-size:{T['contents_num']}px;width:46px;}}\n"
         f".contents-listing .ce-pg{{font-size:{T['contents_pg']}px;}}\n"
         f".contents-listing .ce-spine{{font-size:{T['contents_badge']}px;}}\n"
@@ -971,7 +977,7 @@ def build_pages(st, en_src, runs, snap, ui, errors):
             eyebrow = f'{ui["appendix"]} {appendix}'
             spine = False
         else:
-            slug = "preface" if number == 0 else f"ch{number}-{meta['id']}"
+            slug = "introduction" if number == 0 else f"ch{number}-{meta['id']}"
             part = chapter_part(st, number)
             spine = number in st["spine"]
             eyebrow = ui["preface"] if number == 0 else f'{ui["part"]} {ROMAN[part["number"]]} · {ui["chapter"]} {number}'
@@ -982,7 +988,14 @@ def build_pages(st, en_src, runs, snap, ui, errors):
         meta = {**meta, "stage": {k: fill_tokens(str(v), facts, where, errors) for k, v in (meta.get("stage") or {}).items()}}
         body_html = withhold(convert_body(filled, meta, ui, run_rec, snap, errors, where))
         check_names(body_html, where, errors)
-        pages.append(dict(key=key, slug=slug, meta=meta, number=number, title=meta["title"], eyebrow=eyebrow, spine=spine,
+        # the one sentence that says what the page says (the framework's C13): its `says`, or its principle
+        says = meta.get("says") or ""
+        if not says:
+            m = re.search(r"(?m)^## The principle\s*\n+\*\*(.+?)\*\*\s*$", filled)
+            says = m.group(1) if m else ""
+        if not says and not appendix:
+            errors.append(f"{where}: the page has no sentence for the contents: a `says` in its front matter, or its principle")
+        pages.append(dict(key=key, slug=slug, meta=meta, number=number, title=meta["title"], eyebrow=eyebrow, spine=spine, says=says,
                           body_html=body_html, run=run_rec, words=words_of(body), preview=preview_of(filled), appendix=appendix))
     for k, p in enumerate(pages):
         p["prev"] = pages[k - 1]["slug"] if k > 0 else ""
@@ -1070,13 +1083,19 @@ def render_reader(st, pages, runs, stale_keys):
     # the navigation: the whole book, parts and chapters; a chapter in writing is shown and not linked
     side, rows = [], []
     if 0 in by_number:
-        side.append(f'<a class="sidebar-link is-spine" href="#preface"><span class="sl-text" data-t="{ui["preface"]}">'
-                    f'<span class="sl-spine"></span>{ui["preface"]}</span><span class="sl-leader"></span></a>')
-        rows.append(f'<div class="ce-row is-spine"><span class="ce-num"></span><a class="ce-title" href="#preface">{ui["preface"]}</a></div>')
+        intro = by_number[0]
+        ilabel = f'{ui["preface"]} · {html.escape(intro["title"], quote=False)}'
+        side.append(f'<a class="sidebar-link is-spine" href="#{intro["slug"]}"><span class="sl-text" data-t="{ilabel}">'
+                    f'<span class="sl-spine"></span>{ilabel}</span><span class="sl-leader"></span></a>')
+        rows.append(f'<div class="ce-row is-spine"><span class="ce-num"></span><a class="ce-title" href="#{intro["slug"]}">{ilabel}</a></div>'
+                    f'<p class="ce-say">{inline(intro["says"])}</p>')
     for part in st["parts"]:
         ptitle = f'{ui["part"]} {ROMAN[part["number"]]} · {part["title"]}'
         side.append(f'<div class="sb-part">{html.escape(ptitle)}</div>')
         rows.append(f'<div class="ce-part">{html.escape(ptitle)}</div>')
+        if not part.get("says"):
+            raise SystemExit(f"structure.yaml: part {part['number']} has no `says`, the one sentence the contents print under its title")
+        rows.append(f'<p class="ce-says">{inline(part["says"])}</p>')
         for num, ctitle in part["chapters"]:
             sp = num in st["spine"]
             cls = " is-spine" if sp else ""
@@ -1086,7 +1105,8 @@ def render_reader(st, pages, runs, stale_keys):
             if p:
                 side.append(f'<a class="sidebar-link{cls}" href="#{p["slug"]}"><span class="sl-text" data-t="{label}">'
                             f'<span class="sl-spine"></span>{label}</span><span class="sl-leader"></span></a>')
-                rows.append(f'<div class="ce-row{cls}"><span class="ce-num">{num}</span><a class="ce-title" href="#{p["slug"]}">{html.escape(p["title"])}</a>{spine_mark}</div>')
+                rows.append(f'<div class="ce-row{cls}"><span class="ce-num">{num}</span><a class="ce-title" href="#{p["slug"]}">{html.escape(p["title"])}</a>{spine_mark}</div>'
+                            f'<p class="ce-say{cls}">{inline(p["says"])}</p>')
             else:
                 side.append(f'<span class="sidebar-link is-absent{cls}" title="{ui["not_drafted"]}"><span class="sl-text" data-t="{label}">'
                             f'<span class="sl-spine"></span>{label}</span></span>')

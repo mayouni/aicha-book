@@ -9,7 +9,7 @@ gives the digest of each on the day it was copied.
 | `reader/logo-sprite.html` | the Zayn book, `reader/logo-sprite.html` | `4745778161d6249b2f00d94db533d85cea34de73ad3c2e27b95bfc384ccf5152` |
 | `tools/as_read.py` | the Zayn book, `tools/as_read.py` | `dde396c4f95b35a430324393919d714c6f469b15ca089b1d57d0081a99ba3cf3` |
 
-The fonts in `assets/fonts/` are the house's: EB Garamond, Inter and Archivo Black, each with its Open Font License
+The fonts in `assets/fonts/` are the press's: EB Garamond, Inter and Archivo Black, each with its Open Font License
 beside it.
 
 ## Adapted

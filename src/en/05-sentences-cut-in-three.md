@@ -1,18 +1,18 @@
 ---
 id: sentences-cut-in-three
 part: 2
-number: 4
+number: 5
 title: Sentences cut in three
 subject: sentences cut in three
 stage:
   built: "the knowledge file: three sections, a fact of three parts, a law of two, a source of six; every fact kept with its file and its line; several files read as one knowledge; the runs of this page"
   designed: "rules of derivation written in the same file, beside the three laws"
-  next: "the first hundred facts of a house, written by its own people and compiled without help"
+  next: "the first hundred facts of an organisation, written by its own people and compiled without help"
 status: draft
-research: research/ch04.md
+research: research/ch5.md
 ---
 
-Sentences cut in three are how a house writes what it knows: a subject, a relation and an object, with a bar between them. In this chapter I read one knowledge file from its first line to its last. I show what a fact is, what the program says from it, and what the two other sections add: the ontology, which says what a relation means, and the provenance, which says who said so. I end on a rule that the file can hold and the program cannot yet apply.
+Sentences cut in three are how an organisation writes what it knows: a subject, a relation and an object, with a bar between them. In this chapter I read one knowledge file from its first line to its last. I show what a fact is, what the program says from it, and what the two other sections add: the ontology, which says what a relation means, and the provenance, which says who said so. I end on a rule that the file can hold and the program cannot yet apply.
 
 ## The field
 
@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A house writes what it knows as sentences of three parts, in one file of three sections, and a person who knows the house can write it.**
+**An organisation writes what it knows as sentences of three parts, a subject, a relation and an object, in one file of three sections, and a person who knows the organisation can write it.**
 
 On 29 November 2026 I described what this does to the field, as typed: knowledge engineering "is turned to a simple file and strcture that asks you to fill your domain knowledge on a list of sentences cut in three : ontlogy, facts, and provenance."
 
@@ -39,7 +39,7 @@ A folder may hold several such files, one for the stalls and one for the prices.
 
 ## A fact has three parts
 
-A fact is one line under `facts`: a subject, a relation, an object. `fatouma | runs | the spice stall`. The subject and the object are names, written as the house says them. The relation is a word of the house too, with hyphens where it has several words: `is-part-of`, `opens-at`.
+A fact is one line under `facts`: a subject, a relation, an object. `fatouma | runs | the spice stall`. The subject and the object are names, written as the organisation says them. The relation is a word of the organisation too, with hyphens where it has several words: `is-part-of`, `opens-at`.
 
 The object is sometimes a name of the knowledge and sometimes a value: `4000 francs a length`, `7 in the morning`. The program does not tell them apart and does not need to. It keeps what was written.
 
@@ -60,7 +60,7 @@ exit: 0
 In words: The agent is asked what the spice stall sells. It answers with two sentences, one for each fact, and shows both facts with their lines.
 :::
 
-Compare each sentence with its fact. The bars are gone, the first letter is a capital, a full stop closes it. Nothing else changed. The agent's sentence is the house's sentence, said back. That is why a fact is written as a person would say it: `the spice stall | sells | ginger` reads aloud.
+Compare each sentence with its fact. The bars are gone, the first letter is a capital, a full stop closes it. Nothing else changed. The agent's sentence is the organisation's sentence, said back. That is why a fact is written as a person would say it: `the spice stall | sells | ginger` reads aloud.
 
 A name is found whatever its capitals, and it is said as it was first written. A fact written twice is held once.
 
@@ -82,7 +82,7 @@ exit: 0
 In words: The agent is asked what ginger is. It answers that ginger is a product, from the fact that says so.
 :::
 
-`is-a` gives the house its kinds: products, stalls, keepers. Nothing declares a kind in advance. A kind exists when a fact names it. Chapter 17 uses it: an act that asks "which product?" accepts the names that some fact calls a product, and no other.
+`is-a` gives the organisation its kinds: products, stalls, keepers. Nothing declares a kind in advance. A kind exists when a fact names it. Chapter 18 uses it: an act that asks "which product?" accepts the names that some fact calls a product, and no other.
 
 And a person may ask for everything about one name.
 
@@ -104,7 +104,7 @@ exit: 0
 In words: The agent is asked about the spice stall. It gives the five facts in which the stall stands, as subject or as object.
 :::
 
-Five facts, and in one of them the stall is the object: Fatouma runs it. The program gathered every fact that touches the name, from either side. Chapter 7 shows why that costs one lookup.
+Five facts, and in one of them the stall is the object: Fatouma runs it. The program gathered every fact that touches the name, from either side. Chapter 8 shows why that costs one lookup.
 
 ## The ontology
 
@@ -132,17 +132,17 @@ exit: 0
 In words: The agent is asked when the market opens. It answers from one fact, and gives the line of the fact and the source its owner wrote for it.
 :::
 
-The reason now has two addresses. The line says where the fact is written in the folder. The source says where the house took it from: the market's board. A person who doubts the answer goes to the board.
+The reason now has two addresses. The line says where the fact is written in the folder. The source says where the organisation took it from: the market's board. A person who doubts the answer goes to the board.
 
 Not every fact needs a source. Who runs a stall is known to everyone at the market. An opening hour, a price, a rule are the facts a visitor may contest, and those are the ones an owner gives a source to. In the bakery's folder, the two prices cite the baker's price board and the drought rule cites the elders' meeting.
 
-A source is the source of a fact. A line of provenance that names a fact the file does not hold is refused, and chapter 6 shows the refusal.
+A source is the source of a fact. A line of provenance that names a fact the file does not hold is refused, and chapter 7 shows the refusal.
 
 ## What I refused
 
 **I refused a language of classes and types.** The field's ontologies declare classes, properties, domains and ranges before the first fact. A shop's owner does not think in those words. A kind appears when a fact names it, and a relation gets a law when it needs one.
 
-**I refused free text as knowledge.** A paragraph of the house's rules is not a fact, and the program does not reason on it. It can be quoted whole, with its place, and chapter 12 shows how. What the program derives from is written in three parts.
+**I refused free text as knowledge.** A paragraph of the organisation's rules is not a fact, and the program does not reason on it. It can be quoted whole, with its place, and chapter 10 shows how. What the program derives from is written in three parts.
 
 **I refused to compute on values.** `4000 francs a length` is kept and said as written. The program does not add two prices or compare two hours, because nothing in a sentence of three parts says what the unit is. A total is the work of an engine made for numbers.
 
@@ -164,7 +164,7 @@ The field leads on exchange. A graph written in the field's standards is read by
 
 The field leads on numbers and on time. A fact here has no date and its values are words.
 
-Aicha leads on who can write it. The file asks for sentences, and whoever knows the house has them. It leads on the place of each fact. And it leads on what happens next: the file is compiled, and a fault in it is refused with its line.
+Aicha leads on who can write it. The file asks for sentences, and whoever knows the organisation has them. It leads on the place of each fact. And it leads on what happens next: the file is compiled, and a fault in it is refused with its line.
 
 ## Where it stands
 
@@ -195,6 +195,6 @@ In words: The agent is asked what the drought rule says. It quotes the rule from
 
 The agent can say the rule and name who set it. Now ask yourself what it answers to "May a family buy three loaves today?". It knows the rule as an object of three parts. It does not know what a loaf is to a family, or whether today is a drought. The rule is kept. It is not applied.
 
-That is the unfinished part, and it is real. How would you write this rule so that a program could apply it? Try it in sentences of three parts. You will need a count, a day and a condition, and you will see why I have kept derivation rules as a design until the three laws have served a house for a season.
+That is the unfinished part, and it is real. How would you write this rule so that a program could apply it? Try it in sentences of three parts. You will need a count, a day and a condition, and you will see why I have kept derivation rules as a design until the three laws have served an organisation for a season.
 
 The next chapter reads those three laws, one relation at a time.

@@ -11,18 +11,18 @@ The folder contract is given here entry by entry: what each entry of an agent's 
 
 | Entry | Its files | Written by | Read in chapter |
 |---|---|---|---|
-| `aicha.zpia` | one file: lines of `key: value` | the owner | 18 |
-| `knowledge/` | `*.zknw`: an ontology, facts, a provenance | the owner | 4 |
-| `texts/` | `*.txt` and `*.md`: paragraphs, with a title or headings | the owner | 12 |
-| `lexicon/` | `says.txt`, `reading.txt`, `words.txt` | the owner | 8, 10, 11, 23 |
-| `persona/` | `persona.txt`, and `sentences.txt` for a language other than English | the owner | 3, 11 |
-| `skills/` | `*.zpia`: one file for each thing the agent may do | the owner | 18 |
-| `dialogues/` | `*.txt`: one file for each act | the owner | 17 |
-| `goldens/` | `*.txt`: questions with their answers; `intents.txt` for a model | the owner | 6, 14 |
-| `models/` | `use.txt`; `court.txt`, written by the court | the owner and the court | 13, 14, 23 |
-| `charter.pset` | one file: what the agent must never become | the owner | 18 |
-| `memory/` | `told.zknw`: what the agent was told, one fact for each yes | the agent | 17 |
-| `transcripts/` | one file a day: every exchange, with its hour and its step | the agent | 20 |
+| `aicha.zpia` | one file: lines of `key: value` | the owner | 19 |
+| `knowledge/` | `*.zknw`: an ontology, facts, a provenance | the owner | 5 |
+| `texts/` | `*.txt` and `*.md`: paragraphs, with a title or headings | the owner | 10 |
+| `lexicon/` | `says.txt`, `reading.txt`, `words.txt` | the owner | 9, 12, 13, 24 |
+| `persona/` | `persona.txt`, and `sentences.txt` for a language other than English | the owner | 3, 13 |
+| `skills/` | `*.zpia`: one file for each thing the agent may do | the owner | 19 |
+| `dialogues/` | `*.txt`: one file for each act | the owner | 18 |
+| `goldens/` | `*.txt`: questions with their answers; `intents.txt` for a model | the owner | 7, 16 |
+| `models/` | `use.txt`; `court.txt`, written by the court | the owner and the court | 15, 16, 24 |
+| `charter.pset` | one file: what the agent must never become | the owner | 19 |
+| `memory/` | `told.zknw`: what the agent was told, one fact for each yes | the agent | 18 |
+| `transcripts/` | one file a day: every exchange, with its hour and its step | the agent | 21 |
 
 ## The agent's file
 
@@ -45,7 +45,7 @@ A first line names the domain. Three sections follow, each opened by its name al
 ```file samples/market/lexicon/says.txt 2-5
 ```
 
-`words.txt` gives the ear the names of the house, one on each line.
+`words.txt` gives the ear the names of the organisation, one on each line.
 
 ```file samples/depot/lexicon/words.txt 2-5
 ```

@@ -1,34 +1,34 @@
 ---
 id: designing-an-agent-in-a-day
 part: 6
-number: 22
+number: 23
 title: Designing an agent in a day
 subject: designing an agent
 stage:
   built: "the path from an empty folder to a working agent, in the order a crafter takes it: the agent's file, the first facts, the first questions, the golden set, the lexicon, the texts, one act and its skill, the persona; each stage checked by one command; nine folders in four languages written this way at the desk that built the program"
   designed: "the same path as a conversation, in which the program asks for each file; a starter folder for one trade"
-  next: "a first folder written by a house's own people, and the hours it took them"
+  next: "a first folder written by an organisation's own people, and the hours it took them"
 status: draft
-research: research/ch22.md
+research: research/ch23.md
 ---
 
 Designing an agent, with this program, is a day's work of writing: eight small files, in an order that lets each be checked before the next is begun. In this chapter I follow that order. At each stage I say what is written, which command judges it, and what the agent can do when the stage is passed. I use the two folders you know: the bakery, which stops after the second stage, and the market, which goes to the end.
 
 ## The field
 
-The field builds an agent in a week or in a quarter, and the time goes to assembly. A model is chosen and an account opened. Documents are gathered, cut and indexed. A framework is wired, prompts are written and rewritten, tools are connected, and an evaluation is set up to find out what the thing does. A first demonstration comes early, and the distance from that demonstration to something a house can answer for is where the months go.
+The field builds an agent in a week or in a quarter, and the time goes to assembly. A model is chosen and an account opened. Documents are gathered, cut and indexed. A framework is wired, prompts are written and rewritten, tools are connected, and an evaluation is set up to find out what the thing does. A first demonstration comes early, and the distance from that demonstration to something an organisation can answer for is where the months go.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**An agent is designed by writing what the house knows, one small file at a time, and each file is judged before the next is written.**
+**An agent is designed by writing what the organisation knows, one small file at a time, and each file is judged before the next is written.**
 
 On 29 November 2026 I wrote of this ease, as typed: "The ease of design of a functional AI system with Aicha is not copmparable to any other AI stack today!" The sentence is a claim, and this chapter is its evidence: the stages, their commands, and what each one costs to write.
 
 ## Stage one: say who the agent is
 
-The first file is the agent's own: nine lines, read in chapter 18. A name, what it covers, whether its acts can be undone, its language, and at least one thing it does not do.
+The first file is the agent's own: nine lines, read in chapter 19. A name, what it covers, whether its acts can be undone, its language, and at least one thing it does not do.
 
 The last is the one that makes a crafter stop and think, and it should. Before a single fact is written, the owner has said where the agent's work ends. It is the first question I would put to any project of this kind: what must it never do?
 
@@ -70,7 +70,7 @@ In words: The bakery's agent is asked what Amina sells. It answers with two fact
 
 This is the moment of the day that matters. The owner wrote two lines a few minutes ago, and the agent says them back as an answer, with the line numbers. From here on, the owner knows what the work is: more lines.
 
-How to choose the first facts? Write the ten questions the house is asked most, then the facts that answer them. A relation gets a law when a question needs one: the bakery's file makes `is-part-of` transitive, and that one line is what answers a question on the village.
+How to choose the first facts? Write the ten questions the organisation is asked most, then the facts that answer them. A relation gets a law when a question needs one: the bakery's file makes `is-part-of` transitive, and that one line is what answers a question on the village.
 
 ## Stage three: ask as people ask
 
@@ -95,31 +95,31 @@ In words: The bakery's agent is asked "How much is bread?". It finds the name an
 
 The price is in the answer, among three other things. The agent read "bread" and nothing else: "how much" is no word of this folder. So it gave everything it holds on the name, which is what it does when a person names a thing and asks nothing it can read.
 
-The repair is the third file, and it is one line: the lexicon of chapter 8, `price | how much = costs`. With it, the market's agent answers the same form of question with one fact. A crafter writes the lexicon exactly this way: by asking as people ask, and adding a line each time the agent read less than was said.
+The repair is the third file, and it is one line: the lexicon of chapter 9, `price | how much = costs`. With it, the market's agent answers the same form of question with one fact. A crafter writes the lexicon exactly this way: by asking as people ask, and adding a line each time the agent read less than was said.
 
 ## Stage four: write the questions down
 
 The compiler asked for golden questions, and now there are answers worth keeping. The crafter copies each good exchange into a file: the question, and the answer it must get, to the letter.
 
-From this stage on, the folder is under test. Every later change, a fact corrected, a word added, is followed by one command, and the command says whether everything that worked still works. The market has nine such questions, and chapter 6 ran them.
+From this stage on, the folder is under test. Every later change, a fact corrected, a word added, is followed by one command, and the command says whether everything that worked still works. The market has nine such questions, and chapter 7 ran them.
 
 I put this stage fourth and not last, on purpose. The golden questions are what lets the rest of the day go fast.
 
-## Stage five: add the house's texts
+## Stage five: add the organisation's texts
 
-The rules, the notices and the procedures go into `texts/` as plain text, one paragraph for each rule. Nothing is rewritten. A passage is quoted when no fact answers, as chapter 12 showed, and two of the market's golden questions hold its texts in place.
+The rules, the notices and the procedures go into `texts/` as plain text, one paragraph for each rule. Nothing is rewritten. A passage is quoted when no fact answers, as chapter 10 showed, and two of the market's golden questions hold its texts in place.
 
-This stage takes the time it takes to turn the house's documents into clean text, and no more.
+This stage takes the time it takes to turn the organisation's documents into clean text, and no more.
 
 ## Stage six: one act, and its declaration
 
-If the agent is to write anything, the crafter writes two files: the conversation of the act, and the skill that declares it. Chapters 17 and 18 read both. Seven lines and five.
+If the agent is to write anything, the crafter writes two files: the conversation of the act, and the skill that declares it. Chapters 18 and 19 read both. Seven lines and five.
 
-One act is enough for a first day. The discipline of the yes costs nothing to add, and an agent that notes one thing well teaches a house more than one that claims to do ten.
+One act is enough for a first day. The discipline of the yes costs nothing to add, and an agent that notes one thing well teaches an organisation more than one that claims to do ten.
 
 ## Stage seven: the name and the voice
 
-Last, the persona: the name people read, the greeting, and for a house whose language is not English, the two files of chapter 11. The market's agent became Kadi in four lines.
+Last, the persona: the name people read, the greeting, and for an organisation whose language is not English, the two files of chapter 13. The market's agent became Kadi in four lines.
 
 I put this stage last because it is the one an owner most wants to do first. A name on an agent that knows nothing is a promise. A name on an agent that already answers is a signature.
 
@@ -127,7 +127,7 @@ I put this stage last because it is the one an owner most wants to do first. A n
 
 The market's folder, at the end, is eleven files. The check of chapter 3 lists what is in them: eighteen facts, four laws, nine words of the lexicon, six passages, one act, nine golden questions.
 
-The nine folders of this book that compile were each written this way, and four of them on one day: the school, the cooperative, the pharmacy and the bakery of chapter 32's campaign, in three languages. They were written at the desk that built the program, by someone who knew its rules. That is the true size of the figure. What a house's own people need for their first folder is this chapter's next measure, and I would rather print it when I have it than guess it now.
+The nine folders of this book that compile were each written this way, and four of them on one day: the school, the cooperative, the pharmacy and the bakery of chapter 32's campaign, in three languages. They were written at the desk that built the program, by someone who knew its rules. That is the true size of the figure. What an organisation's own people need for their first folder is this chapter's next measure, and I would rather print it when I have it than guess it now.
 
 ## What I refused
 
@@ -149,9 +149,9 @@ The field leads on the first demonstration. A model with a prompt shows somethin
 
 The field leads on breadth from the first day. Its agent speaks of anything in the documents it was given. The agent of this chapter speaks of what was written, and on the first morning that is seventeen facts.
 
-The field leads on tools. Its frameworks connect an agent to the systems a house already runs.
+The field leads on tools. Its frameworks connect an agent to the systems an organisation already runs.
 
-Aicha leads on the distance between the first answer and an agent a house can answer for, which is short because each stage was sound when it was passed. It leads on who can do the work. And it leads on the last hour of the day, when the owner reads the folder and finds nothing in it that they did not put there.
+Aicha leads on the distance between the first answer and an agent an organisation can answer for, which is short because each stage was sound when it was passed. It leads on who can do the work. And it leads on the last hour of the day, when the owner reads the folder and finds nothing in it that they did not put there.
 
 ## Where it stands
 
@@ -159,12 +159,12 @@ The path has seven stages, each judged by one command, and nine folders in four 
 
 ## In your hands
 
-Take a house you know well: a shop, a class, an office. On paper, in the format of this book, write stage one and stage two.
+Take an organisation you know well: a shop, a class, an office. On paper, in the format of this book, write stage one and stage two.
 
 Five lines for the agent. Give it a name in small letters, one sentence of coverage, and two things it does not do. The second is harder than the first.
 
-Then ten facts. Write the five questions that the house is asked most, and under each the fact that answers it, in three parts. You will find that the five questions need more than five facts, that two of them use the same relation, and that one of them needs a law.
+Then ten facts. Write the five questions that the organisation is asked most, and under each the fact that answers it, in three parts. You will find that the five questions need more than five facts, that two of them use the same relation, and that one of them needs a law.
 
-Now the unfinished part, and it is yours and mine together. You cannot yet give those two files to the program: the book you are reading runs it at build time, on the folders of this repository. What you can do is read your ten facts aloud, as the agent would say them. Do they sound like your house? If a fact reads wrong aloud, it is written wrong, and no compiler will tell you so.
+Now the unfinished part, and it is yours and mine together. You cannot yet give those two files to the program: the book you are reading runs it at build time, on the folders of this repository. What you can do is read your ten facts aloud, as the agent would say them. Do they sound like your organisation? If a fact reads wrong aloud, it is written wrong, and no compiler will tell you so.
 
 The next chapter gives the agent an ear, a voice and a page.

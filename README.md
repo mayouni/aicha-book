@@ -4,7 +4,7 @@
 
 Aicha is a governed AI agent made of one program of a few megabytes and one folder of text. This book is about what it
 stands for: **Programmatic Intelligence**, where a program computes the answer from knowledge a person wrote and a model
-proposes and never decides; the **Domain Language Model**, the governed language of one house; and **Wise Coding**, the
+proposes and never decides; the **Domain Language Model**, the governed language of one organisation; and **Wise Coding**, the
 practice of whoever builds with them. It is written for the person who must put AI into an enterprise or a critical
 system and answer for it.
 
@@ -18,13 +18,13 @@ Every page is a **draft** until its author has read it; the reader says so on ea
 
 | path | what it is |
 |---|---|
-| `src/structure.yaml` | the title block, the nine parts, the chapters, the appendices |
+| `src/structure.yaml` | the title block, the introduction, the nine parts with the sentence each one says, the chapters, the appendices |
 | `src/en/` | the chapters, in Markdown, in the fixed shape `CLAUDE.md` describes |
 | `en/index.html` | the reader, built and committed: one self-contained page |
 | `assets/cover/` | the front and the back cover on three grounds, and the figure they are drawn from |
 | `assets/figures/` | the pictures a chapter shows, embedded in the reader by the build |
 | `data/` | what the last build read and ran: the facts, and the verdict of each run |
-| `reader/` | the house's reader shell, as the press carries it |
+| `reader/` | the press's reader shell, as the press carries it |
 | `tools/` | the build: the runs, the facts, the pages, the covers |
 | `research/` | the briefs of the chapters, and the first draft that this book replaced |
 | `DECISIONS.md` | the decisions on the book, each with the author's words where he gave them |

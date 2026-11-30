@@ -1,15 +1,15 @@
 ---
 id: three-laws-on-relations
 part: 2
-number: 5
+number: 6
 title: Three laws on relations
 subject: laws on relations
 stage:
   built: "the three laws, transitive, symmetric and unique, each applied by a walk on the graph; a derived answer printed with its chain; a contradiction of the unique law refused with both lines; the runs of this page"
   designed: "a fourth law, the unique law read from the object's side: one keeper for each stall"
-  next: "the laws that a house at work asks for, taken from its refusals"
+  next: "the laws that an organisation at work asks for, taken from its refusals"
 status: draft
-research: research/ch05.md
+research: research/ch6.md
 ---
 
 The laws on relations are the whole logic of a knowledge file: three words, transitive, symmetric and unique, each written once beside a relation. In this chapter I take them one at a time. For each I show the line that declares it, a question whose answer depends on it, and what the program does where the law stops. I end on a fourth law that the file has no word for.
@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A relation bears one of three laws or none, each law is decided by a walk along the facts, and every derived answer shows the walk.**
+**A relation bears one of three laws, transitive, symmetric or unique, or none; each law is applied by following the facts one after another, and every derived answer shows the facts it followed.**
 
 The library's architecture of intelligence, in its third law of July 2026, asks it of every verdict: "Every verdict explains itself".
 
@@ -71,7 +71,7 @@ exit: 0
 In words: The agent is asked whether the bakery is next to the spice stall. It says yes, and shows the fact, which is written from the spice stall's side.
 :::
 
-Yes, from a fact written the other way round. The answer keeps the fact's own order: the spice stall is next to the bakery. The person sees which sentence the house wrote, and reads the law in the gap between the question and the answer.
+Yes, from a fact written the other way round. The answer keeps the fact's own order: the spice stall is next to the bakery. The person sees which sentence the organisation wrote, and reads the law in the gap between the question and the answer.
 
 A symmetric law halves the writing. Without it, an owner writes every neighbour twice and one day forgets one side. With it, the forgotten side cannot exist.
 
@@ -143,13 +143,13 @@ This is the trade of the chapter. With three laws, each on one relation, every q
 
 ## What I refused
 
-**I refused to settle a contradiction.** Two prices for one product are refused with both lines. A program that picked the later one would be deciding a fact of the house.
+**I refused to settle a contradiction.** Two prices for one product are refused with both lines. A program that picked the later one would be deciding a fact of the organisation.
 
 **I refused to infer a law from the facts.** If every neighbour in a file happens to be written from both sides, the relation is still plain until the ontology says symmetric. A law is a decision of the owner, and the facts of one morning do not make it.
 
 **I refused the derived fact printed as a fact.** A conclusion is shown as its chain. The file stays the only place where a fact is written.
 
-**I refused a law that applies to nothing, in silence.** A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 6 shows it on the word `is-part-off`.
+**I refused a law that applies to nothing, in silence.** A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 7 shows it on the word `is-part-off`.
 
 ## The court
 
@@ -163,9 +163,9 @@ The plates of this page were run against the program at commit {{n:pin.short}}.
 
 The field leads on what a logic can say. A relation chained with another, a count of how many, a class that excludes another: its standards state them and its reasoners draw the consequences. The well of this chapter would have been inside the market.
 
-The field leads on rules. A rule engine holds "if this and this, then that" and fires it when the facts change. The drought rule of chapter 4 is kept here as a fact and applied by nobody.
+The field leads on rules. A rule engine holds "if this and this, then that" and fires it when the facts change. The drought rule of chapter 5 is kept here as a fact and applied by nobody.
 
-Aicha leads on the walk. Each law is decided along the facts in a time I measure in chapter 7, on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. It leads on the proof, which is the chain, printed. And it leads on the owner: three words, each understood after one example.
+Aicha leads on the walk. Each law is decided along the facts in a time I measure in chapter 8, on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. It leads on the proof, which is the chain, printed. And it leads on the owner: three words, each understood after one example.
 
 ## Where it stands
 
@@ -192,7 +192,7 @@ exit: 0
 In words: The program prints the market's relations, each with the number of its facts and its law where it has one.
 :::
 
-`sells` stays plain: a stall sells several things. `is-a` could be transitive if the house had kinds of kinds, and here it has none. `closes-on` is the interesting one. Should it be unique? A market that closes on Friday and on a feast day would then be refused. The law is a statement about the house, and only its owner can make it.
+`sells` stays plain: a stall sells several things. `is-a` could be transitive if the organisation had kinds of kinds, and here it has none. `closes-on` is the interesting one. Should it be unique? A market that closes on Friday and on a feast day would then be refused. The law is a statement about the organisation, and only its owner can make it.
 
 Now `runs`. You want to say that a stall has one keeper. Write `runs | unique` and read the law again: it says that Fatouma runs one stall, which is another promise. The promise you wanted reads from the object's side, and the file has no word for it. It is the first candidate for a fourth law, and it is unfinished: I have not decided its name.
 

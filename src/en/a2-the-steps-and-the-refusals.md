@@ -15,7 +15,7 @@ This appendix lists the steps an answer may bear, and shows the refusals of the 
 |---|---|---|
 | `knowledge` | a fact answered, or a chain of facts along a law | 0 |
 | `partial` | facts are near and the conclusion is left to the person, or a part of the question was answered | 0 |
-| `text` | a passage of the house's texts is quoted, with its place | 0 |
+| `text` | a passage of the organisation's texts is quoted, with its place | 0 |
 | `hello` | the agent was greeted | 0 |
 | `library` | the Softanza library's own door answered, in a folder that declares it | 0 |
 | `named` | a model that the folder's court upheld named the line, and a fact answered | 0 |
@@ -32,7 +32,7 @@ This appendix lists the steps an answer may bear, and shows the refusals of the 
 | `written` | a yes wrote, and the facts are named |
 | `undone` | a yes took back what the last yes wrote |
 | `cancelled` | a no, a cancel, or nothing to write: nothing changed |
-| `refused-act` | the house's knowledge forbids what the act would write |
+| `refused-act` | the organisation's knowledge forbids what the act would write |
 | `act` | a line that starts an act arrived outside a conversation, and nothing was begun |
 
 ## The refusals of the agent's file

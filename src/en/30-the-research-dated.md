@@ -22,7 +22,7 @@ These are public milestones of the field, set down as I hold them: this is gener
 
 ## The principle
 
-**An idea is dated by its first code, and never by the first use of its present name.**
+**The ideas that Aicha gathers are in Softanza's public code from March 2022 on, knowledge and rules on the first day, the knowledge graph in 2025, the first domain language model in 2026; each is dated by its first code, and never by the first use of its present name.**
 
 The name Programmatic Intelligence is of February 2026. The code it names is in the library's first commit.
 
@@ -41,7 +41,7 @@ The name Programmatic Intelligence is of February 2026. The code it names is in 
 | 23 November 2025 | The knowledge graph, [4980365](https://github.com/mayouni/stzlib/commit/4980365ed). | |
 | 14 July 2026 | A call to a model written as a pure typed function, [71218cb](https://github.com/mayouni/stzlib/commit/71218cb34); governed agents with a memory, [57b0d50](https://github.com/mayouni/stzlib/commit/57b0d50e3); the first domain language model, [97f4f1b](https://github.com/mayouni/stzlib/commit/97f4f1b2d). | |
 | 15 September 2026 | | Jev, a decision model, is launched. |
-| 28 November 2026 | Aicha: one program and one folder, on the house's own machine. | |
+| 28 November 2026 | Aicha: one program and one folder, on the organisation's own machine. | |
 
 The dates of the middle column are those of the commits, read on {{n:history.read.day}} in a history of {{n:history.commits}} commits. The first commit is an import. The work before it was done by hand, and its date here is the day that work became public.
 
@@ -68,11 +68,11 @@ exit: 0
 In words: The store's agent is asked whether paint is part of the store. It answers yes by two facts, that paint is part of hardware and that hardware is part of the store, and prints each with its line.
 :::
 
-No line of the file says that paint is part of the store. A law of chapter 5 walked two facts to reach it, and both are printed. Each link of that answer was evaluated, and none of it was generated.
+No line of the file says that paint is part of the store. A law of chapter 6 walked two facts to reach it, and both are printed. Each link of that answer was evaluated, and none of it was generated.
 
 ## Knowledge and constraints, first day
 
-The same first commit holds entities, constraints and rules: what a thing is, what must stay true of it, and what follows. The line runs through a narration on knowledge programming in 2024 and the knowledge graph of 2025, to the domain language model of 2026: the language of one house, made from its knowledge, with no neural network in its first level.
+The same first commit holds entities, constraints and rules: what a thing is, what must stay true of it, and what follows. The line runs through a narration on knowledge programming in 2024 and the knowledge graph of 2025, to the domain language model of 2026: the language of one organisation, made from its knowledge, with no neural network in its first level.
 
 The field, in those years, retrieved pieces of documents and let a model write from them. Part II of this book is the other road: derive from facts first, and quote a text whole when a text is the answer.
 
@@ -84,8 +84,8 @@ In July 2026 the library's doctrine wrote that an AI model is a pluggable facult
 |---|---|---|
 | What answers | A trained model, in one fast pass | The facts and their laws first; a small model last, where a folder admits one |
 | What comes back | A typed answer with a probability | A typed answer with its fact, its file and its line |
-| What holds it | Probabilities measured against outcomes | Golden questions, a court on the house's own lines, and a yes before any act |
-| Where it runs | A service | The house's own machine |
+| What holds it | Probabilities measured against outcomes | Golden questions, a court on the organisation's own lines, and a yes before any act |
+| Where it runs | A service | The organisation's own machine |
 
 The two compose. A decision model is one more faculty that a folder may admit under its court, as the last chapter's fourth join would admit any other.
 
@@ -113,7 +113,7 @@ The field leads on the written record. Its ideas are in papers, reviewed, cited 
 
 The field leads on scale. Its models were trained on a large part of what people have written, and they are used across every trade.
 
-The field leads on measured outcomes. A decision model's probabilities are checked against what happened next, at a scale that no single house reaches.
+The field leads on measured outcomes. A decision model's probabilities are checked against what happened next, at a scale that no single organisation reaches.
 
 Aicha leads on the reason. An answer that is computed keeps its steps, and a date that is a commit can be opened by anyone.
 
@@ -125,7 +125,7 @@ The ideas of this book stand as code in a public repository since {{n:history.fi
 
 Open the first commit from the table, and read one file of it. Which sentence of that file do you recognise in this book?
 
-Then date an idea of your own house. Take a rule that your people apply every day, and find the oldest dated thing that holds it: a form, a memo, a line of a program. That date is the rule's, whatever name the rule bears today.
+Then date an idea of your own organisation. Take a rule that your people apply every day, and find the oldest dated thing that holds it: a form, a memo, a line of a program. That date is the rule's, whatever name the rule bears today.
 
 The unfinished part is the years before the first commit. That work was done by hand, and a public, dated trace of it is mine to bring to this page.
 

@@ -1,18 +1,18 @@
 ---
 id: aicha-and-softanza-around-it
-part: 7
-number: 24
+part: 1
+number: 4
 title: "Aicha, and Softanza around it"
 subject: Softanza
 stage:
   built: "Aicha as one program and one folder, which answer with no other part of Softanza on the machine; the Softanza library, with its entrance for AI agents; Takamba, the harness, in daily use; the Foundry, held by its own tests"
   designed: "Aicha hosted on Harobanda, the declared machine; an Aicha folder delivered inside a pack of the Foundry"
-  next: "a house that runs all five floors, from its own screens down to a declared machine"
+  next: "an organisation that runs all five floors, from its own screens down to a declared machine"
 status: draft
-research: research/ch24.md
+research: research/ch4.md
 ---
 
-Softanza is the platform Aicha was born in, and the two are easy to take for one thing. They are two. In this chapter I draw both in one picture of five floors, and I say which floors are Aicha. I run Aicha alone, with no other part of Softanza on the machine. Then I name what Softanza puts under it and around it. I end with the two moments that every project lives, the day you build and the day it runs, because the next three chapters take them one by one.
+Softanza is the platform inside which Aicha was first built, and the two are easy to take for one thing. They are two. In this chapter I draw both in one picture of five floors, and I say which floors are Aicha. I run Aicha alone, with no other part of Softanza on the machine. Then I name what Softanza puts under it and around it. I end with the two moments that every project lives, the day you build and the day it runs, which Part VII takes one by one.
 
 ## The field
 
@@ -24,9 +24,9 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**Aicha is an agent that you can take alone, and Softanza is the platform that gives it foundations and wings.**
+**Aicha is an agent that you can take alone, and Softanza is the platform that gives it foundations to rest on, and wings to go further than one folder on one machine.**
 
-Keep those two words for the whole of this part. The foundations are what stands under Aicha: the things it rests on. The wings are what stands around it: the things that carry it further than one folder on one machine. You can take Aicha without either, and the rest of this chapter says what you gain with each.
+Keep those two words for the rest of this book. The foundations are what stands under Aicha: the things it rests on. The wings are what stands around it: the things that carry it further than one folder on one machine. You can take Aicha without either, and the rest of this chapter says what you gain with each.
 
 ## Five floors
 
@@ -37,11 +37,11 @@ alt: A building of five floors. Floor 5, the experience, is marked as yours. Flo
 Five floors, from the most visible to the deepest. Aicha is the three in the middle. Softanza stands under them and around them, and each of its parts is taken on the day it is needed.
 :::
 
-**Floor 5, the experience.** What a person sees, hears and touches: the screens of your application, a chat page, a voice. This floor is yours.
+**Floor 5, the experience.** What a person sees, hears and touches: the screens of your application, a chat page, a voice. This floor is yours, and Part VI shows what Aicha brings to it.
 
-**Floor 4, the agent.** One file that says what the agent is: its name, what it covers, what it may do, and what it leaves to others. Chapter 18 opened that file.
+**Floor 4, the agent.** One file that says what the agent is: its name, what it covers, what it may do, and what it leaves to others. Chapter 19 opens that file, and Part V is about this floor.
 
-**Floor 3, the knowledge.** What the house holds to be true, written by its own people: facts, texts, and the words its customers use. Parts II and III of this book live on this floor.
+**Floor 3, the knowledge.** What the organisation holds to be true, written by its own people: facts, texts, and the words its customers use. Parts II and III of this book live on this floor.
 
 **Floor 2, the engines.** What computes an answer. Rules come first, with the algorithms that walk a graph. A small AI model, where a folder admits one, comes last, and it only names what a line means. Part IV lives on this floor.
 
@@ -86,10 +86,10 @@ What does Softanza put under Aicha? Three things.
 | Foundation | What it is | What Aicha gains |
 |---|---|---|
 | Haro and its runtime | The language the program is written in, and the small program that runs it. | The agent is text that you can read, and it starts at once on a plain machine. |
-| The engine | A set of fast libraries for text, speech, pictures and numbers. | The ear, the eye and the voice of chapter 23. |
+| The engine | A set of fast libraries for text, speech, pictures and numbers. | The ear, the eye and the voice of chapter 24. |
 | Harobanda | An operating system in which the whole behaviour of the machine is written in one short file, checked at every start. | A host on which the agent has the files, the model and the network that the file grants it, and nothing more. |
 
-The first comes in the box. The second is needed on the day your agent must hear, read a picture or speak. The third is for a house that wants to answer for the machine itself, and chapter 19 presented it with its stage.
+The first comes in the box. The second is needed on the day your agent must hear, read a picture or speak. The third is for an organisation that wants to answer for the machine itself, and chapter 20 presents it, with its stage.
 
 ## The wings
 
@@ -119,15 +119,15 @@ These are two jobs. An agent that helps a programmer is judged on the programs t
 | **The day you build** | A text editor, a folder, and three commands that judge it. | An agent that knows the Softanza library, and Takamba to hold the team. |
 | **The day it runs** | A folder beside your application, or several folders behind one door. | Harobanda to host them, and the Foundry to deliver and supervise a fleet. |
 
-The left column is where everyone can start today, with one download. The right column is where a house goes when the stakes grow. Chapter 25 takes the first row. Chapters 26 and 27 take the second.
+The left column is where everyone can start today, with one download. The right column is where an organisation goes when the stakes grow. Part VII takes both rows: chapter 25 for the day you build, chapters 26 and 27 for the day it runs.
 
 ## What I refused
 
-**I refused the block.** An agent that can only be taken with its whole platform is a contract before it is a tool. Aicha runs alone, and each part of Softanza is added on the day a house needs it.
+**I refused the block.** An agent that can only be taken with its whole platform is a contract before it is a tool. Aicha runs alone, and each part of Softanza is added on the day an organisation needs it.
 
 **I refused a floor with no name.** Every floor of the picture has an owner: you, Aicha, the machine. You can point at any page of this book and say which floor it stands on.
 
-**I refused to put the model at the bottom.** In the field's picture, everything stands on a large model. In this one the knowledge stands in the middle, written by the house, and a model is one engine among others.
+**I refused to put the model at the bottom.** In the field's picture, everything stands on a large model. In this one the knowledge stands in the middle, written by the organisation, and a model is one engine among others.
 
 ## The court
 
@@ -170,4 +170,4 @@ Two entries carry the whole agent. On which floor does each of them stand?
 
 And here is a question I leave open on purpose. The picture has no floor for the bakery's till, where every sale is recorded. Where would you draw it? And should the agent be allowed to write in it? Keep your answer. Chapter 26 gives mine.
 
-The next chapter takes the first moment: the day you build, with Aicha beside the programmer.
+The next part goes down to floor 3, where everything starts: what your organisation knows, written as sentences.

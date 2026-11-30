@@ -5,26 +5,26 @@ number: 26
 title: Aicha inside your product
 subject: product
 stage:
-  built: "three ways to put the agent in a product: a command that answers one question as one line of data, a chat page served on the machine's own address, and a service for a product that holds the house's key; each fact given with its place and its source; a refusal given as data, with its number; no act started on a program's word"
+  built: "three ways to put the agent in a product: a command that answers one question as one line of data, a chat page served on the machine's own address, and a service for a product that holds the organisation's key; each fact given with its place and its source; a refusal given as data, with its number; no act started on a program's word"
   designed: "the agent's questions and its acts offered to other agents as typed tools, in the form the field uses for tools; an act asked by another agent that the folder names and allows"
   next: "a product written by another hand, in another language, that asks the agent and acts on its data alone"
 status: draft
 research: research/ch26.md
 ---
 
-Your product is where an agent meets the people it was made for, and this chapter puts Aicha inside it. I show three ways in: a command, a page and a service. I read what the agent hands to your program beside its sentence: the fact, its place and its source. I show what your program may ask, and the one thing it may never start. And I answer the question that chapter 24 left open: where the product's own data lives, and who may write in it.
+Your product is where an agent meets the people it was made for, and this chapter puts Aicha inside it. I show three ways in: a command, a page and a service. I read what the agent hands to your program beside its sentence: the fact, its place and its source. I show what your program may ask, and the one thing it may never start. And I answer the question that chapter 4 left open: where the product's own data lives, and who may write in it.
 
 ## The field
 
 The field puts an AI agent in a product through a service. The product sends the user's words over the network to a large AI model, with instructions and a list of tools. It shows what comes back. This made agents easy to add, and that is a real gain.
 
-Two things travel with it. The user's words leave the house. And what comes back is text that a model wrote: when your program passes it on to a second program, the sentence travels and what it rested on stays behind.
+Two things travel with it. The user's words leave the organisation. And what comes back is text that a model wrote: when your program passes it on to a second program, the sentence travels and what it rested on stays behind.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**Inside a product, Aicha hands your program each fact with its place and its source, and it starts no act on a program's word.**
+**Inside a product, Aicha gives your program each fact with its place and its source, and it starts no act at a program's request.**
 
 The sentence is for the person at the end. The facts are for every program on the way, so that the last one can still say where the answer is written.
 
@@ -36,9 +36,9 @@ A product is written in the language its team chose. Aicha asks nothing of that 
 |---|---|---|
 | A command | Your program runs `aicha data` with a question, and reads one line. | A script, a back office, a first trial. |
 | A page | One command makes the agent serve a chat page on the machine's own address, and your application opens it or shows it in a frame. | You want a conversation, with typing, speaking and listening, and no interface to build. |
-| A service | The same command, with the house's key set: your product sends its questions and receives the same line as data. | Your product has its own screens, and the agent answers behind them. |
+| A service | The same command, with the organisation's key set: your product sends its questions and receives the same line as data. | Your product has its own screens, and the agent answers behind them. |
 
-In none of the three do you write a line of Haro or install the Softanza library. Chapter 23 walked through the page. This chapter reads the line that the other two give.
+In none of the three do you write a line of Haro or install the Softanza library. Chapter 24 walked through the page. This chapter reads the line that the other two give.
 
 ## One line of data
 
@@ -95,7 +95,7 @@ Two different words, and the difference matters to a product. `outside` says: I 
 
 ## No act on a program's word
 
-So far the agent answered. It can also do something: in this book, that is called an act. The market's agent has one act, noting a price, and chapter 17 showed it. The agent asks three questions, says the whole act back, and writes on a person's yes.
+So far the agent answered. It can also do something: in this book, that is called an act. The market's agent has one act, noting a price, and chapter 18 showed it. The agent asks three questions, says the whole act back, and writes on a person's yes.
 
 Now send the line that opens that act, as a program.
 
@@ -110,11 +110,11 @@ In words: The market's agent is sent, as data, the line that opens the act of no
 
 Nothing started. Look at the name `written`: it is in the line, and it is empty.
 
-Why? A command holds no conversation. With no conversation there is no place for a yes, and in this program an act without a yes does not exist. The service follows the same rule: a product that holds the house's key gets answers, and its line starts no act.
+Why? A command holds no conversation. With no conversation there is no place for a yes, and in this program an act without a yes does not exist. The service follows the same rule: a product that holds the organisation's key gets answers, and its line starts no act.
 
 ## Where your data lives
 
-Chapter 24 left you with a question. The picture of five floors has no floor for the bakery's till, where every sale is recorded. Where would you draw it? And may the agent write in it?
+Chapter 4 left you with a question. The picture of five floors has no floor for the bakery's till, where every sale is recorded. Where would you draw it? And may the agent write in it?
 
 Here is my answer. The till is on floor 5, in your product, and it stays there. The agent never opens it.
 
@@ -148,7 +148,7 @@ Aicha leads on what the answer carries: the fact, the place, the source, the ste
 
 ## Where it stands
 
-A command gives an answer as one line of data. A page serves a conversation. A service gives the same line to a product that holds the house's key. A program's line starts no act. Offering the agent to other agents as a set of typed tools, in the field's common form, is designed.
+A command gives an answer as one line of data. A page serves a conversation. A service gives the same line to a product that holds the organisation's key. A program's line starts no act. Offering the agent to other agents as a set of typed tools, in the field's common form, is designed.
 
 ## In your hands
 

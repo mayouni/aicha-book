@@ -1,18 +1,18 @@
 ---
 id: nothing-before-the-yes
 part: 5
-number: 17
+number: 18
 title: Nothing before the yes
 subject: yes
 stage:
-  built: "an act as a conversation: the agent asks for what is missing, says back what it will write, and writes on a yes and on nothing else; each fact written with who said it and when, in the agent's own memory; what a yes wrote taken back on a yes of its own; the house's knowledge closed to every act; a product or a routed line starts no act"
+  built: "an act as a conversation: the agent asks for what is missing, says back what it will write, and writes on a yes and on nothing else; each fact written with who said it and when, in the agent's own memory; what a yes wrote taken back on a yes of its own; the organisation's knowledge closed to every act; a product or a routed line starts no act"
   designed: "an act that names who may do it, read from the knowledge; a second agent declared and authorised to say the yes for acts of a named kind"
-  next: "the acts of a house at work, with the people entitled to each"
+  next: "the acts of an organisation at work, with the people entitled to each"
 status: draft
-research: research/ch17.md
+research: research/ch18.md
 ---
 
-The yes is the only thing that makes this agent act. In this chapter I show an act from its first word to the line it writes. The agent asks for what is missing, says back what it is about to write, and waits. I show the yes, the no, the change of mind, the way back, and the act that the house's own knowledge forbids. I show where an act cannot even begin. I end on the question that the yes leaves open: whose yes.
+The yes is the only thing that makes this agent act. In this chapter I show an act from its first word to the line it writes. The agent asks for what is missing, says back what it is about to write, and waits. I show the yes, the no, the change of mind, the way back, and the act that the organisation's own knowledge forbids. I show where an act cannot even begin. I end on the question that the yes leaves open: whose yes.
 
 ## The field
 
@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**The agent writes nothing and does nothing until it has said back what it will do and a person has answered yes.**
+**The agent can act for the organisation, by noting a price or recording a visit, and it writes nothing and does nothing until it has said back what it will do and a person has answered yes.**
 
 On 29 November 2026 I wrote the rule as I want it kept, as typed: "Aicha never takes an action, unless it ask you for it and you answer \"yes\"". The library's architecture of intelligence has the same rule for every model it admits, in five words: "THE MODEL PROPOSES, THE VALIDATOR DECIDES."
 
@@ -132,7 +132,7 @@ exit: 0
 In words: Fatouma names a product the knowledge does not hold, then a price that is no number, then answers "maybe" to the last question. Each time the agent says what it needs and asks again. On her no, nothing is written.
 :::
 
-Saffron is no product of this market, so the act does not take it: the choices come from the knowledge, and an act cannot write about a thing the house has never named. "Cheap" is no amount. And "maybe" is no yes. The agent tells her the three things she can say, and waits again.
+Saffron is no product of this market, so the act does not take it: the choices come from the knowledge, and an act cannot write about a thing the organisation has never named. "Cheap" is no amount. And "maybe" is no yes. The agent tells her the three things she can say, and waits again.
 
 ## The way back
 
@@ -169,13 +169,13 @@ Taken back, and by the same rule as the writing. The agent did not undo at the w
 
 When the fact taken back had replaced an earlier one, the agent says that too, before the yes: "That puts back what I was told before". The earlier fact returns with its own author and hour. The way back leads to the exact state that was, with who was answerable for it.
 
-The way back was built on 29 November 2026. Chapter 19 tells how it came to be asked for: a program that judges interfaces refused the chat page of this agent, by a rule that is called the Undo Covenant.
+The way back was built on 29 November 2026. Chapter 20 tells how it came to be asked for: a program that judges interfaces refused the chat page of this agent, by a rule that is called the Undo Covenant.
 
-## The house's knowledge is closed
+## The organisation's knowledge is closed
 
 Idrissa runs the cloth stall. The knowledge file gives indigo cloth one price, under a unique law. He tries to note another.
 
-::: plate An act that the house's knowledge forbids
+::: plate An act that the organisation's knowledge forbids
 ```aicha
 > aicha talk samples/market as Idrissa
 Kadi: Good morning. Ask me about the market.
@@ -186,21 +186,21 @@ Kadi: At which stall? ('the bakery', 'the spice stall' and 'the cloth stall')
 > the cloth stall
 Kadi: What is its price?
 > 4500 francs a length
-Kadi: I cannot write that. The knowledge base says: Indigo cloth costs 4000 francs a length. (knowledge/market.zknw, line 23). It is the house's knowledge, and I change nothing in it. Nothing is written.
+Kadi: I cannot write that. The knowledge base says: Indigo cloth costs 4000 francs a length. (knowledge/market.zknw, line 23). I change nothing in the knowledge base. Nothing is written.
 > bye
 Kadi: Goodbye.
 exit: 0
 ```
-In words: Idrissa tells the agent a new price for indigo cloth. The agent answers that it cannot write it, because the house's knowledge file gives another price at a line it names, and that nothing is written.
+In words: Idrissa tells the agent a new price for indigo cloth. The agent answers that it cannot write it, because the organisation's knowledge file gives another price at a line it names, and that nothing is written.
 :::
 
-Refused before the question. The agent did not ask "shall I write it?", because there was nothing it could write. The price of indigo cloth is a line of the knowledge file, which the house wrote and compiled. An act writes in the agent's memory, and the memory may not contradict the house.
+Refused before the question. The agent did not ask "shall I write it?", because there was nothing it could write. The price of indigo cloth is a line of the knowledge file, which the organisation wrote and compiled. An act writes in the agent's memory, and the memory may not contradict the organisation.
 
-This is the division of chapter 3 at work. What the house decided and what the agent was told are two entries. A price that the agent was told can be replaced by a later yes, and the agent then says, before asking, what the new fact replaces. A price the house wrote is changed in the file, by whoever is entitled to change the file.
+This is the division of chapter 3 at work. What the organisation decided and what the agent was told are two entries. A price that the agent was told can be replaced by a later yes, and the agent then says, before asking, what the new fact replaces. A price the organisation wrote is changed in the file, by whoever is entitled to change the file.
 
 ## Where an act cannot begin
 
-An act is done in a conversation, and in no other place. Chapter 15 puts one question to several folders at once. Here is that command given a line that starts an act of the depot.
+An act is done in a conversation, and in no other place. Chapter 17 puts one question to several folders at once. Here is that command given a line that starts an act of the depot.
 
 ::: plate A line that starts an act, outside a conversation
 ```aicha
@@ -222,7 +222,7 @@ The same holds for a product that calls the agent as a service. A product asks a
 
 **I refused a yes by default.** Silence, "maybe" and "fine, I suppose" write nothing. The words that count as a yes are a short list, the program's in English and the folder's in another language.
 
-**I refused to let an act touch the house's knowledge.** The agent's memory is a file of its own. The knowledge is the owner's, and no conversation changes it.
+**I refused to let an act touch the organisation's knowledge.** The agent's memory is a file of its own. The knowledge is the owner's, and no conversation changes it.
 
 **I refused the act with no author.** Every fact written carries who said it and when. A fact that nobody is answerable for is a rumour with a line number.
 
@@ -230,9 +230,9 @@ The same holds for a product that calls the agent as a service. A product asks a
 
 ## The court
 
-The acts are held by the guard of the conversation, the largest of the program's guards, and by a second that runs whole sittings as a person does. They assert every turn of this chapter: the question for each missing thing, the sentence said back, the yes, the no, the change, the word that is neither, the way back, the refusal on the house's knowledge.
+The acts are held by the guard of the conversation, the largest of the program's guards, and by a second that runs whole sittings as a person does. They assert every turn of this chapter: the question for each missing thing, the sentence said back, the yes, the no, the change, the word that is neither, the way back, the refusal on the organisation's knowledge.
 
-The deliberate faults then break the wait itself: the agent writes at the summary, before the yes; a no writes; any word at the summary counts as a yes; the agent writes over the house's knowledge; who told it is not written; undo takes back with no yes; what a fact had replaced does not come back. Each was noticed on {{n:measures.day}}.
+The deliberate faults then break the wait itself: the agent writes at the summary, before the yes; a no writes; any word at the summary counts as a yes; the agent writes over the organisation's knowledge; who told it is not written; undo takes back with no yes; what a fact had replaced does not come back. Each was noticed on {{n:measures.day}}.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
@@ -244,18 +244,18 @@ The field leads on chains. An agent of the field plans ten calls and makes them.
 
 The field leads on speed. No one waits for a person. That is also its risk.
 
-Aicha leads on the wait: nothing is written that a person did not read and accept. It leads on the border between what the house wrote and what the agent was told. And it leads on the trace: each written fact names its author and its hour.
+Aicha leads on the wait: nothing is written that a person did not read and accept. It leads on the border between what the organisation wrote and what the agent was told. And it leads on the trace: each written fact names its author and its hour.
 
 ## Where it stands
 
-An act asks, says back, waits and writes, what it wrote can be taken back on a second yes, and the house's knowledge is closed to it. Today the yes is said by the person in the conversation, under the name given when the conversation opens. A second agent declared and authorised to say the yes for acts of a named kind is designed, and I wrote it on the same day as the rule: "or if other subagents were decalred and authorised to do so."
+An act asks, says back, waits and writes, what it wrote can be taken back on a second yes, and the organisation's knowledge is closed to it. Today the yes is said by the person in the conversation, under the name given when the conversation opens. A second agent declared and authorised to say the yes for acts of a named kind is designed, and I wrote it on the same day as the rule: "or if other subagents were decalred and authorised to do so."
 
 ## In your hands
 
-Look again at Idrissa's plate. He runs the cloth stall, and he was refused: the house's knowledge held the price. Now suppose he had said ginger. Ginger is sold at the spice stall, which Fatouma runs. The agent would have asked its three questions, said the act back, and written on his yes: "told by Idrissa".
+Look again at Idrissa's plate. He runs the cloth stall, and he was refused: the organisation's knowledge held the price. Now suppose he had said ginger. Ginger is sold at the spice stall, which Fatouma runs. The agent would have asked its three questions, said the act back, and written on his yes: "told by Idrissa".
 
 The program records who spoke. It does not check that the speaker is entitled. The knowledge holds what is needed for the check: `fatouma | runs | the spice stall`. An act could say "only who runs the stall", and the agent could read the answer from the graph.
 
-That is the unfinished part, and it is the next rule of this chapter. How would you write it in the act's file? One more line, perhaps: who may do this, as a relation between the speaker and something said. Then ask who tells the agent that the person typing is Fatouma. The program takes the name it is given when the conversation opens. Proving it is the work of the house the agent runs in, and chapter 19 goes there.
+That is the unfinished part, and it is the next rule of this chapter. How would you write it in the act's file? One more line, perhaps: who may do this, as a relation between the speaker and something said. Then ask who tells the agent that the person typing is Fatouma. The program takes the name it is given when the conversation opens. Proving it is the work of the organisation the agent runs in, and chapter 20 goes there.
 
 The next chapter reads the file that declares an agent, and the smaller files that declare each of its acts.

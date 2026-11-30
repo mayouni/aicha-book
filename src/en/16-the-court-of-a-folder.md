@@ -1,28 +1,28 @@
 ---
 id: the-court-of-a-folder
 part: 4
-number: 14
-title: The court of a folder
+number: 16
+title: The court that admits a model
 subject: court
 stage:
   built: "a court for the model a folder names: the folder's own lines of free words, each with what it means; the program alone and the program with the model heard on every line; an exact test on the lines only one of them reads; a verdict kept in the folder, bound to that model and to those lines"
   designed: "a court that sits again by itself when the lines or the model change; a second verdict on lines written by someone who did not write the first"
-  next: "the court of a house, on a hundred lines its people said, with as many lines that mean nothing as lines that mean something"
+  next: "the court of an organisation, on a hundred lines its people said, with as many lines that mean nothing as lines that mean something"
 status: draft
-research: research/ch14.md
+research: research/ch16.md
 ---
 
 The court of a folder decides whether the agent may ask the model that its folder names. In this chapter I show its three parts: the lines it hears, the test it applies, and the verdict it writes. I run it on the depot. I say what the verdict is bound to, and what makes it fall. I give the figures of a second sitting on lines the first had never seen, and I end on two verdicts for you to compute.
 
 ## The field
 
-The field chooses a model by its rank on public test sets, and then by trying it. To judge the answers of an agent at scale, it often asks a second, larger model to score them. Where it compares two versions, it runs both on live traffic and reads the difference. A small set of a house's own lines, with a test that says whether a difference could be chance, is rare.
+The field chooses a model by its rank on public test sets, and then by trying it. To judge the answers of an agent at scale, it often asks a second, larger model to score them. Where it compares two versions, it runs both on live traffic and reads the difference. A small set of an organisation's own lines, with a test that says whether a difference could be chance, is rare.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**A model is admitted to a folder by a court that hears it on the folder's own lines, against the program alone, and upholds it only when its gains are improbable as chance.**
+**A model is admitted to a folder by a court, the program's name for a test: the model is tried on the organisation's own sentences, beside the program working alone, and it is kept only when its gains are too large to be chance.**
 
 The rule is the library's, from its note on governing models, of November 2026: a challenger is upheld "only when its gains g among the n = g + l discordant items are improbable as chance: the exact one-sided sign test". The library's design of its model flow adds who may judge: "No LLM judge."
 
@@ -35,7 +35,7 @@ A folder that names a model keeps a file of lines said in free words, each with 
 
 Fourteen lines. Each `Q` is something a person says at the depot, in words the program does not read by itself. Each `A` is its meaning, in one of three forms: `ask` and a relation of the knowledge, `do` and an act of the folder, or `none`.
 
-The owner writes this file, and it is the hardest file of the folder to write well. The lines must be what people really say. The meanings must be what the house wants understood. And the last two lines matter as much as the first twelve: a line that means nothing the folder holds, where the right reading is to decline.
+The owner writes this file, and it is the hardest file of the folder to write well. The lines must be what people really say. The meanings must be what the organisation wants understood. And the last two lines matter as much as the first twelve: a line that means nothing the folder holds, where the right reading is to decline.
 
 The check holds the file to the folder. A meaning that names a relation the knowledge does not hold, or an act the folder does not declare, is refused.
 
@@ -74,7 +74,7 @@ Two things about this test are worth more than its arithmetic.
 
 It looks only at the lines where the two differ. A model that reads fourteen lines the program also reads has proved nothing, and the court says so by ignoring them.
 
-And a loss counts against the model as much as a gain counts for it. A model that reads ten new lines and spoils four that the program read has gained six lines on the page and little in the test. A lost line is the costly one: the house had a right answer, and the model took it away.
+And a loss counts against the model as much as a gain counts for it. A model that reads ten new lines and spoils four that the program read has gained six lines on the page and little in the test. A lost line is the costly one: the organisation had a right answer, and the model took it away.
 
 No model judges anything in this court. The right meaning of each line is written in the file, by the owner. A program compares.
 
@@ -103,7 +103,7 @@ That second figure is the one I trust. It has two losses in it, which is what a 
 
 ## What I refused
 
-**I refused the public rank.** A model's place on a test set that no house wrote says little about the depot's fourteen lines. The court hears the folder's lines and no others.
+**I refused the public rank.** A model's place on a test set that no organisation wrote says little about the depot's fourteen lines. The court hears the folder's lines and no others.
 
 **I refused a model as the judge.** The meaning of each line is written by the owner, and the comparison is a program's.
 
@@ -127,7 +127,7 @@ The field leads on what it measures. Fluency, helpfulness, tone: a judge model s
 
 The field leads on independence. Its test sets are written by people who did not build the system. The lines of this chapter were written at the desk that wrote the program.
 
-Aicha leads on whose test it is: the house's own lines. It leads on the losses, which are counted. And it leads on the binding: the verdict falls when the model or the lines change, without anyone having to remember.
+Aicha leads on whose test it is: the organisation's own lines. It leads on the losses, which are counted. And it leads on the binding: the verdict falls when the model or the lines change, without anyone having to remember.
 
 ## Where it stands
 
@@ -143,6 +143,6 @@ The second gained eight and lost one. Nine lines differ, and there are 512 ways.
 
 Now look at what separated them: three more lines. The first model may be exactly as good as the second, and the court could not tell on six lines. A court does not say that a model is bad. It says that six lines are too few to tell, and the remedy is more lines.
 
-That is the unfinished part, and it is the house's work. How many lines should the depot's file hold before its verdict means what a manager thinks it means? And how many of them should mean `none`? The depot has two. I have set no minimum in the program, and I think one is owed.
+That is the unfinished part, and it is the organisation's work. How many lines should the depot's file hold before its verdict means what a manager thinks it means? And how many of them should mean `none`? The depot has two. I have set no minimum in the program, and I think one is owed.
 
-The next chapter leaves the single folder: several houses of knowledge side by side, and the question of which one a line belongs to.
+The next chapter leaves the single folder: several bodies of knowledge side by side, and the question of which one a line belongs to.

@@ -1,15 +1,15 @@
 ---
 id: the-model-comes-last
 part: 4
-number: 13
+number: 15
 title: The model comes last
 subject: model
 stage:
   built: "a small AI model admitted by a folder as its last resort: asked one closed question, which relation or which act a person's words mean, or none; its answer said back as a reading; the fact still taken from the graph, and an act still waiting for its yes"
-  designed: "a model taught from the folder's own checked sentences, the second rung of chapter 9; a model asked to rephrase an answer, behind the same gate"
-  next: "the same last step measured in a house, on the lines its people really say"
+  designed: "a model taught from the folder's own checked sentences, the second rung of chapter 11; a model asked to rephrase an answer, behind the same gate"
+  next: "the same last step measured in an organisation, on the lines its people really say"
 status: draft
-research: research/ch13.md
+research: research/ch15.md
 ---
 
 A model has a place in this agent, and this chapter says exactly where: last. I give the order of the steps an answer goes through, and the one question a model is ever asked. I show the same line of free words refused without a model and read with one. I show what the model's answer is allowed to be: a reading of the person's words, said back aloud, and never a fact. I end on a line the model declines to read.
@@ -18,13 +18,13 @@ A model has a place in this agent, and this chapter says exactly where: last. I 
 
 The field puts the model first. A request arrives, the model reads it, decides what to do, calls its tools and writes the answer. Everything else is arranged around that centre. For the reading of free words, nothing the field has built comes close to a language model, and a small one, of a few billion learned numbers or fewer, now runs on an ordinary machine with no graphics card.
 
-The field also knows that small models err more than large ones, and it measures them on public test sets that no house wrote.
+The field also knows that small models err more than large ones, and it measures them on public test sets that no organisation wrote.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**A model is asked last, one closed question, and its answer is a reading of the person's words, never a fact.**
+**An answer goes through its steps in a fixed order, and the AI model is the last of them: it is asked one closed question, and its answer is a reading of the person's words, never a fact.**
 
 The Softanza library keeps a record of the small models it measured, task by task, against a plain program doing the same task. Of the models under one billion learned numbers, on three tasks, it concludes in four words: "none earns a place". The record then names the first model that did. The agent of this chapter uses that one.
 
@@ -33,7 +33,7 @@ The Softanza library keeps a record of the small models it measured, task by tas
 A question goes through the same steps in the same order, and the answer names the step that gave it.
 
 1. The knowledge. A fact, or a chain of facts along a law. Steps `knowledge` and `partial`.
-2. The texts. A passage of the house's documents, quoted whole. Step `text`.
+2. The texts. A passage of the organisation's documents, quoted whole. Step `text`.
 3. The library's door, in a folder that declares it: the Softanza library's own definitions, for an agent that answers on the library. Step `library`.
 4. The model, in a folder that names one and whose court upheld it. Step `named`.
 5. The owner's refusals. Step `not-mine`.
@@ -41,7 +41,7 @@ A question goes through the same steps in the same order, and the answer names t
 
 Each step is tried only when those before it gave nothing. So a question that a fact answers never reaches a model, and on the folders of this book most questions end at the first step.
 
-The order is a ranking of trust. A fact was written, compiled and held to golden questions. A passage was written by the house. A model was written by nobody: its behaviour was learned. It is asked when everything the house wrote has been tried.
+The order is a ranking of trust. A fact was written, compiled and held to golden questions. A passage was written by the organisation. A model was written by nobody: its behaviour was learned. It is asked when everything the organisation wrote has been tried.
 
 ## The same line, without and with
 
@@ -93,7 +93,7 @@ What the model is asked is narrow by design.
 
 It is asked to choose, and the choices are the folder's own: the relations that the name said in the line bears in the graph, the acts the folder declares, and "none of these". It cannot answer with a relation the knowledge does not hold, because that is no choice. It cannot write a fact, because it is never asked for one.
 
-So the worst a model can do here is choose the wrong relation among those of one name. The answer is then a true fact of the house that does not fit the question, and the first half of the sentence shows the misreading.
+So the worst a model can do here is choose the wrong relation among those of one name. The answer is then a true fact of the organisation that does not fit the question, and the first half of the sentence shows the misreading.
 
 A second line, where the reading is further from the words.
 
@@ -136,7 +136,7 @@ exit: 0
 In words: Salif tells the agent that he has counted the shelves. The agent says that it reads this as the act of counting the stock, asks which product and how many, says the act back, and writes on his yes.
 :::
 
-The reading started the act, and the act went on as in chapter 17: its questions, its summary, its wait. The model named. Salif said yes. The library's sentence from that chapter is the whole of this plate: the model proposes.
+The reading started the act, and the act went on as in chapter 18: its questions, its summary, its wait. The model named. Salif said yes. The library's sentence from that chapter is the whole of this plate: the model proposes.
 
 ## What I refused
 
@@ -189,6 +189,6 @@ In words: The depot's agent is asked for a story about paint. Its model names no
 
 The model chose "none of these". That is the answer I value most from it: a model that always finds a reading is a model that guesses. The agent then did what it does with no model at all, and offered the two names it knows that hold the word "paint".
 
-Now the unfinished part. The model declined here, and the court of the next chapter counted this line among its fourteen. But how would you know, for your own house, that the model declines when it should? You would write lines whose right answer is "none", as many as the lines that have one. The depot's list has two such lines, and twelve that have a meaning. That is too few, and the next chapter says what a court can and cannot conclude from fourteen lines.
+Now the unfinished part. The model declined here, and the court of the next chapter counted this line among its fourteen. But how would you know, for your own organisation, that the model declines when it should? You would write lines whose right answer is "none", as many as the lines that have one. The depot's list has two such lines, and twelve that have a meaning. That is too few, and the next chapter says what a court can and cannot conclude from fourteen lines.
 
 The next chapter opens that court: the lines, the test, and the verdict a folder keeps.

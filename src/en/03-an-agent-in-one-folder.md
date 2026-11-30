@@ -6,25 +6,25 @@ title: An agent in one folder
 subject: agent in one folder
 stage:
   built: "the folder of twelve entries, two of them required; the check that accepts or refuses a folder before any question, each refusal with its code, its place and its repair; the persona that renames the agent; one program run by one runtime file"
-  designed: "the program and its runtime delivered as one file that bears the house's name for its agent; a folder signed by its owner"
-  next: "a house that writes its first folder with no help from this desk"
+  designed: "the program and its runtime delivered as one file that bears the organisation's name for its agent; a folder signed by its owner"
+  next: "an organisation that writes its first folder with no help from this desk"
 status: draft
 research: research/ch03.md
 ---
 
-An agent in one folder is the whole of Aicha's design: one program, one folder of text, and nothing else on the machine. In this chapter I open that folder. I show the smallest agent that the program accepts, then a full one with its twelve entries. I show how a house gives the agent its own name. And I show the check that judges a folder before the first question is asked.
+An agent in one folder is the whole of Aicha's design: one program, one folder of text, and nothing else on the machine. In this chapter I open that folder. I show the smallest agent that the program accepts, then a full one with its twelve entries. I show how an organisation gives the agent its own name. And I show the check that judges a folder before the first question is asked.
 
 ## The field
 
-The field assembles an agent from services. A model is called over a network, or served on the house's machine by a server with a graphics card. A framework chains the calls. A vector database stores the pieces of documents, and a second model turns text into the vectors it holds. The prompts live in code. Connectors reach mail, files and databases. A harness evaluates, and a service records what happened. Each part has its version, its account and its configuration, and a team keeps them working together.
+The field assembles an agent from services. A model is called over a network, or served on the organisation's machine by a server with a graphics card. A framework chains the calls. A vector database stores the pieces of documents, and a second model turns text into the vectors it holds. The prompts live in code. Connectors reach mail, files and databases. A harness evaluates, and a service records what happened. Each part has its version, its account and its configuration, and a team keeps them working together.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**Everything an agent is stands in one folder that a person can read, and one program accepts or refuses that folder before the first question.**
+**Everything an agent is stands in one folder of text that a person can read: what the organisation knows, the words its people use and what the agent may do; one program runs any such folder.**
 
-On 29 November 2026 I wrote what this gives a house, as typed: "start use it without any dependency, icluding Softanza itself!"
+On 29 November 2026 I wrote what this gives an organisation, as typed: "start use it without any dependency, icluding Softanza itself!"
 
 ## The smallest agent
 
@@ -33,7 +33,7 @@ Here is the smallest folder the program accepts. It holds two things: a file tha
 ```file samples/amina/aicha.zpia 2-10
 ```
 
-Nine lines. `pia` is the version of the format. `name` names the agent in files, in small letters. `kind` says which agent this is: `pi`, for Programmatic Intelligence, an agent that answers from its knowledge. `coverage` is one sentence on what it answers. `reversibility` says whether what it does can be undone. `speaks` names its language. And under `refuses` stands each thing it does not do, in the owner's words. Chapter 18 reads this file as a contract. Now the check.
+Nine lines. `pia` is the version of the format. `name` names the agent in files, in small letters. `kind` says which agent this is: `pi`, for Programmatic Intelligence, an agent that answers from its knowledge. `coverage` is one sentence on what it answers. `reversibility` says whether what it does can be undone. `speaks` names its language. And under `refuses` stands each thing it does not do, in the owner's words. Chapter 19 reads this file as a contract. Now the check.
 
 ::: plate The smallest folder, checked
 ```aicha
@@ -59,7 +59,7 @@ exit: 0
 In words: The program checks the smallest folder. It accepts the agent's file and the knowledge, lists ten entries as absent, and accepts the folder.
 :::
 
-Accepted. Two entries are there and ten are absent, and absent is a lawful state. An agent with a file and seventeen facts answers questions. Everything else is added when the house needs it.
+Accepted. Two entries are there and ten are absent, and absent is a lawful state. An agent with a file and seventeen facts answers questions. Everything else is added when the organisation needs it.
 
 Take either of the two away and the folder is refused. With no `aicha.zpia`, the check says: "an agent must say who it is". With no `knowledge/`, it says: "the agent has nothing to answer from".
 
@@ -98,7 +98,7 @@ Each line is one entry, its state, and what the program counted in it. The table
 |---|---|---|
 | `aicha.zpia` | who the agent is, what it covers, what it does not do | the owner |
 | `knowledge/` | the facts, the laws on relations, the sources | the owner |
-| `texts/` | the house's documents, quoted whole when a passage answers | the owner |
+| `texts/` | the organisation's documents, quoted whole when a passage answers | the owner |
 | `lexicon/` | the words people use for what the knowledge holds | the owner |
 | `persona/` | the name people read, the greeting, the agent's sentences | the owner |
 | `skills/` | one file for each thing the agent may do | the owner |
@@ -109,7 +109,7 @@ Each line is one entry, its state, and what the program counted in it. The table
 | `memory/` | what the agent was told, one fact for each yes | the agent |
 | `transcripts/` | every exchange, as it happened | the agent |
 
-Ten entries are the owner's. While it answers, the program reads them and never writes them; the court's verdict is written by a command that the owner runs. Two entries are the agent's: its memory and its transcripts. That division is the first rule of governance in this book. What the house decided and what the agent recorded never share a file.
+Ten entries are the owner's. While it answers, the program reads them and never writes them; the court's verdict is written by a command that the owner runs. Two entries are the agent's: its memory and its transcripts. That division is the first rule of governance in this book. What the organisation decided and what the agent recorded never share a file.
 
 The check gave one notice. A notice refuses nothing: it tells the owner something true that could be misread. Here it says that the charter is kept with the folder, and that the lines which bind the agent are those under `refuses` in its file. The check says where the rule is.
 
@@ -134,7 +134,7 @@ exit: 0
 In words: The agent is greeted. It answers with the greeting its owner wrote, under the name its owner gave it.
 :::
 
-Kadi. The name on the first line and the greeting are the owner's. In a folder that speaks French, Spanish or Arabic, every sentence the agent says is the owner's too, in a file of the persona, and chapter 11 shows it. On 29 November 2026 I wrote what a house can do with this, as typed: "rename it and convey it a genuine persona and style". The depot of chapter 2 named its agent Awa. Nothing in the program knows either name.
+Kadi. The name on the first line and the greeting are the owner's. In a folder that speaks French, Spanish or Arabic, every sentence the agent says is the owner's too, in a file of the persona, and chapter 13 shows it. On 29 November 2026 I wrote what an organisation can do with this, as typed: "rename it and convey it a genuine persona and style". The depot of chapter 2 named its agent Awa. Nothing in the program knows either name.
 
 The file's name and the persona's name are two things on purpose. `market-guide` names the agent where files and programs need a name that never changes. Kadi is what a person reads, and the owner may change it on any morning.
 
@@ -146,13 +146,13 @@ No database is started. No service listens unless the owner asks for the chat pa
 
 ## What I refused
 
-**I refused a database for the knowledge.** A fact in a text file can be read by its owner, compared between two days by any tool that compares text, and carried on a key. Chapter 7 shows that this costs nothing in speed: the program compiles the files into a graph when it starts.
+**I refused a database for the knowledge.** A fact in a text file can be read by its owner, compared between two days by any tool that compares text, and carried on a key. Chapter 8 shows that this costs nothing in speed: the program compiles the files into a graph when it starts.
 
 **I refused a file the program does not know.** A note left in the folder is refused by name, with the sentence "Move it out." Everything in the folder is something the agent is. A folder where files lie around is a folder nobody can audit.
 
 **I refused the half-loaded agent.** One malformed entry refuses the whole folder, and a refused folder answers no question. An agent that started without its lexicon, or with half its facts, would answer wrongly in a confident voice.
 
-**I refused to let the agent write in the owner's entries.** What the agent learns goes to `memory/`, with who told it and when. The knowledge the house wrote stays as the house wrote it.
+**I refused to let the agent write in the owner's entries.** What the agent learns goes to `memory/`, with who told it and when. The knowledge the organisation wrote stays as the organisation wrote it.
 
 ## The court
 
@@ -166,7 +166,7 @@ The plates of this page were run against the program at commit {{n:pin.short}}.
 
 The field leads on connectors. A stack of services reads mail, calendars and live databases. The agent of this page knows what is in its folder, and a fact that changes in a database reaches it when someone writes it down.
 
-The field leads on volume. A vector database holds millions of pieces of documents. The folders of this book hold tens of facts; chapter 7 measures the program at {{n:graph.huge.facts}}.
+The field leads on volume. A vector database holds millions of pieces of documents. The folders of this book hold tens of facts; chapter 8 measures the program at {{n:graph.huge.facts}}.
 
 The field leads on many users at once. A service answers a thousand people together. The program answers one conversation at a time on one machine.
 
@@ -174,7 +174,7 @@ Aicha leads on installation: three things to copy. It leads on reading: the fold
 
 ## Where it stands
 
-The folder has twelve entries and the check judges each. The persona renames the agent. The program and its runtime are two files. Delivering them as one file that bears the house's own name for its agent is designed, and so is a folder signed by its owner.
+The folder has twelve entries and the check judges each. The persona renames the agent. The program and its runtime are two files. Delivering them as one file that bears the organisation's own name for its agent is designed, and so is a folder signed by its owner.
 
 ## In your hands
 
@@ -230,4 +230,4 @@ In words: The smallest agent is asked who runs the bakery. It knows the bakery, 
 
 The same question was answered in chapter 2's market, where a fact says who runs the bakery. Here the word is no relation of the knowledge, so it is printed as unread. One folder's answer is another folder's refusal, and the program is the same.
 
-The next part opens the entry that every other entry leans on: the knowledge, written as sentences cut in three.
+The next chapter draws the whole picture: what Aicha is, and what Softanza is around it.

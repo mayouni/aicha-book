@@ -1,30 +1,30 @@
 ---
 id: born-in-three-real-projects
-part: 8
+part: 7
 number: 28
-title: Born in three real projects
+title: Three real projects
 subject: projects
 stage:
-  built: "the rules that three real projects set, each held by the program: an answer that names its source, the owner's list of what the agent leaves to others, nothing written before a yes, the house's words as a file, a small model that comes last and only names, a refusal with a name"
+  built: "the rules that three real projects set, each held by the program: an answer that names its source, the owner's list of what the agent leaves to others, nothing written before a yes, the organisation's words as a file, a small model that comes last and only names, a refusal with a name"
   designed: "for IRIS, the rulebook and the court on a second small computer beside the robot's own; for DIKO, the assistant as an extension of its platform"
   next: "a board on a robot that runs the rulebook and the court with the link cut; the people of an organisation asking the assistant inside their own screens"
 status: draft
 research: research/ch28.md
 ---
 
-Three real projects set the constraints that the agent of this book answers. Each rule of the earlier chapters was first a demand of a house that could name who pays when the rule fails: a robotics company whose robot loses its radio link, a sales representative at the wheel, an organisation that accounts for every act. In this chapter I name the three. I show what each one asked, in its own diagrams and screens, and I run the program on the rule that each one left in it.
+Three real projects set the constraints that the agent of this book answers. Each rule of the earlier chapters was first a demand of an organisation that could name who pays when the rule fails: a robotics company whose robot loses its radio link, a sales representative at the wheel, an organisation that accounts for every act. In this chapter I name the three. I show what each one asked, in its own diagrams and screens, and I run the program on the rule that each one left in it.
 
 ## The field
 
 The field shows an AI agent by a demonstration: a task its builder chose, on data its builder prepared, filmed on the day it went well. A demonstration proves that a thing can be done once. The field knows the distance from there to a system in use, and it has a name for what closes it: deployment, with its pilots, its incidents and its reviews.
 
-What a demonstration leaves out is the person who answers. In a house, someone signs for what the agent said. Someone is at the wheel while it speaks. Someone must explain, afterwards, why a machine moved.
+What a demonstration leaves out is the person who answers. In an organisation, someone signs for what the agent said. Someone is at the wheel while it speaks. Someone must explain, afterwards, why a machine moved.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**A rule stays in the agent when a real project needed it, and each rule can name the project that set it.**
+**Each rule of this agent was set by a real project that needed it: it runs on the organisation's own machine because a robot's link is cut, it writes nothing before a yes because a visit was once recorded by mistake, and it names the source of every answer because someone signs for it.**
 
 The three projects are of three kinds: a machine in a hard place, a person on the road, an organisation. I take them in that order, because the first shows the idea of this book at its barest. When everything else is cut off, what stays on board is what a person wrote down.
 
@@ -54,7 +54,7 @@ A mission, in this project, is a text in a closed language of five verbs. Every 
 ```file site/recorded/iris-court.txt
 ```
 
-Four refusals, and each has its twin in this book. A kind that the language does not hold is the closed set of chapter 9. A coordinate where a name was asked is the knowledge of chapter 4, where everything a house knows has a name. A step with no reason is the reason printed under every answer. And a sentence of prose is what chapter 13 keeps a model from giving in the place of an answer.
+Four refusals, and each has its twin in this book. A kind that the language does not hold is the closed set of chapter 11. A coordinate where a name was asked is the knowledge of chapter 5, where everything an organisation knows has a name. A step with no reason is the reason printed under every answer. And a sentence of prose is what chapter 15 keeps a model from giving in the place of an answer.
 
 ## Marbooha: a day in one conversation
 
@@ -67,7 +67,7 @@ A day in three screens: one bar to ask Aicha, by typing or by voice; the day's r
 
 The road set its own constraints. The network comes and goes, so the rules that read a sentence are on the phone itself. One hand is on the wheel, so a visit is said in one sentence. And a visit recorded by mistake costs a customer, so the act is said back whole before it is written.
 
-That last rule is the yes of chapter 17. The market's agent shows it as a representative meets it: each question comes with the names the agent accepts, the act is said back, and a no leaves everything as it was.
+That last rule is the yes of chapter 18. The market's agent shows it as a representative meets it: each question comes with the names the agent accepts, the act is said back, and a no leaves everything as it was.
 
 ::: plate An act offered, said back, and declined
 ```aicha
@@ -88,7 +88,7 @@ exit: 0
 In words: A person asks the market's agent to note a price. The agent asks for the product and the stall, offering the names it knows, then for the price. It says the whole act back and asks whether to write it. The person says no, and nothing is written.
 :::
 
-The names in brackets came from the phone. A person at the wheel answers with a word they were just given, and a list of three is quicker than a free line. The short spoken sentence of chapter 23 came from there too. The project's record holds that its voice dialogue was spoken to and heard on a phone on 24 November 2026, and that each defect of that dialogue was found by that use.
+The names in brackets came from the phone. A person at the wheel answers with a word they were just given, and a list of three is quicker than a free line. The short spoken sentence of chapter 24 came from there too. The project's record holds that its voice dialogue was spoken to and heard on a phone on 24 November 2026, and that each defect of that dialogue was found by that use.
 
 ## DIKO: it proposes, a person decides
 
@@ -132,9 +132,9 @@ exit: 1
 In words: The store's agent is asked to take a payment. It answers that this is something it does not do, in the words of its owner's list, and the run ends with exit code 1.
 :::
 
-The person who signs can open line 9. And the sentence of the second plate was written by the store's owner, in the agent's file, as chapter 18 showed.
+The person who signs can open line 9. And the sentence of the second plate was written by the store's owner, in the agent's file, as chapter 19 showed.
 
-DIKO asked for three more things, and each is a chapter of this book. The organisation's own team maintains the knowledge, since it is text that they read and correct. The documents stay in the house, for they hold names, salaries and bank accounts. And the assistant is switched on by the organisation's decision, and switched off while the platform keeps running.
+DIKO asked for three more things, and each is a chapter of this book. The organisation's own team maintains the knowledge, since it is text that they read and correct. The documents stay in the organisation, for they hold names, salaries and bank accounts. And the assistant is switched on by the organisation's decision, and switched off while the platform keeps running.
 
 ## What the three taught
 
@@ -143,15 +143,15 @@ DIKO asked for three more things, and each is a chapter of this book. The organi
 | Every answer names its source | DIKO: the person who signs opens the file's log and the rule. |
 | What the agent does not do is written, and shown | DIKO: an organisation accepts an assistant by its limits. |
 | Nothing is written before the yes | Marbooha: a visit recorded by mistake. DIKO: a person decides. |
-| The house's own words are a file | Marbooha: trade words and customers' names. DIKO: the organisation's vocabulary. |
-| It runs on the house's machine | IRIS: the link is cut. Marbooha: the road. DIKO: the documents stay in. |
+| The organisation's own words are a file | Marbooha: trade words and customers' names. DIKO: the organisation's vocabulary. |
+| It runs on the organisation's machine | IRIS: the link is cut. Marbooha: the road. DIKO: the documents stay in. |
 | A small model comes last, and only names | IRIS: a model that can only propose. Marbooha: the last reader of a sentence. |
 | A refusal has a name | IRIS: a court between a plan and a motor. |
 | Done when a person has perceived it | Marbooha: each defect of the voice was found by a person's use. |
 
 ## What I refused
 
-**I refused the demonstration as proof.** A task that I chose, on data that I prepared, proves that the program can answer once. Each rule of this book is in the program because a house needed it every day.
+**I refused the demonstration as proof.** A task that I chose, on data that I prepared, proves that the program can answer once. Each rule of this book is in the program because an organisation needed it every day.
 
 **I refused to print a project's own data.** The screens of this chapter are a demonstration's, with invented people, and a study's drawing. The diagrams were drawn for a deck. Nothing of a customer's files is on these pages.
 
@@ -159,7 +159,7 @@ DIKO asked for three more things, and each is a chapter of this book. The organi
 
 ## The court
 
-Each rule of the table has its court in the chapter that built it: the reason under an answer in chapter 7, the words of a house in chapter 10, the model that only names in chapters 13 and 14, the yes in chapter 17, the owner's list in chapter 18.
+Each rule of the table has its court in the chapter that built it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, the owner's list in chapter 19.
 
 The projects have courts of their own, and I give each at its size. The worked declarations of the IRIS project were judged on a desktop computer on 27 November 2026, and the last line of the record above is the count of that sitting: every text was answered as expected. Marbooha's voice dialogue was spoken to and heard on a phone on 24 November 2026. For DIKO, a study and two prototypes are delivered, and the assistant is designed as an extension of the platform.
 
@@ -171,9 +171,9 @@ The field leads on reach. Its assistants are in daily use across every trade. Th
 
 The field leads on seeing. The large vision model of the second diagram reads a scene that no rulebook describes, and the robot needs it.
 
-The field leads on the finished product. Its applications are installed in a minute. Each project of this chapter was built with its house, over weeks.
+The field leads on the finished product. Its applications are installed in a minute. Each project of this chapter was built with its organisation, over weeks.
 
-Aicha leads on what a house can check: each rule names the project that set it, each answer names its line, and each limit is in the owner's words. And it leads where the link is cut, since what a person wrote down stays on board.
+Aicha leads on what an organisation can check: each rule names the project that set it, each answer names its line, and each limit is in the owner's words. And it leads where the link is cut, since what a person wrote down stays on board.
 
 ## Where it stands
 
@@ -181,7 +181,7 @@ Three projects set the rules of this book, and the program holds each rule. For 
 
 ## In your hands
 
-Take the house you chose in chapter 22, and write its three hardest constraints. For each one, name the person who pays on the day it fails: who signs, who is at the wheel, who explains afterwards.
+Take the organisation you chose in chapter 23, and write its three hardest constraints. For each one, name the person who pays on the day it fails: who signs, who is at the wheel, who explains afterwards.
 
 Then set your list beside the table of this chapter. Which rule of the eight answers each of your constraints? And which constraint of yours has no rule there?
 
@@ -206,4 +206,4 @@ Two facts, lines 9 and 10, and nothing beside them. A signer at DIKO, a represen
 
 The unfinished part is on a robot. The second diagram is a design, and the day a board beside a robot's computer holds the rulebook and the court, with the link cut, is the trial this chapter owes. Its verdict belongs to the people of IRIS, in their words.
 
-The next chapter sets this agent beside the agents the field builds, part by part.
+The next part sets this agent beside the agents the field builds, part by part.

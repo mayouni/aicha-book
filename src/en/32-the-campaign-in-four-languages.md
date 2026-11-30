@@ -5,9 +5,9 @@ number: 32
 title: The campaign in four languages
 subject: campaign
 stage:
-  built: "four folders written for houses the program was not built on: a school, a cooperative, a pharmacy in Spanish, a bakery in Arabic; a whole sitting held with each, and held again by a guard; eleven findings, each of which changed the program or its guards"
-  designed: "a campaign written by people of four real houses, in their own words"
-  next: "the first house that uses the agent for a month, and its own list of findings"
+  built: "four folders written for organisations the program was not built on: a school, a cooperative, a pharmacy in Spanish, a bakery in Arabic; a whole sitting held with each, and held again by a guard; eleven findings, each of which changed the program or its guards"
+  designed: "a campaign written by people of four real organisations, in their own words"
+  next: "the first organisation that uses the agent for a month, and its own list of findings"
 status: draft
 research: research/ch32.md
 ---
@@ -22,15 +22,15 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A program is trusted on the cases its guards hold, and it is known by the cases nobody wrote a guard for; so those are sought, recorded, and turned into guards.**
+**A campaign gives the agent organisations it was not built on, here a school, a cooperative, a pharmacy in Spanish and a bakery in Arabic, after English and French; what its guards had not foreseen is sought there, recorded, and turned into guards.**
 
-## Four houses
+## Four organisations
 
-Each folder was written from nothing, by the stages of chapter 22, and each was chosen to press on something.
+Each folder was written from nothing, by the stages of chapter 23, and each was chosen to press on something.
 
 The school, in English, has rules with headings, an act that takes a sentence of free words, and questions typed with shouting, stray spaces and markup.
 
-The cooperative, in English, has two acts in one folder, a weight with its unit, a price told that replaces a price told, and a price that the house's knowledge fixes.
+The cooperative, in English, has two acts in one folder, a weight with its unit, a price told that replaces a price told, and a price that the organisation's knowledge fixes.
 
 The pharmacy is in Spanish: a third language after English and French, with its opening question marks.
 
@@ -74,7 +74,7 @@ exit: 0
 In words: The school's agent is asked what the uniform is. It quotes the passage under the heading "The uniform" in the school's rules, with its file and its line.
 :::
 
-**A text was shown beside the question.** "When does school finish?" brought back the rule on pupils who are ill, because the word "school" stood in that passage and in the file's title. The answer was a true sentence of the house and no answer to the question. A question in which the program read a relation asks for a fact, and one shared word is now too little to show a text in a fact's place.
+**A text was shown beside the question.** "When does school finish?" brought back the rule on pupils who are ill, because the word "school" stood in that passage and in the file's title. The answer was a true sentence of the organisation and no answer to the question. A question in which the program read a relation asks for a fact, and one shared word is now too little to show a text in a fact's place.
 
 ::: plate A question the texts no longer answer beside
 ```aicha
@@ -126,7 +126,7 @@ In words: The pharmacy's agent is asked in Spanish whether the counter is part o
 
 This plate holds a second finding. The question has no word that opens a question wanting a yes: Spanish asks it with the marks and the voice alone. A line that ends with a question mark and holds none of the words that ask who, what or where now wants a yes or a no, and those words are a line of the folder's reading file.
 
-**A name had to be written in Latin letters.** An act's file names each thing it asks for, and the name is said to the person: "change price". The Arabic bakery's folder was refused at its first check, because the names of its slots were in Arabic. A slot's name may now be written in any script, and the bakery holds a whole act in Arabic, with the refusal to write over the house's knowledge said in Arabic.
+**A name had to be written in Latin letters.** An act's file names each thing it asks for, and the name is said to the person: "change price". The Arabic bakery's folder was refused at its first check, because the names of its slots were in Arabic. A slot's name may now be written in any script, and the bakery holds a whole act in Arabic, with the refusal to write over the organisation's knowledge said in Arabic.
 
 ::: plate A question in Arabic, with its source
 ```aicha
@@ -148,7 +148,7 @@ The five others, in a line each. A stray file in a folder is refused, as the con
 
 Every finding ended the same way. The program was changed, and a guard was written that holds the change: the campaign has a guard of its own, which holds the four sittings again, line by line, against what was read and accepted. Deliberate faults were then written for the new rules, and chapter 31's run includes them.
 
-So the campaign's eleven findings are eleven things a house will not meet, and a guard that says so at every run.
+So the campaign's eleven findings are eleven things an organisation will not meet, and a guard that says so at every run.
 
 ## What I refused
 
@@ -178,7 +178,7 @@ Aicha leads on what a finding becomes: a rule in the program, a guard, a fault, 
 
 ## Where it stands
 
-Four folders, {{n:campaign.lines}} lines, {{n:campaign.findings}} findings, each closed by a change and held by a guard. A campaign written by the people of four real houses is the next one, and its findings will be theirs.
+Four folders, {{n:campaign.lines}} lines, {{n:campaign.findings}} findings, each closed by a change and held by a guard. A campaign written by the people of four real organisations is the next one, and its findings will be theirs.
 
 ## In your hands
 
@@ -190,8 +190,8 @@ A verb that changes with who acts. In Arabic and in Spanish, the verb of a quest
 
 A relation said in another order. "Since when is Lamine a member?" where the fact reads `lamine | is-a-member-since | 2021`. The same file, one more line.
 
-My answers: nothing, the folder, the folder. The first is the French "de le" of chapter 11 in English clothes, and I gave my reasons there. The other two are the house's own words, and the lexicon is where they belong.
+My answers: nothing, the folder, the folder. The first is the French "de le" of chapter 13 in English clothes, and I gave my reasons there. The other two are the organisation's own words, and the lexicon is where they belong.
 
-Yours may differ, and the first one should trouble you as it troubles me. An agent that says "onions is" has told the truth in bad grammar. In a house where the agent's voice is part of how the house is seen, that is a real cost, and the design that would pay it, a sentence for each relation, is chapter 11's open question still.
+Yours may differ, and the first one should trouble you as it troubles me. An agent that says "onions is" has told the truth in bad grammar. In an organisation where the agent's voice is part of how the organisation is seen, that is a real cost, and the design that would pay it, a sentence for each relation, is chapter 13's open question still.
 
 The last chapter sets every figure of this book on one page, with what each one says and where it stops.

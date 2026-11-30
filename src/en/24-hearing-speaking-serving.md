@@ -1,18 +1,18 @@
 ---
 id: hearing-speaking-serving
 part: 6
-number: 23
+number: 24
 title: "Hearing, reading, speaking, serving"
 subject: hearing
 stage:
-  built: "an ear: a speech model on the house's machine turns a recording into a line, which is shown before it is answered; the folder's own names given to the ear first; an eye: the machine's own reader turns a picture of text into a line, shown the same way; a voice of the machine that says an answer into a sound file; a chat page with a line to type, a button to speak and a button to listen, served on the machine's own address"
+  built: "an ear: a speech model on the organisation's machine turns a recording into a line, which is shown before it is answered; the folder's own names given to the ear first; an eye: the machine's own reader turns a picture of text into a line, shown the same way; a voice of the machine that says an answer into a sound file; a chat page with a line to type, a button to speak and a button to listen, served on the machine's own address"
   designed: "the page's own words in the folder's language; a voice chosen and judged by the people who will hear it"
   next: "a named person who speaks to the agent, listens to it, and says what they heard"
 status: draft
-research: research/ch23.md
+research: research/ch24.md
 ---
 
-Hearing is the first of four ways this chapter gives the agent to meet a person without a keyboard and a command line. The second is reading a picture, the third is speaking, and the fourth is a page. I show a recording turned into a question and answered. I show what the folder gives the ear so that it hears the house's own names. I show a note in a picture, read the same way. I describe the page a person uses, and what it does with a spoken line before anything is sent. And I say plainly what an instrument can report of all this, and what only a person can.
+Hearing is the first of four ways this chapter gives the agent to meet a person without a keyboard and a command line. The second is reading a picture, the third is speaking, and the fourth is a page. I show a recording turned into a question and answered. I show what the folder gives the ear so that it hears the organisation's own names. I show a note in a picture, read the same way. I describe the page a person uses, and what it does with a spoken line before anything is sent. And I say plainly what an instrument can report of all this, and what only a person can.
 
 ## The field
 
@@ -24,9 +24,9 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**What the agent hears, or reads in a picture, is shown as a line before it is answered, and what it says aloud is the same sentence it would have printed.**
+**What the agent hears, or reads in a picture, is shown as text before it is answered; what it says aloud is the sentence it would have printed; and the page it serves on the machine's own address answers as the keyboard does.**
 
-The ear, the eye and the voice are three more doors into the same agent. Nothing that passes through them skips a step of the earlier chapters: a line that was heard or read in a picture is read by the rules of chapter 10, answered in the order of chapter 13, and an act that it starts waits for the yes of chapter 17.
+The ear, the eye and the voice are three more doors into the same agent. Nothing that passes through them skips a step of the earlier chapters: a line that was heard or read in a picture is read by the rules of chapter 12, answered in the order of chapter 15, and an act that it starts waits for the yes of chapter 18.
 
 ## An ear on the machine
 
@@ -35,7 +35,7 @@ The depot's folder names a speech model beside its language model.
 ```file samples/depot/models/use.txt 5-6
 ```
 
-The model is a file on the house's disk, as chapter 20 required. The command below gives the agent a recording in place of a typed line.
+The model is a file on the organisation's disk, as chapter 21 required. The command below gives the agent a recording in place of a typed line.
 
 ::: plate A recording, heard and answered
 ```aicha needs=ear
@@ -56,16 +56,16 @@ Heard! The first line is the ear's whole work: `heard:` and the words. Everythin
 
 That order is the principle of the chapter. The ear's reading is a claim, and it is put in front of the person before anything rests on it.
 
-## The house's names, first
+## The organisation's names, first
 
 A speech model hears "Tamba Depot" as it hears any sound: by what is likely. A name it has never met comes out as the nearest common words. So the folder gives the ear a short list.
 
 ```file samples/depot/lexicon/words.txt 2-5
 ```
 
-Four names: the three keepers and the depot. The ear is given these before it listens, and they tilt its hearing toward the house.
+Four names: the three keepers and the depot. The ear is given these before it listens, and they tilt its hearing toward the organisation.
 
-::: plate A name of the house, heard as written
+::: plate A name of the organisation, heard as written
 ```aicha needs=ear
 > aicha hear samples/depot guards/recordings/q5.wav
 heard: When does Tamba Depot open?
@@ -86,7 +86,7 @@ The list has a cost, and the check states it. A list given to the ear is read by
 
 {{n:ear.recordings}} recordings of questions were made for the depot and for the French market, and the ear was {{n:ear.model}}. It heard {{n:ear.exact}} of the {{n:ear.recordings}} word for word, in about {{n:ear.seconds}} seconds each, on {{n:measures.machine}}.
 
-The size of that figure must be said. The recordings were spoken by a voice of the machine, a synthetic one, in a quiet file. The figure says that the path works, from a sound file to an answer. How the agent hears the people of a house, in their rooms and with their accents, is a measure that belongs to the house.
+The size of that figure must be said. The recordings were spoken by a voice of the machine, a synthetic one, in a quiet file. The figure says that the path works, from a sound file to an answer. How the agent hears the people of an organisation, in their rooms and with their accents, is a measure that belongs to the organisation.
 
 ## An eye on the machine
 
@@ -95,7 +95,7 @@ A question does not always come as a sound. It comes as a note left on a counter
 ```file samples/marche/models/use.txt 3-4
 ```
 
-One word, `platform`: the reader is the one the machine already has. Nothing is downloaded for it, and the picture stays on the house's disk. The command below gives the agent a picture in place of a typed line.
+One word, `platform`: the reader is the one the machine already has. Nothing is downloaded for it, and the picture stays on the organisation's disk. The command below gives the agent a picture in place of a typed line.
 
 ::: plate A note in a picture, read and answered
 ```aicha needs=eye
@@ -139,7 +139,7 @@ A voice is the part of an agent that a person judges in a second, and no figure 
 
 ## A page of its own
 
-The third door is the one most people will use. One command makes the agent serve a page on the machine's own address, as chapter 20 described, and a browser on that machine opens it.
+The third door is the one most people will use. One command makes the agent serve a page on the machine's own address, as chapter 21 described, and a browser on that machine opens it.
 
 The page is a conversation. The agent's turns are on one side, each with the name its owner gave it and the hour. Under an answer stands its source: the fact, where it is written, and who said so. A refusal is drawn differently from an answer, so that the eye knows before the reading. The list of what the agent does not do is one touch away, in the owner's words.
 
@@ -149,13 +149,13 @@ A person may speak. The page records the line, hands it to the agent's ear, and 
 
 And a person may listen: each answer has a control that says it aloud, in the browser's own voice.
 
-This page is the one that Zayn's verifier judged in chapter 19. Its declaration holds that a spoken line is a proposal, which commits nothing until the person accepts it, and that is what the last paragraph but one describes.
+This page is the one that Zayn's verifier judged in chapter 20. Its declaration holds that a spoken line is a proposal, which commits nothing until the person accepts it, and that is what the last paragraph but one describes.
 
 ## What I refused
 
-**I refused to act on a sound, or on a picture.** A line that was heard or read in a picture is shown first, at the command line and on the page. The ear and the eye propose, like the model of chapter 13, and a person or the reading rules dispose.
+**I refused to act on a sound, or on a picture.** A line that was heard or read in a picture is shown first, at the command line and on the page. The ear and the eye propose, like the model of chapter 15, and a person or the reading rules dispose.
 
-**I refused the ear and the eye in the cloud.** A recording of a person's voice in a house is among the most personal data that house holds, and a photographed document is close behind. The speech model is a file on its disk, and the reader is the machine's own.
+**I refused the ear and the eye in the cloud.** A recording of a person's voice in an organisation is among the most personal data that organisation holds, and a photographed document is close behind. The speech model is a file on its disk, and the reader is the machine's own.
 
 **I refused the long word list.** Every name added slows every hearing. The check counts the bytes and prints the cost.
 
@@ -181,11 +181,11 @@ The field leads on the voice. Its speech sounds like a person and carries feelin
 
 The field leads on the conversation without turns: a person interrupts, and the assistant stops. The page of this chapter takes one line at a time.
 
-Aicha leads on where the sound goes, which is nowhere. It leads on the names of the house, given to the ear in a file. And it leads on the pause between hearing and acting, in which the person sees what was heard.
+Aicha leads on where the sound goes, which is nowhere. It leads on the names of the organisation, given to the ear in a file. And it leads on the pause between hearing and acting, in which the person sees what was heard.
 
 ## Where it stands
 
-The agent hears, reads a picture, speaks and serves a page, on the house's machine, and each of the four passes through every step of the earlier chapters. The instruments have reported what instruments can: a recording becomes the right line, a picture of a note becomes the right line, a sentence becomes a sound file, the page's declaration is judged clean. A named person who speaks to the agent and listens to it is the next court, and its verdict will be printed here in their words.
+The agent hears, reads a picture, speaks and serves a page, on the organisation's machine, and each of the four passes through every step of the earlier chapters. The instruments have reported what instruments can: a recording becomes the right line, a picture of a note becomes the right line, a sentence becomes a sound file, the page's declaration is judged clean. A named person who speaks to the agent and listens to it is the next court, and its verdict will be printed here in their words.
 
 ## In your hands
 
@@ -196,8 +196,8 @@ Here is the list the French market gives its ear, and a question for it.
 
 Three names. The market's knowledge holds fourteen. Why these three, and not "la boulangerie" or "le gingembre"?
 
-Because a speech model for French already knows the words of French. "Boulangerie" is in every recording it learned from. "Zindara" is in none. The list is for the names that exist only in this house: a village, two people. Write the list for the house you chose in the last chapter, and keep it under eighty-two bytes. Which names of yours would a stranger misspell on hearing them?
+Because a speech model for French already knows the words of French. "Boulangerie" is in every recording it learned from. "Zindara" is in none. The list is for the names that exist only in this organisation: a village, two people. Write the list for the organisation you chose in the last chapter, and keep it under eighty-two bytes. Which names of yours would a stranger misspell on hearing them?
 
 The unfinished part is the largest of this book, and I will not dress it. Everything in this chapter was checked by programs, and this chapter is about the two senses that programs do not have. The recordings were heard by a model, and the page was judged as a declaration. The court this chapter still owes is a person who sits at the page, says a line aloud, and tells me whether the agent heard them and whether they would listen to its voice. Read this chapter as the report of the instruments, which is what it is.
 
-The next part says what Aicha is and what Softanza is, and then takes the two moments of a project: the day you build, and the day it runs.
+The next part is about adoption: how Aicha is taken on the day you build, and on the day your product runs.

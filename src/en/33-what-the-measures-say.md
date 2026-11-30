@@ -6,7 +6,7 @@ title: What the measures say
 subject: measures
 stage:
   built: "every figure of this book in one place, each with the day it was taken, the way it was taken, and the bound of what it says; a build that reads each figure from the program's own record and stops when one is missing"
-  designed: "the same figures taken by a house on its own machine, with its own folder and its own people; a figure for each claim of this book that today rests on a design"
+  designed: "the same figures taken by an organisation on its own machine, with its own folder and its own people; a figure for each claim of this book that today rests on a design"
   next: "a second edition of this page, in which the column of bounds is shorter because others have measured"
 status: draft
 research: research/ch33.md
@@ -16,13 +16,13 @@ The measures of this book are few, and this chapter sets every one of them on a 
 
 ## The field
 
-The field reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one house's questions is left to that house to find out.
+The field reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one organisation's questions is left to that organisation to find out.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
 ## The principle
 
-**A figure is printed with its day, its method and its bound, and a claim that has no figure is printed as a design.**
+**The figures of this book are of three kinds, what the program holds, what its guards and deliberate faults prove, and what one machine measured on one day; each is printed with its method and the limit of what it shows, and a claim that has no figure is printed as a design.**
 
 Every count on this page is read by the build from the program at commit {{n:pin.short}}, and every measure from the record its repository keeps of {{n:measures.day}}. A figure that the build cannot read stops the build.
 
@@ -48,7 +48,7 @@ Every count on this page is read by the build from the program at commit {{n:pin
 |---|---|---|
 | {{n:graph.large.facts}} facts judged and compiled in {{n:graph.large.judge.seconds}} s; one question in {{n:graph.large.question.seconds}} s | a register made by a program, timed from the start of the process to its answer | one machine, one shape of knowledge: many names, few relations |
 | the same folder before the graph: {{n:graph.large.before.judge.seconds}} s and {{n:graph.large.before.question.seconds}} s | the earlier program, same folder, same machine | given so that the first figure can be read against something |
-| {{n:graph.huge.facts}} facts: {{n:graph.huge.judge.seconds}} s and {{n:graph.huge.question.seconds}} s | the same, five times larger | a house's real knowledge has longer names and more laws |
+| {{n:graph.huge.facts}} facts: {{n:graph.huge.judge.seconds}} s and {{n:graph.huge.question.seconds}} s | the same, five times larger | an organisation's real knowledge has longer names and more laws |
 | {{n:index.insertions}} keys into the index in {{n:index.milliseconds}} ms | the index alone, timed in the program | a figure of the table, apart from any folder |
 
 ## The model and its court
@@ -56,7 +56,7 @@ Every count on this page is read by the build from the program at commit {{n:pin
 | Figure | How it was taken | Where it stops |
 |---|---|---|
 | the program alone read {{n:court.floor.right}} of {{n:court.lines}} lines of free words | the depot's lines, no model on the machine | the lines were written to be hard for the rules |
-| with {{n:court.model}}: {{n:court.model.right}} of {{n:court.lines}}; {{n:court.gained}} gained, {{n:court.lost}} lost; chance {{n:court.chance}} | the court of chapter 14 | the wording of the program's question was repaired while these lines were in view |
+| with {{n:court.model}}: {{n:court.model.right}} of {{n:court.lines}}; {{n:court.gained}} gained, {{n:court.lost}} lost; chance {{n:court.chance}} | the court of chapter 16 | the wording of the program's question was repaired while these lines were in view |
 | at the first sitting: {{n:court.first.right}} of {{n:court.lines}} | the same court, before that repair | kept so that the repair can be seen |
 | on {{n:court.fresh.lines}} lines written afterwards: {{n:court.fresh.right}} right; {{n:court.fresh.gained}} gained, {{n:court.fresh.lost}} lost; chance {{n:court.fresh.chance}} | written, then judged once | the same hand wrote both sets |
 | {{n:court.seconds.a.line}} s a line with the model | the court's own timing | {{n:measures.machine}} |
@@ -86,9 +86,9 @@ Every count on this page is read by the build from the program at commit {{n:pin
 
 Read the third column from top to bottom. The same few sentences return: one machine, one author, one desk. That is the true state of this evidence, and I have printed it as many times as it applies.
 
-What the first two columns say is also plain. A program of a few thousand lines answers from written knowledge, with the line of each fact. Its claims are held by guards, and the guards by faults. It reads free words with a small model that a court admitted on the house's own lines. It routes among folders by their own reading. And every number of that sentence can be taken again by anyone who holds the program, on their own machine, in an afternoon.
+What the first two columns say is also plain. A program of a few thousand lines answers from written knowledge, with the line of each fact. Its claims are held by guards, and the guards by faults. It reads free words with a small model that a court admitted on the organisation's own lines. It routes among folders by their own reading. And every number of that sentence can be taken again by anyone who holds the program, on their own machine, in an afternoon.
 
-That last property is the one I would ask a reader to weigh. A rate on a public table cannot be taken again by a house. Every figure of this page can.
+That last property is the one I would ask a reader to weigh. A rate on a public table cannot be taken again by an organisation. Every figure of this page can.
 
 ## What I refused
 
@@ -110,26 +110,26 @@ The field leads on comparison. Its public tables let a reader set ten systems si
 
 The field leads on independence. Its figures are taken by third parties. Every figure here was taken where the program was written.
 
-The field leads on scale of evidence: thousands of cases, many houses, many months.
+The field leads on scale of evidence: thousands of cases, many organisations, many months.
 
-Aicha leads on repetition: every figure can be taken again, exactly, by its reader. It leads on the bound, printed beside each figure. And it leads on what is measured: an answer compared to the letter with what a house wrote.
+Aicha leads on repetition: every figure can be taken again, exactly, by its reader. It leads on the bound, printed beside each figure. And it leads on what is measured: an answer compared to the letter with what an organisation wrote.
 
 ## Where it stands
 
-The evidence of this book is one page of figures, each taken on one day at one desk, each with its method and its bound. The same page, taken by a house on its own folder and its own people, is the measure this book is written to make possible.
+The evidence of this book is one page of figures, each taken on one day at one desk, each with its method and its bound. The same page, taken by an organisation on its own folder and its own people, is the measure this book is written to make possible.
 
 ## In your hands
 
-Choose the figure of this page that matters most to you, and write how you would take it again in your own house.
+Choose the figure of this page that matters most to you, and write how you would take it again in your own organisation.
 
 If it is the golden questions: who writes them? The person who wrote the facts will write questions the facts answer. Ask someone who serves customers.
 
 If it is the court: who writes the lines of free words? Record what people really say for a week, and take the lines from there, with as many that mean nothing as that mean something.
 
-If it is the ear: who speaks? Ten people of the house, in the room where the agent will stand, each asking the three things they ask every day.
+If it is the ear: who speaks? Ten people of the organisation, in the room where the agent will stand, each asking the three things they ask every day.
 
 If it is the campaign: whose month is it? A person who was not at the desk, using the agent for their real work, and writing down each answer that surprised them.
 
-Every one of those is unfinished, and none of them is mine to finish. The program is built, its folder is text, and its evidence can be taken again. What a house knows, and how its people speak, were never the program's to supply.
+Every one of those is unfinished, and none of them is mine to finish. The program is built, its folder is text, and its evidence can be taken again. What an organisation knows, and how its people speak, were never the program's to supply.
 
 That is where the first chapter began: with knowledge that a person wrote down.

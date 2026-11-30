@@ -7,7 +7,7 @@ subject: coding
 stage:
   built: "three commands that judge a folder, each ending with a number that a program reads; an agent that answers on the Softanza library with a definition and its place, or with an example it ran; the library's entrance for AI agents, measured with a large model and with a small one; Takamba, the harness, in daily use"
   designed: "a change proposed as a small typed step, shown with what it causes before it lands; Aicha's own questions offered to other coding agents as typed tools"
-  next: "a coding agent that writes a whole Aicha folder from a house's documents, judged by the three commands from its first file to its last"
+  next: "a coding agent that writes a whole Aicha folder from an organisation's documents, judged by the three commands from its first file to its last"
 status: draft
 research: research/ch25.md
 ---
@@ -28,23 +28,23 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**With Aicha you code by writing down what must be true, and every proposal is judged before it lands.**
+**With Aicha you code by writing down what must be true, and every proposed change is judged before it is applied.**
 
-This practice has a name in this book, Wise Coding, and chapter 21 gave its rule: the program asks for what it needs, and refuses what it cannot admit. Here I show what that rule does to a working day.
+This practice has a name in this book, Wise Coding, and chapter 22 gave its rule: the program asks for what it needs, and refuses what it cannot admit. Here I show what that rule does to a working day.
 
 ## Five moves
 
 Opting for Aicha moves your work in five ways. None of them is new to this book: each had its chapter. Seen together, they are a different job.
 
-**1. From code to knowledge.** You write what the house knows, as sentences of three parts, in a text file. The program derives the answers. This is knowledge engineering, and Part II taught it.
+**1. From code to knowledge.** You write what the organisation knows, as sentences of three parts, in a text file. The program derives the answers. This is knowledge engineering, and Part II taught it.
 
 **2. From conditions to rules.** Where you would have written one `if` after another, you state a rule once: a law on a relation, a line in the owner's list of what the agent leaves to others, a golden question that must always get the same answer. This is rules design.
 
 **3. From screens to a declared interface.** What a person sees is declared in a short text, and judged before a person sees it. On Softanza, Zayn does this. This is the governance of the interface.
 
-**4. From a service to your own machine.** The agent, its knowledge and its AI model, when it has one, are files on a machine of the house. The machine itself can be declared, on Harobanda. Nothing in the design waits for a network. This is what local-first means, and what a sovereign agent on a sovereign machine is.
+**4. From a service to your own machine.** The agent, its knowledge and its AI model, when it has one, are files on a machine of the organisation. The machine itself can be declared, on Harobanda. Nothing in the design waits for a network. This is what local-first means, and what a sovereign agent on a sovereign machine is.
 
-**5. From rewriting to refining.** A change is a small step with a name: one fact added, one price replaced, one word given a meaning. It is shown with what it causes, before it lands. The Softanza site says it in one phrase: "a typed refinement on a declared point, reviewed through the cascade it causes, shown before it lands". Another book of this house, on refinement-oriented programming, is given to that idea.
+**5. From rewriting to refining.** A change is a small step with a name: one fact added, one price replaced, one word given a meaning. It is shown with what it causes, before it lands. The Softanza site says it in one phrase: "a typed refinement on a declared point, reviewed through the cascade it causes, shown before it lands". Another AYOUNI book, on refinement-oriented programming, is given to that idea.
 
 Five moves: knowledge, rules, interface, machine, refinement. What stays the same is you. You still design, you still decide, and the agent still asks before it does.
 
@@ -107,7 +107,7 @@ Read the first line against the last. From memory, about one program in three is
 
 Read the third line too. Three runs of the same condition gave three figures, ten programs apart. So a difference smaller than ten between two lines of this table says nothing.
 
-And a small model, the size that runs on a laptop? On {{n:bench.small.tasks}} tasks, it passed {{n:bench.small.cold}} from memory and {{n:bench.small.door}} through the door. The door gives names and examples. It does not give the reasoning that turns a task into a program. That is why this book keeps a small model for one narrow job, as chapter 13 said, and leaves the writing of programs to a person, or to a large model that holds the door.
+And a small model, the size that runs on a laptop? On {{n:bench.small.tasks}} tasks, it passed {{n:bench.small.cold}} from memory and {{n:bench.small.door}} through the door. The door gives names and examples. It does not give the reasoning that turns a task into a program. That is why this book keeps a small model for one narrow job, as chapter 15 said, and leaves the writing of programs to a person, or to a large model that holds the door.
 
 Here is the place of Aicha, then, on the day you build on Softanza. It does not write your program. It tells you, and any AI agent that writes for you, what the library holds, with the place and with a result that was computed. A programmer who builds on Softanza opens it first.
 
@@ -172,7 +172,7 @@ Zero is the only "done" there is. A coding agent that reports its work as finish
 
 ## Alone, or in a harness
 
-You can do all of this with a text editor and a terminal. One person, one folder, three commands. Chapter 22 built an agent that way in a day.
+You can do all of this with a text editor and a terminal. One person, one folder, three commands. Chapter 23 built an agent that way in a day.
 
 A team is another matter. Put five programmers and a dozen AI coding agents on one product, and new questions appear. Who does which part? How does work pass from one to the next? Where is a decision written, so that the next agent does not decide it again?
 
@@ -190,7 +190,7 @@ Softanza itself is built inside Takamba, and so was the program of this book.
 
 ## What I refused
 
-**I refused the program that no one read.** What a house knows is written as sentences that its own people can read, and a change names what it causes.
+**I refused the program that no one read.** What an organisation knows is written as sentences that its own people can read, and a change names what it causes.
 
 **I refused the name from memory.** A name in an answer on the library comes from the library's index, or the agent has none to give.
 
@@ -214,7 +214,7 @@ The field leads on writing. A large model writes a whole program in a minute, in
 
 The field leads on tools. Its coding agents live inside every editor, with years of integrations. Aicha is a command in a terminal.
 
-Aicha leads on names that exist, on results that were computed, and on a verdict that a machine can read. And it leads on what the work becomes: knowledge and rules that the house itself can read, in place of a program that its own house could not read.
+Aicha leads on names that exist, on results that were computed, and on a verdict that a machine can read. And it leads on what the work becomes: knowledge and rules that the organisation itself can read, in place of a program that its own organisation could not read.
 
 ## Where it stands
 
@@ -228,6 +228,6 @@ What do you do? Before you read on, choose between three moves. Accept the agent
 
 The third. The first ignores the judge. The second is the tempting one, and it is the one this book was written against: the golden question is the owner's promise, and an agent that rewrites the promise to match its change has judged itself.
 
-Now the part that I leave to you. The command cannot know which of the two sentences is right, 450 or 500: the true price of tea is outside the folder. A person of the house rules, the folder is corrected on one side, and the next compilation ends with 0. Write the three lines of that script in the language you use. What does it print for the person? And in your house, who is that person?
+Now the part that I leave to you. The command cannot know which of the two sentences is right, 450 or 500: the true price of tea is outside the folder. A person of the organisation rules, the folder is corrected on one side, and the next compilation ends with 0. Write the three lines of that script in the language you use. What does it print for the person? And in your organisation, who is that person?
 
 The next chapter takes the second moment: the day it runs, with Aicha inside your product.

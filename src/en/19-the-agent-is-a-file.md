@@ -1,15 +1,15 @@
 ---
 id: the-agent-is-a-file
 part: 5
-number: 18
-title: The agent is a file
+number: 19
+title: The agent declares itself
 subject: agent
 stage:
   built: "the agent's file judged word by word: its name, its kind, what it covers, whether its acts can be undone, what it does not do; a refusal for each of these left unsaid; an act done only when a file of its own declares it; a request for an excluded act answered in the owner's words"
   designed: "what an act declared irreversible requires before it is done; the charter's lines bound to acts"
-  next: "the agent files of a house reviewed by the people who answer for the agent"
+  next: "the agent files of an organisation reviewed by the people who answer for the agent"
 status: draft
-research: research/ch18.md
+research: research/ch19.md
 ---
 
 An agent, in this book, is declared in a file before it is anything else. The file says who the agent is, what it covers, whether what it does can be undone, and what it does not do. In this chapter I read that file as a contract. I show the refusal for each thing left unsaid, the answer to a request for an excluded act, and the second file that every act needs. I end on a refusal that the owner wrote and the program missed.
@@ -86,9 +86,9 @@ The agent's file says what it does not do. What it may do is declared one act at
 ```file samples/market/skills/note-a-price.zpia
 ```
 
-Five lines for the act of chapter 17. It has its own name, which is the name of its conversation in `dialogues/`. It has its own coverage: what the act does, and on whose word. And it has its own reversibility: what a yes wrote can be taken back on a second yes, as chapter 17 showed, so the act is `reversible`.
+Five lines for the act of chapter 18. It has its own name, which is the name of its conversation in `dialogues/`. It has its own coverage: what the act does, and on whose word. And it has its own reversibility: what a yes wrote can be taken back on a second yes, as chapter 18 showed, so the act is `reversible`.
 
-The rule is strict. A conversation of `dialogues/` with no file of the same name in `skills/` is refused, and the agent cannot do the act. Chapter 6 showed the sentence on a shop's folder.
+The rule is strict. A conversation of `dialogues/` with no file of the same name in `skills/` is refused, and the agent cannot do the act. Chapter 7 showed the sentence on a shop's folder.
 
 ::: plate An act that no file declares
 ```aicha
@@ -170,6 +170,6 @@ Here is why. The program finds a refusal by the act it names, and reads that act
 
 The repair is the owner's, and it is small: one refusal on each line. With "sells nothing" and "takes no order" on two lines, the same question gets the answer: "That is something I do not do: takes no order." It was run so, on a copy of the folder.
 
-The unfinished part is the rule. One act for each line is easy to teach, and the check accepts a line that holds two. Should it refuse one? A line with "and" in it is not always two refusals. I have left the check silent and the rule in this chapter, until a house shows me which way its owners write.
+The unfinished part is the rule. One act for each line is easy to teach, and the check accepts a line that holds two. Should it refuse one? A line with "and" in it is not always two refusals. I have left the check silent and the rule in this chapter, until an organisation shows me which way its owners write.
 
 The next chapter leaves the folder for the machine it runs on, and the four other declarations that stand around an agent.

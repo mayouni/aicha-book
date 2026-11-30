@@ -17,12 +17,12 @@ series: Fourth of the AYOUNI books
 cover_ground: white
 cover_subtitle_width: 560
 
-# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13, 17, 25 and 26).
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 15, 18, 25 and 26).
 back_blurb:
   - "An enterprise that puts AI to work is asked to hand what it knows to a large AI model. The model writes the likeliest answer, and the answer has no line to point to."
-  - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** A house writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
+  - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** An organisation writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
   - "## What Aicha is"
-  - "**Aicha is the governed AI agent of the Softanza platform: one program of a few megabytes and one folder of text.** A small language model, admitted by a court on the house's own lines, comes last and only names. The agent writes nothing before a person says yes, and it runs on the house's own machine. It answers a programmer on the Softanza library with a definition and an example it ran, and it answers another program with data: each fact, its place and its source."
+  - "**Aicha is a governed AI agent that you can take alone: one program of a few megabytes and one folder of text.** A small AI model, admitted by a test on the organisation's own sentences, comes last and only names. The agent writes nothing before a person says yes, and it runs on the organisation's own machine. It answers a programmer on the Softanza library with a definition and an example it ran, and it answers another program with data: each fact, its place and its source."
   - "## Who it is for"
   - "Whoever must put AI into an enterprise or a critical system and answer for it: the architect, the knowledge engineer, the crafter who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
 back_runs: "Every conversation in this book was run, and the agent's answer is printed as it gave it."
@@ -32,66 +32,81 @@ back_licence: "Proof copy · CC BY-NC-ND 4.0"
 back_free: "Free to read, in every form"
 back_url: "https://mayouni.github.io/ayouni/books/aicha/en/"
 
-# The spine: the chapters that can be read alone, one from each part (proposed).
-spine: [1, 4, 9, 13, 17, 20]
+# The spine: the chapters that can be read alone, one from each of the first six parts (proposed).
+spine: [1, 5, 11, 15, 18, 21]
+
+# The plan (PLAN-06, on the author's reading of the contents, 30 November 2026): an introduction that sets the scene, then
+# nine parts. A part's title names what the part gives, and `says` is the one sentence that says what the part says; a
+# chapter's sentence is its principle, read by the build. The contents print both, so that the contents alone give a first
+# reading of the whole book (the writing framework's commitment C13).
+introduction: [0, An AI you can answer for]
 
 parts:
   - number: 1
-    title: The Wrong Way
+    title: The Idea
+    says: "Programmatic Intelligence computes an answer from what the people of an organisation wrote down, and Aicha is the agent that works this way, with one program and one folder."
     chapters:
       - [1, What Programmatic Intelligence is]
       - [2, The model that guesses]
       - [3, An agent in one folder]
+      - [4, "Aicha, and Softanza around it"]
   - number: 2
-    title: Knowledge Engineering
+    title: The Knowledge
+    says: "An organisation writes what it knows as plain sentences; the program compiles them into a graph, answers from it with the fact, its file and its line, and quotes the organisation's texts whole: this is knowledge engineering."
     chapters:
-      - [4, Sentences cut in three]
-      - [5, Three laws on relations]
-      - [6, The knowledge compiles]
-      - [7, The graph answers]
-      - [8, "A semantic layer, where retrieval was"]
+      - [5, Sentences cut in three]
+      - [6, Three laws on relations]
+      - [7, The knowledge compiles]
+      - [8, The graph answers]
+      - [9, "A semantic layer, where retrieval was"]
+      - [10, Texts quoted whole]
   - number: 3
-    title: The Domain Language Model
+    title: The Language
+    says: "The agent speaks the language of one organisation, its names, its relations and the words its people use, written as data: this is the Domain Language Model."
     chapters:
-      - [9, A language of the domain]
-      - [10, The words people use]
-      - [11, A language is data]
-      - [12, Texts quoted whole]
+      - [11, A language of the domain]
+      - [12, The words people use]
+      - [13, A language is data]
   - number: 4
-    title: Small Models Under a Court
+    title: The Engines
+    says: "An answer is computed by engines: exact methods, the kind a first course teaches, do almost all the work; a small AI model is asked last, one closed question, once a test, which the program calls a court, has admitted it; and among several folders a count chooses who answers."
     chapters:
-      - [13, The model comes last]
-      - [14, The court of a folder]
-      - [15, Routing among folders]
-      - [16, Algorithms before models]
+      - [14, Algorithms before models]
+      - [15, The model comes last]
+      - [16, The court that admits a model]
+      - [17, Routing among folders]
   - number: 5
-    title: Governance
+    title: The Governance
+    says: "Nothing is done before a governed actor, a person or someone that a person entitled, says yes; what the agent may do, the software around it and the machine under it are each written in a file that the organisation holds, and that makes the organisation sovereign over its agent."
     chapters:
-      - [17, Nothing before the yes]
-      - [18, The agent is a file]
-      - [19, The declared stack]
-      - [20, Sovereignty in six megabytes]
+      - [18, Nothing before the yes]
+      - [19, The agent declares itself]
+      - [20, The declared stack]
+      - [21, Sovereignty in six megabytes]
   - number: 6
-    title: Wise Coding
+    title: The Craft
+    says: "With every piece in place, an agent is built in a day of Wise Coding, in which the program asks and the person answers; people then reach it by typing, by voice, by a picture, or from a page in their browser."
     chapters:
-      - [21, Wise Coding against vibe coding]
-      - [22, Designing an agent in a day]
-      - [23, "Hearing, reading, speaking, serving"]
+      - [22, Wise Coding]
+      - [23, Designing an agent in a day]
+      - [24, "Hearing, reading, speaking, serving"]
   - number: 7
-    title: Coding and Agentic Systems
+    title: The Adoption
+    says: "Aicha is adopted at two moments, beside the programmer on the day you build and inside the product on the day it runs, as one agent or as the entry to a fleet of agents; three real projects, a robotics company, a sales team on the road and an NGO, show where its rules come from."
     chapters:
-      - [24, "Aicha, and Softanza around it"]
       - [25, Coding with Aicha]
       - [26, Aicha inside your product]
       - [27, From one agent to a fleet]
+      - [28, Three real projects]
   - number: 8
-    title: Roots and Field
+    title: The Field
+    says: "Most AI agents are built from one known list of parts; Aicha gives its own answer to each of them, and the research behind those answers is dated in Softanza's public code."
     chapters:
-      - [28, Born in three real projects]
       - [29, "An agent, part by part"]
       - [30, "The research, dated"]
   - number: 9
     title: The Evidence
+    says: "The claims of this book rest on runs, on guards that must notice a deliberate fault, on a campaign and on dated measures, and a reader can take each of them again."
     chapters:
       - [31, Guards and deliberate faults]
       - [32, The campaign in four languages]

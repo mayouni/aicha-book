@@ -1,7 +1,7 @@
 ---
 id: a-language-is-data
 part: 3
-number: 11
+number: 13
 title: A language is data
 subject: language
 stage:
@@ -9,14 +9,14 @@ stage:
   designed: "a way for the owner to write how a relation is said, where the plain order of a fact reads badly"
   next: "a folder in a language this desk does not read, written and judged by its own speakers"
 status: draft
-research: research/ch11.md
+research: research/ch13.md
 ---
 
 A language, for this program, is data: two files in the folder, one for the words the agent reads and one for the sentences it says. In this chapter I show a market that speaks French, a pharmacy that speaks Spanish and a bakery that speaks Arabic, all run by the same program, which knows none of the three. I open the two files. I show what the folder must give and what the check refuses. I end on a French sentence that is correct in its facts and wrong in its grammar.
 
 ## The field
 
-The field's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the field calls the second kind low-resource languages. A house that works in one of those has little say in how the model reads and writes it.
+The field's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the field calls the second kind low-resource languages. An organisation that works in one of those has little say in how the model reads and writes it.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
 
@@ -33,7 +33,7 @@ The French market's file is the market's file of chapter 3, in French, with one 
 
 `speaks: fr`. The program reads English by itself: its small words, its question forms and its sentences are inside it. For any other value of `speaks`, the folder must give the two files, and a folder that names a language and gives neither is refused, with a sentence that names both: `lexicon/reading.txt`, the words the agent reads, and `persona/sentences.txt`, what the agent says.
 
-The knowledge needs nothing special. It was always the house's words.
+The knowledge needs nothing special. It was always the organisation's words.
 
 ```file samples/marche/knowledge/marche.zknw 9-14
 ```
@@ -47,7 +47,7 @@ Facts of three parts, in French, with their accents and their apostrophes. The r
 
 Seven of its lines. Each begins with a key that the program knows, and gives the French words for it.
 
-`small` is the list of chapter 10: the words that carry no name and no relation. `what-is` gives the ways to ask what a thing is, and `about` the ways to ask for everything on a name. `articles` lists what may stand before a name, so that "le pain" is also found as "pain". `ask-first` gives the words that open a question wanting a yes. Then come the words of a conversation: what counts as a yes, as a no.
+`small` is the list of chapter 12: the words that carry no name and no relation. `what-is` gives the ways to ask what a thing is, and `about` the ways to ask for everything on a name. `articles` lists what may stand before a name, so that "le pain" is also found as "pain". `ask-first` gives the words that open a question wanting a yes. Then come the words of a conversation: what counts as a yes, as a no.
 
 The rules of the last chapter are untouched. Small words are set aside, a name is found without its article, a question that opens on a listed word wants a yes. The rules are the program's, and their words are now the folder's.
 
@@ -137,7 +137,7 @@ Nothing in the program was changed for any of these folders. That is the claim o
 
 ## What I refused
 
-**I refused a language inside the program, beyond the first.** English is there because the program had to start somewhere. Every other language is a folder's, so that a house whose language has few written pages is served exactly as well as one whose language has billions.
+**I refused a language inside the program, beyond the first.** English is there because the program had to start somewhere. Every other language is a folder's, so that an organisation whose language has few written pages is served exactly as well as one whose language has billions.
 
 **I refused translation.** The agent does not translate a question into English to read it, or an answer from English to say it. A French fact is read and said in French. A translated answer is a generated one.
 
@@ -190,4 +190,4 @@ It is wrong for a reason that is the design itself. The program says a fact in t
 
 What would you do? You could write the fact differently, so that its plain order reads well. You could ask for a line in the persona that says how this relation is spoken. Or you could accept the sentence as it is, as a clerk's note that everyone understands. The second is designed and not built, and I have not chosen its form: a sentence for each relation is simple, and it is one more file to keep true.
 
-The next chapter turns from facts to the house's documents: how a passage is found, and why it is quoted whole or not at all.
+The next part names the engines that compute an answer: exact methods first, then the one place where this program lets a model speak, last and under a court.

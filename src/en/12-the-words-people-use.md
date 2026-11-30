@@ -1,7 +1,7 @@
 ---
 id: the-words-people-use
 part: 3
-number: 10
+number: 12
 title: The words people use
 subject: words people use
 stage:
@@ -9,10 +9,10 @@ stage:
   designed: "a report, from the transcripts, of the words people used and the folder did not read"
   next: "the reading rules of a third and a fourth language written by people who speak them"
 status: draft
-research: research/ch10.md
+research: research/ch12.md
 ---
 
-The words people use are never quite the words a house wrote, and this chapter reads how the program gets from the first to the second. I show the rules, one at a time: the small words it sets aside, the forms of a name, the forms of a verb, the questions that want a yes. I show where the rules stop, and what the program says there. I end on a plural it does not read.
+The words people use are never quite the words an organisation wrote, and this chapter reads how the program gets from the first to the second. I show the rules, one at a time: the small words it sets aside, the forms of a name, the forms of a verb, the questions that want a yes. I show where the rules stop, and what the program says there. I end on a plural it does not read.
 
 ## The field
 
@@ -48,7 +48,7 @@ No line of unread words is printed: everything outside the name and the relation
 
 ## The forms of a name
 
-A name is found as the house wrote it, and in three other forms: without its article, with a final s, and by any word the lexicon gives it.
+A name is found as the organisation wrote it, and in three other forms: without its article, with a final s, and by any word the lexicon gives it.
 
 ::: plate A name without its article
 ```aicha
@@ -78,7 +78,7 @@ exit: 0
 In words: The agent is asked who runs "the spice stalls". It finds the spice stall and answers.
 :::
 
-Both found, and the answer says the name as the house wrote it. These forms are not tried one after the other against the question. When the graph is built, each form of each name is put into the index of chapter 7, and the words of the question are looked up there.
+Both found, and the answer says the name as the organisation wrote it. These forms are not tried one after the other against the question. When the graph is built, each form of each name is put into the index of chapter 8, and the words of the question are looked up there.
 
 A name is a whole word, or whole words. "Stall" inside "stalls" was found because the final s is a listed form. "Pit" would not be found inside "pitch".
 
@@ -142,11 +142,11 @@ In words: The agent is asked whether Amina runs the spice stall. It says that no
 
 The program does not say no. Nothing in the file says that a stall has one keeper, or that a person runs one stall. Amina could run two. So it says what is true: no fact says so. And it gives the two facts a person needs to conclude.
 
-This matters more than it looks. An agent that turns "I have no such fact" into "no" has invented a fact about the house. In a register of accounts or of medicines, that invented no is an error with consequences. The program keeps the absence of a fact apart from a no, on every question.
+This matters more than it looks. An agent that turns "I have no such fact" into "no" has invented a fact about the organisation. In a register of accounts or of medicines, that invented no is an error with consequences. The program keeps the absence of a fact apart from a no, on every question.
 
 ## The lexicon, again
 
-The last source of forms is the owner. Chapter 8 read the lexicon as the place where meaning is fixed. For the reading, it is one more list of forms.
+The last source of forms is the owner. Chapter 9 read the lexicon as the place where meaning is fixed. For the reading, it is one more list of forms.
 
 ::: plate A word the owner gave to a relation
 ```aicha
@@ -162,7 +162,7 @@ exit: 0
 In words: The agent is asked who owns the cloth stall. It reads "owns" as "runs", as the owner's lexicon says, and answers.
 :::
 
-The market's owner decided that "owns" means `runs` at this market. Another market would not: a stall may be owned by one family and run by another. The rule for English verbs is the program's. What "owns" means is the house's.
+The market's owner decided that "owns" means `runs` at this market. Another market would not: a stall may be owned by one family and run by another. The rule for English verbs is the program's. What "owns" means is the organisation's.
 
 ## What I refused
 
@@ -213,6 +213,6 @@ In words: The agent is asked who runs "the bakeries". It does not read the word,
 
 "Bakery" with a final s is "bakerys", and nobody writes that. You have two repairs. The owner's: one line in the lexicon, `the bakeries = the bakery`. The program's: a rule that a name ending in y takes "ies". Which would you choose?
 
-The second repairs every folder at once, and it is English only: in French the plural of "journal" is "journaux", and in Arabic a plural can change the inside of the word. The first is one line for one name, in any language, written by someone who knows the word. I have added no plural rule since the final s. The unfinished question is where the line falls between what a program should know of a language and what a house should say of its own words.
+The second repairs every folder at once, and it is English only: in French the plural of "journal" is "journaux", and in Arabic a plural can change the inside of the word. The first is one line for one name, in any language, written by someone who knows the word. I have added no plural rule since the final s. The unfinished question is where the line falls between what a program should know of a language and what an organisation should say of its own words.
 
 The next chapter takes the same reading to French, Spanish and Arabic, where the program knows nothing by itself and the folder says everything.

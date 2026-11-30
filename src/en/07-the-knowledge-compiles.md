@@ -1,15 +1,15 @@
 ---
 id: the-knowledge-compiles
 part: 2
-number: 6
+number: 7
 title: The knowledge compiles
 subject: knowledge compiles
 stage:
   built: "one command in three stages: every entry judged, alone and against the others; the knowledge built into a graph; the golden questions asked, with exit code 1 when one is answered differently; a refusal for each fault, with its code, its place and its repair"
   designed: "the list of the facts that no golden question reaches; the refusals ordered so that the one that hides others comes first"
-  next: "the compilation run by a house on every change of its folder, before the agent is put back to work"
+  next: "the compilation run by an organisation on every change of its folder, before the agent is put back to work"
 status: draft
-research: research/ch06.md
+research: research/ch7.md
 ---
 
 The knowledge compiles: before the first question, one command judges every entry of the folder, builds the graph and asks the questions the owner wrote down. In this chapter I run that command on three folders. The first compiles. The second is refused for seven faults, and I read each. The third is accepted and does not compile, because the knowledge and the owner's questions disagree. I end on what the compilation leaves to the crafter's own eye.
@@ -56,7 +56,7 @@ Second, the knowledge is built into a graph. The eighteen facts became eighteen 
 
 Third, the golden questions are asked. The market's owner wrote nine questions, each with the answer it must get. The program asked all nine and compared each answer with what was written, to the letter.
 
-The exit code tells the three outcomes apart. It is 0 when the folder compiles, 2 when the folder is refused, and 1 when the folder is accepted and a golden question is answered differently. A house that changes one fact runs this command and reads one number.
+The exit code tells the three outcomes apart. It is 0 when the folder compiles, 2 when the folder is refused, and 1 when the folder is accepted and a golden question is answered differently. An organisation that changes one fact runs this command and reads one number.
 
 ## What a knowledge file may not hold
 
@@ -136,7 +136,7 @@ In words: The program compiles a shop's folder. It accepts the entries and build
 
 Accepted, and it does not compile. Every file is well formed. The knowledge says 500 francs, and the owner's question expects 450.
 
-Which is wrong? The program does not say, and it cannot know. Either the price went up and nobody corrected the question, or someone typed the price badly. Both are the house's facts. What the program knows is that the two disagree, and that an agent put to work in this state would give a customer an answer its owner did not expect.
+Which is wrong? The program does not say, and it cannot know. Either the price went up and nobody corrected the question, or someone typed the price badly. Both are the organisation's facts. What the program knows is that the two disagree, and that an agent put to work in this state would give a customer an answer its owner did not expect.
 
 A golden question is a sentence of the conversation, written in advance. The set of them is the owner's description of what the agent must say. The first two stages make the knowledge coherent with itself. This one makes it coherent with the people it will speak to.
 
@@ -194,7 +194,7 @@ exit: 0
 In words: The program asks the market's nine golden questions and finds each answered as written.
 :::
 
-Read the nine against the file of chapter 4. Which facts does no question touch? The day the market closes is one. Change `friday` to `sunday` in the knowledge, compile, and the folder compiles: nothing held that fact to an expected answer.
+Read the nine against the file of chapter 5. Which facts does no question touch? The day the market closes is one. Change `friday` to `sunday` in the knowledge, compile, and the folder compiles: nothing held that fact to an expected answer.
 
 The last question is the weather. Its written answer is the refusal. A golden question may hold what the agent must not answer, and that is as much a part of the conversation as the rest.
 

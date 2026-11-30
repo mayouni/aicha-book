@@ -1,18 +1,18 @@
 ---
 id: texts-quoted-whole
-part: 3
-number: 12
+part: 2
+number: 10
 title: Texts quoted whole
 subject: texts
 stage:
-  built: "the house's documents read as passages, each with its document's title, its file and its line; a passage given whole when no fact answers and the question holds two of its words; the step named text, so that a quotation is never taken for a fact"
+  built: "the organisation's documents read as passages, each with its document's title, its file and its line; a passage given whole when no fact answers and the question holds two of its words; the step named text, so that a quotation is never taken for a fact"
   designed: "a stricter rule for a question that names something the knowledge holds; a yes or a no said from a passage that states one"
-  next: "the procedures of a house, a hundred pages of them, quoted to the people who must follow them"
+  next: "the procedures of an organisation, a hundred pages of them, quoted to the people who must follow them"
 status: draft
-research: research/ch12.md
+research: research/ch10.md
 ---
 
-Texts are the larger part of what a house knows: its rules, its procedures, its notices. This chapter reads what the program does with them. It cuts nothing and rewrites nothing. It finds the passage that holds the question's words and gives it whole, with the document's title, its file and its line. I show how a passage is found, when it is refused, and why facts come first. I end on a rule of the market that answers a question without the agent saying yes or no.
+Texts are the larger part of what an organisation knows: its rules, its procedures, its notices. This chapter reads what the program does with them. It cuts nothing and rewrites nothing. It finds the passage that holds the question's words and gives it whole, with the document's title, its file and its line. I show how a passage is found, when it is refused, and why facts come first. I end on a rule of the market that answers a question without the agent saying yes or no.
 
 ## The field
 
@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A passage of the house's texts is given whole, with its document and its line, when no fact answers; it is never rewritten, shortened or joined to another.**
+**A passage of the organisation's texts is given whole, with its document and its line, when no fact answers; it is never rewritten, shortened or joined to another.**
 
 ## A text is paragraphs
 
@@ -53,7 +53,7 @@ In words: The agent is asked when the elders announce the feast days. It quotes 
 
 Quoted whole. The answer to the question is the second sentence, and the program gives the first too: it does not cut a paragraph, because it cannot know which sentence the person needs. The reader of the answer does what a reader of the rules would do.
 
-The sentence opens with "I found this in". The agent does not say that the elders announce the feast days one week before. It says that the market's rules say so, at line 7. The difference is the difference between a fact the house wrote as knowledge and a document the house keeps. The step says it too: `text`.
+The sentence opens with "I found this in". The agent does not say that the elders announce the feast days one week before. It says that the market's rules say so, at line 7. The difference is the difference between a fact the organisation wrote as knowledge and a document the organisation keeps. The step says it too: `text`.
 
 A word of the question is found in a passage as a whole word, with or without a final s, as a name is.
 
@@ -77,7 +77,7 @@ There is one case where a single word counts: when the same word also stands in 
 
 ## Facts first
 
-The program goes to the texts only when the knowledge has no answer. A question about who runs a stall is answered from an edge, whatever the documents say about stalls. Chapter 13 gives the whole order of the steps, and this is the second of them.
+The program goes to the texts only when the knowledge has no answer. A question about who runs a stall is answered from an edge, whatever the documents say about stalls. Chapter 15 gives the whole order of the steps, and this is the second of them.
 
 The order is a rule of governance. A fact was written as knowledge, compiled, held to the laws and to the golden questions. A passage was written as prose, for people, and nothing checked it against the rest. So the fact wins, and the passage is marked for what it is.
 
@@ -87,11 +87,11 @@ A question in which the program read a relation asks for a fact, and one word sh
 
 `texts/` holds files that end in `.txt` or `.md`. The folder made to be refused in chapter 3 holds a PDF there, and the check says: "texts/ holds files of these kinds: .txt .md. Rename this file, or move it out."
 
-A house's documents are in many formats, and turning them into text is real work. I have kept it outside this program. A document becomes a text of the folder when a person has read the result and agrees that it says what the document says. A page turned into text by a machine, with a table gone wrong and a heading lost, would be quoted with the same confidence as a clean one.
+An organisation's documents are in many formats, and turning them into text is real work. I have kept it outside this program. A document becomes a text of the folder when a person has read the result and agrees that it says what the document says. A page turned into text by a machine, with a table gone wrong and a heading lost, would be quoted with the same confidence as a clean one.
 
 ## What I refused
 
-**I refused the summary.** A rule of the house said in other words is another rule. The passage is given as written.
+**I refused the summary.** A rule of the organisation said in other words is another rule. The passage is given as written.
 
 **I refused to join two passages.** Two paragraphs from two documents, set side by side in one answer, read as one statement that nobody wrote. The program gives one passage.
 
@@ -113,11 +113,11 @@ The field leads on answers that span. A question whose answer is half in one doc
 
 The field leads on formats. Its tools read a scanned page, a table, a figure. A text of the folder is a text.
 
-Aicha leads on the quotation. What the person reads is what the house wrote, with the place to check it. It leads on the mark: a quotation is never dressed as knowledge. And it leads on what it does not do to a text, which is everything a careful clerk would not do either.
+Aicha leads on the quotation. What the person reads is what the organisation wrote, with the place to check it. It leads on the mark: a quotation is never dressed as knowledge. And it leads on what it does not do to a text, which is everything a careful clerk would not do either.
 
 ## Where it stands
 
-The texts are read as passages and quoted whole under the rule of two words. A stricter rule for a question that names something the knowledge holds is designed: chapter 8 ended on the plate that asks for it.
+The texts are read as passages and quoted whole under the rule of two words. A stricter rule for a question that names something the knowledge holds is designed: chapter 9 ended on the plate that asks for it.
 
 ## In your hands
 
@@ -141,4 +141,4 @@ Is that right? For this question, a person would have liked "No", then the passa
 
 So the unfinished part is a narrow one. Where a passage states a rule in a form the program can check, a "cannot" or a "must", should the agent say the no and then quote? I have designed it and held it back, because the two-days case must be kept out of it first. Until then the agent quotes, and the person reads.
 
-The next part opens the one place where this program lets a model speak: last, on one task, and under a court.
+The next part reads the folder as a language: what it means to say that an organisation has a language model of its own, with no neural network in it.

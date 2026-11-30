@@ -1,18 +1,18 @@
 ---
 id: routing-among-folders
 part: 4
-number: 15
+number: 17
 title: Routing among folders
 subject: routing
 stage:
   built: "several folders side by side and one head: each folder reads a line by its own names, relations, acts and texts, the one that reads the most answers, and every count is printed; a tie is said, a refused folder scores nothing, a line no folder reads is refused; the head measured on every golden question of the folders it stands over"
   designed: "one line answered by two folders together; a folder that passes a question to another by name; a head that learns from the lines it sent wrongly"
-  next: "the folders of one house, each kept by the department that owns its knowledge, behind one head"
+  next: "the folders of one organisation, each kept by the department that owns its knowledge, behind one head"
 status: draft
-research: research/ch15.md
+research: research/ch17.md
 ---
 
-Routing is the choice of who answers. A house of any size has several bodies of knowledge, each with its owner, and a line has to reach the right one. In this chapter I put several folders side by side under one head. I show how the head chooses, with the count it prints. I show a tie, a refused folder and a line that belongs to none. I give the measure of the head on every golden question of the folders, and beside it the measure of a model given the same task.
+Routing is the choice of who answers. An organisation of any size has several bodies of knowledge, each with its owner, and a line has to reach the right one. In this chapter I put several folders side by side under one head. I show how the head chooses, with the count it prints. I show a tie, a refused folder and a line that belongs to none. I give the measure of the head on every golden question of the folders, and beside it the measure of a model given the same task.
 
 ## The field
 
@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A line goes to the folder that reads the most of it, by each folder's own reading, and every count is printed.**
+**When an organisation keeps several folders, a question goes to the folder that reads the most of it, by each folder's own reading; every count is printed, and no model takes part in the choice.**
 
 On 29 November 2026 I described the agent's models in three words, as typed: "curated and aut-routed". Curated is the court of the last chapter. Routed by itself is this one, and the routing needs no model.
 
@@ -53,7 +53,7 @@ So the head has no description of the folders and nothing to keep up to date. A 
 
 Then the chosen folder answers, exactly as if it had been asked alone: under its own persona, with its fact, its line and its step.
 
-## Other houses, other languages
+## Other organisations, other languages
 
 The same head stands over the four folders of chapter 32's campaign: a school and a cooperative in English, a pharmacy in Spanish, a bakery in Arabic.
 
@@ -91,7 +91,7 @@ Refused, by the head this time. No folder is chosen by default. A system that se
 
 Look at the folder marked `refused` on every head line of this chapter. The folder made to be refused in chapter 3 stands among the six, and it scores nothing and is said. A folder that does not pass its check answers nobody, alone or among others.
 
-When no folder reads a line and one of them has a model that its court upheld, that folder's model is asked to name the line, as in chapter 13. This is the gate, and it is the only place where a model takes part in the routing: after every folder's own reading has given nothing.
+When no folder reads a line and one of them has a model that its court upheld, that folder's model is asked to name the line, as in chapter 15. This is the gate, and it is the only place where a model takes part in the routing: after every folder's own reading has given nothing.
 
 ## The measure
 
@@ -167,8 +167,8 @@ In words: The head is given the twenty-four golden questions of the six sample f
 
 Read the head line. Two folders scored 8: the bakery's and the market's. Both know the bakery and the village, and both hold the relation. The head says that two read it equally, and takes the first by name.
 
-Was it wrong? The question was written in the market's golden questions, so the measure counts it as the market's. But ask the bakery's folder, and it gives the same answer from the same two facts: its knowledge holds both lines. Two houses of knowledge hold the same truth.
+Was it wrong? The question was written in the market's golden questions, so the measure counts it as the market's. But ask the bakery's folder, and it gives the same answer from the same two facts: its knowledge holds both lines. Two bodies of knowledge hold the same truth.
 
-So what should a head do with a real tie? Take the first, as it does, and say so. Ask the person which house they mean. Or let both answer and check that they agree, which would turn a tie into a test of the two folders against each other. I find the third the most interesting and it is the furthest from built. The count that makes the tie visible is the part that exists.
+So what should a head do with a real tie? Take the first, as it does, and say so. Ask the person which organisation they mean. Or let both answer and check that they agree, which would turn a tie into a test of the two folders against each other. I find the third the most interesting and it is the furthest from built. The count that makes the tie visible is the part that exists.
 
-The next chapter gathers the methods that have done the work so far, none of them learned, and names them.
+The next part goes back to the agent as a thing that acts: what it may write, on whose word, and what stands around it.

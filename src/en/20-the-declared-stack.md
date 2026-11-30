@@ -1,15 +1,15 @@
 ---
 id: the-declared-stack
 part: 5
-number: 19
+number: 20
 title: The declared stack
 subject: declared stack
 stage:
   built: "five declarations around one agent, each judged by its own program on 29 November 2026: the program in Haro, the machine in Harobanda, the chat page in Zayn, the site and this book in Prosa, the first part of this book in Minwel; what three of those verdicts changed"
-  designed: "the box built from its declaration and started with an agent in it; the chat page served to the other machines of a house through a declared network; the person at the page proven to the house"
-  next: "one house running its agent on its declared box, with the five verdicts kept beside the folder"
+  designed: "the box built from its declaration and started with an agent in it; the chat page served to the other machines of an organisation through a declared network; the person at the page proven to the organisation"
+  next: "one organisation running its agent on its declared box, with the five verdicts kept beside the folder"
 status: draft
-research: research/ch19.md
+research: research/ch20.md
 ---
 
 The declared stack is what stands around an agent of this book: a language, a machine, a law of interfaces, a law of text and a law of instruction, each written as data and each judged by a program. In this chapter I go round the five. For each I show the declaration and its verdict, as given on one day. Three verdicts were refusals, and I say what each refusal changed: in the agent, in the site, in this book.
@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**Each layer around the agent is declared as data and judged by a program before it runs; what a layer does not declare, it does not have.**
+**Each layer around the agent, the language it is written in, the machine it runs on, its screens, its texts and its lessons, is declared as data and judged by a program before it runs; what a layer does not declare, it does not have.**
 
 On 29 November 2026 I wrote the five names in one sentence, as typed: "security is better governed since Aicha and all it's AI agents can be hosted on Harobanda, the decalred machine, writen in Haro, the declared languge, and verified by Zayn if they touch UI, Prosa to write text in a mastered style and Minwel to convey meaning always in didactic way!" The library's note on agents gives the reason behind all five: "We will not build safe agents. We will build a safe world, and let ordinary agents loose inside it."
 
@@ -30,7 +30,7 @@ On 29 November 2026 I wrote the five names in one sentence, as typed: "security 
 
 The program of this book is one file written in Haro, the foundational language of the Softanza family. A world is declared in Haro, a court made from that declaration judges every sentence, and a refusal is named. The runtime that runs the program is one file, of {{n:runtime.megabytes}} megabytes.
 
-For the agent, that means three things a house can check. The program is text, {{n:program.lines}} lines of it, and can be read. It needs nothing installed beside its runtime. And every guard of chapter 31 is itself a Haro program that calls the agent's own functions.
+For the agent, that means three things an organisation can check. The program is text, {{n:program.lines}} lines of it, and can be read. It needs nothing installed beside its runtime. And every guard of chapter 31 is itself a Haro program that calls the agent's own functions.
 
 ## The machine: Harobanda
 
@@ -61,15 +61,15 @@ It did not, at first. The first declaration was honest about the page as it was:
 
 The finding was true of the agent, and of more than the page. Every act of every folder in this book is declared `reversible`, and a fact written on a yes could only be written over. The declaration of the act and the behaviour of the program disagreed, and nothing in the agent's own guards said so. A law written for interfaces found it.
 
-So the way back was built the same day: the undo of chapter 17, with its own yes. The page offers it after each act. The declaration now says what the page does, and the verifier's answer is one line: clean, at level 2, against version 3.17 of the law.
+So the way back was built the same day: the undo of chapter 18, with its own yes. The page offers it after each act. The declaration now says what the page does, and the verifier's answer is one line: clean, at level 2, against version 3.17 of the law.
 
 ## The text: Prosa
 
-Prosa is the family's law for written text. A style is declared, and a court refuses every sentence the declaration forbids, by name. The pages of the Aicha site and the chapters of this book are each bound to the style of their house by a declaration.
+Prosa is the family's law for written text. A style is declared, and a court refuses every sentence the declaration forbids, by name. The pages of the Aicha site and the chapters of this book are each bound to the style of their organisation by a declaration.
 
-The site's first verdict was a list of errors of three kinds. Titles ran over the six words the house allows. A statement stood twice in the opening lines of a page. And one page used a word that the house's list of confusions flags for its nearness to another. Each was reworded, and the verdict now holds no error and no warning.
+The site's first verdict was a list of errors of three kinds. Titles ran over the six words the organisation allows. A statement stood twice in the opening lines of a page. And one page used a word that the organisation's list of confusions flags for its nearness to another. Each was reworded, and the verdict now holds no error and no warning.
 
-This book's first verdict was two warnings, both hedges, phrases that soften a claim: one in chapter 4, one in chapter 17. Both sentences were made to say what they meant.
+This book's first verdict was two warnings, both hedges, phrases that soften a claim: one in chapter 5, one in chapter 18. Both sentences were made to say what they meant.
 
 ## The instruction: Minwel
 
@@ -77,7 +77,7 @@ Minwel is the family's law for anything that teaches. A lesson declares its audi
 
 I declared the first part of this book: three chapters as three units, with what each defines, demonstrates and asks. The first verdict named real gaps. Five of the nine objectives had no exercise in which the reader produces an answer unaided. Seven were never practised again in a later chapter. The chapters told and showed, and asked too little.
 
-Six exercises were added, and you met them at the ends of chapters 1, 2 and 3: a chain to predict, a sentence of your own on the principle, three steps to name before reading, the four lacks recalled and linked, the entries of the folder set against them, a question put to the smallest folder. The court now passes twenty of its twenty-one mechanical rules, and the last is excused by name, with its reason: one objective returns in chapter 6, outside the part that was declared.
+Six exercises were added, and you met them at the ends of chapters 1, 2 and 3: a chain to predict, a sentence of your own on the principle, three steps to name before reading, the four lacks recalled and linked, the entries of the folder set against them, a question put to the smallest folder. The court now passes twenty of its twenty-one mechanical rules, and the last is excused by name, with its reason: one objective returns in chapter 7, outside the part that was declared.
 
 The court ends its report with a sentence I leave as it stands: "trial: none recorded. Nothing here says the artefact teaches." It is right. Whether these chapters teach is for readers to show.
 
@@ -109,14 +109,14 @@ Aicha leads on the form: the same three words at every layer, declared, judged, 
 
 ## Where it stands
 
-Five declarations stand around the agent, and each was judged on 29 November 2026. Building the box from its declaration and starting it with an agent inside is designed. So is a declared network through which the other machines of a house reach the chat page, and the proof of who is at the page.
+Five declarations stand around the agent, and each was judged on 29 November 2026. Building the box from its declaration and starting it with an agent inside is designed. So is a declared network through which the other machines of an organisation reach the chat page, and the proof of who is at the page.
 
 ## In your hands
 
-Go back to the machine's file and find the grant of inference. Suppose a house wants an agent with no model at all, whatever its folder says. Which line changes, and to what?
+Go back to the machine's file and find the grant of inference. Suppose an organisation wants an agent with no model at all, whatever its folder says. Which line changes, and to what?
 
 One word: the grant becomes a refusal. The folder may still name a model. On a machine that does not grant inference, the model stays a file on the disk, and you know from chapter 3 what the agent then says of it: it answers without it. Two declarations, the folder's and the machine's, and the stricter one holds.
 
-Now the unfinished part. The service of this box talks with the person at the box. A house will want the chat page on the desks of ten people, and that needs a network in the file: which machines, which port, and nothing else. Write the three things you would want that block to say, and the one thing you would want it to be unable to say. I have not written that block. It is the next declaration of this chapter, and it will be judged before it is trusted.
+Now the unfinished part. The service of this box talks with the person at the box. An organisation will want the chat page on the desks of ten people, and that needs a network in the file: which machines, which port, and nothing else. Write the three things you would want that block to say, and the one thing you would want it to be unable to say. I have not written that block. It is the next declaration of this chapter, and it will be judged before it is trusted.
 
-The next chapter counts what a house owns at the end: the files, the bytes, and the things nobody can take away.
+The next chapter counts what an organisation owns at the end: the files, the bytes, and the things nobody can take away.

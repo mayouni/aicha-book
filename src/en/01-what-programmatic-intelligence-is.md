@@ -7,18 +7,18 @@ subject: Programmatic Intelligence
 stage:
   built: "one program of {{n:program.lines}} lines that answers from a folder of text and gives the reason of each answer; {{n:guards.count}} guards and {{n:faults.count}} deliberate faults that hold it; the runs of this page"
   designed: "an agent that calls the planner and the optimiser of the Softanza library; a second agent declared and authorised to act where today a person says yes"
-  next: "the first agent of this kind at work in a house, heard and judged by the people it serves"
+  next: "the first agent of this kind at work in an organisation, heard and judged by the people it serves"
 status: draft
 research: research/ch01.md
 ---
 
 Programmatic Intelligence is intelligence that a program computes from knowledge a person wrote down. In this chapter I say what the two words mean and why I hold them against the practice of the day. I show one small program answer in three ways: from a fact, from a law, and by a refusal. Then I set out the three terms of this book, and I end on a question for you to answer before the program does.
 
-Aicha is the vehicle of this book: an AI agent made of one program and one folder of text. Five words carry the book. **Knowledge** is what a house holds to be true, written as sentences of three parts. A **house** is whoever owns that knowledge: a shop, a school, a ministry, a bank. An **AI model** is a program whose behaviour was learned from text and never written line by line. An **AI agent** is a program that answers and acts for someone. And a **refusal** is an answer too: the agent says what it does not answer, and why.
+Aicha is the vehicle of this book: an AI agent made of one program and one folder of text. Four words carry the book. **Knowledge** is what an organisation holds to be true, written as sentences of three parts. The organisation can be a shop, a school, a ministry or a bank: whoever owns that knowledge. An **AI model** is a program whose behaviour was learned from text and never written line by line. An **AI agent** is a program that answers and acts for someone. And a **refusal** is an answer too: the agent says what it does not answer, and why.
 
 ## The field
 
-The field builds an AI agent around a large language model. The model reads a request, chooses a tool, reads what the tool returns and goes on, until it writes an answer. What a house knows reaches the model by retrieval: the house's documents are cut into pieces, each piece is turned into a list of numbers, and the pieces closest to the question are pasted in front of it. The model then writes the answer in its own words. Safeguards filter what goes in and what comes out, and a second model is often asked to judge the first.
+The field builds an AI agent around a large language model. The model reads a request, chooses a tool, reads what the tool returns and goes on, until it writes an answer. What an organisation knows reaches the model by retrieval: the organisation's documents are cut into pieces, each piece is turned into a list of numbers, and the pieces closest to the question are pasted in front of it. The model then writes the answer in its own words. Safeguards filter what goes in and what comes out, and a second model is often asked to judge the first.
 
 This is general knowledge of the field, set down as I hold it and read at no dated source for this page. The field's strength is plain. A large model speaks of anything, in any language, with no preparation, and a team has a working agent in a day.
 
@@ -110,19 +110,19 @@ A reader in a hurry would say yes. The program does not: `is-next-to` is declare
 
 ## Three terms, one book
 
-**Programmatic Intelligence** is the approach, and Parts I, II and IV carry it. Knowledge is written and compiled, the program derives, and a small AI model is admitted last, under a court that measures it on the house's own questions.
+**Programmatic Intelligence** is the approach, and Parts I, II and IV carry it. Knowledge is written and compiled, the program derives, and a small AI model is admitted last, under a court that measures it on the organisation's own questions.
 
-**The Domain Language Model** is what the approach produces, and Part III carries it. It is the language of one house: its names, its relations, the words its people use, the sentences the agent says, and the questions it must answer. My ruling of 13 July 2026 gave it its name and its promise: "the domain gains its own governed voice at zero cost."
+**The Domain Language Model** is what the approach produces, and Part III carries it. It is the language of one organisation: its names, its relations, the words its people use, the sentences the agent says, and the questions it must answer. My ruling of 13 July 2026 gave it its name and its promise: "the domain gains its own governed voice at zero cost."
 
 **Wise Coding** is what the person practises, and Part VI carries it. The same document sets it against the practice of prompting a model until something works: "Guessing is replaced by asking; vibes are replaced by governance. WISE CODING, not vibe coding."
 
-Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII says what Aicha is and what Softanza is, and takes the two moments of a project one by one: the day you build, with Aicha beside the programmer, and the day it runs, with Aicha inside your product and at the door of a fleet of agents. Part VIII goes back to where the agent comes from: the three real projects that set its rules, the agents of the field it stands beside, and the research behind it, with its dates. Part IX is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
+Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII is about adoption: the day you build, with Aicha beside the programmer; the day it runs, with Aicha inside your product and at the door of a fleet of agents; and the three real projects that set its rules. Part VIII sets Aicha beside the agents of the field, and gives the research behind it its dates. Part IX is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
 
 ## What I refused
 
-**I refused to define an agent by its model.** The doctrine of 13 July 2026 opens on the verb: "Softanza REVOKES the full-LLM thesis." An agent of this book answers with no model on the machine. Where a model is present, it reads the lines the program could not read, and chapter 13 shows the order.
+**I refused to define an agent by its model.** The doctrine of 13 July 2026 opens on the verb: "Softanza REVOKES the full-LLM thesis." An agent of this book answers with no model on the machine. Where a model is present, it reads the lines the program could not read, and chapter 15 shows the order.
 
-**I refused the guess.** A wrong answer said well costs a house more than a refusal. The partial answer above is the rule at work: what is known is given, and the conclusion is left where the knowledge stops.
+**I refused the guess.** A wrong answer said well costs an organisation more than a refusal. The partial answer above is the rule at work: what is known is given, and the conclusion is left where the knowledge stops.
 
 **I refused anything paid or remote as a condition.** The library's second law says that every capability "NEVER requires anything paid or remote." The runtime of this page is a file of {{n:runtime.megabytes}} megabytes, and every plate here was run on one laptop, with no call to another machine.
 
@@ -142,7 +142,7 @@ The field leads on fluency. A model writes a paragraph in the tone asked for. Th
 
 The field leads on free words. A person who asks in words the folder does not hold is understood by a large model at once. Here that reading is the work of the lexicon, and then of a small model under a court, in Parts III and IV.
 
-Aicha leads on the reason. Every answer names its file and its line. It leads on the refusal, which says where the knowledge stops. And it leads on the place: the program and the folder sit on the house's own machine, and nothing of a question leaves it.
+Aicha leads on the reason. Every answer names its file and its line. It leads on the refusal, which says where the knowledge stops. And it leads on the place: the program and the folder sit on the organisation's own machine, and nothing of a question leaves it.
 
 ## Where it stands
 
@@ -191,4 +191,4 @@ Two facts, the stall's first: the walk starts from the name the question asks ab
 
 The principle. Close the page for a minute and write, in one sentence of your own, where an AI model stands in this approach. Then set your sentence against the bold one under "The principle". Yours is right if it says two things: that the answer is computed from written knowledge, and that a model, where there is one, proposes and does not decide.
 
-The next chapter reads what happens when the answer is generated instead: where a guess comes from, and what it costs a house.
+The next chapter reads what happens when the answer is generated instead: where a guess comes from, and what it costs an organisation.

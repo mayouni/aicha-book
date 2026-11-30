@@ -7,7 +7,7 @@ subject: guards
 stage:
   built: "eighteen guards that assert what the program does, word for word; a file of deliberate faults, each one small break of the program; a run that applies each fault alone to a copy and reports whether a guard noticed; the changes that the run itself forced on the program and on its guards"
   designed: "faults written by someone who did not write the guards; the fault run started by every change of the program, with no person asking"
-  next: "the guards and the faults read by an auditor of a house that runs the agent"
+  next: "the guards and the faults read by an auditor of an organisation that runs the agent"
 status: draft
 research: research/ch31.md
 ---
@@ -24,7 +24,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A claim about the agent is held by a guard that compares what the program does with what was written, and a guard is held by a fault that it must notice.**
+**A guard is a test that compares what the program does with what was written: every claim about the agent has its guard, and every guard is itself tested by a deliberate fault that it must notice.**
 
 ## What a guard is
 
@@ -67,12 +67,12 @@ The first line says what goes wrong: a transitive relation is not followed. The 
 ```file guards/faults.txt 187-189
 ```
 
-This one is graver. At the last step of an act, a no does what a yes does: it writes. Chapter 17 rests on this line of the program.
+This one is graver. At the last step of an act, a no does what a yes does: it writes. Chapter 18 rests on this line of the program.
 
 ```file guards/faults.txt 700-702
 ```
 
-And this one is quiet. The index of chapter 7 stops growing. Nothing is wrong on a small folder. On a large one, every lookup slows.
+And this one is quiet. The index of chapter 8 stops growing. Nothing is wrong on a small folder. On a large one, every lookup slows.
 
 ## The run
 
@@ -126,7 +126,7 @@ The field leads on what it tests. Its evaluations cover fluency, tone, helpfulne
 
 The field leads on independence. Its test sets and its red teams are other people. The guards and the faults of this chapter were written at the desk that wrote the program, and a fault I could not imagine is a fault I did not write.
 
-The field leads on rightness. A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 23 marked the places where only a person can.
+The field leads on rightness. A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 24 marked the places where only a person can.
 
 Aicha leads on exactness: a guard fails on one changed word. It leads on the second question, whether the guards would notice, with a count for the answer. And it leads on speed: the guards run in under a minute, after every change.
 
@@ -136,10 +136,10 @@ Aicha leads on exactness: a guard fails on one changed word. It leads on the sec
 
 ## In your hands
 
-Write a fault. Take the rule of chapter 5 that a unique relation is borne once, and the refusal that names both lines. In words, with no code: what small break would make the agent keep the second price in silence? And which question, asked of the shop's folder of chapter 6, would show it?
+Write a fault. Take the rule of chapter 6 that a unique relation is borne once, and the refusal that names both lines. In words, with no code: what small break would make the agent keep the second price in silence? And which question, asked of the shop's folder of chapter 7, would show it?
 
 The break is one condition read as always false: the check finds two prices and says nothing. The question is the price of tea, and the answer would be one of the two, with no sign of the other. A guard that plants two prices and expects a refusal catches it. Such a fault is in the file, and so is such a guard.
 
 Now the unfinished part. Think of a break that none of the chapters' courts would notice. Here is mine: a refusal sentence in which a line number is right and the file name is wrong. Most guards compare the whole sentence, so most would catch it. Would all? I do not know without writing the fault, and that is the honest state of any set of tests: its gaps are known one fault at a time.
 
-The next chapter takes the agent out of its own folders, into four houses it was not built for.
+The next chapter takes the agent out of its own folders, into four organisations it was not built for.
