@@ -20,9 +20,7 @@ The term "semantic layer" comes from business reporting. A company's data sits i
 
 For agents, the AI industry's common practice is retrieval-augmented generation. The documents are cut into pieces and stored as vectors. A question pulls the pieces closest to it, and a model writes an answer from them. What a word means is left to the model, at the moment of each answer. Some teams now put a semantic layer or a knowledge graph under their agents for that reason.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A semantic layer is what an organisation's words mean, decided once, in files, before any question; the answer is then the fact or the passage found by a name or a word, as written, where most AI systems retrieve the nearest pieces of text and let a model write.**
 
@@ -117,7 +115,7 @@ The last row is the cost, and I do not hide it. Retrieval asks nothing of an org
 
 I hold that this work was always owed. An organisation that cannot say what "keeps" means at its own market has that problem with or without an agent. Retrieval postpones the work and hands it to a model at each question. The folder asks for it once, and what is written serves people as much as the program: a new clerk reads the file and knows the market.
 
-## What I refused
+## What I chose not to do
 
 **I refused to find by likeness.** A question reaches a fact through a name or a word that the folder holds. A fact that merely resembles the question is not offered as its answer.
 
@@ -127,7 +125,7 @@ I hold that this work was always owed. An organisation that cannot say what "kee
 
 **I refused a word with two meanings.** One line gives a word one target, and a word that two lines read as two different things refuses the folder, with both lines named. If "keeps" should mean two things at one market, the owner has two words to find.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Two of the market's golden questions hold the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two hold the texts. Each is compared letter by letter at every compilation.
 

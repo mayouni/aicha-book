@@ -18,9 +18,7 @@ Routing is the choice of who answers. An organisation of any size has several bo
 
 The AI industry builds systems of several agents, each with a speciality, and sets a model above them. That model reads each request, decides which agent should have it, and passes it on. Another common design turns every request and every agent's description into vectors, and sends the request to the nearest. In both, the choice is made by something learned.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **When an organisation keeps several folders, a question goes to the folder that reads the most of it, by each folder's own reading; every count is printed, and no model takes part in the choice.**
 
@@ -118,7 +116,7 @@ The second line of the plate says that a model can be set beside the head. A fil
 
 I give this figure at its true size. It is one model, on one way of putting the task, on six small folders, and the model's failure had one form: it answered "none of these" to nearly every question. A larger model, or another way of asking, would do better. What the table shows is narrower and sufficient: on this task the folders' own reading was right {{n:head.right}} times in {{n:head.questions}} and cost a quarter of a second, and no model was needed to beat that.
 
-## What I refused
+## What I chose not to do
 
 **I refused a model as the head.** The measure above is the reason, and the principle came before the measure: the folders already know what they know.
 
@@ -128,7 +126,7 @@ I give this figure at its true size. It is one model, on one way of putting the 
 
 **I refused to hide the count.** Every head line prints every folder's score. A person who thinks a line went to the wrong place can see why, and which fact or word would have changed it.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The head is held by its own guard: a line sent to the folder that reads the most of it, a tie said, a refused folder that scores nothing, a line that starts an act not acted on, a line that belongs to none. The measure of this chapter is the second court: every golden question of every folder, through the head.
 

@@ -20,7 +20,7 @@ The AI industry's recent history has dates that anyone can check. In January 202
 
 These are public milestones of the AI industry, as I know them: this is general knowledge, read at no dated source for this page.
 
-## The principle
+## The principle of this chapter
 
 **The ideas that Aicha gathers are in Softanza's public code from March 2022 on, knowledge and rules on the first day, the knowledge graph in 2025, the first domain language model in 2026; each is dated by its first code, and never by the first use of its present name.**
 
@@ -89,7 +89,7 @@ In July 2026 the library's doctrine wrote that an AI model is a pluggable facult
 
 The two compose. A decision model is one more faculty that a folder may admit under its court, as the last chapter's fourth join would admit any other.
 
-## What I refused
+## What I chose not to do
 
 **I refused a date older than the history shows.** The repository begins on {{n:history.first.day}}. The years of work before it are real, and this page states them at the size a reader can check: an import of {{n:history.first.files}} files on one day.
 
@@ -99,7 +99,7 @@ The two compose. A decision model is one more faculty that a folder may admit un
 
 **I refused to set a product below its own description.** The comparison with Jev uses what its own company published, and gives it its lead.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each date of the middle column is the date of a commit in a public repository, and each short name in the table opens that commit. They were read on {{n:history.read.day}}, in a history of {{n:history.commits}} commits. The right column holds public milestones of the AI industry, each with its day or its month.
 

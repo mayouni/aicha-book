@@ -20,9 +20,7 @@ The AI industry builds an AI agent around a large AI model. The model reads a pr
 
 This is solid engineering. It gave one model a thousand uses, and its vocabulary is now the vocabulary of the trade.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **Every part of an AI agent as it is usually built, its tools, its memory, its prompts, its loop, has an answer written in the organisation's files, and the model is one part among the others.**
 
@@ -113,7 +111,7 @@ Grounding taught models to cite the passage they read. Here the answer is comput
 
 Evaluation sets measure a system on questions it must get right. Here they are held at every compilation, letter by letter.
 
-## What I refused
+## What I chose not to do
 
 **I refused the model at the centre.** A model at the centre reads everything and decides everything. Here it comes last, names one thing, and stays only while a court upholds it.
 
@@ -125,7 +123,7 @@ Evaluation sets measure a system on questions it must get right. Here they are h
 
 **I refused to set the two against each other.** An organisation that needs both gives the words to the model, and gives this agent what must be true and what may be done.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each row of the table has its check in the chapter that built it, and Part IX gives them together: the guards, the deliberate faults, the golden questions, the court of a folder's model, and the measures with their day.
 

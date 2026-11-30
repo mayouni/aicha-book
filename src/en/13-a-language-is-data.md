@@ -18,9 +18,7 @@ A language, for this program, is data: two files in the folder, one for the word
 
 The AI industry's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the AI industry calls the second kind low-resource languages. An organisation that works in one of those has little say in how the model reads and writes it.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **The program holds the rules of reading and no language; the words read and the sentences said are two files that the owner writes.**
 
@@ -135,7 +133,7 @@ The question says "يدير" and the fact says "تدير": the verb agrees with 
 
 Nothing in the program was changed for any of these folders. That is the claim of the chapter, and the plates are its proof: three languages, two scripts, two directions of writing, and one program that was not told.
 
-## What I refused
+## What I chose not to do
 
 **I refused a language inside the program, beyond the first.** English is there because the program had to start somewhere. Every other language is a folder's, so that an organisation whose language has few written pages is served exactly as well as one whose language has billions.
 
@@ -145,7 +143,7 @@ Nothing in the program was changed for any of these folders. That is the claim o
 
 **I refused to let a translation lose a place.** A sentence whose `{1}` was dropped is refused by the check, with the key and the place named.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each folder holds its own golden questions, and each set is asked at every compilation: eight in French, six in Spanish, six in Arabic. A guard holds the two files: a key that names no sentence, a sentence that lost its place, a language named with no file to read it by. The deliberate faults break them: a language the program does not read is accepted with nothing to read it by, a sentence may lose the place for what the agent knows, the folder's small words are not taken. Each was noticed.
 

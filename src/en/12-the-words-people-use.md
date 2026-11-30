@@ -18,9 +18,7 @@ The words people use are never quite the words an organisation wrote, and this c
 
 A program can read a sentence in one of two ways. The older one is rules: lists of words, patterns, grammars written by hand, exact and narrow. The newer one is learning: a model that has seen so much text that it reads any phrasing, with no rule anyone could point to. The agents the AI industry builds today take the second way, and the first survives where an answer must be explained: a form, a command, a query.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A question is read by rules that a person can list: whole words only, nothing guessed, and every word left over is printed.**
 
@@ -164,7 +162,7 @@ In words: The agent is asked who owns the cloth stall. It reads "owns" as "runs"
 
 The market's owner decided that "owns" means `runs` at this market. Another market would not: a stall may be owned by one family and run by another. The rule for English verbs is the program's. What "owns" means is the organisation's.
 
-## What I refused
+## What I chose not to do
 
 **I refused to read a word in part.** A name or a verb is found as a whole word. A match inside a longer word is how a reader of text finds "cat" in "category".
 
@@ -174,7 +172,7 @@ The market's owner decided that "owns" means `runs` at this market. Another mark
 
 **I refused to hide what was not read.** Every word that is neither small, nor a name, nor a relation is printed under the answer. The owner reads the transcripts and sees, word by word, what people say that the folder does not hold.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The reading is held by the guards of the answering step: a name without its article, a name in the plural, a verb bent, a question that wants a yes, each with the answer it must get. The deliberate faults break the rules one by one: a name without its article is not read, a plural name is not read, a yes is given when a word was not read, the words left unread are not counted. Each was noticed.
 

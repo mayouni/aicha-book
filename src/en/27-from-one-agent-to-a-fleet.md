@@ -20,9 +20,7 @@ The AI industry builds systems of several AI agents with frameworks. One agent p
 
 Their safety is most often written where their task is written: in the instructions given to each AI model. An agent is told what it may do, and it is trusted to comply. An agent that was fooled by a text it read, or that misjudged, acts with the hands it was given. The AI industry's own reports of agents that deleted what they were asked to tidy are the known cost.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **One agent can be the door of a product to a fleet of agents, and whichever agent proposes an act, a governed actor commits it.**
 
@@ -161,7 +159,7 @@ My rule for the agent is one sentence, given on 29 November 2026: Aicha never ta
 
 The first half is chapter 18, and it is built. The second half is the way from one agent to a fleet that acts, and it is designed. An agent that may give the yes is named in the folder, with the acts it may confirm, and the check judges that line as it judges the rest. Its yes is recorded as a person's is: who gave it, and when. An agent that was named for one act and confirms another is refused.
 
-## What I refused
+## What I chose not to do
 
 **I refused safety by instruction.** A sentence that tells an AI model what it may do is a request. The agent of this book has no act that a file does not declare, and no way to write without a yes.
 
@@ -169,7 +167,7 @@ The first half is chapter 18, and it is built. The second half is the way from o
 
 **I refused the fleet without a record.** An exchange that was not written down is an exchange that nobody can be responsible for. Each folder writes its exchanges as they happen, with the hour, the question, the answer and the fact.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each plate of this page was run by the build of this book, and each ended with the number you read. The head has a test of its own in the program, and so has the conversation with its yes.
 

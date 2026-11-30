@@ -18,9 +18,7 @@ The court of a folder decides whether the agent may ask the model that its folde
 
 The AI industry chooses a model by its rank on public test sets, and then by trying it. To judge the answers of an agent in large numbers, it often asks a second, larger model to score them. Where it compares two versions, it runs both on live traffic and reads the difference. A small set of an organisation's own lines, with a test that says whether a difference could be chance, is rare.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A model is admitted to a folder by a court: the model is tried on the organisation's own sentences, beside the program working alone, and it is kept only when its gains are too large to be chance.**
 
@@ -101,7 +99,7 @@ So {{n:court.fresh.lines}} lines were written afterwards, by the same hand, and 
 
 That second figure is the one I trust. It has two losses in it, which is what a real model looks like. And it has a bound of its own: the same person wrote both sets of lines.
 
-## What I refused
+## What I chose not to do
 
 **I refused the public rank.** A model's place on a test set that no organisation wrote says little about the depot's fourteen lines. The court hears the folder's lines and no others.
 
@@ -111,7 +109,7 @@ That second figure is the one I trust. It has two losses in it, which is what a 
 
 **I refused a verdict that travels.** The verdict names its model and marks its lines. It admits nothing else.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The court is held by the guard of the model, with a stub in the model's place: a verdict given on another model does not count, a verdict given on other lines does not count, a verdict that refuses does not uphold, a line named as something else is counted as a loss. A second guard runs the real court on the real model.
 

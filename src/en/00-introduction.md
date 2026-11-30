@@ -112,10 +112,10 @@ Every chapter is built the same way, so that you always know where you are.
 
 | Section | What it holds |
 |---|---|
-| What is usually done | How the subject is handled today, by programmers in general or by the AI industry: the companies and the laboratories that build AI models and AI agents. |
-| The principle | The idea of the chapter, in one sentence. The program at work follows it, under titles of their own. |
-| What I refused | The choices I did not make, and why. |
-| How this chapter is checked | The tests that keep the chapter true. |
+| What is usually done | How the subject is handled today, by programmers in general or by the AI industry: the companies and the laboratories that build AI models and AI agents. I describe it from my own experience, and I cite no book or article for it. |
+| The principle of this chapter | The idea of the chapter, in one sentence. The program at work follows it, under titles of their own. |
+| What I chose not to do | The choices I did not make when I designed Aicha, and why. |
+| The tests behind this chapter | The tests that keep true what the chapter says about the program. |
 | Where the usual way is better | What other approaches do better than Aicha, said plainly. |
 | What is built, what is designed | What runs today, and what is planned. |
 | Try it yourself | An exercise. Do it before you turn the page: that is how the chapter becomes useful to you. |

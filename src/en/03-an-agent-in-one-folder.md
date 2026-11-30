@@ -5,35 +5,56 @@ number: 3
 title: An agent in one folder
 subject: agent in one folder
 stage:
-  built: "the folder of twelve entries, two of them required; the check that accepts or refuses a folder before any question, each refusal with its code, its place and its repair; the persona that renames the agent; one program run by one runtime file"
-  designed: "the program and its runtime delivered as one file that bears the organisation's name for its agent; a folder signed by its owner"
-  next: "an organisation that writes its first folder with no help from this desk"
+  built: "the folder with its twelve entries, two of them required; the check that accepts or refuses a folder before any question, each refusal with a code, a place and what to write; the file that gives the agent its own name; one program and the small program that runs it"
+  designed: "the two programs delivered as one file that carries the organisation's own name for its agent; a folder that carries a mark proving who wrote it"
+  next: "an organisation that writes its first folder alone, with this book"
 status: draft
 research: research/ch03.md
 ---
 
-An agent in one folder is the whole of Aicha's design: one program, one folder of text, and nothing else on the machine. In this chapter I open that folder. I show the smallest agent that the program accepts, then a full one with its twelve entries. I show how an organisation gives the agent its own name. And I show the check that judges a folder before the first question is asked.
+An agent in one folder: that is the whole design of Aicha, the AI agent of this book. There is one folder of text files, the program that reads it, and the small program that runs that program. Nothing else is needed on the computer. In this chapter I open that folder. I show the smallest agent that the program accepts, then a complete one. I show how an organisation gives the agent a name of its own. And I show the check that examines a folder before the first question is asked.
 
 ## What is usually done
 
-The AI industry assembles an agent from services. A model is called over a network, or served on the organisation's machine by a server with a graphics card. A framework chains the calls. A vector database stores the pieces of documents, and a second model turns text into the vectors it holds. The prompts live in code. Connectors reach mail, files and databases. A harness evaluates, and a service records what happened. Each part has its version, its account and its configuration, and a team keeps them working together.
+Take a shop that wants an AI agent to answer its customers. Today, most companies would assemble that agent from several products.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
+1. An AI model, which is a program that learned its behaviour from a very large amount of text. It is reached over the internet, or installed on a powerful computer.
+2. A database for the shop's documents. A database is a program that stores a large amount of information and finds it quickly.
+3. A program that links the two: it takes the question, finds pieces of documents, and gives everything to the model.
+4. Connections to the shop's mail, files and other databases.
 
-## The principle
+Each product is updated separately, and each has its own account and its own settings. Someone must keep them working together, month after month.
 
-**Everything an agent is stands in one folder of text that a person can read: what the organisation knows, the words its people use and what the agent may do; one program runs any such folder.**
+## The principle of this chapter
 
-On 29 November 2026 I wrote what this gives an organisation, as typed: "start use it without any dependency, icluding Softanza itself!"
+**An agent is one folder of text files that a person can read, and one program runs any such folder.**
+
+The folder holds three things: what the organisation knows, the words its people use, and what the agent may do.
+
+What does this give an organisation? It can start with nothing else installed, not even the rest of Softanza, the set of tools with which Aicha was first built. And it can open every file of its agent and read it.
 
 ## The smallest agent
 
-Here is the smallest folder the program accepts. It holds two things: a file that says who the agent is, and a folder of knowledge. The file first.
+Here is the smallest folder that the program accepts. It belongs to a bakery, and it is named `amina`, after the baker. It contains two things: a file that says who the agent is, and a folder of knowledge.
+
+Here is the file. Its name is `aicha.zpia`: a name that ends with `.zpia` marks the file that describes an agent. You do not need to know what the letters stand for.
 
 ```file samples/amina/aicha.zpia 2-10
 ```
 
-Nine lines. `pia` is the version of the format. `name` names the agent in files, in small letters. `kind` says which agent this is: `pi`, for Programmatic Intelligence, an agent that answers from its knowledge. `coverage` is one sentence on what it answers. `reversibility` says whether what it does can be undone. `speaks` names its language. And under `refuses` stands each thing it does not do, in the owner's words. Chapter 19 reads this file as a contract. Now the check.
+The file uses seven words, each at the beginning of a line.
+
+| The word | What it says |
+|---|---|
+| `pia` | A number that says which form of this file is used. Today it is 3. |
+| `name` | The name of the agent for files and programs, in small letters. |
+| `kind` | Which agent this is. `pi` stands for Programmatic Intelligence: an agent that answers from its knowledge. |
+| `coverage` | One sentence on what the agent answers about. |
+| `reversibility` | Whether what the agent does can be undone. An agent can do more than answer: chapter 18 shows it. |
+| `speaks` | The language of the agent. |
+| `refuses` | Each thing that the agent does not do, in the owner's own words, one line for each. |
+
+Now I ask the program to check the folder. The command is `check`. A folder may contain up to twelve things, and I call each of them an entry. The check prints one line for each entry.
 
 ::: plate The smallest folder, checked
 ```aicha
@@ -59,13 +80,13 @@ exit: 0
 In words: The program checks the smallest folder. It accepts the agent's file and the knowledge, lists ten entries as absent, and accepts the folder.
 :::
 
-Accepted. Two entries are there and ten are absent, and absent is a lawful state. An agent with a file and seventeen facts answers questions. Everything else is added when the organisation needs it.
+The folder is accepted. Two entries are present, and ten are absent. Absent is allowed. An agent with one file and seventeen facts already answers questions. Every other entry is added on the day the organisation needs it. The next section says what each one is.
 
-Take either of the two away and the folder is refused. With no `aicha.zpia`, the check says: "an agent must say who it is". With no `knowledge/`, it says: "the agent has nothing to answer from".
+Two entries are required. Remove the file `aicha.zpia`, and the check says: "an agent must say who it is". Remove the folder `knowledge/`, and it says: "the agent has nothing to answer from".
 
 ## Twelve entries
 
-The market's folder uses ten of the twelve.
+The market's folder uses ten of the twelve entries.
 
 ::: plate A full folder, checked
 ```aicha
@@ -92,35 +113,41 @@ exit: 0
 In words: The program checks the market's folder. It accepts nine entries, keeps the charter, finds two absent, gives one notice about the charter, and accepts the folder.
 :::
 
-Each line is one entry, its state, and what the program counted in it. The table says what each entry holds and who writes it.
+Each line gives one entry, its state, and what the program counted in it. The table below says what each entry contains and who writes it.
 
-| Entry | What it holds | Who writes it |
+| Entry | What it contains | Who writes it |
 |---|---|---|
-| `aicha.zpia` | who the agent is, what it covers, what it does not do | the owner |
-| `knowledge/` | the facts, the laws on relations, the sources | the owner |
-| `texts/` | the organisation's documents, quoted whole when a passage answers | the owner |
-| `lexicon/` | the words people use for what the knowledge holds | the owner |
-| `persona/` | the name people read, the greeting, the agent's sentences | the owner |
-| `skills/` | one file for each thing the agent may do | the owner |
-| `dialogues/` | what the agent asks before an act, and what the act writes | the owner |
-| `goldens/` | the questions the agent must answer, with their answers | the owner |
-| `models/` | the small model the agent may ask, and the court's verdict on it | the owner and the court |
-| `charter.pset` | what the agent must never become | the owner |
-| `memory/` | what the agent was told, one fact for each yes | the agent |
-| `transcripts/` | every exchange, as it happened | the agent |
+| `aicha.zpia` | Who the agent is, what it answers about, what it does not do | The owner |
+| `knowledge/` | The facts, the laws on relations, and where each fact comes from | The owner |
+| `texts/` | The organisation's documents. A passage is quoted whole when it answers a question | The owner |
+| `lexicon/` | The words that people use for what the knowledge contains | The owner |
+| `persona/` | The name that people read, the greeting, the sentences that the agent says | The owner |
+| `skills/` | One file for each thing that the agent may do. Such a thing is called an act | The owner |
+| `dialogues/` | What the agent asks before an act, and what it then writes | The owner |
+| `goldens/` | Questions that the agent must answer, each with its exact answer | The owner |
+| `models/` | The small AI model that the agent may use, and the result of its test | The owner |
+| `charter.pset` | A text on what the agent must never become | The owner |
+| `memory/` | What the agent was told and wrote down, after a person confirmed it with a yes. Chapter 18 shows it | The agent |
+| `transcripts/` | Every exchange, as it happened | The agent |
 
-Ten entries are the owner's. While it answers, the program reads them and never writes them; the court's verdict is written by a command that the owner runs. Two entries are the agent's: its memory and its transcripts. That division is the first rule of governance in this book. What the organisation decided and what the agent recorded never share a file.
+Count the last column. Ten entries belong to the owner. While it answers, the program reads them and never writes in them. Two entries belong to the agent: its memory and its transcripts.
 
-The check gave one notice. A notice refuses nothing: it tells the owner something true that could be misread. Here it says that the charter is kept with the folder, and that the lines which bind the agent are those under `refuses` in its file. The check says where the rule is.
+This separation is the first rule of this book on who decides. What the organisation decided and what the agent recorded are never in the same file.
+
+I must explain two lines of this check.
+
+The line of the lexicon counts two sorts of words. Five are "words for the ear": they help the agent to recognise names when a person speaks. Nine are "words read as others": words that people use in place of the words of the knowledge. Part III explains both.
+
+The line of the charter says `kept`, and the check adds a notice about it. A notice refuses nothing. It tells the owner something true that could be misunderstood. Here it says that the program keeps the charter with the folder and does not apply it. What really limits the agent is the list under `refuses` in its file. Why keep a text that the program does not apply? Because people read it. It is the owner's statement about the agent.
 
 ## A name of its own
 
-The market's owner did not call the agent Aicha. The folder holds a persona.
+The owner of the market did not call the agent Aicha. The folder contains a persona: a small file that says how the agent presents itself.
 
 ```file samples/market/persona/persona.txt 2-5
 ```
 
-Four lines: the name people read, the language, a tone, a greeting. I greet the agent.
+Four lines: the name that people read, the language, a tone, a greeting. I greet the agent.
 
 ::: plate The agent answers under its owner's name
 ```aicha
@@ -134,56 +161,81 @@ exit: 0
 In words: The agent is greeted. It answers with the greeting its owner wrote, under the name its owner gave it.
 :::
 
-Kadi. The name on the first line and the greeting are the owner's. In a folder that speaks French, Spanish or Arabic, every sentence the agent says is the owner's too, in a file of the persona, and chapter 13 shows it. On 29 November 2026 I wrote what an organisation can do with this, as typed: "rename it and convey it a genuine persona and style". The depot of chapter 2 named its agent Awa. Nothing in the program knows either name.
+The agent is called Kadi. The name on the first line and the greeting both come from the owner's file. The depot of chapter 2 named its agent Awa. The program itself knows neither name.
 
-The file's name and the persona's name are two things on purpose. `market-guide` names the agent where files and programs need a name that never changes. Kadi is what a person reads, and the owner may change it on any morning.
+It goes further. In a folder that speaks French, Spanish or Arabic, every sentence that the agent says is written by the owner, in a file of the persona. Chapter 13 shows it. So an organisation can give its agent its own name, its own language and its own manner.
 
-## One program, one runtime
+Why are there two names, `market-guide` and Kadi? They do two different jobs. `market-guide` is the name used by files and programs, and it never changes. Kadi is the name that a person reads, and the owner may change it at any time.
 
-The program is one file of text: {{n:program.lines}} lines, {{n:program.bytes}} bytes. It is written in Haro, the declared language of the Softanza platform, and run by Haro's runtime: one file of {{n:runtime.megabytes}} megabytes, version {{n:runtime.version}}. To install an agent is to copy three things: the runtime, the program, the folder.
+## Three things to copy
 
-No database is started. No service listens unless the owner asks for the chat page, and then on the machine's own address only. No account is opened anywhere. A folder that names no model loads none, and the agent of this chapter answered every plate that way.
+Aicha is one text file of {{n:program.lines}} lines. It is written in Haro, the programming language of Softanza. A programming language is the language in which a person writes a program. A program written in Haro needs a second, small program to run it, which is called the runtime. Haro's runtime is one file of {{n:runtime.megabytes}} megabytes, in its version {{n:runtime.version}}.
 
-## What I refused
+So to install an agent, you copy three things: the runtime, the program, and the folder.
 
-**I refused a database for the knowledge.** A fact in a text file can be read by its owner, compared between two days by any tool that compares text, and carried on a key. Chapter 8 shows that this costs nothing in speed: the program compiles the files into a graph when it starts.
+Now count what you did not need. You started no database. You opened no account anywhere. And no other computer can reach the agent. There is one exception: Aicha can show a page where a person types questions, in a web browser. The owner asks for that page with a command, and even then it is reached only from the same computer.
 
-**I refused a file the program does not know.** A note left in the folder is refused by name, with the sentence "Move it out." Everything in the folder is something the agent is. A folder where files lie around is a folder nobody can audit.
+A folder that names no AI model uses none. The agent of this chapter answered every example without one.
 
-**I refused the half-loaded agent.** One malformed entry refuses the whole folder, and a refused folder answers no question. An agent that started without its lexicon, or with half its facts, would answer wrongly in a confident voice.
+## What I chose not to do
 
-**I refused to let the agent write in the owner's entries.** What the agent learns goes to `memory/`, with who told it and when. The knowledge the organisation wrote stays as the organisation wrote it.
+**I refused a database for the knowledge.** A fact in a text file can be read by its owner. To see what changed between two copies of the file, you use a program that shows the lines that differ, and many free programs do this. The file can be carried on a USB key. And this costs nothing in speed. Each time it starts, the program turns the files into a form that it can search quickly, and chapter 8 measures it.
 
-## How this chapter is checked
+**I refused a file that the program does not know.** If someone leaves a note in the folder, the check refuses it by name and says: "Move it out." Everything in the folder is part of the agent. A folder with forgotten files in it is a folder that nobody can inspect.
 
-The check is held by two guards of its own. One calls the program's judging step on folders built for the purpose, each with one fault, and compares the refusal word for word. The other runs the command as a person does and reads the exit code: 0 for an accepted folder, 2 for a refused one. Together the program's {{n:guards.count}} guards make {{n:guards.assertions}} assertions.
+**I refused the agent that starts with a part missing.** One entry with a fault refuses the whole folder, and a refused folder answers no question. Think of an agent that started without its lexicon, or with half of its facts. It would give wrong answers, and nothing would warn the person.
 
-The deliberate faults then break the check itself: a refused entry is listed as sound, the verdict line says accepted on a refused folder, a question is answered from a folder that is refused. Each was noticed.
+**I refused to let the agent write in the owner's entries.** What the agent learns goes into `memory/`, with the name of the person who said it and the date. The knowledge that the organisation wrote stays as the organisation wrote it.
 
-The plates of this page were run against the program at commit {{n:pin.short}}.
+## The tests behind this chapter
+
+A guard is a small program that tests Aicha. Two guards test the command `check`.
+
+The first one prepares folders that each contain one fault. It runs the check on each folder, and compares the refusal with the expected one, word for word.
+
+The second one runs the command as a person does, and reads the number after `exit:`. It must be 0 for an accepted folder and 2 for a refused one.
+
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are three of them.
+
+1. An entry with a fault is listed as correct.
+2. The last line says "accepted" for a refused folder.
+3. A question is answered from a refused folder.
+
+A guard noticed each one. In all, Aicha has {{n:guards.count}} guards, which verify {{n:guards.assertions}} things. The examples of this chapter were given to Aicha in its version numbered {{n:pin.short}}.
 
 ## Where the usual way is better
 
-The AI industry is ahead in connectors. A stack of services reads mail, calendars and live databases. The agent of this page knows what is in its folder, and a fact that changes in a database reaches it when someone writes it down.
+An agent assembled from several products does three things better.
 
-The AI industry is ahead in volume. A vector database holds millions of pieces of documents. The folders of this book hold tens of facts; chapter 8 measures the program at {{n:graph.huge.facts}}.
+| | An agent assembled from several products | Aicha |
+|---|---|---|
+| Connections | It reads mail, calendars and databases as they change. | It knows what is in its folder. A fact that changes in a database reaches it when someone writes it down. |
+| Size | Its database stores millions of pieces of documents. | The folders of this book hold a few dozen facts. Chapter 8 measures the program with {{n:graph.huge.facts}} facts. |
+| Many people at once | An online service answers a thousand people at the same moment. | It answers one conversation at a time, on one computer. |
 
-The AI industry is ahead in many users at once. A service answers a thousand people together. The program answers one conversation at a time on one machine.
+And here is where Aicha does better.
 
-Aicha is ahead in installation: three things to copy. It is ahead in reading: the folder is the agent, and whoever reads the folder knows everything the agent knows and does. It is ahead in the audit, which is a comparison of text. And it is ahead in duration: a folder of text files is readable in twenty years.
+| | Aicha |
+|---|---|
+| Installing | You copy three things. |
+| Reading | The folder is the agent. Whoever reads the folder knows everything that the agent knows and does. |
+| Inspecting | To see what changed in an agent, you compare two copies of its text files. |
+| Lasting | A text file needs no special program to be opened, so the folder can still be read in twenty years. |
 
 ## What is built, what is designed
 
-The folder has twelve entries and the check judges each. The persona renames the agent. The program and its runtime are two files. Delivering them as one file that bears the organisation's own name for its agent is designed, and so is a folder signed by its owner.
+The folder has twelve entries, and the check examines each one. The persona gives the agent its own name. The program and its runtime are two files.
+
+Two things are designed, which means that their plan is written and that they are not built. The first is to deliver the two files as one, under the organisation's own name for its agent. The second is a folder that carries a mark proving who wrote it.
 
 ## Try it yourself
 
-Here is the agent's file of a folder made to be refused. Five lines. Before you read the check, write the refusals you expect from these five lines alone.
+Here is the agent's file from a folder that I made to be refused. It has five lines. Before you read the check, write the refusals that you expect from these five lines alone.
 
 ```file samples/broken/aicha.zpia 2-6
 ```
 
-::: plate For you: a folder with ten planted faults
+::: plate For you: a folder with ten faults, put there on purpose
 ```aicha
 > aicha check samples/broken
 Aicha folder: samples/broken
@@ -200,20 +252,36 @@ Notices: 0
 The folder is refused.
 exit: 2
 ```
-In words: The program checks a folder with ten planted faults. It refuses the agent's file for four reasons, refuses a stray note by name, and refuses the folder.
+In words: The program checks a folder with ten faults that were put there on purpose. It refuses the agent's file for four reasons, refuses a note that does not belong in the folder, and refuses the folder.
 :::
 
-Four refusals came from the five lines. Did you find all four? A word that is no word of the format. A name with a capital and a space. No coverage. And nothing under `refuses`: an agent that does not say what it does not do is refused, because an agent with no stated limit is the kind this book is written against.
+Four refusals came from the five lines. Did you find all four?
 
-Each refusal has three parts: a code, a place, and a sentence that says what to do. Now the unfinished part. Six refusals are left behind the two lines marked `…`, in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry. A person repairing a folder may want the one that hides others first. Ordering the refusals that way is designed; today their order is the order of the entries, and where to begin is yours to choose.
+1. A word that an agent's file does not have: `mood`.
+2. A name with a capital letter and a space.
+3. No sentence on what the agent answers about.
+4. Nothing under `refuses`.
 
-Two more exercises close this part.
+Look at the fourth. An agent that does not say what it does not do is refused. An agent with no stated limit is exactly what this book wants to avoid.
 
-The folder. Cover the table of the twelve entries, and take the four things that a generated answer lacks, from chapter 2: an address, a border, a repetition, a place. For each, name the entry of the folder that supplies it, and say who writes that entry.
+Each refusal has three parts: a short code between brackets, the place of the fault, and a sentence that says what to do.
 
-The address is `knowledge/`: each fact is kept with its file and its line. The border is drawn by two entries, `knowledge/` for what the agent knows and `aicha.zpia` for what it does not do. The repetition is held by `goldens/`: the questions and the answers they must get. And the place is the folder itself. The owner writes all four. The agent writes only its memory and its transcripts.
+Six more refusals are behind the two lines marked `…`. They are in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry, and you choose where to begin.
 
-The smallest folder. It knows a bakery, and its knowledge has no relation `runs`. Write the step and the unread word you expect for the question below.
+Two more exercises end this chapter.
+
+**The folder.** Hide the table of the twelve entries. Chapter 2 named four things that an answer written by a model lacks. For each one, name the entry of the folder that gives it, and say who writes that entry. Then compare with the table below.
+
+| What is needed | The entry that gives it |
+|---|---|
+| A source | `knowledge/`: each fact is kept with its file and its line |
+| A limit | `knowledge/` for what the agent knows, and `aicha.zpia` for what it does not do |
+| The same answer twice | `goldens/`: the questions, each with the answer that it must get |
+| A place where the knowledge is kept | The folder itself |
+
+The owner writes all four. The agent writes only its memory and its transcripts.
+
+**The smallest folder.** The bakery's knowledge has no relation `runs`. For the question below, write the word that you expect after `step:`, and the word that you expect after `not read:`.
 
 ::: plate For you: a question the smallest folder cannot read
 ```aicha
@@ -228,6 +296,6 @@ exit: 1
 In words: The smallest agent is asked who runs the bakery. It knows the bakery, does not read "runs", and holds no fact for the answer.
 :::
 
-The same question was answered in chapter 2's market, where a fact says who runs the bakery. Here the word is no relation of the knowledge, so it is printed as unread. One folder's answer is another folder's refusal, and the program is the same.
+In the market's folder, `runs` is a relation of the knowledge, and a question with that word is understood. In this folder it is not, so the program shows it as not read. The program is the same in both cases. What an agent understands is decided by its folder.
 
-The next chapter draws the whole picture: what Aicha is, and what Softanza is around it.
+The next chapter says what Aicha is, and what Softanza adds around it.

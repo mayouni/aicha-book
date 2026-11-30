@@ -18,9 +18,7 @@ The yes is the only thing that makes this agent act. In this chapter I show an a
 
 The AI industry gives its agents tools: functions that send a message, change a record, place an order. The model decides which to call and with what, and the call is made. The AI industry knows the risk and names it: a text that the model reads, a web page or a document, may hold instructions, and the model may follow them. Its safeguards are a list of permitted tools, a filter on the calls, and for the gravest acts a person asked to approve.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **The agent can act for the organisation, by noting a price or recording a visit, and it writes nothing and does nothing until it has said back what it will do and a person has answered yes.**
 
@@ -216,7 +214,7 @@ In words: A line that starts an act is put to several folders. The depot's agent
 
 The same holds for a product that calls the agent as a service. A product asks a question and gets an answer as data. It starts no act, so nothing is ever written at a product's word. And where a small model is admitted, in Part IV, it may recognise that a person's free words start an act. The act then begins as any other, with its questions and its wait. A model never says the yes.
 
-## What I refused
+## What I chose not to do
 
 **I refused the act in one sentence.** A person may give everything at once, and the agent still says it back and waits. The yes answers a sentence the person has just read.
 
@@ -228,7 +226,7 @@ The same holds for a product that calls the agent as a service. A product asks a
 
 **I refused the undo at a word.** Taking back changes the memory as much as writing does. The agent says what it will take back and waits for a yes.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The acts are held by the guard of the conversation, the largest of the program's guards, and by a second that runs whole sittings as a person does. They assert every turn of this chapter: the question for each missing thing, the sentence said back, the yes, the no, the change, the word that is neither, the way back, the refusal on the organisation's knowledge.
 

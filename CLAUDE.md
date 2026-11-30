@@ -22,7 +22,7 @@ put AI into an enterprise or a critical system and answer for it.
 - No count is typed: a count is a token, `{{n:key}}`, read from `data/facts.json`, which `tools/book_facts.py` reads from
   the pin (counts) and from Aicha's own `doc/measures.json` (measures, with their day).
 - A sentence of the record is quoted with its source and its date, never reused as prose.
-- What is usually done is marked as well known to people who build software, in the sentence that says it, when no dated source is named.
+- What is usually done is described from the author's experience, with no source cited: the introduction says so once, where it presents that section, and no chapter repeats it.
 
 ## The plan of the book (PLAN-06; the framework's C13, checked by the build)
 
@@ -31,14 +31,14 @@ put AI into an enterprise or a critical system and answer for it.
 - **Every part has one sentence that says what it says** (`says`, in `src/structure.yaml`), and every chapter has one: its principle. The contents print both, and the build fails on a part or a page with none. Read in a row, they are the book's argument: when a chapter's principle changes, read the contents again.
 - After a change of a title, a part or the order: a contents reading by a fresh reader, with the framework's `briefs/contents-reader.md`.
 
-## The shape of a chapter (SHAPE-02, checked by the build)
+## The shape of a chapter (SHAPE-02 and SHAPE-03, checked by the build)
 
 1. The opening: in the first person, a few sentences; its first sentence says what the chapter's subject is.
 2. `## What is usually done`: how the subject is handled today, and by whom, named in each sentence: programmers, knowledge engineering, databases, or the AI industry. Never "the field".
-3. `## The principle`: opens on one bold sentence.
+3. `## The principle of this chapter`: opens on one bold sentence, which the contents print.
 4. Free sections (a title of six words at most) that show and run the program: run, then read.
-5. `## What I refused`: the decisions on the record, with what was refused and why.
-6. `## How this chapter is checked`: the guards, the golden questions, the deliberate faults and the measures that hold the chapter's claims, each word explained.
+5. `## What I chose not to do`: the choices the author did not make when he designed Aicha, and why. Each begins "I refused".
+6. `## The tests behind this chapter`: the guards, the golden questions, the deliberate faults and the measures that hold what the chapter says of the program, each word explained.
 7. `## Where the usual way is better`: the loss printed beside the win.
 8. `## What is built, what is designed`: Built, Designed, Next, from the front matter's `stage`, then the claim at its true size in
    affirmative sentences.

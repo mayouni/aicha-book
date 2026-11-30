@@ -18,9 +18,7 @@ Wise Coding is the practice of whoever builds with a program that asks before it
 
 The AI industry has a name for building software by describing what is wanted to a model, running what comes back, and describing again until it works: vibe coding. It is fast, and it has put working programs in the hands of people who never wrote a line. What it leaves behind is the program and a history of prompts. The decisions that shaped the result were made by the model, between two tries, and are written nowhere.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **Wise Coding replaces guessing by asking: the program asks for what it needs and refuses what it cannot admit, the person is free in how they say a thing, and nothing they say is taken on a guess.**
 
@@ -97,7 +95,7 @@ The library's sentence on this is its plainest: the work "ends with real artifac
 
 At the end of a day of the other practice there is a program and the memory of a conversation with a model.
 
-## What I refused
+## What I chose not to do
 
 **I refused the form.** A person speaks as they speak. The work of fitting their words to what the organisation holds is the program's.
 
@@ -107,7 +105,7 @@ At the end of a day of the other practice there is a program and the memory of a
 
 **I refused to let ease decide.** It would be easier for a crafter if the compiler passed a folder with a warning. The decisions that a warning postpones are the ones an organisation pays for later.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The three outcomes are held by the guard of the conversation: a thing with one reading is taken, a line in which two names fit is asked about, a word that fits none is refused with the choices. The crafter's side is held by the guards of the check and of the compilation, one planted fault for each refusal.
 

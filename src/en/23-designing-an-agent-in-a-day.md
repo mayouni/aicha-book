@@ -18,9 +18,7 @@ Designing an agent, with this program, is a day's work of writing: eight small f
 
 The AI industry builds an agent in a week or in a quarter, and the time goes to assembly. A model is chosen and an account opened. Documents are gathered, cut and indexed. A framework is wired, prompts are written and rewritten, tools are connected, and an evaluation is set up to find out what the thing does. A first demonstration comes early, and the distance from that demonstration to something an organisation can be responsible for is where the months go.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **An agent is designed by writing what the organisation knows, one small file at a time, and each file is judged before the next is written.**
 
@@ -129,7 +127,7 @@ The market's folder, at the end, is eleven files. The check of chapter 3 lists w
 
 The nine folders of this book that compile were each written this way, and four of them on one day: the school, the cooperative, the pharmacy and the bakery of chapter 32's campaign, in three languages. They were written at the desk that built the program, by someone who knew its rules. That is the true size of the figure. What an organisation's own people need for their first folder is this chapter's next measure, and I would rather print it when I have it than guess it now.
 
-## What I refused
+## What I chose not to do
 
 **I refused the generator.** A tool that writes the folder from a description would give the owner a folder they did not write. The value of the day is that every line was a decision.
 
@@ -139,7 +137,7 @@ The nine folders of this book that compile were each written this way, and four 
 
 **I refused the demonstration.** At every stage of this chapter the agent is small and sound. At no stage does it appear to do more than it does.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each stage has its command, and each command its guards: the check, the compilation, the golden questions, the conversation. The folders of this chapter are themselves a court: all of them are compiled by the build of this book, and every plate above was run against the program at commit {{n:pin.short}}.
 

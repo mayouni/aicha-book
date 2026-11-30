@@ -20,9 +20,7 @@ The AI industry puts the model first. A request arrives, the model reads it, dec
 
 The AI industry also knows that small models err more than large ones, and it measures them on public test sets that no organisation wrote.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **An answer goes through its steps in a fixed order, and the AI model is the last of them: it is asked one closed question, and its answer is a reading of the person's words, never a fact.**
 
@@ -138,7 +136,7 @@ In words: Salif tells the agent that he has counted the shelves. The agent says 
 
 The reading started the act, and the act went on as in chapter 18: its questions, its summary, its wait. The model named. Salif said yes. The library's sentence from that chapter is the whole of this plate: the model proposes.
 
-## What I refused
+## What I chose not to do
 
 **I refused the model first.** A model that reads every question would read the ones a fact answers too, and could misread them. The steps before it are exact, so they go first.
 
@@ -148,7 +146,7 @@ The reading started the act, and the act went on as in chapter 18: its questions
 
 **I refused a model that no court has heard.** A folder may name a model, and the agent still does not ask it until the court of the next chapter has upheld it on the folder's own lines.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The step is held by the guard of the model, which stands a stub in the model's place so that every path is tried with no model on the machine: a line named as a relation, a line named as an act, a line named as none, a choice outside those offered. A second guard loads the real model and asks real lines.
 

@@ -24,9 +24,7 @@ The second has a name of its own: vibe coding. The programmer describes what is 
 
 Its cost comes later. No one read the program. On a library that the model has seen little of, it writes names that sound right and exist nowhere. And a change is reviewed as a difference between two texts, hundreds of lines at a time, by a person who wrote none of them.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **With Aicha you code by writing down what must be true, and every proposed change is judged before it is applied.**
 
@@ -188,7 +186,7 @@ Takamba is a music and a dance of the Songhai and Tuareg peoples of Niger and Ma
 
 Softanza itself is built inside Takamba, and so was the program of this book.
 
-## What I refused
+## What I chose not to do
 
 **I refused the program that no one read.** What an organisation knows is written as sentences that its own people can read, and a change names what it causes.
 
@@ -200,7 +198,7 @@ Softanza itself is built inside Takamba, and so was the program of this book.
 
 **I refused to run a stranger's code.** The agent runs the library's own examples. A line that a person types into a conversation stays a line of text.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The three plates of the judges are their own proof: the build of this book ran them, and each ended with the number you read. The two answers on the library were given with the library on the build's machine.
 

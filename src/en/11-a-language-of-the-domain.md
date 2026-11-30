@@ -20,9 +20,7 @@ A language model, in the AI industry, is a program that has learned from a great
 
 Tuning needs data, a machine with a graphics card, and a way to tell whether the tuned model is better. What comes out is still a model of how words follow each other. It is more likely to say the organisation's things, and it has no list of them.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **The language model of an organisation is its own language written down, its names, its relations, its words, its sentences and its questions: nothing in it was learned by training, and outside its language it refuses.**
 
@@ -121,7 +119,7 @@ The second rung is a small neural model for the same domain, taught from sentenc
 
 In Aicha the first rung is built and is the whole of what answers. Where a folder admits a small model today, it is a general one, used for a single task under a court, and Part IV reads it. A model taught from the folder itself is designed.
 
-## What I refused
+## What I chose not to do
 
 **I refused to train.** An organisation that writes its knowledge has its model the same day, on any machine, with nothing to buy. Nothing drifts, because nothing was learned: the model changes when a file changes, and the change is a line that can be read.
 
@@ -131,7 +129,7 @@ In Aicha the first rung is built and is the whole of what answers. Where a folde
 
 **I refused the score.** A golden question is answered as written or the folder does not compile. There is no ninety per cent.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The golden questions are the court of this chapter, and they are run at every compilation of every folder. The guards hold the border: a question outside the domain gets the sentence with its two counts and the exit code 1. The deliberate faults break both: a question outside the domain is marked answered, a golden question answered differently is passed as written. Each was noticed.
 

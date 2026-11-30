@@ -18,9 +18,7 @@ The declared stack is what stands around an agent of this book: a language, a ma
 
 The AI industry secures an agent from outside. The agent runs in a container, a network policy limits what it reaches, a gateway watches its calls, and a filter reads what it says. Its interface is reviewed by designers, its texts by editors, and the review lives in documents and in meetings. Each layer is a product or a practice, and what holds them together is the team.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **Each layer around the agent, the language it is written in, the machine it runs on, its screens, its texts and its lessons, is declared as data and judged by a program before it runs; what a layer does not declare, it does not have.**
 
@@ -81,7 +79,7 @@ Six exercises were added, and you met them at the ends of chapters 1, 2 and 3: a
 
 The court ends its report with a sentence I leave as it stands: "trial: none recorded. Nothing here says the artefact teaches." It is right. Whether these chapters teach is for readers to show.
 
-## What I refused
+## What I chose not to do
 
 **I refused security as a wrapper.** A container around an agent that can reach anything is a wall around an open door. The box declares what the agent is granted, and the agent's own file declares what it does.
 
@@ -91,7 +89,7 @@ The court ends its report with a sentence I leave as it stands: "trial: none rec
 
 **I refused to pass a verdict I did not like.** The first three verdicts of this chapter were refusals of my own work, on the day it was meant to be finished. Each is told here as it was given.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 This chapter is its own court: five programs, five verdicts, one day. Harobanda's checker: judged, no refusal. Zayn's verifier, in two implementations: clean on the chat page and on the site's menu. Prosa's court: no error and no warning on the site and on the chapters of this book. Minwel's court: twenty of twenty-one mechanical rules on Part I, one place excused. The agent's own guards and faults are the subject of chapter 31.
 

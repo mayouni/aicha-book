@@ -18,9 +18,7 @@ Texts are the larger part of what an organisation knows: its rules, its procedur
 
 The AI industry prepares documents for an agent by cutting them into pieces of a set length, often with an overlap so that a sentence cut in two survives in one of them. Each piece is stored as a vector. A question pulls the closest few, and a model writes one answer from them, joining, shortening and rephrasing. To show sources, the model is asked to cite the pieces it used.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A passage of the organisation's texts is given whole, with its document and its line, when no fact answers; it is never rewritten, shortened or joined to another.**
 
@@ -89,7 +87,7 @@ A question in which the program read a relation asks for a fact, and one word sh
 
 An organisation's documents are in many formats, and turning them into text is real work. I have kept it outside this program. A document becomes a text of the folder when a person has read the result and agrees that it says what the document says. A page turned into text by a machine, with a table gone wrong and a heading lost, would be quoted with the same confidence as a clean one.
 
-## What I refused
+## What I chose not to do
 
 **I refused the summary.** A rule of the organisation said in other words is another rule. The passage is given as written.
 
@@ -99,7 +97,7 @@ An organisation's documents are in many formats, and turning them into text is r
 
 **I refused to say a passage as a fact.** The sentence opens with where it was found, and the step is `text`. A product that must act only on knowledge can tell the two apart without reading a word.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Two golden questions of the market hold its texts, and one of the French market holds its own: each must be answered by the same passage, letter by letter, at every compilation. The guards hold the rule of two words, the title, and the order. The deliberate faults break them: a text is shown even when a fact answers, a passage counts from a single word, the passage shown is not the one that holds the most words. Each was noticed.
 

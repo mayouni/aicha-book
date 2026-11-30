@@ -32,8 +32,8 @@ from book_common import (PIN, ROOT, block_hash, file_lines, load_json, now, run_
 ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 
 # The fixed headings of a chapter, in order (the book's CLAUDE.md, "The shape of a chapter"). Sections that show and run
-# the program sit between "The principle" and "What I refused", titled freely.
-SHAPE = ["What is usually done", "The principle", "What I refused", "How this chapter is checked", "Where the usual way is better",
+# the program sit between "The principle of this chapter" and "What I chose not to do", titled freely.
+SHAPE = ["What is usually done", "The principle of this chapter", "What I chose not to do", "The tests behind this chapter", "Where the usual way is better",
          "What is built, what is designed", "Try it yourself"]
 
 # ============================================================================ UI words
@@ -822,7 +822,7 @@ def convert_body(body, meta, ui, run_rec, snap, errors, where):
                 errors.append(f"{where}: the plate before '{s}' is not closed")
             head = s[3:].strip()
             current = head
-            if head == "What I refused":
+            if head == "What I chose not to do":
                 out.append(f'<section class="decision"><div class="decision-tag">{ui["decision"]}</div>'); decision_open = True
             out.append(f'<h3 class="subsection-h">{inline(head)}</h3>')
             if head == "What is built, what is designed" and meta.get("stage"):
@@ -913,7 +913,7 @@ def check_shape(body, meta, where, errors):
         missing = [h for h in SHAPE if h not in found]
         errors.append(f"{where}: the chapter's fixed headings must be {SHAPE}, each once, in this order"
                       + (f"; missing: {missing}" if missing else f"; found in the order {found}"))
-    if not re.search(r"(?ms)^## The principle\s*\n+\*\*[^\n]+\*\*\s*$", body):
+    if not re.search(r"(?ms)^## The principle of this chapter\s*\n+\*\*[^\n]+\*\*\s*$", body):
         errors.append(f"{where}: 'The principle' must open on one bold sentence")
     q = re.findall(r"\[AUTHOR:", body)
     if len(q) > 3:
@@ -1043,7 +1043,7 @@ def build_pages(st, en_src, runs, snap, ui, errors):
         # the one sentence that says what the page says (the framework's C13): its `says`, or its principle
         says = meta.get("says") or ""
         if not says:
-            m = re.search(r"(?m)^## The principle\s*\n+\*\*(.+?)\*\*\s*$", filled)
+            m = re.search(r"(?m)^## The principle of this chapter\s*\n+\*\*(.+?)\*\*\s*$", filled)
             says = m.group(1) if m else ""
         if not says and not appendix:
             errors.append(f"{where}: the page has no sentence for the contents: a `says` in its front matter, or its principle")

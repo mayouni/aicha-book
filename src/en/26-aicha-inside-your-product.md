@@ -20,9 +20,7 @@ The AI industry puts an AI agent in a product through a service. The product sen
 
 Two things travel with it. The user's words leave the organisation. And what comes back is text that a model wrote: when your program passes it on to a second program, the sentence travels and what it rested on stays behind.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **Inside a product, Aicha gives your program each fact with its place and its source, and it starts no act at a program's request.**
 
@@ -122,7 +120,7 @@ When your product needs the agent, it asks a question and receives a line. When 
 
 So the border is clean. Your data is yours, on your floor. The agent's knowledge is its folder, on its floors. And the line of data is the only thing that crosses.
 
-## What I refused
+## What I chose not to do
 
 **I refused the sentence alone.** A program that receives a sentence must trust it or take it apart. The line gives it the step, the facts and the number at the end, and it needs to do neither.
 
@@ -132,7 +130,7 @@ So the border is clean. Your data is yours, on your floor. The agent's knowledge
 
 **I refused to hide what was not read.** A caller that sent six words and was understood on four is told which two.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each plate of this page was run by the build of this book, and each ended with the number you read. The line of data has a test of its own in the program, which holds its names one by one. Another test starts the agent as a service and holds its three refusals: a product with no key, a call that comes from a browser, and a line that would start an act.
 

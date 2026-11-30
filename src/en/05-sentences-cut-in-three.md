@@ -18,9 +18,7 @@ Sentences cut in three are how an organisation writes what it knows: a subject, 
 
 Knowledge engineering is the discipline that writes down what people know so that a machine can reason on it. Its expert systems of the 1980s held rules taken from specialists, one interview at a time, and its own people named the obstacle they met: the knowledge acquisition bottleneck. Its later standards write knowledge as triples, a subject, a predicate and an object, and describe the classes and the properties of a domain in an ontology, with a language of logic to state what follows from what. Large companies hold graphs of billions of such triples. The work asks for specialists, the ontologists, and for tools made for them.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **An organisation writes what it knows as sentences of three parts, a subject, a relation and an object, in one file of three sections, and a person who knows the organisation can write it.**
 
@@ -138,7 +136,7 @@ Not every fact needs a source. Who runs a stall is known to everyone at the mark
 
 A source is the source of a fact. A line of provenance that names a fact the file does not hold is refused, and chapter 7 shows the refusal.
 
-## What I refused
+## What I chose not to do
 
 **I refused a language of classes and types.** The ontologies of knowledge engineering declare classes, properties, domains and ranges before the first fact. A shop's owner does not think in those words. A kind appears when a fact names it, and a relation gets a law when it needs one.
 
@@ -148,7 +146,7 @@ A source is the source of a fact. A line of provenance that names a fact the fil
 
 **I refused a fact with no place.** Every fact is kept with its file and its line from the moment it is read, and every answer prints them.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The reading of the knowledge is held by the guard that owns it, with its assertions on what a file may hold and what each question gets from it. A fact of two parts is refused with its line. A bar written inside a part is read back as a bar. A fact written three times is held once. A source is shown for its own fact only.
 

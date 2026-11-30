@@ -20,9 +20,7 @@ The AI industry's assistants speak and listen through services. A recording of t
 
 Models that hear and speak on one machine now exist, small enough to run without a graphics card.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **What the agent hears, or reads in a picture, is shown as text before it is answered; what it says aloud is the sentence it would have printed; and the page it serves on the machine's own address answers as the keyboard does.**
 
@@ -151,7 +149,7 @@ And a person may listen: each answer has a control that says it aloud, in the br
 
 This page is the one that Zayn's verifier judged in chapter 20. Its declaration holds that a spoken line is a proposal, which commits nothing until the person accepts it, and that is what the last paragraph but one describes.
 
-## What I refused
+## What I chose not to do
 
 **I refused to act on a sound, or on a picture.** A line that was heard or read in a picture is shown first, at the command line and on the page. The ear and the eye propose, like the model of chapter 15, and a person or the reading rules dispose.
 
@@ -161,7 +159,7 @@ This page is the one that Zayn's verifier judged in chapter 20. Its declaration 
 
 **I refused to call any of this finished on a figure.** Fourteen of fifteen is a count of files. Whether a clerk at a counter is understood, and whether the voice is one they would listen to, are questions for a person.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The ear is held by a guard that works with no speech model on the machine: a recording that is not there, a file that is no sound file, a recording at another rate or on two channels, each with the sentence that says what the ear takes. A second guard loads the real model and hears the real recordings.
 

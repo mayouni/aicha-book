@@ -18,9 +18,7 @@ The graph is what the program answers from: a node for each name of the knowledg
 
 The AI industry has two ways to hold what an organisation knows for an agent. The first is the one most agents use: the documents are cut into pieces, each piece becomes a vector, a list of numbers, and a question is answered from the pieces whose vectors lie closest to its own. The second is the knowledge graph: names as nodes, facts as edges, kept in a graph database with a query language of its own, and served by a team that knows both.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **Every fact is an edge, every name is a node, and a question is answered by lookups and walks on the graph, never by reading the text again.**
 
@@ -89,7 +87,7 @@ Measured on {{n:measures.day}}, on {{n:measures.machine}}, with the runtime at v
 
 The index is a table of buckets written in the program itself, in Haro. A key is turned into a number, the number names a bucket, and the bucket holds the few keys that share it. When the table fills, it is made four times larger. {{n:index.insertions}} keys go into it in {{n:index.milliseconds}} milliseconds.
 
-## What I refused
+## What I chose not to do
 
 **I refused the list.** The first version of this program kept its facts in a list and read the list from its first fact to its last at each question. It answered rightly, and on {{n:graph.large.facts}} facts it took {{n:graph.large.before.judge.seconds}} seconds to judge the folder and {{n:graph.large.before.question.seconds}} to answer one question. I read that, and wrote the sentence quoted under the principle. The graph was built the same day, and the two figures became {{n:graph.large.judge.seconds}} and {{n:graph.large.question.seconds}}.
 
@@ -99,7 +97,7 @@ The index is a table of buckets written in the program itself, in Haro. A key is
 
 **I refused a graph the owner cannot see.** The two commands of this chapter print the relations with their laws, and any node with its edges. What the program answers from is on the screen, in the organisation's own words.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The graph has a guard of its own. It builds a small knowledge and asserts the nodes, the edges and the relations one by one. It asserts the edges that leave and reach a node, each law as a walk, and the index under keys that collide. Then it builds the register of {{n:graph.large.facts}} facts, asks two hundred questions on it, and asserts that each is answered from its own edge.
 

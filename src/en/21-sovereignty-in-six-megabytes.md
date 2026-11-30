@@ -20,9 +20,7 @@ The AI industry delivers intelligence as a service. An organisation sends its qu
 
 The AI industry's answer to the worry is called sovereign AI: large models and the machines to run them, placed inside a country or a company. It asks for graphics cards by the hundred, the people to run them, and the power to feed them.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **An organisation is sovereign over its agent when every piece is a file it holds, can read and can move, and no one else can switch a piece off; the program that runs them all is one file of six megabytes.**
 
@@ -100,7 +98,7 @@ This agent changes when a file changes, and only then. A fact is added: the answ
 
 That sameness is the plainest form of sovereignty, and the least discussed. An organisation that cannot say what its agent will answer tomorrow does not own it, wherever the machine stands.
 
-## What I refused
+## What I chose not to do
 
 **I refused the activation.** The program asks no one's permission to start. No licence is checked against another machine, and no account exists.
 
@@ -110,7 +108,7 @@ That sameness is the plainest form of sovereignty, and the least discussed. An o
 
 **I refused the open door for products.** A product needs the organisation's key, gets answers and no acts, and is refused when it comes from a browser. Each of the three was a line to write, and a fault to plant in chapter 31.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The page and the service are held by the two guards that start the agent as a server on the machine's own address: a request without the page's word, a request for another address, a request from another page, a key that is missing, wrong or too short, an act asked by a product. The model's absence is held by the guard of the model: a folder that names a model the machine lacks is accepted, says so, and answers.
 

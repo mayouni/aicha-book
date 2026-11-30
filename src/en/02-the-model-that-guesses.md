@@ -5,48 +5,61 @@ number: 2
 title: The model that guesses
 subject: model that guesses
 stage:
-  built: "the steps of an answer that end in a refusal, each with its own sentence: outside the domain, a name with no fact, an act the agent does not do; the line that names the words the program did not read; the runs of this page"
-  designed: "a refusal that proposes the nearest question the folder does answer"
-  next: "the same four refusals measured on the questions of an organisation at work, beside a large model given the same documents"
+  built: "four refusals, each with its own sentence: a question outside the subject, a name with no fact, a name typed almost right, an act that the agent does not do; the line that shows the words the program did not read; every example of this chapter"
+  designed: "a refusal that proposes the nearest question the folder can answer"
+  next: "the same refusals measured on the real questions of an organisation, beside a large AI model given the same documents"
 status: draft
 research: research/ch02.md
 ---
 
-A model that guesses stands at the centre of the agent the AI industry builds, and this chapter reads what an organisation pays for it. I say where a guess comes from. I name four things that a generated answer lacks, and I show the program at each of the four places: the word it did not read, the name almost said, the act it does not do. I end on the place where the AI industry is ahead, shown on a run that fails.
+A model that guesses is at the centre of most AI agents today, and this chapter shows what that costs an organisation. I explain where a guess comes from. I name four things that an answer written by an AI model does not have. Then I show what Aicha, the agent of this book, does in each case. I end with a case where a large AI model does better than Aicha, shown on an example that fails.
 
 ## What is usually done
 
-A language model computes one thing: given the words so far, how likely each next word is. It writes a likely word, adds it to the words so far, and computes again. It learned those likelihoods from a body of text larger than a person reads in many lives. It holds no register of facts with an address for each, so it has nothing to open when asked where an answer comes from. Asked the same question twice, it may write two answers.
+An AI model is a program that learned its behaviour from a very large amount of text. A model that works with words is called a language model, and it computes one thing. Given the words written so far, it computes which word is most likely to come next.
 
-The AI industry calls a fluent answer with nothing under it a hallucination, and it answers with four remedies. Retrieval pastes pieces of the organisation's documents in front of the question, chosen by their likeness to it. A prompt, the text given to the model before the question, instructs it to stay within those pieces. Safeguards filter what comes out. And reviews, by people or by a second model, sample the answers afterwards. The AI industry has a word for building software by prompting a model until the result looks right: vibe coding.
+Take the words "The capital of France is". The most likely next word is "Paris". The model writes it, adds it to the words written so far, and computes again. A whole answer is written this way, one word after another.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
+In practice, a model does not always take the most likely word. It draws among the likely words, partly by chance. So when you ask the same question twice, it may write two different answers.
 
-## The principle
+And the model keeps no list of facts with a place for each one. So when you ask it where an answer comes from, it has no file to show.
 
-**A guess said fluently is the costliest answer an organisation can receive, so the program answers what the knowledge holds and says where it stops.**
+Sometimes the answer seems correct and is false. The AI industry, by which I mean the companies and the laboratories that build AI models and agents, has a name for this: a hallucination. It uses several remedies.
 
-On 13 July 2026 the library's architecture of intelligence described the practice in one sentence: "the human prompts and the machine guesses. Structure is whatever survives the guessing; the knowledge lives nowhere".
+1. **Retrieval.** A program searches the organisation's documents for the pieces that it judges closest in meaning to the question. It gives them to the model, with the question.
+2. **A prompt.** This is a text of instructions given to the model before the question. It tells the model to stay within those pieces.
+3. **Filters.** A program checks what comes out, and blocks some answers.
+4. **Reviews.** People, or a second model, read some of the answers afterwards.
 
-## Where a guess comes from
+These remedies make the problem smaller. They do not remove it, because the sentence is still written by the model.
 
-A guess is the model working as built. The likeliest next words after a question about a stall's price are the words of a price. Whether the organisation has that price is a second question, and the model has no step for it.
+## The principle of this chapter
 
-Four things follow, and each is a cost for an organisation that is responsible for what its agent says.
+**A guess that seems correct is the most dangerous answer an organisation can receive; so the program answers only from the knowledge, and says where the knowledge stops.**
 
-**The answer has no address.** A clerk who is asked "who told you that?" opens a file. A generated sentence has no file and no line. Retrieval adds pieces of documents beside it, and the sentence is still written by the model.
+Why the most dangerous? Because nobody notices it. A customer acts on the answer, and the organisation learns of the mistake later, from a complaint.
 
-**The knowledge has no border.** The model has words for every subject, so it has no place where it stops knowing. A question about the weather and a question about the organisation's own rule are written with the same ease.
+I can describe the usual practice in one sentence: the person asks, and the machine guesses. Nothing is wrong with the machine. It does what it was built to do.
 
-**The answer does not repeat.** The same question may be written in two ways on two days, and a small change of wording may change the answer. A procedure cannot be audited on that.
+## Four things that a guess lacks
 
-**The knowledge lives nowhere.** After a year of prompts, what the organisation knows is spread between documents, instructions and the habits of a model that the organisation does not own. Nobody can read it, correct one sentence of it, or hand it to the next team.
+A guess is a model working normally. After a question about the price of a stall, the most likely next words are the words of a price. Does the organisation really have that price? That is a second question, and the model has no step that asks it.
 
-The agent of this book takes the four in order. The address was the first chapter's plate: a fact, its file, its line. The border, the repetition and the place are the rest of this chapter.
+So an answer written by a model lacks four things. Each one is a cost for an organisation that is responsible for what its agent says.
 
-## The word it did not read
+**1. A source.** Ask an employee "who told you that?", and the employee opens a file. A sentence written by a model has no file and no line.
 
-I ask the market's agent for advice. Its folder holds products and stalls, and nothing on what a person should buy.
+**2. A limit.** The model has words for every subject, so there is no place where it stops knowing. It writes about the weather and about your organisation's own rule with the same ease.
+
+**3. The same answer twice.** The same question may get two answers on two days. A small change in the wording may change the answer. An organisation cannot verify a way of working whose result changes from day to day.
+
+**4. A place where the knowledge is kept.** After a year of use, what the organisation knows is spread among documents, instructions, and a model that the organisation rents from another company. Nobody can read it as a whole, or correct one sentence of it.
+
+Aicha gives the four. You saw the source in chapter 1: a fact, its file, its line. This chapter shows the limit, and the same answer twice. Chapter 3 shows the place: one folder.
+
+## The word the agent did not read
+
+I ask the market's agent for advice. Its folder knows products and stalls. It knows nothing about what a person should buy.
 
 ::: plate Advice it has no fact for
 ```aicha
@@ -61,13 +74,17 @@ exit: 1
 In words: The agent is asked whether to buy ginger or dried pepper. It says that it knows both names and holds no fact for the answer, and names the word it did not read.
 :::
 
-Refused, and look at the line under the answer. `not read: 'buy'` is the program saying which word of the question it could give no meaning to. It knew two names. It found no relation of its knowledge in the rest, and one word was left over. The person now knows what happened: the question was understood as far as the two products, and no further.
+The agent refused. Now look at the line under the answer: `not read: 'buy'`. The program tells you which word of your question it could not understand.
 
-A model given the same question writes a paragraph on the merits of ginger. The paragraph can be a good one. The market's owner did not write it and cannot be responsible for it.
+How did it read the question? It recognised two names, ginger and dried pepper. A name is a thing or a person that the knowledge speaks of. It set aside the small words, such as "should", "I" and "or", which mean nothing alone. One word was left: "buy". Nothing in the market's knowledge is called that.
 
-## A name almost said
+So you know exactly what happened. Your question was understood as far as the two products, and no further.
 
-A person types fast and drops a letter.
+What would a large model do with the same question? It would normally write a paragraph of advice about ginger. The paragraph might be a good one. But the owner of the market did not write it, and cannot be responsible for it.
+
+## A name typed almost right
+
+A person types quickly and forgets a letter.
 
 ::: plate A name that is one letter away
 ```aicha
@@ -82,13 +99,17 @@ exit: 1
 In words: The agent is asked who runs "the spice stal". It answers that it has no fact for this, and says that it knows a name close to those words.
 :::
 
-The program saw the near name and offered it. It did not say that the name was right. The difference matters in an organisation where two names are one letter apart: two medicines, two account numbers, two clients. The person reads the offer, sees that it is the name meant, and asks again. One more line typed, and no answer given for a question that was not asked.
+Read the line `not read:` first. The program knows the name "the spice stall". It does not know "the spice stal", so it could read neither "spice" nor "stal".
 
-Should the program correct in silence when only one name is close? I decided that it does not. The exit code is 1, and a product that calls the agent reads that code before it reads the sentence.
+Then read the answer. The program saw that a name it knows is close to what was typed, and it offered that name. It did not answer as if the name were right.
 
-## An act it does not do
+Why not? Think of an organisation where two names differ by one letter: two medicines, two account numbers, two customers. The person reads the offer, sees that it is the name they meant, and asks again. It costs one more line of typing. And no answer was given to a question that nobody asked.
 
-A border also runs around what the agent does. The market's owner wrote three things it never does, in the file that declares it. One of them: it changes no stall's price.
+Should the program correct the name silently when only one name is close? I decided that it should not.
+
+## An act the agent does not do
+
+What the agent does also has a limit. The owner of the market wrote three things that the agent never does, in the file that describes the agent. One of them: it changes no stall's price.
 
 ::: plate A request for an act that the agent's file excludes
 ```aicha
@@ -102,33 +123,54 @@ exit: 1
 In words: The agent is asked to change the price of ginger. It answers that this is something it does not do, in the words its owner wrote.
 :::
 
-The second half of the sentence is the owner's line, word for word. The step has its own name, `not-mine`, so that a product reading the answer can tell three refusals apart: the question is outside what the agent knows, the name is known and the fact is missing, or the act is one that its owner excluded. Chapter 19 reads the file where those lines are written.
+The second half of the sentence is the owner's own line, word for word. Chapter 19 presents the file where the owner writes those lines.
+
+You have now seen four refusals: one in chapter 1, about the weather, and three in this chapter. Here they are together.
+
+| The situation | The word after `step:` | What you do next |
+|---|---|---|
+| The question is outside the agent's subject | `outside` | Ask about something else |
+| A name is known, and no fact answers | `no-fact` | Add the missing fact to the knowledge |
+| A name is typed almost right | `no-fact`, and the close name is offered | Type the name again |
+| The owner wrote that the agent does not do this | `not-mine` | Go to the person who does it |
+
+Each refusal has its own sentence, and its own word after `step:`. Why does the word matter? An agent is often used by another program. A shop's website, for example, passes the customer's question to the agent and shows the answer. Such a program does not read sentences. It reads the word after `step:`, and the number after `exit:`, where 1 means that the agent gave no answer.
 
 ## The same answer, twice
 
-Run any plate of this book again and the answer is the same, letter by letter. That is how the book is built: each plate is given to the program when the book is assembled, and a plate whose answer differs stops the build. The first chapter's five plates and this chapter's were answered as printed on the day named under the title.
+Run any example of this book again, and the answer is the same, letter by letter. Try it: type the first question of chapter 1 three times.
 
-The program has nothing that draws at random. The same folder and the same question go through the same steps. Change one sentence of the knowledge and the answers that rest on it change; the others stay. An organisation can keep a list of questions with the answers they must get, and run it every morning. The folders of this book do: they hold {{n:golden.questions}} such questions, and chapter 11 reads them.
+Why is the answer always the same? Because the program never chooses at random. The same folder and the same question go through the same steps. Change one sentence of the knowledge, and the answers that depend on it change. The others stay as they were.
 
-## What I refused
+This gives an organisation a simple tool. It keeps a list of questions, each with the answer that it must get, and it runs the list every morning. Such a question is called a golden question. The example folders of this book hold {{n:golden.questions}} of them, and chapter 11 presents them.
 
-**I refused the silent correction.** The near name is offered and the question stays unanswered. A correction is the person's to accept.
+## What I chose not to do
 
-**I refused one refusal for all cases.** "I cannot help with that" tells a person nothing. The program has four sentences for four situations, and each tells the person what to do next: ask about something else, give the missing fact, turn to whoever does that act, or type the name again.
+**I refused the silent correction.** The close name is offered, and the question stays unanswered. Only the person can accept a correction.
 
-**I refused to hide the unread word.** A program that understood half a question and answers the half it understood is guessing by omission. The line `not read` prints what was left over, on every answer where something was.
+**I refused one refusal for every case.** "I cannot help with that" tells a person nothing. The program has four refusals for four situations. Each one tells the person what to do next, as the table above shows.
 
-**I refused a model as the judge of the answers.** The library's design of its model flow gives the rule for scoring a model in three words: "No LLM judge." What an answer must be is written beside its question, and a program compares the two.
+**I refused to hide the word that was not read.** Suppose a program understands half of a question, and answers that half without saying so. That is a guess too. The line `not read:` shows what was left, on every answer where something was left.
 
-## How this chapter is checked
+**I refused a model as the judge of the answers.** The answer that a question must get is written beside the question, and a program compares the two. No AI model decides whether an answer is good.
 
-The four refusals are held by the guards that own the answering step. A guard asks a question whose answer is a refusal and compares the sentence, the step and the exit code. The deliberate faults then break the program one line at a time: the words left unread are no longer counted, a question outside the domain is marked as answered, an agent's file may omit what it does not do. Each of those faults was noticed by a guard on {{n:measures.day}}.
+## The tests behind this chapter
 
-The plates of this page were run against the program at commit {{n:pin.short}}.
+A guard is a small program that tests Aicha. For each refusal, a guard asks a question whose right answer is that refusal. It compares three things with what is expected: the sentence, the word after `step:`, and the number after `exit:`.
+
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are three of them.
+
+1. The words that were not read are no longer shown.
+2. A question outside the subject is marked as answered.
+3. The check accepts an agent's file that does not say what the agent does not do.
+
+On {{n:measures.day}}, a guard noticed each one. The examples of this chapter were given to Aicha in its version numbered {{n:pin.short}}.
 
 ## Where the usual way is better
 
-The AI industry is ahead in free words, and here is the run that shows it. The depot is a second invented organisation: a builder's store with shelves and keepers. Its knowledge says that Salif keeps the paint shelf. A person does not say "keeps".
+A large AI model understands a person's own words, and Aicha alone does not. Here is the example that shows it.
+
+The depot is a second organisation that I invented: a builder's store, with shelves and the people who keep them. Its agent is called Awa. Its knowledge says that Salif keeps the paint shelf, which means that he is responsible for it. But a person may say it in other words: "who looks after the paint shelf".
 
 ::: plate A question in words the folder does not hold
 ```aicha
@@ -143,21 +185,28 @@ exit: 1
 In words: The agent of the depot is asked who looks after the paint shelf. It knows the shelf, does not read "looks after", and has no fact for the answer.
 :::
 
-The fact is in the file, and the program does not reach it. A large model reads "looks after" as "keeps" without being told. The program is honest about its failure, and it is still a failure. On fourteen such lines written for the depot, the program read {{n:court.floor.right}} by itself.
+The fact is in the file, and the program did not find it. A large model would understand "looks after" as "keeps" without being told. The program says honestly that it failed, and it is still a failure.
 
-There are two repairs, and the book gives a part to each. The owner can write the words people use, one line in the lexicon: Part III. Or a small model can be asked to name what the line means, after a court has measured it on those fourteen lines: Part IV. With that model the same fourteen lines are all read.
+How often does this happen? The depot's folder contains fourteen questions of this sort, asked in a person's own words. Alone, the program understood {{n:court.floor.right}} of them.
 
-The AI industry is ahead in tone as well. A model softens, encourages, rephrases. The program says the fact.
+There are two ways to repair it, and the book gives one part to each.
 
-Aicha is ahead in the address, the border, the repetition and the place. Every answer has a file and a line. Every refusal says which border was met. The same question gets the same answer. And the knowledge is a folder that the organisation owns and reads.
+1. The owner writes the words that people use, one line for each, in a file called the lexicon. Part III explains it.
+2. A small AI model is asked to say what the question means. Before that, a test measures the model on those fourteen questions. Part IV explains it. With that model, all fourteen are understood.
+
+A large model also has a pleasant tone. It encourages, and it can say the same thing in another way. Aicha says the fact.
+
+And here is where Aicha does more, on the four points of this chapter. Every answer has a source. Every refusal says which limit was met. The same question always gets the same answer. And the knowledge is kept in one place, which the organisation owns and can read.
 
 ## What is built, what is designed
 
-The program refuses in four ways and says which. It prints the words of a question it did not read. It offers a near name and leaves the question open. A refusal that proposes the nearest question the folder does answer is designed.
+The four refusals are built, each with its own sentence. So are the line that shows the words that were not read, and the offer of a close name.
+
+One thing is designed, which means that its plan is written and that it is not built: a refusal that proposes the nearest question that the folder can answer.
 
 ## Try it yourself
 
-Here is a question with two parts, one inside the market's knowledge and one outside. Say what you expect the agent to do with each part, then read the answer.
+Here is a question with two parts. Write what you expect the agent to do with each part. Then read the answer.
 
 ::: plate For you: a question with two parts
 ```aicha
@@ -174,9 +223,11 @@ exit: 0
 In words: The agent is asked who runs the cloth stall and when the market opens. It answers both, each with its fact, and the second fact carries the source its owner gave it.
 :::
 
-Both parts were inside. Two facts, two lines, and on the second a source: the market's board. Now replace the second part with "and is it a good stall?", and say what the answer becomes. The program reads the first part and has one word left over. Does it answer the half it knows and print the rest as unread, or does it refuse the whole? Both are defensible. The program answers the half, and prints the word. Whether a critical system should prefer the whole refusal is a decision I have left open, with this plate as its first piece of evidence.
+The agent knew both parts. It gave two facts, with two lines. The second fact has something more. The owner noted where this hour comes from: the notice board of the market.
 
-Now three questions for the market's agent. Before each plate, write the step you expect: `outside`, `no-fact`, `not-mine` or `knowledge`.
+Now replace the second part with "and is it a good stall?". What does the answer become? The program understands the first part, and one word is left. It has two choices: answer the half that it knows and show the word that it did not read, or refuse the whole question. Aicha answers the half and shows the word. For a system where a mistake is serious, you may prefer the whole refusal. That choice belongs to the organisation.
+
+Now three questions for the market's agent. Before each one, write the word that you expect after `step:`. It is one of four: `outside`, `no-fact`, `not-mine` or `knowledge`.
 
 ::: plate For you: a name the knowledge holds
 ```aicha
@@ -216,8 +267,15 @@ exit: 1
 In words: The agent is asked whether it will rain. It answers that the question is outside its domain.
 :::
 
-The second is the one to check. The owner wrote that the agent sells nothing, and you may have expected `not-mine`. The program read a relation and a name of the knowledge in the question, and the knowledge comes first: it said who sells ginger. The owner's refusals are looked at when no fact answers.
+Check the second one. The owner wrote that the agent sells nothing, so you may have expected `not-mine`. But the program found, in your question, a relation and a name that its knowledge holds. The knowledge comes first: the agent said who sells ginger. It looks at the owner's list of excluded acts only when no fact answers.
 
-Last, without looking back: name the four things that a generated answer lacks. Then, for each, find the line of a plate of chapter 1 that supplies it. The address is the line under `why`. The border is the sentence of a refusal, with its two counts. The repetition is the note under each plate, which says that it was answered as printed. And the place is the file that the reason names.
+One last exercise, without looking back. Name the four things that an answer written by a model lacks. Then, for each one, say where an example of chapter 1 gives it. Compare with the table.
 
-The next chapter opens the folder: twelve entries, one program, and the check that accepts or refuses them before a single question is asked.
+| What the model's answer lacks | Where Aicha gives it |
+|---|---|
+| A source | The line under `why:`, with its file and its line |
+| A limit | The refusal about the weather, which counts sixteen names and eight relations |
+| The same answer twice | Any example, typed again |
+| A place where the knowledge is kept | The file that is named under `why:` |
+
+The next chapter opens the folder of an agent: twelve sorts of files, one program, and the check that accepts or refuses the folder before any question is asked.

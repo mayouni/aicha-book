@@ -20,9 +20,7 @@ Programmers test software with programs that run it and compare what it does wit
 
 Programmers also know a method for testing tests: change the program slightly, on purpose, and see whether a test fails. They call this mutation testing, and they use it less than they praise it.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A guard is a test that compares what the program does with what was written: every claim about the agent has its guard, and every guard is itself tested by a deliberate fault that it must notice.**
 
@@ -104,7 +102,7 @@ A stale expectation. After a change to how the program counts one thing, a guard
 
 I keep these four in the chapter because they are the method working as it should. A fault run is a second reader of the program and of its guards, and it reads what I had stopped seeing.
 
-## What I refused
+## What I chose not to do
 
 **I refused the count of passing tests as evidence.** A thousand assertions that pass say that a thousand sentences match. The faults say whether the thousand are the right ones.
 
@@ -114,7 +112,7 @@ I keep these four in the chapter because they are the method working as it shoul
 
 **I refused to keep a fault that tests nothing.** A fault whose break changes no behaviour is removed, with its reason written in the file.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 This chapter is the check of the others, so its own check is thin, and I say so. The run is itself a program: it could be wrong. It is held by its own first step, which runs every guard on the unbroken program and refuses to go on if one fails, and by the three verdicts, each of which I have seen it give.
 

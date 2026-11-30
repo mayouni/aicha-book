@@ -18,9 +18,7 @@ The campaign was the day this agent left the folders it had grown up with. Guard
 
 The AI industry calls this step by several names: acceptance, piloting, evaluation in the wild. A system that passed its own tests is given to cases its builders did not write, and what breaks is recorded. For an agent built on a model, the AI industry also watches for drift: the same case, tried again next month, may go differently.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A campaign gives the agent organisations it was not built on, here a school, a cooperative, a pharmacy in Spanish and a bakery in Arabic, after English and French; what its guards had not foreseen is sought there, recorded, and turned into guards.**
 
@@ -150,7 +148,7 @@ Every finding ended the same way. The program was changed, and a guard was writt
 
 So the campaign's eleven findings are eleven things an organisation will not meet, and a guard that says so at every run.
 
-## What I refused
+## What I chose not to do
 
 **I refused to repair before recording.** Each sitting was held to its end and read whole. A fault repaired the moment it is seen leaves no trace of how it looked to the person who met it.
 
@@ -160,7 +158,7 @@ So the campaign's eleven findings are eleven things an organisation will not mee
 
 **I refused to hide what the campaign left.** Three things stand as they were, and the last section of this chapter gives them to you.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The campaign's guard holds the four sittings again at every run, and compares each line with the answer that was read and accepted. The golden questions of the four folders are asked at every compilation: six, seven, six and six. The deliberate faults of the campaign's rules were each noticed.
 

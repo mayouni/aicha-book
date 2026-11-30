@@ -18,9 +18,7 @@ An agent, in this book, is declared in a file before it is anything else. The fi
 
 The AI industry gives an agent its identity in prose. A system prompt, a text placed before every conversation, tells the model who it is and what it must never do. The tools it may call are listed in code. The prompt is an instruction, and the model follows it as it follows any text: usually. The AI industry's own tests, which it calls red-teaming, are attempts to make a model set its prompt aside, and they succeed often enough to be a profession.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **An agent is declared in a file that a program judges; one that leaves unsaid what it covers, whether its acts can be undone, or what it does not do, does not start.**
 
@@ -116,7 +114,7 @@ A folder may hold one more file that bounds the agent: `charter.pset`. The marke
 
 What an agent must never become, in the owner's words. The check reads the file, keeps it with the folder, and gives the notice of chapter 3: what binds the agent is the list under `refuses`. I chose to say so in the check itself. An owner who wrote a charter and believed it enforced would be worse off than one who wrote none.
 
-## What I refused
+## What I chose not to do
 
 **I refused the prompt as the place of an agent's limits.** A limit written as an instruction to a model is kept as often as the model keeps instructions. A limit written as data is applied by a program, and the program has no reason to set it aside.
 
@@ -126,7 +124,7 @@ What an agent must never become, in the owner's words. The check reads the file,
 
 **I refused to explain a refusal away.** The agent gives the owner's line and stops. It does not say why the owner decided so, because it does not know, and it does not offer the nearest thing it could do instead.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The agent's file is held by the guard of the check: one planted folder for each word left out or malformed, and the refusal compared word for word. The skills are held by the guard of the conversation: an act that no skill declares, a skill that does not say whether its act can be undone, a skill whose name is not its file's name.
 

@@ -18,9 +18,7 @@ The measures of this book are few, and this chapter sets every one of them on a 
 
 The AI industry reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one organisation's questions is left to that organisation to find out.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **The figures of this book are of three kinds, what the program holds, what its guards and deliberate faults prove, and what one machine measured on one day; each is printed with its method and the limit of what it shows, and a claim that has no figure is printed as a design.**
 
@@ -90,7 +88,7 @@ What the first two columns say is also plain. A program of a few thousand lines 
 
 That last property is the one I would ask a reader to weigh. A rate on a public table cannot be taken again by an organisation. Every figure of this page can.
 
-## What I refused
+## What I chose not to do
 
 **I refused the figure without its bound.** Each row has a third column, and no row was allowed to leave it empty.
 
@@ -100,7 +98,7 @@ That last property is the one I would ask a reader to weigh. A rate on a public 
 
 **I refused the comparison I did not make.** This book sets its agent beside what the AI industry does, in every chapter, from common knowledge. It measures no other agent, and claims no rank.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The court of this chapter is the build. It reads each figure from the program's record and each count from the program itself, and a token that names nothing stops it. The record is one file of the program's repository, with the day and the machine of every measure.
 

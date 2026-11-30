@@ -18,9 +18,7 @@ The laws on relations are the whole logic of a knowledge file: three words, tran
 
 The logics that knowledge engineering uses are rich. They state that a relation is the inverse of another, that it holds between exactly two classes, that a thing has at most one or at least two of something, that two relations chained give a third. A program called a reasoner draws what follows, and for the richest of these logics research has shown that some questions take a time that grows beyond use, or have no procedure that always ends. So each standard is a chosen trade between what can be said and what can be decided.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A relation bears one of three laws, transitive, symmetric or unique, or none; each law is applied by following the facts one after another, and every derived answer shows the facts it followed.**
 
@@ -141,7 +139,7 @@ A person at the market would say yes: the well is next to the bakery, and the ba
 
 This is the trade of the chapter. With three laws, each on one relation, every question is decided by a short walk and every answer can be checked by hand. The price is that the owner writes down some things a richer logic would have derived.
 
-## What I refused
+## What I chose not to do
 
 **I refused to settle a contradiction.** Two prices for one product are refused with both lines. A program that picked the later one would be deciding a fact of the organisation.
 
@@ -151,7 +149,7 @@ This is the trade of the chapter. With three laws, each on one relation, every q
 
 **I refused a law that applies to nothing, in silence.** A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 7 shows it on the word `is-part-off`.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 The laws are held by the guards of the answering step and of the graph. They ask a transitive question upward and downward, a symmetric question from the unwritten side, and they plant a second edge of a unique relation before and after the first.
 

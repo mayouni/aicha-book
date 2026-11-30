@@ -20,9 +20,7 @@ The AI industry shows an AI agent by a demonstration: a task its builder chose, 
 
 What a demonstration leaves out is the person who answers. In an organisation, someone signs for what the agent said. Someone is at the wheel while it speaks. Someone must explain, afterwards, why a machine moved.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **Each rule of this agent was set by a real project that needed it: it runs on the organisation's own machine because a robot's link is cut, it writes nothing before a yes because a visit was once recorded by mistake, and it names the source of every answer because someone signs for it.**
 
@@ -149,7 +147,7 @@ DIKO asked for three more things, and each is a chapter of this book. The organi
 | A refusal has a name | IRIS: a court between a plan and a motor. |
 | Done when a person has perceived it | Marbooha: each defect of the voice was found by a person's use. |
 
-## What I refused
+## What I chose not to do
 
 **I refused the demonstration as proof.** A task that I chose, on data that I prepared, proves that the program can answer once. Each rule of this book is in the program because an organisation needed it every day.
 
@@ -157,7 +155,7 @@ DIKO asked for three more things, and each is a chapter of this book. The organi
 
 **I refused to say that a design runs.** The rulebook and the court of the second diagram are a design. The project's mission language and its court run today on a desktop computer, on the runtime that runs the agent, and the diagram's own last line says so.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each rule of the table has its check in the chapter that built it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, the owner's list in chapter 19.
 

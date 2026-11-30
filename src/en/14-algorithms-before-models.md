@@ -18,9 +18,7 @@ Algorithms, the classic ones that a student meets in a first course, have done a
 
 The AI industry's attention is on models. A task that a system must do is first tried on a large model with a prompt, and often stays there: sorting requests, extracting a date, choosing a tool, checking an answer. Methods that were textbook material twenty years ago, a search of a graph, a linear programme, a decision tree, are used less often than they were for exactly the problems they solve, because a prompt is quicker to write.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **The engines of this agent are exact methods: where one exists for a step, the agent uses it, and a model is kept for the steps where none does.**
 
@@ -101,7 +99,7 @@ An agent that calls that optimiser would answer as this one answers a question o
 
 That agent is designed. What is built is the place for it: a folder already declares what an agent may do, one file for each act, and a new step is a new file of that folder.
 
-## What I refused
+## What I chose not to do
 
 **I refused a model for a step that has a method.** Finding a name, following a chain, counting a tie: each has an exact answer, and a model's answer to the same question is the same answer most of the time.
 
@@ -111,7 +109,7 @@ That agent is designed. What is built is the place for it: a folder already decl
 
 **I refused the word "simple" as an apology.** A hash table and a walk are simple. They are also the reason every answer of this book has a line number under it.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 Each method of the table has its assertions in the guard of its chapter, and its deliberate faults: the index loses its keys when it grows, a run of words inside a longer run is counted as a second find, a walk takes an edge that reaches a node for one that leaves it, the court upholds on gains alone. Chapter 31 gives the whole list and its result.
 

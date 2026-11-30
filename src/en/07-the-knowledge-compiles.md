@@ -22,9 +22,7 @@ Databases have the same idea. Before a line of data is stored, it is compared wi
 
 Now take an AI agent as most companies build one today. At its centre is a large AI model: a program whose behaviour was learned from a great mass of text, which chapter 2 presented. Such an agent has no stage of this kind. What it is told to do is written in a prompt, a text of instructions in everyday language, and nothing checks that text. What the organisation knows is cut into pieces of documents and stored, and the store accepts whatever is put into it. So the faults are found late: when the agent is at work, by the people who use it. Its builders measure the quality afterwards, with lists of test questions that they score after each change.
 
-What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
-
-## The principle
+## The principle of this chapter
 
 **A folder is compiled before it answers: every entry is judged against the others, and a folder with one fault answers nothing.**
 
@@ -142,7 +140,7 @@ Which is wrong? The program does not say, and it cannot know. Either the price w
 
 A golden question is a sentence of the conversation, written in advance. The set of them is the owner's description of what the agent must say. The first two stages make the knowledge coherent with itself. This one makes it coherent with the people it will speak to.
 
-## What I refused
+## What I chose not to do
 
 **I refused the warning.** A fault refuses the folder. A notice is kept for one case: something true and lawful that an owner would want to know. There is no third level between them, because a warning is a fault that somebody decided to deliver anyway.
 
@@ -152,7 +150,7 @@ A golden question is a sentence of the conversation, written in advance. The set
 
 **I refused a compiled file.** Nothing is written by the compilation. The graph is built again, in the computer's memory, each time the program starts, in the time that the next chapter measures. So the text is the only form of the knowledge, and no second copy can differ from it.
 
-## How this chapter is checked
+## The tests behind this chapter
 
 A guard is a small program that tests the main program. For each refusal of this chapter, a guard prepares a folder with that one fault, runs the command, and compares the refusal with the expected one, word for word. A second group of tests checks what is true of every refusal: each has a code, a place and a sentence, and the exit code of a refused folder is 2.
 
