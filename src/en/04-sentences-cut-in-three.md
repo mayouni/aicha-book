@@ -14,8 +14,6 @@ research: research/ch04.md
 
 Sentences cut in three are how a house writes what it knows: a subject, a relation and an object, with a bar between them. In this chapter I read one knowledge file from its first line to its last. I show what a fact is, what the program says from it, and what the two other sections add: the ontology, which says what a relation means, and the provenance, which says who said so. I end on a rule that the file can hold and the program cannot yet apply.
 
-[AUTHOR: knowledge engineering in your own path. You met this field before Softanza: where, and what kept it out of the companies you worked with?]
-
 ## The field
 
 Knowledge engineering is the field that writes down what people know so that a machine can reason on it. Its expert systems of the 1980s held rules taken from specialists, one interview at a time, and the field named its own obstacle: the knowledge acquisition bottleneck. Its later standards write knowledge as triples, a subject, a predicate and an object, and describe the classes and the properties of a domain in an ontology, with a language of logic to state what follows from what. Large companies hold graphs of billions of such triples. The work asks for specialists, the ontologists, and for tools made for them.

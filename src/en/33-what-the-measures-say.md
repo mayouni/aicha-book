@@ -14,8 +14,6 @@ research: research/ch33.md
 
 The measures of this book are few, and this chapter sets every one of them on a single page. For each I give three things: the figure, how it was taken, and where it stops being true. A reader who has skipped to this chapter will find the book's whole evidence here. A reader who has come the long way will find nothing new, and that is the point: no figure was kept for the end.
 
-[AUTHOR: the last word. This book ends on its evidence and on what remains to be measured: is there a sentence of yours on where this work goes next that should close it?]
-
 ## The field
 
 The field reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one house's questions is left to that house to find out.

@@ -14,8 +14,6 @@ research: research/ch29.md
 
 Part by part, an agent built around a large AI model can be set beside the agent of this book. The field's agent is made of a dozen parts that every builder now names: skills, a context, a memory, retrieved files, vectors, tokens, prompts, a loop, guardrails. This book answered each of them along the way, in the chapter where the need arose. Here I put the two columns side by side. I say what an answer costs in each, and I show the three places where the two kinds of agent work together.
 
-[AUTHOR: the list of parts is the one you gave on 29 November 2026. A part you would add, or an answer you would word otherwise, belongs in the table.]
-
 ## The field
 
 The field builds an AI agent around a large AI model. The model reads a prompt, and everything else exists to fill that prompt or to act on what comes back. Tools are functions described in prose. The context is a window of tokens, sent again at every turn. Memory is what the model summarised for itself, and retrieval pastes the nearest pieces of documents into the window. A loop asks the model to plan, act and observe until it judges the task done, and guardrails filter what goes in and what comes out.

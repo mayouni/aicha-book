@@ -14,8 +14,6 @@ research: research/ch01.md
 
 Programmatic Intelligence is intelligence that a program computes from knowledge a person wrote down. In this chapter I say what the two words mean and why I hold them against the practice of the day. I show one small program answer in three ways: from a fact, from a law, and by a refusal. Then I set out the three terms of this book, and I end on a question for you to answer before the program does.
 
-[AUTHOR: the opening. Is there a day, a customer's question or a failure you witnessed that made you write the doctrine of 13 July 2026, quoted below in "The principle"? It would be this book's first scene.]
-
 Aicha is the vehicle of this book: an AI agent made of one program and one folder of text. Five words carry the book. **Knowledge** is what a house holds to be true, written as sentences of three parts. A **house** is whoever owns that knowledge: a shop, a school, a ministry, a bank. An **AI model** is a program whose behaviour was learned from text and never written line by line. An **AI agent** is a program that answers and acts for someone. And a **refusal** is an answer too: the agent says what it does not answer, and why.
 
 ## The field
@@ -118,7 +116,7 @@ A reader in a hurry would say yes. The program does not: `is-next-to` is declare
 
 **Wise Coding** is what the person practises, and Part VI carries it. The same document sets it against the practice of prompting a model until something works: "Guessing is replaced by asking; vibes are replaced by governance. WISE CODING, not vibe coding."
 
-Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII sets the agent among other agents: the ones that write programs on the Softanza library, the programs that ask it for data, and the fleets that a house runs. Part VIII goes back to where the agent comes from: the three real projects that set its rules, the agents of the field it stands beside, and the research behind it, with its dates. Part IX is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
+Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII says what Aicha is and what Softanza is, and takes the two moments of a project one by one: the day you build, with Aicha beside the programmer, and the day it runs, with Aicha inside your product and at the door of a fleet of agents. Part VIII goes back to where the agent comes from: the three real projects that set its rules, the agents of the field it stands beside, and the research behind it, with its dates. Part IX is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
 
 ## What I refused
 
@@ -129,8 +127,6 @@ Part V reads how an agent of this kind is governed, from its first act to the ma
 **I refused anything paid or remote as a condition.** The library's second law says that every capability "NEVER requires anything paid or remote." The runtime of this page is a file of {{n:runtime.megabytes}} megabytes, and every plate here was run on one laptop, with no call to another machine.
 
 **I refused the word "assistant" for this book.** On 29 November 2026 I read a first draft that presented Aicha as an assistant, and I wrote, as typed: "wat shoud ne focused on is not the assiatnt aspect but the Programmatic Intelligence approach and DLM Domain-language Model alternative Aicha proposes". The draft was withdrawn, and this book began again from that sentence.
-
-[AUTHOR: the stake of this chapter, in your words: what an enterprise or a critical information system loses with the practice of the day, and what you want its architect to hold after this page.]
 
 ## The court
 

@@ -14,8 +14,6 @@ research: research/ch22.md
 
 Designing an agent, with this program, is a day's work of writing: eight small files, in an order that lets each be checked before the next is begun. In this chapter I follow that order. At each stage I say what is written, which command judges it, and what the agent can do when the stage is passed. I use the two folders you know: the bakery, which stops after the second stage, and the market, which goes to the end.
 
-[AUTHOR: a day you spent this way. Have you sat with an owner, a teacher or a clerk and written their first facts with them? What they said when the agent first answered in their own words would belong here.]
-
 ## The field
 
 The field builds an agent in a week or in a quarter, and the time goes to assembly. A model is chosen and an account opened. Documents are gathered, cut and indexed. A framework is wired, prompts are written and rewritten, tools are connected, and an evaluation is set up to find out what the thing does. A first demonstration comes early, and the distance from that demonstration to something a house can answer for is where the months go.

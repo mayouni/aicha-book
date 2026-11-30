@@ -111,8 +111,6 @@ That second figure is the one I trust. It has two losses in it, which is what a 
 
 **I refused a verdict that travels.** The verdict names its model and marks its lines. It admits nothing else.
 
-[AUTHOR: the threshold. One chance in twenty is the convention of statistics. For a critical system, would you ask more of a model before it is admitted, and who in a house should set that number?]
-
 ## The court
 
 The court is held by the guard of the model, with a stub in the model's place: a verdict given on another model does not count, a verdict given on other lines does not count, a verdict that refuses does not uphold, a line named as something else is counted as a loss. A second guard runs the real court on the real model.

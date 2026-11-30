@@ -174,8 +174,6 @@ The market's owner decided that "owns" means `runs` at this market. Another mark
 
 **I refused to hide what was not read.** Every word that is neither small, nor a name, nor a relation is printed under the answer. The owner reads the transcripts and sees, word by word, what people say that the folder does not hold.
 
-[AUTHOR: natural language in your work. You have written on programming in near-natural language for years: what did that teach you about how much of a sentence a program should claim to understand?]
-
 ## The court
 
 The reading is held by the guards of the answering step: a name without its article, a name in the plural, a verb bent, a question that wants a yes, each with the answer it must get. The deliberate faults break the rules one by one: a name without its article is not read, a plural name is not read, a yes is given when a word was not read, the words left unread are not counted. Each was noticed.

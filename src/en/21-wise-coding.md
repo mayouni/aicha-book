@@ -14,8 +14,6 @@ research: research/ch21.md
 
 Wise Coding is the practice of whoever builds with a program that asks before it accepts. Vibe coding is the practice of prompting a model until the result looks right. In this chapter I set the two side by side, in the words that first named them. I show the three things a program can do with what a person says: accept it, ask which, or refuse with a reason. I show each on the agent of this book, and I say which side of the practice is built and which is designed.
 
-[AUTHOR: the first time you used the words. "Wise Coding" is yours: when did you first say it, to whom, and against what you had just seen?]
-
 ## The field
 
 The field has a name for building software by describing what is wanted to a model, running what comes back, and describing again until it works: vibe coding. It is fast, and it has put working programs in the hands of people who never wrote a line. What it leaves behind is the program and a history of prompts. The decisions that shaped the result were made by the model, between two tries, and are written nowhere.

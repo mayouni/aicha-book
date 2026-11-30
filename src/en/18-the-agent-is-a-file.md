@@ -107,8 +107,6 @@ Why two files for one act? Because they answer two questions, to two readers. Th
 
 The check holds a skill as it holds the agent: a version, a name that is the file's name, and a word on undoing. The market's check line reads `skills/ accepted files: 1, acts declared: 1`.
 
-[AUTHOR: reversibility. The format has three values and the program today judges that one is given. What should an act declared irreversible require before it is done: a second person's yes, a named role, a delay? Your ruling would turn the word into a rule.]
-
 ## The charter
 
 A folder may hold one more file that bounds the agent: `charter.pset`. The market's has two lines.

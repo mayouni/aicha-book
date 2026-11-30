@@ -20,15 +20,17 @@ This glossary gives the words of the book, each in one or two sentences, with th
 | **court** | The sitting that decides whether a folder's model may be asked: the folder's own lines, the program alone against the program with the model, an exact test. | 14 |
 | **crafter** | The person who builds an agent by writing its folder. | 21 |
 | **data** | An answer given to a program as one line: the step, the sentence, each fact with its place and its source, and the words that were not read. | 26 |
-| **deliberate fault** | One small break made in a copy of the program, to see whether a guard notices. | 24 |
+| **deliberate fault** | One small break made in a copy of the program, to see whether a guard notices. | 31 |
 | **Domain Language Model** | The language of one house, written down: its names, its relations, people's words, the agent's sentences, the golden questions. | 9 |
-| **door** | The part of the Softanza library made for agents: it finds a definition, lists what a class can do, and runs an example. | 24 |
+| **door** | The part of the Softanza library made for agents: it finds a definition, lists what a class can do, and runs an example. | 25 |
 | **edge** | A fact, in the graph: it leaves its subject, reaches its object, and bears its relation. | 7 |
+| **exit code** | The number a command ends with, which a program reads: 0 for done, 1 for a finding, 2 for a refusal. | 25 |
 | **fact** | A sentence of three parts: a subject, a relation, an object. | 4 |
 | **fleet** | Several agents at work on one body of work, each with its own part and its own limits, under supervision. | 27 |
 | **folder** | Everything an agent is: twelve entries of plain text, two of them required. | 3 |
 | **golden question** | A question kept with the answer it must get, to the letter. | 6 |
-| **guard** | A program that asks the agent something and compares the result with what was written. | 24 |
+| **guard** | A program that asks the agent something and compares the result with what was written. | 31 |
+| **harness** | The rules and the files that hold a team of coding agents together on one body of work. Softanza's is Takamba. | 25 |
 | **head** | What sends a line to one of several folders: each folder's own reading, counted. | 15 |
 | **house** | Whoever owns the knowledge: a shop, a school, a ministry, a bank. | 1 |
 | **knowledge** | What a house holds to be true, written as facts, with the laws of its relations and the sources of its facts. | 4 |

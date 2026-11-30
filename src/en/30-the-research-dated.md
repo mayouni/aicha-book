@@ -14,8 +14,6 @@ research: research/ch30.md
 
 The research behind this book is in a public repository, where every idea has the date of its first code. A book about answers that name their line owes the same to its own claims. In this chapter I set the dates of the Softanza library beside the field's milestones: natural-language programming, chains written in code, knowledge and constraints, a model treated as one faculty among others. Each date of mine is a commit that you can open.
 
-[AUTHOR: the work began before the repository did. A public, dated trace of those years, a talk, a paper or an announcement, would let this chapter state an earlier date with its source.]
-
 ## The field
 
 The field's recent history has dates that anyone can check. In January 2022, a paper named chain-of-thought prompting: a model is asked to write its steps in prose before its answer. On 30 November 2022, ChatGPT was announced, and conversation with a large AI model became common. In 2023 and 2024, grammars and structured outputs were added around the models, to give their text a shape. On 15 September 2026, a decision model named Jev was launched: typed questions in, typed answers with probabilities out, as its own company describes it.

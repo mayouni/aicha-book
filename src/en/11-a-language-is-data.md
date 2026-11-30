@@ -14,8 +14,6 @@ research: research/ch11.md
 
 A language, for this program, is data: two files in the folder, one for the words the agent reads and one for the sentences it says. In this chapter I show a market that speaks French, a pharmacy that speaks Spanish and a bakery that speaks Arabic, all run by the same program, which knows none of the three. I open the two files. I show what the folder must give and what the check refuses. I end on a French sentence that is correct in its facts and wrong in its grammar.
 
-[AUTHOR: languages in your life and your work. Arabic, French, English, and the languages of the places you build for: why did you want the language of an agent to belong to its owner?]
-
 ## The field
 
 The field's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the field calls the second kind low-resource languages. A house that works in one of those has little say in how the model reads and writes it.

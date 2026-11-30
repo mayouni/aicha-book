@@ -14,8 +14,6 @@ research: research/ch28.md
 
 Three real projects set the constraints that the agent of this book answers. Each rule of the earlier chapters was first a demand of a house that could name who pays when the rule fails: a robotics company whose robot loses its radio link, a sales representative at the wheel, an organisation that accounts for every act. In this chapter I name the three. I show what each one asked, in its own diagrams and screens, and I run the program on the rule that each one left in it.
 
-[AUTHOR: these are your projects and your partners. What each of them said on the day it first asked, in its own words and with the date, belongs at the head of its section.]
-
 ## The field
 
 The field shows an AI agent by a demonstration: a task its builder chose, on data its builder prepared, filmed on the day it went well. A demonstration proves that a thing can be done once. The field knows the distance from there to a system in use, and it has a name for what closes it: deployment, with its pilots, its incidents and its reviews.
@@ -91,8 +89,6 @@ In words: A person asks the market's agent to note a price. The agent asks for t
 :::
 
 The names in brackets came from the phone. A person at the wheel answers with a word they were just given, and a list of three is quicker than a free line. The short spoken sentence of chapter 23 came from there too. The project's record holds that its voice dialogue was spoken to and heard on a phone on 24 November 2026, and that each defect of that dialogue was found by that use.
-
-[AUTHOR: the day you dictated a visit to the phone and heard it answer with the screen locked, in your words.]
 
 ## DIKO: it proposes, a person decides
 

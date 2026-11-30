@@ -14,8 +14,6 @@ research: research/ch23.md
 
 Hearing is the first of four ways this chapter gives the agent to meet a person without a keyboard and a command line. The second is reading a picture, the third is speaking, and the fourth is a page. I show a recording turned into a question and answered. I show what the folder gives the ear so that it hears the house's own names. I show a note in a picture, read the same way. I describe the page a person uses, and what it does with a spoken line before anything is sent. And I say plainly what an instrument can report of all this, and what only a person can.
 
-[AUTHOR: the ear and the voice are yours to judge. When you have spoken to the agent and listened to it, your words on what you heard, with the date, belong in "Where it stands".]
-
 ## The field
 
 The field's assistants speak and listen through services. A recording of the person's voice goes to another company's machines, which return the words, and the answer comes back as sound the same way. The quality is high in the languages with much recorded speech. In the others it falls, and names of people, of places and of products are where it falls first.
@@ -202,4 +200,4 @@ Because a speech model for French already knows the words of French. "Boulangeri
 
 The unfinished part is the largest of this book, and I will not dress it. Everything in this chapter was checked by programs, and this chapter is about the two senses that programs do not have. The recordings were heard by a model, and the page was judged as a declaration. The court this chapter still owes is a person who sits at the page, says a line aloud, and tells me whether the agent heard them and whether they would listen to its voice. Read this chapter as the report of the instruments, which is what it is.
 
-The next part sets the agent among other agents: the ones that write programs, the programs that ask it, and the fleets a house runs.
+The next part says what Aicha is and what Softanza is, and then takes the two moments of a project: the day you build, and the day it runs.

@@ -14,8 +14,6 @@ research: research/ch02.md
 
 A model that guesses stands at the centre of the agent the field builds, and this chapter reads what a house pays for it. I say where a guess comes from. I name four things that a generated answer lacks, and I show the program at each of the four places: the word it did not read, the name almost said, the act it does not do. I end on the place where the field is ahead, shown on a run that fails.
 
-[AUTHOR: a case you witnessed. An answer that a model gave with confidence inside a company or an administration, and that was wrong: what it was about, and what it cost. No name of a customer.]
-
 ## The field
 
 A language model computes one thing: given the words so far, how likely each next word is. It writes a likely word, adds it to the words so far, and computes again. It learned those likelihoods from a body of text larger than a person reads in many lives. It holds no register of facts with an address for each, so it has nothing to open when asked where an answer comes from. Asked the same question twice, it may write two answers.
@@ -121,8 +119,6 @@ The program has nothing that draws at random. The same folder and the same quest
 **I refused to hide the unread word.** A program that understood half a question and answers the half it understood is guessing by omission. The line `not read` prints what was left over, on every answer where something was.
 
 **I refused a model as the judge of the answers.** The library's design of its model flow gives the rule for scoring a model in three words: "No LLM judge." What an answer must be is written beside its question, and a program compares the two.
-
-[AUTHOR: your position on review by people. In a critical system, who reads the transcripts, how often, and what do they look for? The program keeps every exchange in the folder's `transcripts/`.]
 
 ## The court
 

@@ -14,8 +14,6 @@ research: research/ch19.md
 
 The declared stack is what stands around an agent of this book: a language, a machine, a law of interfaces, a law of text and a law of instruction, each written as data and each judged by a program. In this chapter I go round the five. For each I show the declaration and its verdict, as given on one day. Three verdicts were refusals, and I say what each refusal changed: in the agent, in the site, in this book.
 
-[AUTHOR: the family. Haro, Harobanda, Zayn, Prosa, Minwel: five languages with one form, a declaration and a court. One sentence of yours on why the same form in five places.]
-
 ## The field
 
 The field secures an agent from outside. The agent runs in a container, a network policy limits what it reaches, a gateway watches its calls, and a filter reads what it says. Its interface is reviewed by designers, its texts by editors, and the review lives in documents and in meetings. Each layer is a product or a practice, and what holds them together is the team.

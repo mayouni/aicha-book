@@ -1,7 +1,7 @@
 {
   "run": {
-    "date": "29 November 2026",
-    "stamp": "2026-11-29 23:48 UTC+01:00",
+    "date": "30 November 2026",
+    "stamp": "2026-11-30 10:56 UTC+01:00",
     "aicha": {
       "commit": "9cb67c428ff50b3fa253a045300f5ba761d90f07",
       "short": "9cb67c4"
@@ -764,14 +764,28 @@
       "ran": "29 November 2026",
       "stamp": "2026-11-29 23:45 UTC+01:00"
     },
-    "en/24-an-agent-that-knows-softanza": {
+    "en/24-aicha-and-softanza-around-it": {
       "blocks": [
         {
-          "hash": "1239e7e8ef97",
-          "command": "aicha check samples/softanza",
+          "hash": "aba8f13672ef",
+          "command": "aicha ask samples/amina \"What does millet cake cost?\"",
           "verdict": "kept",
           "exit": 0
         },
+        {
+          "hash": "92f42e5599e6",
+          "command": "aicha check samples/amina",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "30 November 2026",
+      "stamp": "2026-11-30 10:54 UTC+01:00"
+    },
+    "en/25-coding-with-aicha": {
+      "blocks": [
         {
           "hash": "e9fd7146733b",
           "command": "aicha ask samples/softanza \"How do I remove the spaces of a string?\"",
@@ -784,26 +798,6 @@
           "verdict": "kept",
           "exit": 0
         },
-        {
-          "hash": "b406bad36fdf",
-          "command": "aicha ask samples/softanza \"Can you write a program for me?\"",
-          "verdict": "kept",
-          "exit": 1
-        },
-        {
-          "hash": "241956c55e12",
-          "command": "aicha ask samples/softanza \"How do I make a string lowercase?\"",
-          "verdict": "kept",
-          "exit": 0
-        }
-      ],
-      "runnable": 5,
-      "kept": 5,
-      "ran": "29 November 2026",
-      "stamp": "2026-11-29 23:24 UTC+01:00"
-    },
-    "en/25-judges-for-coding-agents": {
-      "blocks": [
         {
           "hash": "0c8312c113b6",
           "command": "aicha check samples/broken",
@@ -823,12 +817,12 @@
           "exit": 0
         }
       ],
-      "runnable": 3,
-      "kept": 3,
-      "ran": "29 November 2026",
-      "stamp": "2026-11-29 23:24 UTC+01:00"
+      "runnable": 5,
+      "kept": 5,
+      "ran": "30 November 2026",
+      "stamp": "2026-11-30 10:54 UTC+01:00"
     },
-    "en/26-the-answer-as-data": {
+    "en/26-aicha-inside-your-product": {
       "blocks": [
         {
           "hash": "1c103a5ed64d",
@@ -863,34 +857,34 @@
       ],
       "runnable": 5,
       "kept": 5,
-      "ran": "29 November 2026",
-      "stamp": "2026-11-29 23:24 UTC+01:00"
+      "ran": "30 November 2026",
+      "stamp": "2026-11-30 10:54 UTC+01:00"
     },
     "en/27-from-one-agent-to-a-fleet": {
       "blocks": [
         {
-          "hash": "f07f5e9728f9",
-          "command": "aicha check samples/market",
+          "hash": "d76b3ca9ecb8",
+          "command": "aicha among samples \"What does millet cake cost?\"",
           "verdict": "kept",
           "exit": 0
         },
         {
-          "hash": "d6c8cb578fee",
-          "command": "aicha ask samples/market \"Who runs the cloth stall?\"",
+          "hash": "343065a98a9a",
+          "command": "aicha among samples \"Who keeps the paint shelf?\"",
           "verdict": "kept",
           "exit": 0
         },
         {
-          "hash": "71924cfe3816",
-          "command": "aicha check samples/market",
+          "hash": "fd5899e11314",
+          "command": "aicha among samples \"note a price\"",
           "verdict": "kept",
           "exit": 0
         }
       ],
       "runnable": 3,
       "kept": 3,
-      "ran": "29 November 2026",
-      "stamp": "2026-11-29 23:24 UTC+01:00"
+      "ran": "30 November 2026",
+      "stamp": "2026-11-30 10:54 UTC+01:00"
     },
     "en/28-born-in-three-real-projects": {
       "blocks": [

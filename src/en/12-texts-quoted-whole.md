@@ -99,8 +99,6 @@ A house's documents are in many formats, and turning them into text is real work
 
 **I refused to say a passage as a fact.** The sentence opens with where it was found, and the step is `text`. A product that must act only on knowledge can tell the two apart without reading a word.
 
-[AUTHOR: documents in a critical system. Regulations, procedures, contracts: who in a house is entitled to say what such a text means, and should an agent ever do more than quote it?]
-
 ## The court
 
 Two golden questions of the market hold its texts, and one of the French market holds its own: each must be answered by the same passage, to the letter, at every compilation. The guards hold the rule of two words, the title, and the order. The deliberate faults break them: a text is shown even when a fact answers, a passage counts from a single word, the passage shown is not the one that holds the most words. Each was noticed.

@@ -14,8 +14,6 @@ research: research/ch06.md
 
 The knowledge compiles: before the first question, one command judges every entry of the folder, builds the graph and asks the questions the owner wrote down. In this chapter I run that command on three folders. The first compiles. The second is refused for seven faults, and I read each. The third is accepted and does not compile, because the knowledge and the owner's questions disagree. I end on what the compilation leaves to the crafter's own eye.
 
-[AUTHOR: compilation as a discipline. You have built languages and you hold that an error should be refused before a program runs: is there a sentence of yours on why the same must hold for knowledge?]
-
 ## The field
 
 A compiler is the field's oldest safeguard. It reads a program before the program runs, and refuses it for a name that is not defined or a value of the wrong kind. Data has its own form of it: a schema that a record must fit before it is stored.
@@ -151,8 +149,6 @@ A golden question is a sentence of the conversation, written in advance. The set
 **I refused the repair.** The program does not correct `cost` into `costs`, though it could guess. It says what is wrong and what to write. The owner's file is changed by the owner.
 
 **I refused a compiled file.** Nothing is written by the compilation. The graph is built in memory each time the program starts, in the time the next chapter measures, so the text is the only form of the knowledge and nothing can fall out of step with it.
-
-[AUTHOR: the place of this command in a house's routine. Who runs it: the person who writes the knowledge, a reviewer, a scheduled job? Your own practice on your projects.]
 
 ## The court
 

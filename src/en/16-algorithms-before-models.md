@@ -111,8 +111,6 @@ That agent is designed. What is built is the place for it: a folder already decl
 
 **I refused the word "simple" as an apology.** A hash table and a walk are simple. They are also the reason every answer of this book has a line number under it.
 
-[AUTHOR: the library's planner, optimiser and learners. Which of them would you give an agent first, and for which house? A sentence from you would turn the design of this chapter into a plan.]
-
 ## The court
 
 Each method of the table has its assertions in the guard of its chapter, and its deliberate faults: the index loses its keys when it grows, a run of words inside a longer run is counted as a second find, a walk takes an edge that reaches a node for one that leaves it, the court upholds on gains alone. Chapter 31 gives the whole list and its result.

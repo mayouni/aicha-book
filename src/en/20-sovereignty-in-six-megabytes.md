@@ -14,8 +14,6 @@ research: research/ch20.md
 
 Sovereignty, for a house and its agent, is a plain test: every piece is a file the house holds, can read and can move, and nobody else can switch a piece off. In this chapter I apply the test to Aicha, piece by piece. I count the files and their bytes. I show what the agent does when a model it names is absent from the machine. I show who can speak to it and who cannot. I end on an inventory for you to write.
 
-[AUTHOR: sovereignty in your own words. You build for places where a foreign service can be priced out of reach or cut off: what does the word mean to you, beyond where the data sits?]
-
 ## The field
 
 The field delivers intelligence as a service. A house sends its question to another company's machines and pays for each answer by its length. The model behind the address changes when its owner decides, and an old one is withdrawn on a date the house did not choose. The question, and the documents pasted beside it, cross a border.

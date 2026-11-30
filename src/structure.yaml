@@ -17,7 +17,7 @@ series: Fourth of the AYOUNI books
 cover_ground: white
 cover_subtitle_width: 560
 
-# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13, 17, 24 and 26).
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 13, 17, 25 and 26).
 back_blurb:
   - "An enterprise that puts AI to work is asked to hand what it knows to a large AI model. The model writes the likeliest answer, and the answer has no line to point to."
   - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** A house writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
@@ -80,9 +80,9 @@ parts:
   - number: 7
     title: Coding and Agentic Systems
     chapters:
-      - [24, An agent that knows Softanza]
-      - [25, Judges for coding agents]
-      - [26, The answer as data]
+      - [24, "Aicha, and Softanza around it"]
+      - [25, Coding with Aicha]
+      - [26, Aicha inside your product]
       - [27, From one agent to a fleet]
   - number: 8
     title: Roots and Field

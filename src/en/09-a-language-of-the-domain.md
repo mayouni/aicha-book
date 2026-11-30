@@ -14,8 +14,6 @@ research: research/ch09.md
 
 A language of the domain is what a folder becomes once it compiles: a closed set of names, relations and words, in which every sentence the agent reads has one meaning. I call it the Domain Language Model of the house. In this chapter I say why a folder of text deserves the name of a model, and what it has that a model trained on text has not. I show its border, its test set, and its two rungs. I end on a count for you to make.
 
-[AUTHOR: the day of the ruling. On 13 July 2026 you gave the Domain Language Model its name: what were you looking at, and what did the name settle?]
-
 ## The field
 
 A language model, in the field, is a program that has learned from a great body of text how words follow each other. A large one covers every subject. A small one, of a few billion learned numbers or fewer, runs on one machine. To make a model speak of one house, the field tunes it: the model is trained further on the house's documents, and it then writes more like them.

@@ -14,8 +14,6 @@ research: research/ch08.md
 
 A semantic layer is a place where the meaning of a house's words is decided once, for every question that will be asked. In this chapter I show that an Aicha folder is such a layer, and that it stands where the field puts retrieval. I show the lexicon, the file that reads people's words as the house's own. I set the two approaches side by side, with the cost of each. I end on an answer of the program that I am not satisfied with, and its repair.
 
-[AUTHOR: the semantic layer in your consulting years. You have seen enterprises argue over what one word of their own reports means: an example, with no customer named, would open this chapter.]
-
 ## The field
 
 The field's word comes from business reporting. A company's data sits in tables, and each team once computed "revenue" or "active customer" in its own way. A semantic layer puts the definitions in one place, between the tables and the people, so that every report means the same thing by the same word.

@@ -43,6 +43,13 @@ hold), `stage` (`built`, `designed`, `next`), `status: draft`, `research`.
 
 ## The voice
 
+**A page speaks to its reader, and to no one else** (`DECISIONS.md`, VOICE-02; the author, 30 November 2026: "the book is not a technical trial, it's a material for external people (and agents) to read"). Four rules follow, and they come before every other line of this section:
+
+1. **Never the builder's side.** No "the desk", no "I read", "I wrote" or "I measured" about the making of the book or the program, no sentence on what a chapter "owes", no "trial", no question to the author in a page. "I" is the author as teacher and as designer of Aicha.
+2. **Every new word is introduced.** The sentence that first uses a word of the book (door, head, harness, pack, exit code, act) says what it is, in each chapter that uses it.
+3. **Teach as he teaches.** A question to the reader, then the run, then the answer read line by line, then a verdict of a few words. Counted sets with names. A table when two things are set side by side.
+4. **Say which is Aicha and which is Softanza.** Aicha is one program and one folder, taken alone. Softanza is the platform under it and around it. A page that names a part of Softanza says that Aicha works without it, and what it adds.
+
 - "I" is the witness and the opinion; "we" is the pair at the keyboard inside a worked example; "you" is the reader with
   the editor open. Imperatives are the spine: run, save, try, look.
 - **Aicha is "it"**, as the author writes it (PRONOUN-01). A persona of a folder (Kadi, Awa) keeps the name its owner gave.
@@ -55,7 +62,7 @@ hold), `stage` (`built`, `designed`, `next`), `status: draft`, `research`.
 
 ## What an agent never does here
 
-- Fill an `[AUTHOR: …]` marker with a plausible particular. At most three markers per chapter; they stay visible.
+- Fill a hole where a particular of the author's belongs with a plausible one. The hole is written as a question in `QUESTIONS-FOR-THE-AUTHOR.md`, never in a page (VOICE-02).
 - Invent a name, a date, a place, a memory or a sentence of the author's.
 - Move a page beyond `draft`: only the author does.
 - Name a customer, a partner, or anything read in a customer's project, beyond what the author released in his own words (`DECISIONS.md`, NAMES-01: IRIS and its chief executive, DIKO as an NGO from Niger, Marbooha; chapter 28 only).

@@ -14,8 +14,6 @@ research: research/ch03.md
 
 An agent in one folder is the whole of Aicha's design: one program, one folder of text, and nothing else on the machine. In this chapter I open that folder. I show the smallest agent that the program accepts, then a full one with its twelve entries. I show how a house gives the agent its own name. And I show the check that judges a folder before the first question is asked.
 
-[AUTHOR: why a folder of text. You chose plain files a person can read over a database and over a service: is there a moment, in a project of yours, where that choice was made or paid for?]
-
 ## The field
 
 The field assembles an agent from services. A model is called over a network, or served on the house's machine by a server with a graphics card. A framework chains the calls. A vector database stores the pieces of documents, and a second model turns text into the vectors it holds. The prompts live in code. Connectors reach mail, files and databases. A harness evaluates, and a service records what happened. Each part has its version, its account and its configuration, and a team keeps them working together.

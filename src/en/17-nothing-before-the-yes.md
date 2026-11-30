@@ -14,8 +14,6 @@ research: research/ch17.md
 
 The yes is the only thing that makes this agent act. In this chapter I show an act from its first word to the line it writes. The agent asks for what is missing, says back what it is about to write, and waits. I show the yes, the no, the change of mind, the way back, and the act that the house's own knowledge forbids. I show where an act cannot even begin. I end on the question that the yes leaves open: whose yes.
 
-[AUTHOR: the origin of this rule in your work. You have built systems where a wrong write cost a company dearly: one case, with no customer named, would say why nothing is written before a yes.]
-
 ## The field
 
 The field gives its agents tools: functions that send a message, change a record, place an order. The model decides which to call and with what, and the call is made. The field knows the risk and names it: a text that the model reads, a web page or a document, may hold instructions, and the model may follow them. Its safeguards are a list of permitted tools, a filter on the calls, and for the gravest acts a person asked to approve.

@@ -14,8 +14,6 @@ research: research/ch31.md
 
 Guards are the programs that hold this agent to what this book says of it. In this chapter I show what a guard is and what it cannot prove. Then I show the method that tests the guards themselves: deliberate faults, each a small break made in a copy of the program, to see whether any guard notices. I give the count, and four things the fault run found that no guard was looking for.
 
-[AUTHOR: testing in your own practice. You asked for each stage of this agent to be tested in depth before the next began: where does that insistence come from?]
-
 ## The field
 
 The field tests software with programs that run it and compare what it does with what is expected. For the parts of an agent that are ordinary code, it does the same. For the model at the centre, it cannot: the same input may give different outputs, and no line of code says why. So the field evaluates. It scores answers on test sets, with judges that are people or other models, and reports a rate.

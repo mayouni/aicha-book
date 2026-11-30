@@ -14,8 +14,6 @@ research: research/ch13.md
 
 A model has a place in this agent, and this chapter says exactly where: last. I give the order of the steps an answer goes through, and the one question a model is ever asked. I show the same line of free words refused without a model and read with one. I show what the model's answer is allowed to be: a reading of the person's words, said back aloud, and never a fact. I end on a line the model declines to read.
 
-[AUTHOR: small models in your own trials. You measured many of them before one earned a place: what did those months teach you about what a small model is good for?]
-
 ## The field
 
 The field puts the model first. A request arrives, the model reads it, decides what to do, calls its tools and writes the answer. Everything else is arranged around that centre. For the reading of free words, nothing the field has built comes close to a language model, and a small one, of a few billion learned numbers or fewer, now runs on an ordinary machine with no graphics card.
