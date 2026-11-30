@@ -6,6 +6,7 @@
 // It opens en/index.html in a headless browser, at six window widths, on the opening view (the contents as a list, then
 // as cards) and on every page, and prints each title that ends on one word or on a short line. The other blocks are
 // counted (a paragraph that ends on one word alone), and listed with BALANCE_ALL=1. The exit code is the number of titles found from 820 pixels up.
+// It then presses the reading-size buttons and names every kind of text that does not follow them; each one adds to the exit code.
 // READER=<file> reads another built reader, and OPENING=1 reads the opening view alone.
 // The browser is the one the variable CHROME names, or the first of the usual places where one is installed.
 import { spawn } from "node:child_process";
@@ -115,8 +116,39 @@ for (const width of widths) {
   console.log(`${width}: titles that end on one word or a short line: ${count}; paragraphs that end on one word: ${blocks}; table cells that end on one short word: ${cells}`);
 }
 console.log("titles, paragraphs and table cells at each width:", JSON.stringify(others));
+// The reading-size buttons (the author, 30 November 2026: "the font sizing buttons no longer work"): pressed once, the
+// larger one must enlarge every kind of text of the reader, on the opening view and inside a chapter.
+const sizes = `(() => {
+  const ALL = ".hero-title, .hero-subtitle, .hero-tagline, .hero-series, .hero-author, .ch-title, .ch-eyebrow, .subsection-h, .card-title, .card-preview, .card-words, .overview-contents h2, .ce-part, .ce-title, .ce-says, .ce-say, .ce-num, .plate-h, .sl-text, .sb-part, .sidebar-book-title, th, td, .chapter-page p, .chapter-page li, .chapter-page figcaption, .stage";
+  return JSON.stringify([...document.querySelectorAll(ALL)].filter(el => el.getClientRects().length)
+    .map(el => [el.tagName.toLowerCase() + (el.className ? '.' + String(el.className).split(' ')[0] : ''), parseFloat(getComputedStyle(el).fontSize)]));
+})()`;
+await send("Emulation.setDeviceMetricsOverride", { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
+await send("Page.navigate", { url });
+await sleep(1500);
+const stuck = new Map();
+const sample = slugs[Math.min(7, slugs.length - 1)];
+for (const [name, go] of [["the contents, as a list", "document.body.classList.add('vm-list'); location.hash = ''"],
+                          ["the contents, as cards", "document.body.classList.remove('vm-list'); location.hash = ''"],
+                          [sample, `location.hash = ${JSON.stringify(sample)}`]]) {
+  await send("Runtime.evaluate", { expression: go });
+  await sleep(250);
+  const before = JSON.parse((await send("Runtime.evaluate", { expression: sizes, returnByValue: true })).result.value);
+  await send("Runtime.evaluate", { expression: "document.getElementById('btnFontUp').click()" });
+  await sleep(150);
+  const after = JSON.parse((await send("Runtime.evaluate", { expression: sizes, returnByValue: true })).result.value);
+  await send("Runtime.evaluate", { expression: "document.getElementById('btnFontDown').click()" });
+  await sleep(100);
+  before.forEach((b, k) => {
+    if (!after[k] || after[k][1] > b[1]) return;
+    const what = `${name}: <${b[0]}> stays at ${b[1]}px`;
+    stuck.set(what, (stuck.get(what) || 0) + 1);
+  });
+}
+for (const [what, n] of stuck) console.log(`  the size buttons  ${what} (${n} of them)`);
+console.log(`the reading-size buttons: kinds of text that do not follow them: ${stuck.size}`);
 ws.close();
 chrome.kill();
 await sleep(300);
 try { rmSync(dir, { recursive: true, force: true }); } catch { }
-process.exit(Math.min(titles, 250));
+process.exit(Math.min(titles + stuck.size, 250));

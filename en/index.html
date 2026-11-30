@@ -1131,6 +1131,12 @@ body{text-wrap:pretty;}
 h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.ce-part,.ce-title,.ce-says,.ce-say,.plate-h,th,td,.sl-text,.decision-tag,.ch-nav-btn{text-wrap:balance;}
 .hero-tagline span,.hero-subtitle span{display:inline-block;}
 .nb{white-space:nowrap;}
+/* the titles the shell sets in fixed pixels follow the reading-size buttons too */
+.hero-title{font-size:calc(52px * var(--type-k, 1));}
+.ch-title{font-size:calc(44px * var(--type-k, 1));}
+.ch-epigraph{font-size:calc(20px * var(--type-k, 1));}
+@media (max-width: 900px){.hero-title{font-size:calc(40px * var(--type-k, 1));}}
+@media (max-width: 600px){.ch-title,.hero-title{font-size:calc(34px * var(--type-k, 1));}.ch-epigraph{font-size:calc(17px * var(--type-k, 1));}}
 .stage-legend{font-family:var(--sans);color:var(--soft);font-size:0.78em;line-height:1.5;margin:0 0 10px;text-indent:0;}
 
 @media (max-width: 600px) {
@@ -1144,51 +1150,51 @@ h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.
 }
 
 /* ---- the type scale (TYPE in build_book.py): generated, checked at build ---- */
-.sidebar-book-title{font-size:24px;margin-bottom:22px;}
-.sb-part{font-size:20px;letter-spacing:0;font-weight:600;text-transform:none;margin:30px 0 6px;line-height:1.3;}
-.sidebar-link,.sidebar-link.is-absent{font-size:18.5px;line-height:1.32;padding:11px 0;}
+.sidebar-book-title{font-size:calc(24px * var(--type-k, 1));margin-bottom:22px;}
+.sb-part{font-size:calc(20px * var(--type-k, 1));letter-spacing:0;font-weight:600;text-transform:none;margin:30px 0 6px;line-height:1.3;}
+.sidebar-link,.sidebar-link.is-absent{font-size:calc(18.5px * var(--type-k, 1));line-height:1.32;padding:11px 0;}
 .sidebar-link .sl-spine{width:9px;height:9px;margin-right:10px;vertical-align:1px;}
-.contents-listing .ce-part{font-size:27px;font-weight:600;text-transform:none;letter-spacing:0;line-height:1.25;margin:44px 0 12px;}
-.contents-listing .ce-row{font-size:22px;padding:11px 0;}
-.contents-listing .ce-says{font-size:21px;}
-.contents-listing .ce-say{font-size:19px;}
-.contents-listing .ce-num{font-size:16px;width:46px;}
-.contents-listing .ce-pg{font-size:15px;}
-.contents-listing .ce-spine{font-size:14px;}
-.overview-contents h2{font-size:36px;}
-.chapter-card .card-title{font-size:21px;}
-.chapter-card .card-words{font-size:15px;}
+.contents-listing .ce-part{font-size:calc(27px * var(--type-k, 1));font-weight:600;text-transform:none;letter-spacing:0;line-height:1.25;margin:44px 0 12px;}
+.contents-listing .ce-row{font-size:calc(22px * var(--type-k, 1));padding:11px 0;}
+.contents-listing .ce-says{font-size:calc(21px * var(--type-k, 1));}
+.contents-listing .ce-say{font-size:calc(19px * var(--type-k, 1));}
+.contents-listing .ce-num{font-size:calc(16px * var(--type-k, 1));width:46px;}
+.contents-listing .ce-pg{font-size:calc(15px * var(--type-k, 1));}
+.contents-listing .ce-spine{font-size:calc(14px * var(--type-k, 1));}
+.overview-contents h2{font-size:calc(36px * var(--type-k, 1));}
+.chapter-card .card-title{font-size:calc(21px * var(--type-k, 1));}
+.chapter-card .card-words{font-size:calc(15px * var(--type-k, 1));}
 .chapter-page .subsection-h{font-size:1.3em;font-weight:600;text-transform:none;letter-spacing:0;line-height:1.3;}
 .chapter-page h4.subsubsection-h{font-size:1.12em;font-weight:600;text-transform:none;letter-spacing:0;}
-.chapter-page .ch-eyebrow{font-size:14px;}
-.decision-tag{font-size:14px;}
-.chapter-page p.proof{font-size:15px;}
-.chapter-page p.proof-engine{font-size:14.5px;}
-.chapter-page .code-cell p.ran,.chapter-page .code-cell p.ran-sub{font-size:15px;line-height:1.5;}
-.status-banner{font-size:14px;}
+.chapter-page .ch-eyebrow{font-size:calc(14px * var(--type-k, 1));}
+.decision-tag{font-size:calc(14px * var(--type-k, 1));}
+.chapter-page p.proof{font-size:calc(15px * var(--type-k, 1));}
+.chapter-page p.proof-engine{font-size:calc(14.5px * var(--type-k, 1));}
+.chapter-page .code-cell p.ran,.chapter-page .code-cell p.ran-sub{font-size:calc(15px * var(--type-k, 1));line-height:1.5;}
+.status-banner{font-size:calc(14px * var(--type-k, 1));}
 .stage-list li{font-size:0.92em;}
-.court li{font-size:15px;}
-.chapter-page .court p.court-head{font-size:14px;}
-.court .g-path{font-size:14px;}
-.the-invite .invite-more,.the-invite .colophon-line{font-size:14.5px;}
-.card-preview{font-size:18px;line-height:1.55;color:var(--ink);max-height:340px;}
-.hero-subtitle{font-size:24px;color:var(--ink);}
-.hero-tagline{font-size:22px;color:var(--ink);}
-.hero-author{font-size:20px;}
-.hero-series,.search-clear-hl{font-size:14px;}
-.spine-badge,.code-cell .cell-label,.stage,.aside-h,.cnb-dir,.court .g-name code{font-size:14px;}
-.plate-t{font-size:18px;}
-.plate-n,.in-words .iw-label,.sketch .sk-label,.sketch .sk-rule{font-size:14px;}
+.court li{font-size:calc(15px * var(--type-k, 1));}
+.chapter-page .court p.court-head{font-size:calc(14px * var(--type-k, 1));}
+.court .g-path{font-size:calc(14px * var(--type-k, 1));}
+.the-invite .invite-more,.the-invite .colophon-line{font-size:calc(14.5px * var(--type-k, 1));}
+.card-preview{font-size:calc(18px * var(--type-k, 1));line-height:1.55;color:var(--ink);max-height:340px;}
+.hero-subtitle{font-size:calc(24px * var(--type-k, 1));color:var(--ink);}
+.hero-tagline{font-size:calc(22px * var(--type-k, 1));color:var(--ink);}
+.hero-author{font-size:calc(20px * var(--type-k, 1));}
+.hero-series,.search-clear-hl{font-size:calc(14px * var(--type-k, 1));}
+.spine-badge,.code-cell .cell-label,.stage,.aside-h,.cnb-dir,.court .g-name code{font-size:calc(14px * var(--type-k, 1));}
+.plate-t{font-size:calc(18px * var(--type-k, 1));}
+.plate-n,.in-words .iw-label,.sketch .sk-label,.sketch .sk-rule{font-size:calc(14px * var(--type-k, 1));}
 .chapter-page .code-cell p.in-words,.chapter-page .law-card p.lc-quote{font-size:0.92em;}
-.sketch .sk-title,.chapter-page .sketch p.sk-say,.sketch .sk-ctl{font-size:16px;}
-.chapter-page .sketch p.sk-caption{font-size:14.5px;}
-.law-card .lc-title,.law-card dd{font-size:15.5px;}
-.law-card .lc-num,.law-card dt,.chapter-page .law-card p.lc-src,.chapter-page p.table-src{font-size:14px;}
+.sketch .sk-title,.chapter-page .sketch p.sk-say,.sketch .sk-ctl{font-size:calc(16px * var(--type-k, 1));}
+.chapter-page .sketch p.sk-caption{font-size:calc(14.5px * var(--type-k, 1));}
+.law-card .lc-title,.law-card dd{font-size:calc(15.5px * var(--type-k, 1));}
+.law-card .lc-num,.law-card dt,.chapter-page .law-card p.lc-src,.chapter-page p.table-src{font-size:calc(14px * var(--type-k, 1));}
 .ayouni-home{display:inline-flex;align-items:center;}
 .top-header .ayouni-home{height:38px;margin-right:6px;}
 .top-header .ayouni-home svg{height:22px;width:auto;aspect-ratio:2095/518;}
 @media (max-width: 900px){.top-header .ayouni-home svg{height:16px;}}
-@media (max-width: 900px){.sb-part{font-size:19px;}.sidebar-link{font-size:18px;}.contents-listing .ce-part{font-size:23px;}.contents-listing .ce-row{font-size:20px;}}
+@media (max-width: 900px){.sb-part{font-size:calc(19px * var(--type-k, 1));}.sidebar-link{font-size:calc(18px * var(--type-k, 1));}.contents-listing .ce-part{font-size:calc(23px * var(--type-k, 1));}.contents-listing .ce-row{font-size:calc(20px * var(--type-k, 1));}}
 
 </style>
 </head>
@@ -6208,6 +6214,7 @@ step: knowledge</code></pre>
   let currentSizeIdx = 3;
   function applyFontSize() {
     root.style.setProperty('--font-size', SIZE_STEPS[currentSizeIdx] + 'px');
+    root.style.setProperty('--type-k', (SIZE_STEPS[currentSizeIdx] / 24).toFixed(4));
     try { localStorage.setItem('ayouni-fontsize', currentSizeIdx); } catch (e) {}
   }
   try {

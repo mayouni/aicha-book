@@ -167,6 +167,10 @@ def shell_edits(ui):
          "    chapterGrid.classList.add('list-mode');\n    document.body.classList.add('vm-list');\n    vmList.setAttribute('aria-pressed', 'true'); vmGrid.setAttribute('aria-pressed', 'false');\n"),
         ("the default reading size is 24px: a Garamond reads small", "  --font-size: 22px;", "  --font-size: " + str(TYPE["body_px"]) + "px;"),
         ("the reading size control starts on 24px", "  let currentSizeIdx = 2;", "  let currentSizeIdx = 3;"),
+        ("the reading size control scales every text of the reader, and not a chapter's paragraphs alone",
+         "    root.style.setProperty('--font-size', SIZE_STEPS[currentSizeIdx] + 'px');\n",
+         "    root.style.setProperty('--font-size', SIZE_STEPS[currentSizeIdx] + 'px');\n"
+         "    root.style.setProperty('--type-k', (SIZE_STEPS[currentSizeIdx] / " + str(TYPE["body_px"]) + ").toFixed(4));\n"),
         ("the AYOUNI logo, once, as a symbol", "<body>", "<body>\n" + (ROOT / "reader" / "logo-sprite.html").read_text(encoding="utf-8")),
         ("the logo is the way home, at the top of every page", '<div class="hdr-section hdr-left">',
          '<div class="hdr-section hdr-left">\n    <a class="ayouni-home" href="' + ui["home_url"] + '" aria-label="' + html.escape(ui["home_label"]) + '"><svg viewBox="0 0 2095 518" aria-hidden="true" focusable="false"><use href="#ayouni-logo"/></svg></a>'),
@@ -480,6 +484,12 @@ body{text-wrap:pretty;}
 h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.ce-part,.ce-title,.ce-says,.ce-say,.plate-h,th,td,.sl-text,.decision-tag,.ch-nav-btn{text-wrap:balance;}
 .hero-tagline span,.hero-subtitle span{display:inline-block;}
 .nb{white-space:nowrap;}
+/* the titles the shell sets in fixed pixels follow the reading-size buttons too */
+.hero-title{font-size:calc(52px * var(--type-k, 1));}
+.ch-title{font-size:calc(44px * var(--type-k, 1));}
+.ch-epigraph{font-size:calc(20px * var(--type-k, 1));}
+@media (max-width: 900px){.hero-title{font-size:calc(40px * var(--type-k, 1));}}
+@media (max-width: 600px){.ch-title,.hero-title{font-size:calc(34px * var(--type-k, 1));}.ch-epigraph{font-size:calc(17px * var(--type-k, 1));}}
 .stage-legend{font-family:var(--sans);color:var(--soft);font-size:0.78em;line-height:1.5;margin:0 0 10px;text-indent:0;}
 
 @media (max-width: 600px) {
@@ -542,6 +552,12 @@ def check_type_scale():
 
 
 def type_css():
+    """The type scale as a stylesheet. Each size is the scale's own at the default reading size, multiplied by --type-k, the
+    number the reading-size buttons set: every text of the reader grows and shrinks with them."""
+    return re.sub(r"font-size:([0-9.]+)px", r"font-size:calc(\1px * var(--type-k, 1))", type_css_px())
+
+
+def type_css_px():
     T = TYPE
     return (
         "\n/* ---- the type scale (TYPE in build_book.py): generated, checked at build ---- */\n"
