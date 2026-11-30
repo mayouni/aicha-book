@@ -6,19 +6,19 @@ title: "The research, dated"
 subject: research
 stage:
   built: "the ideas of this book as code in a public repository, each dated by its first commit: natural code, chains of truth and of value, entities, constraints and rules on 12 March 2022; a narration on conditional code and a class for programs written as sentences in 2024; a machine that computes over text and the knowledge graph in 2025; a call to a model as a typed function, governed agents with a memory and the first domain language model in 2026"
-  designed: "a page for each idea that sets its first code beside the field's paper of the same year"
+  designed: "a page for each idea that sets its first code beside the AI industry's paper of the same year"
   next: "a public, dated source for the work done by hand before the first commit"
 status: draft
 research: research/ch30.md
 ---
 
-The research behind this book is in a public repository, where every idea has the date of its first code. A book about answers that name their line owes the same to its own claims. In this chapter I set the dates of the Softanza library beside the field's milestones: natural-language programming, chains written in code, knowledge and constraints, a model treated as one faculty among others. Each date of mine is a commit that you can open.
+The research behind this book is in a public repository, where every idea has the date of its first code. A book about answers that name their line owes the same to its own claims. In this chapter I set the dates of the Softanza library beside the AI industry's milestones: natural-language programming, chains written in code, knowledge and constraints, a model treated as one faculty among others. Each date of mine is a commit that you can open.
 
-## The field
+## What is usually done
 
-The field's recent history has dates that anyone can check. In January 2022, a paper named chain-of-thought prompting: a model is asked to write its steps in prose before its answer. On 30 November 2022, ChatGPT was announced, and conversation with a large AI model became common. In 2023 and 2024, grammars and structured outputs were added around the models, to give their text a shape. On 15 September 2026, a decision model named Jev was launched: typed questions in, typed answers with probabilities out, as its own company describes it.
+The AI industry's recent history has dates that anyone can check. In January 2022, a paper named chain-of-thought prompting: a model is asked to write its steps in prose before its answer. On 30 November 2022, ChatGPT was announced, and conversation with a large AI model became common. In 2023 and 2024, grammars and structured outputs were added around the models, to give their text a shape. On 15 September 2026, a decision model named Jev was launched: typed questions in, typed answers with probabilities out, as its own company describes it.
 
-These are public milestones of the field, set down as I hold them: this is general knowledge, read at no dated source for this page.
+These are public milestones of the AI industry, as I know them: this is general knowledge, read at no dated source for this page.
 
 ## The principle
 
@@ -28,7 +28,7 @@ The name Programmatic Intelligence is of February 2026. The code it names is in 
 
 ## The dates, side by side
 
-| Date | In Softanza's repository | In the field |
+| Date | In Softanza's repository | In the AI industry |
 |---|---|---|
 | January 2022 | | A paper names chain-of-thought prompting. |
 | {{n:history.first.day}} | The library's first public commit, [bd470d7](https://github.com/mayouni/stzlib/commit/bd470d74c), an import of {{n:history.first.files}} files. It holds natural code, chains of truth and of value, entities, constraints and rules. | |
@@ -49,7 +49,7 @@ The dates of the middle column are those of the commits, read on {{n:history.rea
 
 In the library's first commit, a condition is written as a chain that reads like a sentence: a value is a string, which is lowercase, containing a given letter. The machine evaluates each link. The file calls it a natural-coding framework, in four parts: a chain of truth, a chain of value, a chain of code, and natural code. It was public eight months before conversation with a large model became common.
 
-The field's chain of thought and these chains are contemporaries, a few weeks apart, and they are different in kind. One is a way to prompt a model, whose steps are prose. The other is code, whose links are evaluated one by one. A large model writes the likeliest text for a sentence. Natural code is executed: the same sentence gives the same result on every run, and a sentence that the language does not hold is refused.
+The AI industry's chain of thought and these chains are contemporaries, a few weeks apart, and they are different in kind. One is a way to prompt a model, whose steps are prose. The other is code, whose links are evaluated one by one. A large model writes the likeliest text for a sentence. Natural code is executed: the same sentence gives the same result on every run, and a sentence that the language does not hold is refused.
 
 The agent of this book is that idea, four years on. Ask the store a question that no single line of its file answers.
 
@@ -74,7 +74,7 @@ No line of the file says that paint is part of the store. A law of chapter 6 wal
 
 The same first commit holds entities, constraints and rules: what a thing is, what must stay true of it, and what follows. The line runs through a narration on knowledge programming in 2024 and the knowledge graph of 2025, to the domain language model of 2026: the language of one organisation, made from its knowledge, with no neural network in its first level.
 
-The field, in those years, retrieved pieces of documents and let a model write from them. Part II of this book is the other road: derive from facts first, and quote a text whole when a text is the answer.
+The AI industry, in those years, retrieved pieces of documents and let a model write from them. Part II of this book is the other road: derive from facts first, and quote a text whole when a text is the answer.
 
 ## A model as one faculty
 
@@ -99,29 +99,29 @@ The two compose. A decision model is one more faculty that a folder may admit un
 
 **I refused to set a product below its own description.** The comparison with Jev uses what its own company published, and gives it its lead.
 
-## The court
+## How this chapter is checked
 
-Each date of the middle column is the date of a commit in a public repository, and each short name in the table opens that commit. They were read on {{n:history.read.day}}, in a history of {{n:history.commits}} commits. The right column holds public milestones of the field, each with its day or its month.
+Each date of the middle column is the date of a commit in a public repository, and each short name in the table opens that commit. They were read on {{n:history.read.day}}, in a history of {{n:history.commits}} commits. The right column holds public milestones of the AI industry, each with its day or its month.
 
 A reader can take this court again in a minute: open a commit, read its date, and read the files it adds.
 
 The plate of this page was run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the written record. Its ideas are in papers, reviewed, cited and built upon by many hands. Softanza's record is code and narrations in one repository.
+The AI industry is ahead in the written record. Its ideas are in papers, reviewed, cited and built upon by many hands. Softanza's record is code and narrations in one repository.
 
-The field leads on scale. Its models were trained on a large part of what people have written, and they are used across every trade.
+The AI industry is ahead in scale. Its models were trained on a large part of what people have written, and they are used across every trade.
 
-The field leads on measured outcomes. A decision model's probabilities are checked against what happened next, at a scale that no single organisation reaches.
+The AI industry is ahead in measured outcomes. A decision model's probabilities are checked against what happened next, at a scale that no single organisation reaches.
 
-Aicha leads on the reason. An answer that is computed keeps its steps, and a date that is a commit can be opened by anyone.
+Aicha is ahead in the reason. An answer that is computed keeps its steps, and a date that is a commit can be opened by anyone.
 
-## Where it stands
+## What is built, what is designed
 
 The ideas of this book stand as code in a public repository since {{n:history.first.day}}, each with its first commit. The chapter claims what those commits show: eight months before conversation with a large model became common, and a few weeks beside the paper that named chain-of-thought prompting.
 
-## In your hands
+## Try it yourself
 
 Open the first commit from the table, and read one file of it. Which sentence of that file do you recognise in this book?
 

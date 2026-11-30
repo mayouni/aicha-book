@@ -14,11 +14,11 @@ research: research/ch20.md
 
 The declared stack is what stands around an agent of this book: a language, a machine, a law of interfaces, a law of text and a law of instruction, each written as data and each judged by a program. In this chapter I go round the five. For each I show the declaration and its verdict, as given on one day. Three verdicts were refusals, and I say what each refusal changed: in the agent, in the site, in this book.
 
-## The field
+## What is usually done
 
-The field secures an agent from outside. The agent runs in a container, a network policy limits what it reaches, a gateway watches its calls, and a filter reads what it says. Its interface is reviewed by designers, its texts by editors, and the review lives in documents and in meetings. Each layer is a product or a practice, and what holds them together is the team.
+The AI industry secures an agent from outside. The agent runs in a container, a network policy limits what it reaches, a gateway watches its calls, and a filter reads what it says. Its interface is reviewed by designers, its texts by editors, and the review lives in documents and in meetings. Each layer is a product or a practice, and what holds them together is the team.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -91,27 +91,27 @@ The court ends its report with a sentence I leave as it stands: "trial: none rec
 
 **I refused to pass a verdict I did not like.** The first three verdicts of this chapter were refusals of my own work, on the day it was meant to be finished. Each is told here as it was given.
 
-## The court
+## How this chapter is checked
 
 This chapter is its own court: five programs, five verdicts, one day. Harobanda's checker: judged, no refusal. Zayn's verifier, in two implementations: clean on the chat page and on the site's menu. Prosa's court: no error and no warning on the site and on the chapters of this book. Minwel's court: twenty of twenty-one mechanical rules on Part I, one place excused. The agent's own guards and faults are the subject of chapter 31.
 
 The files of this page were read from the program's repository at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on running things. Its containers, its orchestration and its networks carry the world's services today, with years of hardening. The box of this chapter is a declaration that a checker accepts.
+The AI industry is ahead in running things. Its containers, its orchestration and its networks carry the world's services today, with years of hardening. The box of this chapter is a declaration that a checker accepts.
 
-The field leads on certification. Its platforms carry attestations that auditors know how to read. A verdict of this family is read by whoever reads the rule.
+The AI industry is ahead in certification. Its platforms carry attestations that auditors know how to read. A verdict of this family is read by whoever reads the rule.
 
-The field leads on what a court cannot see. Zayn's own site says it of testing with people: "Nothing replaces it. No instrument here perceives for a person." The chat page was judged as a declaration. A person at the page judges the rest.
+The AI industry is ahead in what a court cannot see. Zayn's own site says it of testing with people: "Nothing replaces it. No instrument here perceives for a person." The chat page was judged as a declaration. A person at the page judges the rest.
 
-Aicha leads on the form: the same three words at every layer, declared, judged, refused. It leads on the moment, which is before anything runs. And it leads on what a refusal does: three of this chapter's five verdicts changed the thing they judged.
+Aicha is ahead in the form: the same three words at every layer, declared, judged, refused. It is ahead in the moment, which is before anything runs. And it is ahead in what a refusal does: three of this chapter's five verdicts changed the thing they judged.
 
-## Where it stands
+## What is built, what is designed
 
 Five declarations stand around the agent, and each was judged on 29 November 2026. Building the box from its declaration and starting it with an agent inside is designed. So is a declared network through which the other machines of an organisation reach the chat page, and the proof of who is at the page.
 
-## In your hands
+## Try it yourself
 
 Go back to the machine's file and find the grant of inference. Suppose an organisation wants an agent with no model at all, whatever its folder says. Which line changes, and to what?
 

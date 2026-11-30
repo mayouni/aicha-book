@@ -14,11 +14,11 @@ research: research/ch17.md
 
 Routing is the choice of who answers. An organisation of any size has several bodies of knowledge, each with its owner, and a line has to reach the right one. In this chapter I put several folders side by side under one head. I show how the head chooses, with the count it prints. I show a tie, a refused folder and a line that belongs to none. I give the measure of the head on every golden question of the folders, and beside it the measure of a model given the same task.
 
-## The field
+## What is usually done
 
-The field builds systems of several agents, each with a speciality, and sets a model above them. That model reads each request, decides which agent should have it, and passes it on. Another common design turns every request and every agent's description into vectors, and sends the request to the nearest. In both, the choice is made by something learned.
+The AI industry builds systems of several agents, each with a speciality, and sets a model above them. That model reads each request, decides which agent should have it, and passes it on. Another common design turns every request and every agent's description into vectors, and sends the request to the nearest. In both, the choice is made by something learned.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -128,7 +128,7 @@ I give this figure at its true size. It is one model, on one way of putting the 
 
 **I refused to hide the count.** Every head line prints every folder's score. A person who thinks a line went to the wrong place can see why, and which fact or word would have changed it.
 
-## The court
+## How this chapter is checked
 
 The head is held by its own guard: a line sent to the folder that reads the most of it, a tie said, a refused folder that scores nothing, a line that starts an act not acted on, a line that belongs to none. The measure of this chapter is the second court: every golden question of every folder, through the head.
 
@@ -136,21 +136,21 @@ The deliberate faults break the head: a refused folder may be chosen, the last o
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on lines no folder holds a word of. A model set above agents routes "my screen is frozen" to the support agent with no shared word. The head routes on names, relations and listed words.
+The AI industry is ahead in lines no folder holds a word of. A model set above agents routes "my screen is frozen" to the support agent with no shared word. The head routes on names, relations and listed words.
 
-The field leads on lines that need two agents. Its systems split a request and join the answers. Here one folder answers.
+The AI industry is ahead in lines that need two agents. Its systems split a request and join the answers. Here one folder answers.
 
-The field leads on scale of another kind: hundreds of agents with overlapping fields. The measure of this chapter is on six folders and on four.
+The AI industry is ahead in scale of another kind: hundreds of agents with overlapping specialities. The measure of this chapter is on six folders and on four.
 
-Aicha leads on the reason of a choice, printed with every answer. It leads on cost: the head is a count. And it leads on upkeep: there is no router to retrain and no description to rewrite when a folder's knowledge grows.
+Aicha is ahead in the reason of a choice, printed with every answer. It is ahead in cost: the head is a count. And it is ahead in upkeep: there is no router to retrain and no description to rewrite when a folder's knowledge grows.
 
-## Where it stands
+## What is built, what is designed
 
 Several folders answer behind one head that reads each line through every folder's own language, and the head is measured on their golden questions. One line answered by two folders together is designed, and so is a folder that passes a question to another by name.
 
-## In your hands
+## Try it yourself
 
 Here is the one question of twenty-four that the head sent elsewhere.
 

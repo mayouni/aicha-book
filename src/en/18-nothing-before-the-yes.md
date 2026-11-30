@@ -14,11 +14,11 @@ research: research/ch18.md
 
 The yes is the only thing that makes this agent act. In this chapter I show an act from its first word to the line it writes. The agent asks for what is missing, says back what it is about to write, and waits. I show the yes, the no, the change of mind, the way back, and the act that the organisation's own knowledge forbids. I show where an act cannot even begin. I end on the question that the yes leaves open: whose yes.
 
-## The field
+## What is usually done
 
-The field gives its agents tools: functions that send a message, change a record, place an order. The model decides which to call and with what, and the call is made. The field knows the risk and names it: a text that the model reads, a web page or a document, may hold instructions, and the model may follow them. Its safeguards are a list of permitted tools, a filter on the calls, and for the gravest acts a person asked to approve.
+The AI industry gives its agents tools: functions that send a message, change a record, place an order. The model decides which to call and with what, and the call is made. The AI industry knows the risk and names it: a text that the model reads, a web page or a document, may hold instructions, and the model may follow them. Its safeguards are a list of permitted tools, a filter on the calls, and for the gravest acts a person asked to approve.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -228,7 +228,7 @@ The same holds for a product that calls the agent as a service. A product asks a
 
 **I refused the undo at a word.** Taking back changes the memory as much as writing does. The agent says what it will take back and waits for a yes.
 
-## The court
+## How this chapter is checked
 
 The acts are held by the guard of the conversation, the largest of the program's guards, and by a second that runs whole sittings as a person does. They assert every turn of this chapter: the question for each missing thing, the sentence said back, the yes, the no, the change, the word that is neither, the way back, the refusal on the organisation's knowledge.
 
@@ -236,21 +236,21 @@ The deliberate faults then break the wait itself: the agent writes at the summar
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on what an agent can do. Its tools send, book, pay, deploy. The acts of this chapter write a fact in a file.
+The AI industry is ahead in what an agent can do. Its tools send, book, pay, deploy. The acts of this chapter write a fact in a file.
 
-The field leads on chains. An agent of the field plans ten calls and makes them. Here each act is one conversation with one yes.
+The AI industry is ahead in chains. An agent of the AI industry plans ten calls and makes them. Here each act is one conversation with one yes.
 
-The field leads on speed. No one waits for a person. That is also its risk.
+The AI industry is ahead in speed. No one waits for a person. That is also its risk.
 
-Aicha leads on the wait: nothing is written that a person did not read and accept. It leads on the border between what the organisation wrote and what the agent was told. And it leads on the trace: each written fact names its author and its hour.
+Aicha is ahead in the wait: nothing is written that a person did not read and accept. It is ahead in the border between what the organisation wrote and what the agent was told. And it is ahead in the trace: each written fact names its author and its hour.
 
-## Where it stands
+## What is built, what is designed
 
 An act asks, says back, waits and writes, what it wrote can be taken back on a second yes, and the organisation's knowledge is closed to it. Today the yes is said by the person in the conversation, under the name given when the conversation opens. A second agent declared and authorised to say the yes for acts of a named kind is designed, and I wrote it on the same day as the rule: "or if other subagents were decalred and authorised to do so."
 
-## In your hands
+## Try it yourself
 
 Look again at Idrissa's plate. He runs the cloth stall, and he was refused: the organisation's knowledge held the price. Now suppose he had said ginger. Ginger is sold at the spice stall, which Fatouma runs. The agent would have asked its three questions, said the act back, and written on his yes: "told by Idrissa".
 

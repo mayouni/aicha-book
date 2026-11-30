@@ -14,13 +14,13 @@ research: research/ch21.md
 
 Sovereignty, for an organisation and its agent, is a plain test: every piece is a file the organisation holds, can read and can move, and nobody else can switch a piece off. In this chapter I apply the test to Aicha, piece by piece. I count the files and their bytes. I show what the agent does when a model it names is absent from the machine. I show who can speak to it and who cannot. I end on an inventory for you to write.
 
-## The field
+## What is usually done
 
-The field delivers intelligence as a service. An organisation sends its question to another company's machines and pays for each answer by its length. The model behind the address changes when its owner decides, and an old one is withdrawn on a date the organisation did not choose. The question, and the documents pasted beside it, cross a border.
+The AI industry delivers intelligence as a service. An organisation sends its question to another company's machines and pays for each answer by its length. The model behind the address changes when its owner decides, and an old one is withdrawn on a date the organisation did not choose. The question, and the documents pasted beside it, cross a border.
 
-The field's answer to the worry is called sovereign AI: large models and the machines to run them, placed inside a country or a company. It asks for graphics cards by the hundred, the people to run them, and the power to feed them.
+The AI industry's answer to the worry is called sovereign AI: large models and the machines to run them, placed inside a country or a company. It asks for graphics cards by the hundred, the people to run them, and the power to feed them.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -94,7 +94,7 @@ The transcripts are the last piece. Every exchange is appended to a text file of
 
 ## What changes the agent
 
-An agent of the field changes when its provider updates the model. An organisation learns of it when the answers shift.
+An agent of the AI industry changes when its provider updates the model. An organisation learns of it when the answers shift.
 
 This agent changes when a file changes, and only then. A fact is added: the answers that rest on it change, and the compilation of chapter 7 says whether the golden questions still hold. A new version of the program is a new file, which the organisation installs on the day it chooses, after running the same golden questions on it. Between two changes of a file, the agent is the same on every morning.
 
@@ -110,7 +110,7 @@ That sameness is the plainest form of sovereignty, and the least discussed. An o
 
 **I refused the open door for products.** A product needs the organisation's key, gets answers and no acts, and is refused when it comes from a browser. Each of the three was a line to write, and a fault to plant in chapter 31.
 
-## The court
+## How this chapter is checked
 
 The page and the service are held by the two guards that start the agent as a server on the machine's own address: a request without the page's word, a request for another address, a request from another page, a key that is missing, wrong or too short, an act asked by a product. The model's absence is held by the guard of the model: a folder that names a model the machine lacks is accepted, says so, and answers.
 
@@ -118,21 +118,21 @@ The deliberate faults open each door: the page is given at every address, a requ
 
 The plates of this page were run against the program at commit {{n:pin.short}}, on a machine with no model.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on capability. Its largest models write, summarise and reason across any subject. The agent of this chapter answers on one organisation, from what the organisation wrote.
+The AI industry is ahead in capability. Its largest models write, summarise and reason across any subject. The agent of this chapter answers on one organisation, from what the organisation wrote.
 
-The field leads on operations. A service is patched, scaled and watched by its provider. Here the organisation copies a file when it wants a new version.
+The AI industry is ahead in operations. A service is patched, scaled and watched by its provider. Here the organisation copies a file when it wants a new version.
 
-The field leads on reach. A service answers from any device, anywhere. This agent answers at its machine, and reaching it from elsewhere is a declaration the last chapter left to be written.
+The AI industry is ahead in reach. A service answers from any device, anywhere. This agent answers at its machine, and reaching it from elsewhere is a declaration the last chapter left to be written.
 
-Aicha leads on the bill: a question costs what the machine costs to stay on. It leads on the border, which nothing crosses. It leads on tomorrow: the same files give the same answers. And it leads on the exit, since an organisation that stops using the program still holds its knowledge, in text that needs no program to be read.
+Aicha is ahead in the bill: a question costs what the machine costs to stay on. It is ahead in the border, which nothing crosses. It is ahead in tomorrow: the same files give the same answers. And it is ahead in the exit, since an organisation that stops using the program still holds its knowledge, in text that needs no program to be read.
 
-## Where it stands
+## What is built, what is designed
 
 The agent is a runtime, a program and a folder, reached by three doors that are each closed by default, and it answers with or without a model. Delivering the runtime and the program as one file under the organisation's own name is designed. So are a folder signed by its owner and a product's key declared with what that product may ask.
 
-## In your hands
+## Try it yourself
 
 Write the inventory of the market's agent as an organisation would hold it: every file, in three groups. What the organisation wrote. What the agent wrote. What came from outside the organisation.
 

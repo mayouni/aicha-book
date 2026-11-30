@@ -12,11 +12,11 @@ status: draft
 research: research/ch25.md
 ---
 
-Coding with Aicha changes what a programmer's day is made of, and this chapter says how. I start from the two ways the field codes with AI today. I show what Aicha asks of you in their place, in five moves. I show what it gives you when you build on the Softanza library: an agent that knows that library from the library's own index. I show three commands that judge the work of any coding agent, whichever one you use. And I end with the two ways to work: with a text editor alone, or inside Takamba, the harness that Softanza offers to a team.
+Coding with Aicha changes what a programmer's day is made of, and this chapter says how. I start from the two ways the AI industry codes with AI today. I show what Aicha asks of you in their place, in five moves. I show what it gives you when you build on the Softanza library: an agent that knows that library from the library's own index. I show three commands that judge the work of any coding agent, whichever one you use. And I end with the two ways to work: with a text editor alone, or inside Takamba, the harness that Softanza offers to a team.
 
-## The field
+## What is usually done
 
-The field codes with AI in two ways.
+The AI industry codes with AI in two ways.
 
 The first is the old craft with a faster hand. The programmer writes the program line by line, and an AI model completes the line, suggests the next function, explains an error. The programmer has read every line, because the programmer wrote it.
 
@@ -24,7 +24,7 @@ The second has a name of its own: vibe coding. The programmer describes what is 
 
 Its cost comes later. No one read the program. On a library that the model has seen little of, it writes names that sound right and exist nowhere. And a change is reviewed as a difference between two texts, hundreds of lines at a time, by a person who wrote none of them.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -200,7 +200,7 @@ Softanza itself is built inside Takamba, and so was the program of this book.
 
 **I refused to run a stranger's code.** The agent runs the library's own examples. A line that a person types into a conversation stays a line of text.
 
-## The court
+## How this chapter is checked
 
 The three plates of the judges are their own proof: the build of this book ran them, and each ended with the number you read. The two answers on the library were given with the library on the build's machine.
 
@@ -208,19 +208,19 @@ The benchmark's figures are the library's own record of {{n:bench.day}}, at thei
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on writing. A large model writes a whole program in a minute, in any language. Aicha writes none.
+The AI industry is ahead in writing. A large model writes a whole program in a minute, in any language. Aicha writes none.
 
-The field leads on tools. Its coding agents live inside every editor, with years of integrations. Aicha is a command in a terminal.
+The AI industry is ahead in tools. Its coding agents live inside every editor, with years of integrations. Aicha is a command in a terminal.
 
-Aicha leads on names that exist, on results that were computed, and on a verdict that a machine can read. And it leads on what the work becomes: knowledge and rules that the organisation itself can read, in place of a program that its own organisation could not read.
+Aicha is ahead in names that exist, on results that were computed, and on a verdict that a machine can read. And it is ahead in what the work becomes: knowledge and rules that the organisation itself can read, in place of a program that its own organisation could not read.
 
-## Where it stands
+## What is built, what is designed
 
 The three judges are built, and so is the agent that knows the Softanza library. Takamba is in daily use. Aicha answers and judges, and the writing of a program stays with you, or with a large model that you give the door. A change proposed as a typed step, shown with what it causes, is designed.
 
-## In your hands
+## Try it yourself
 
 You are the script that drives a coding agent. The agent was asked to raise the price of tea. It edited one line of the knowledge, and it says "done". You run the compilation and get exit code 1, with the second plate of the judges.
 

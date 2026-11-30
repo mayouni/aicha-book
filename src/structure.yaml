@@ -27,7 +27,7 @@ back_blurb:
   - "## What Aicha is"
   - "**Aicha is a governed AI agent that you can take alone: one program of a few megabytes and one folder of text.** A small AI model, admitted by a test on the organisation's own sentences, comes last and only names. The agent writes nothing before a person says yes, and it runs on the organisation's own machine. It answers a programmer on the Softanza library with a definition and an example it ran, and it answers another program with data: each fact, its place and its source."
   - "## Who it is for"
-  - "Whoever must put AI into an enterprise or a critical system and answer for it: the architect, the knowledge engineer, the crafter who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
+  - "Whoever must put AI into an enterprise or a critical system and be responsible for it: the architect, the knowledge engineer, the crafter who practises Wise Coding, the decision-maker, the educator, and the AI agent that reads the book as data."
 back_runs: "Every conversation in this book was run, and the agent's answer is printed as it gave it."
 back_author_note: "He wrote his first program at ten, with pen and paper, in Regueb, a village in the centre of Tunisia that had no electricity. Programming then took him from Tunisia to Niger and to Canada, building software for law offices, banks and nuclear waste management, and leading teams of three cultures. He designed Softanza, and Aicha is its agent."
 back_category: "Artificial intelligence · AI governance"
@@ -42,7 +42,7 @@ spine: [1, 5, 11, 15, 18, 21]
 # nine parts. A part's title names what the part gives, and `says` is the one sentence that says what the part says; a
 # chapter's sentence is its principle, read by the build. The contents print both, so that the contents alone give a first
 # reading of the whole book (the writing framework's commitment C13).
-introduction: [0, An AI you can answer for]
+introduction: [0, An AI agent you can check]
 
 parts:
   - number: 1
@@ -102,7 +102,7 @@ parts:
       - [27, From one agent to a fleet]
       - [28, Three real projects]
   - number: 8
-    title: The Field
+    title: The Comparison
     says: "Most AI agents are built from one known list of parts; Aicha gives its own answer to each of them, and the research behind those answers is dated in Softanza's public code."
     chapters:
       - [29, "An agent, part by part"]

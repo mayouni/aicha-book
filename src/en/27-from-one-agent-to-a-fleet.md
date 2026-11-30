@@ -12,15 +12,15 @@ status: draft
 research: research/ch27.md
 ---
 
-A fleet is several agents at work for one product, each with its own part. This chapter shows how Aicha becomes the door of your application to such a fleet. I start with the simplest fleet there is: a few folders side by side, and Aicha sending each question to the right one. I show what that door does, and what it will never do. Then I present the Foundry, the product of Softanza for the day a fleet must be delivered, supervised and answered for. And I say how to choose between the two.
+A fleet is several agents at work for one product, each with its own part. This chapter shows how Aicha becomes the door of your application to such a fleet. I start with the simplest fleet there is: a few folders side by side, and Aicha sending each question to the right one. I show what that door does, and what it will never do. Then I present the Foundry, the product of Softanza for the day a fleet must be delivered, supervised and accounted for. And I say how to choose between the two.
 
-## The field
+## What is usually done
 
-The field builds systems of several AI agents with frameworks. One agent plans, a second does the work, a third reviews, and a program passes messages among them. Such systems do real work today.
+The AI industry builds systems of several AI agents with frameworks. One agent plans, a second does the work, a third reviews, and a program passes messages among them. Such systems do real work today.
 
-Their safety is most often written where their task is written: in the instructions given to each AI model. An agent is told what it may do, and it is trusted to comply. An agent that was fooled by a text it read, or that misjudged, acts with the hands it was given. The field's own reports of agents that deleted what they were asked to tidy are the known cost.
+Their safety is most often written where their task is written: in the instructions given to each AI model. An agent is told what it may do, and it is trusted to comply. An agent that was fooled by a text it read, or that misjudged, acts with the hands it was given. The AI industry's own reports of agents that deleted what they were asked to tidy are the known cost.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -167,9 +167,9 @@ The first half is chapter 18, and it is built. The second half is the way from o
 
 **I refused the agent that commits.** At every size of this chapter, what reasons and what commits are two different things. The yes belongs to a person, or to an actor that a person named.
 
-**I refused the fleet without a record.** An exchange that was not written down cannot be answered for. Each folder writes its exchanges as they happen, with the hour, the question, the answer and the fact.
+**I refused the fleet without a record.** An exchange that was not written down is an exchange that nobody can be responsible for. Each folder writes its exchanges as they happen, with the hour, the question, the answer and the fact.
 
-## The court
+## How this chapter is checked
 
 Each plate of this page was run by the build of this book, and each ended with the number you read. The head has a test of its own in the program, and so has the conversation with its yes.
 
@@ -177,19 +177,19 @@ The four protections were measured in the Softanza library on {{n:agentic.day}}:
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on reach. Its frameworks connect agents to hundreds of services, and its agents work for hours on tasks of many steps.
+The AI industry is ahead in reach. Its frameworks connect agents to hundreds of services, and its agents work for hours on tasks of many steps.
 
-The field leads on use. Systems of agents built with its frameworks are at work in many companies, and the practice of running them is being learned at that scale.
+The AI industry is ahead in use. Systems of agents built with its frameworks are at work in many companies, and the practice of running them is being learned at that scale.
 
-Softanza leads on where the agent stands: it proposes, a copy rehearses, a court judges, and an actor that a person named commits. And Aicha leads on the smallest case of that, which an organisation can read in an afternoon: one folder, one declared act, one yes, one record.
+Softanza is ahead in where the agent stands: it proposes, a copy rehearses, a court judges, and an actor that a person named commits. And Aicha is ahead in the smallest case of that, which an organisation can read in an afternoon: one folder, one declared act, one yes, one record.
 
-## Where it stands
+## What is built, what is designed
 
 Several folders behind one head are built, and they run from the same download as one folder. The four protections are built in the Softanza library and measured there. The Foundry delivers packs and runs fleets, held by its own tests. Delivering an Aicha folder inside a pack, and naming a second agent that may give the yes, are designed.
 
-## In your hands
+## Try it yourself
 
 A cooperative runs three agents of the kind this book builds. One answers the members' questions. One notes the weight of each delivery. One prepares the payments from the weights. A member asks the first agent: "Pay me for last week."
 

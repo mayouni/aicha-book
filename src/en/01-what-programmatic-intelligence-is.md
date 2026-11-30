@@ -16,11 +16,11 @@ Programmatic Intelligence is intelligence that a program computes from knowledge
 
 Aicha is the vehicle of this book: an AI agent made of one program and one folder of text. Four words carry the book. **Knowledge** is what an organisation holds to be true, written as sentences of three parts. The organisation can be a shop, a school, a ministry or a bank: whoever owns that knowledge. An **AI model** is a program whose behaviour was learned from text and never written line by line. An **AI agent** is a program that answers and acts for someone. And a **refusal** is an answer too: the agent says what it does not answer, and why.
 
-## The field
+## What is usually done
 
-The field builds an AI agent around a large language model. The model reads a request, chooses a tool, reads what the tool returns and goes on, until it writes an answer. What an organisation knows reaches the model by retrieval: the organisation's documents are cut into pieces, each piece is turned into a list of numbers, and the pieces closest to the question are pasted in front of it. The model then writes the answer in its own words. Safeguards filter what goes in and what comes out, and a second model is often asked to judge the first.
+The AI industry builds an AI agent around a large language model. The model reads a request, chooses a tool, reads what the tool returns and goes on, until it writes an answer. What an organisation knows reaches the model by retrieval: the organisation's documents are cut into pieces, each piece is turned into a list of numbers, and the pieces closest to the question are pasted in front of it. The model then writes the answer in its own words. Safeguards filter what goes in and what comes out, and a second model is often asked to judge the first.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page. The field's strength is plain. A large model speaks of anything, in any language, with no preparation, and a team has a working agent in a day.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it. The AI industry's strength is plain. A large model speaks of anything, in any language, with no preparation, and a team has a working agent in a day.
 
 ## The principle
 
@@ -116,7 +116,7 @@ A reader in a hurry would say yes. The program does not: `is-next-to` is declare
 
 **Wise Coding** is what the person practises, and Part VI carries it. The same document sets it against the practice of prompting a model until something works: "Guessing is replaced by asking; vibes are replaced by governance. WISE CODING, not vibe coding."
 
-Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII is about adoption: the day you build, with Aicha beside the programmer; the day it runs, with Aicha inside your product and at the door of a fleet of agents; and the three real projects that set its rules. Part VIII sets Aicha beside the agents of the field, and gives the research behind it its dates. Part IX is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
+Part V reads how an agent of this kind is governed, from its first act to the machine that hosts it. Part VII is about adoption: the day you build, with Aicha beside the programmer; the day it runs, with Aicha inside your product and at the door of a fleet of agents; and the three real projects that set its rules. Part VIII sets Aicha beside the agents of the AI industry, and gives the research behind it its dates. Part IX is the evidence: the guards, the deliberate faults, a campaign in four languages, and the measures at their true size.
 
 ## What I refused
 
@@ -128,29 +128,29 @@ Part V reads how an agent of this kind is governed, from its first act to the ma
 
 **I refused the word "assistant" for this book.** On 29 November 2026 I read a first draft that presented Aicha as an assistant, and I wrote, as typed: "wat shoud ne focused on is not the assiatnt aspect but the Programmatic Intelligence approach and DLM Domain-language Model alternative Aicha proposes". The draft was withdrawn, and this book began again from that sentence.
 
-## The court
+## How this chapter is checked
 
 The court of a chapter is what proves it. Here it is the program's own: {{n:guards.count}} guards that make {{n:guards.assertions}} assertions, and {{n:faults.count}} deliberate faults, each a small break made in a copy of the program to see whether a guard notices. On {{n:measures.day}} every fault was noticed. The folders of this book carry {{n:golden.questions}} golden questions, each a question kept with the answer it must get, and all were answered as written.
 
 Every plate of this page was run by the build of the book against the program at commit {{n:pin.short}}. A plate whose answer differed by one word would have stopped the build.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on breadth. A large model answers on any subject with no preparation. The agent of this page answers on what its folder holds, and says so at the border.
+The AI industry is ahead in breadth. A large model answers on any subject with no preparation. The agent of this page answers on what its folder holds, and says so at the border.
 
-The field leads on fluency. A model writes a paragraph in the tone asked for. The agent says the fact in a plain sentence, or a sentence its owner wrote.
+The AI industry is ahead in fluency. A model writes a paragraph in the tone asked for. The agent says the fact in a plain sentence, or a sentence its owner wrote.
 
-The field leads on free words. A person who asks in words the folder does not hold is understood by a large model at once. Here that reading is the work of the lexicon, and then of a small model under a court, in Parts III and IV.
+The AI industry is ahead in free words. A person who asks in words the folder does not hold is understood by a large model at once. Here that reading is the work of the lexicon, and then of a small model under a court, in Parts III and IV.
 
-Aicha leads on the reason. Every answer names its file and its line. It leads on the refusal, which says where the knowledge stops. And it leads on the place: the program and the folder sit on the organisation's own machine, and nothing of a question leaves it.
+Aicha is ahead in the reason. Every answer names its file and its line. It is ahead in the refusal, which says where the knowledge stops. And it is ahead in the place: the program and the folder sit on the organisation's own machine, and nothing of a question leaves it.
 
-## Where it stands
+## What is built, what is designed
 
 Built means that it ran on this page or runs in Aicha's repository at the commit named under the title. Designed means that it is specified and that its build comes after. Next names the direction.
 
 The program answers from a folder of text, derives along three laws, refuses outside its knowledge and gives the reason of every answer. It is one file of {{n:program.lines}} lines, run by a runtime of {{n:runtime.megabytes}} megabytes. The Softanza library holds a planner, an optimiser and classic learners of its own, and an agent that calls them is designed.
 
-## In your hands
+## Try it yourself
 
 Here is a question the market's folder half knows. Ginger is a name of the knowledge: the spice stall sells it. The file holds no price for it. Write the answer you expect, with its step, then read the program's.
 

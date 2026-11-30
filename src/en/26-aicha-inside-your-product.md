@@ -6,7 +6,7 @@ title: Aicha inside your product
 subject: product
 stage:
   built: "three ways to put the agent in a product: a command that answers one question as one line of data, a chat page served on the machine's own address, and a service for a product that holds the organisation's key; each fact given with its place and its source; a refusal given as data, with its number; no act started on a program's word"
-  designed: "the agent's questions and its acts offered to other agents as typed tools, in the form the field uses for tools; an act asked by another agent that the folder names and allows"
+  designed: "the agent's questions and its acts offered to other agents as typed tools, in the form the AI industry uses for tools; an act asked by another agent that the folder names and allows"
   next: "a product written by another hand, in another language, that asks the agent and acts on its data alone"
 status: draft
 research: research/ch26.md
@@ -14,13 +14,13 @@ research: research/ch26.md
 
 Your product is where an agent meets the people it was made for, and this chapter puts Aicha inside it. I show three ways in: a command, a page and a service. I read what the agent hands to your program beside its sentence: the fact, its place and its source. I show what your program may ask, and the one thing it may never start. And I answer the question that chapter 4 left open: where the product's own data lives, and who may write in it.
 
-## The field
+## What is usually done
 
-The field puts an AI agent in a product through a service. The product sends the user's words over the network to a large AI model, with instructions and a list of tools. It shows what comes back. This made agents easy to add, and that is a real gain.
+The AI industry puts an AI agent in a product through a service. The product sends the user's words over the network to a large AI model, with instructions and a list of tools. It shows what comes back. This made agents easy to add, and that is a real gain.
 
 Two things travel with it. The user's words leave the organisation. And what comes back is text that a model wrote: when your program passes it on to a second program, the sentence travels and what it rested on stays behind.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -132,25 +132,25 @@ So the border is clean. Your data is yours, on your floor. The agent's knowledge
 
 **I refused to hide what was not read.** A caller that sent six words and was understood on four is told which two.
 
-## The court
+## How this chapter is checked
 
 Each plate of this page was run by the build of this book, and each ended with the number you read. The line of data has a test of its own in the program, which holds its names one by one. Another test starts the agent as a service and holds its three refusals: a product with no key, a call that comes from a browser, and a line that would start an act.
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the common form. Its way of offering tools to agents is spoken by many programs, and an agent that speaks it reaches all of them. Aicha speaks through a command, a page and a service with a key.
+The AI industry is ahead in the common form. Its way of offering tools to agents is spoken by many programs, and an agent that speaks it reaches all of them. Aicha speaks through a command, a page and a service with a key.
 
-The field leads on long tasks. Its agents choose among many tools and chain them for hours. The agent of this book answers one question at a time.
+The AI industry is ahead in long tasks. Its agents choose among many tools and chain them for hours. The agent of this book answers one question at a time.
 
-Aicha leads on what the answer carries: the fact, the place, the source, the step, and the words that were not read. And it leads on a refusal that a program can act on, with one word for "I do not know" and another for "I do not do".
+Aicha is ahead in what the answer carries: the fact, the place, the source, the step, and the words that were not read. And it is ahead in a refusal that a program can act on, with one word for "I do not know" and another for "I do not do".
 
-## Where it stands
+## What is built, what is designed
 
-A command gives an answer as one line of data. A page serves a conversation. A service gives the same line to a product that holds the organisation's key. A program's line starts no act. Offering the agent to other agents as a set of typed tools, in the field's common form, is designed.
+A command gives an answer as one line of data. A page serves a conversation. A service gives the same line to a product that holds the organisation's key. A program's line starts no act. Offering the agent to other agents as a set of typed tools, in the AI industry's common form, is designed.
 
-## In your hands
+## Try it yourself
 
 You are a program that keeps a shop's prices, and you ask the market's agent to record one. You send a sentence, and this comes back.
 

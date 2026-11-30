@@ -14,11 +14,11 @@ research: research/ch32.md
 
 The campaign was the day this agent left the folders it had grown up with. Guards test what their author thought of. In this chapter I tell what happened when four new folders were written, for a school, a farmers' cooperative, a pharmacy and a bakery, in English, Spanish and Arabic, and a whole conversation was held with each. It found eleven things. I show six of them on the program as it now stands, and I say what each one changed.
 
-## The field
+## What is usually done
 
-The field calls this step by several names: acceptance, piloting, evaluation in the wild. A system that passed its own tests is given to cases its builders did not write, and what breaks is recorded. For an agent built on a model, the field also watches for drift: the same case, tried again next month, may go differently.
+The AI industry calls this step by several names: acceptance, piloting, evaluation in the wild. A system that passed its own tests is given to cases its builders did not write, and what breaks is recorded. For an agent built on a model, the AI industry also watches for drift: the same case, tried again next month, may go differently.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -160,27 +160,27 @@ So the campaign's eleven findings are eleven things an organisation will not mee
 
 **I refused to hide what the campaign left.** Three things stand as they were, and the last section of this chapter gives them to you.
 
-## The court
+## How this chapter is checked
 
 The campaign's guard holds the four sittings again at every run, and compares each line with the answer that was read and accepted. The golden questions of the four folders are asked at every compilation: six, seven, six and six. The deliberate faults of the campaign's rules were each noticed.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on who tests. Its pilots put a system in front of real users, hundreds of them, for weeks. Every line of this campaign was typed at the desk that built the program, and every recording was made by a voice of the machine.
+The AI industry is ahead in who tests. Its pilots put a system in front of real users, hundreds of them, for weeks. Every line of this campaign was typed at the desk that built the program, and every recording was made by a voice of the machine.
 
-The field leads on the unexpected. Real users do what no script foresees. A script, however varied, is its author's idea of variety.
+The AI industry is ahead in the unexpected. Real users do what no script foresees. A script, however varied, is its author's idea of variety.
 
-The field leads on time. A pilot shows what happens in the second month.
+The AI industry is ahead in time. A pilot shows what happens in the second month.
 
-Aicha leads on what a finding becomes: a rule in the program, a guard, a fault, on the same day. It leads on the record: each finding is written with the line that showed it and the change that closed it. And it leads on the sameness that follows: the four sittings give the same answers on every run since.
+Aicha is ahead in what a finding becomes: a rule in the program, a guard, a fault, on the same day. It is ahead in the record: each finding is written with the line that showed it and the change that closed it. And it is ahead in the sameness that follows: the four sittings give the same answers on every run since.
 
-## Where it stands
+## What is built, what is designed
 
 Four folders, {{n:campaign.lines}} lines, {{n:campaign.findings}} findings, each closed by a change and held by a guard. A campaign written by the people of four real organisations is the next one, and its findings will be theirs.
 
-## In your hands
+## Try it yourself
 
 Three things the campaign met and left as they are. For each, decide whether you would change the program, the folder, or nothing.
 

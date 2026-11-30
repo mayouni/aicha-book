@@ -14,11 +14,11 @@ research: research/ch03.md
 
 An agent in one folder is the whole of Aicha's design: one program, one folder of text, and nothing else on the machine. In this chapter I open that folder. I show the smallest agent that the program accepts, then a full one with its twelve entries. I show how an organisation gives the agent its own name. And I show the check that judges a folder before the first question is asked.
 
-## The field
+## What is usually done
 
-The field assembles an agent from services. A model is called over a network, or served on the organisation's machine by a server with a graphics card. A framework chains the calls. A vector database stores the pieces of documents, and a second model turns text into the vectors it holds. The prompts live in code. Connectors reach mail, files and databases. A harness evaluates, and a service records what happened. Each part has its version, its account and its configuration, and a team keeps them working together.
+The AI industry assembles an agent from services. A model is called over a network, or served on the organisation's machine by a server with a graphics card. A framework chains the calls. A vector database stores the pieces of documents, and a second model turns text into the vectors it holds. The prompts live in code. Connectors reach mail, files and databases. A harness evaluates, and a service records what happened. Each part has its version, its account and its configuration, and a team keeps them working together.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -154,7 +154,7 @@ No database is started. No service listens unless the owner asks for the chat pa
 
 **I refused to let the agent write in the owner's entries.** What the agent learns goes to `memory/`, with who told it and when. The knowledge the organisation wrote stays as the organisation wrote it.
 
-## The court
+## How this chapter is checked
 
 The check is held by two guards of its own. One calls the program's judging step on folders built for the purpose, each with one fault, and compares the refusal word for word. The other runs the command as a person does and reads the exit code: 0 for an accepted folder, 2 for a refused one. Together the program's {{n:guards.count}} guards make {{n:guards.assertions}} assertions.
 
@@ -162,21 +162,21 @@ The deliberate faults then break the check itself: a refused entry is listed as 
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on connectors. A stack of services reads mail, calendars and live databases. The agent of this page knows what is in its folder, and a fact that changes in a database reaches it when someone writes it down.
+The AI industry is ahead in connectors. A stack of services reads mail, calendars and live databases. The agent of this page knows what is in its folder, and a fact that changes in a database reaches it when someone writes it down.
 
-The field leads on volume. A vector database holds millions of pieces of documents. The folders of this book hold tens of facts; chapter 8 measures the program at {{n:graph.huge.facts}}.
+The AI industry is ahead in volume. A vector database holds millions of pieces of documents. The folders of this book hold tens of facts; chapter 8 measures the program at {{n:graph.huge.facts}}.
 
-The field leads on many users at once. A service answers a thousand people together. The program answers one conversation at a time on one machine.
+The AI industry is ahead in many users at once. A service answers a thousand people together. The program answers one conversation at a time on one machine.
 
-Aicha leads on installation: three things to copy. It leads on reading: the folder is the agent, and whoever reads the folder knows everything the agent knows and does. It leads on the audit, which is a comparison of text. And it leads on duration: a folder of text files is readable in twenty years.
+Aicha is ahead in installation: three things to copy. It is ahead in reading: the folder is the agent, and whoever reads the folder knows everything the agent knows and does. It is ahead in the audit, which is a comparison of text. And it is ahead in duration: a folder of text files is readable in twenty years.
 
-## Where it stands
+## What is built, what is designed
 
 The folder has twelve entries and the check judges each. The persona renames the agent. The program and its runtime are two files. Delivering them as one file that bears the organisation's own name for its agent is designed, and so is a folder signed by its owner.
 
-## In your hands
+## Try it yourself
 
 Here is the agent's file of a folder made to be refused. Five lines. Before you read the check, write the refusals you expect from these five lines alone.
 

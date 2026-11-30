@@ -14,17 +14,17 @@ research: research/ch5.md
 
 Sentences cut in three are how an organisation writes what it knows: a subject, a relation and an object, with a bar between them. In this chapter I read one knowledge file from its first line to its last. I show what a fact is, what the program says from it, and what the two other sections add: the ontology, which says what a relation means, and the provenance, which says who said so. I end on a rule that the file can hold and the program cannot yet apply.
 
-## The field
+## What is usually done
 
-Knowledge engineering is the field that writes down what people know so that a machine can reason on it. Its expert systems of the 1980s held rules taken from specialists, one interview at a time, and the field named its own obstacle: the knowledge acquisition bottleneck. Its later standards write knowledge as triples, a subject, a predicate and an object, and describe the classes and the properties of a domain in an ontology, with a language of logic to state what follows from what. Large companies hold graphs of billions of such triples. The work asks for specialists, the ontologists, and for tools made for them.
+Knowledge engineering is the discipline that writes down what people know so that a machine can reason on it. Its expert systems of the 1980s held rules taken from specialists, one interview at a time, and its own people named the obstacle they met: the knowledge acquisition bottleneck. Its later standards write knowledge as triples, a subject, a predicate and an object, and describe the classes and the properties of a domain in an ontology, with a language of logic to state what follows from what. Large companies hold graphs of billions of such triples. The work asks for specialists, the ontologists, and for tools made for them.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
 **An organisation writes what it knows as sentences of three parts, a subject, a relation and an object, in one file of three sections, and a person who knows the organisation can write it.**
 
-On 29 November 2026 I described what this does to the field, as typed: knowledge engineering "is turned to a simple file and strcture that asks you to fill your domain knowledge on a list of sentences cut in three : ontlogy, facts, and provenance."
+On 29 November 2026 I described what this does to knowledge engineering, as typed: knowledge engineering "is turned to a simple file and strcture that asks you to fill your domain knowledge on a list of sentences cut in three : ontlogy, facts, and provenance."
 
 ## The file, whole
 
@@ -112,7 +112,7 @@ The first section is short: four lines in the market's file. Each gives a relati
 
 A law says how a relation behaves, and the program applies it to every fact of that relation. There are three laws and no more. Transitive: what holds from a first name to a second and from the second to a third holds from the first to the third. Symmetric: what holds in one direction holds in the other. Unique: a name bears the relation once.
 
-In the field, an ontology is a large construction. Here it is a list of relations with one word beside each. A relation with no line in the ontology is a plain relation: it holds where it is written, and nowhere else. `runs` and `sells` are plain. The next chapter reads the three laws one by one.
+In knowledge engineering, an ontology is a large construction. Here it is a list of relations with one word beside each. A relation with no line in the ontology is a plain relation: it holds where it is written, and nowhere else. `runs` and `sells` are plain. The next chapter reads the three laws one by one.
 
 ## The provenance
 
@@ -140,7 +140,7 @@ A source is the source of a fact. A line of provenance that names a fact the fil
 
 ## What I refused
 
-**I refused a language of classes and types.** The field's ontologies declare classes, properties, domains and ranges before the first fact. A shop's owner does not think in those words. A kind appears when a fact names it, and a relation gets a law when it needs one.
+**I refused a language of classes and types.** The ontologies of knowledge engineering declare classes, properties, domains and ranges before the first fact. A shop's owner does not think in those words. A kind appears when a fact names it, and a relation gets a law when it needs one.
 
 **I refused free text as knowledge.** A paragraph of the organisation's rules is not a fact, and the program does not reason on it. It can be quoted whole, with its place, and chapter 10 shows how. What the program derives from is written in three parts.
 
@@ -148,7 +148,7 @@ A source is the source of a fact. A line of provenance that names a fact the fil
 
 **I refused a fact with no place.** Every fact is kept with its file and its line from the moment it is read, and every answer prints them.
 
-## The court
+## How this chapter is checked
 
 The reading of the knowledge is held by the guard that owns it, with its assertions on what a file may hold and what each question gets from it. A fact of two parts is refused with its line. A bar written inside a part is read back as a bar. A fact written three times is held once. A source is shown for its own fact only.
 
@@ -156,21 +156,21 @@ The deliberate faults break the reading one line at a time: a fact of two parts 
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on what can be stated. Its languages say that every stall has exactly one keeper, that a keeper is a person, that two classes share no member, and a reasoner draws the consequences. The three laws of this file say three things about a relation.
+Knowledge engineering is ahead in what can be stated. Its languages say that every stall has exactly one keeper, that a keeper is a person, that two classes share no member, and a reasoner draws the consequences. The three laws of this file say three things about a relation.
 
-The field leads on exchange. A graph written in the field's standards is read by many tools. This file is read by this program, and it is plain enough for any other to read.
+Knowledge engineering is ahead in exchange. A graph written in its standards is read by many tools. This file is read by this program, and it is plain enough for any other to read.
 
-The field leads on numbers and on time. A fact here has no date and its values are words.
+Knowledge engineering is ahead in numbers and in time. A fact here has no date and its values are words.
 
-Aicha leads on who can write it. The file asks for sentences, and whoever knows the organisation has them. It leads on the place of each fact. And it leads on what happens next: the file is compiled, and a fault in it is refused with its line.
+Aicha is ahead in who can write it. The file asks for sentences, and whoever knows the organisation has them. It is ahead in the place of each fact. And it is ahead in what happens next: the file is compiled, and a fault in it is refused with its line.
 
-## Where it stands
+## What is built, what is designed
 
 The file has three sections, and the program reads every line of each or refuses it. Rules of derivation written in the same file, beside the three laws, are designed.
 
-## In your hands
+## Try it yourself
 
 Here is a fact from the bakery's folder that is a rule. The elders of the village decided it, and the baker wrote it down with its source.
 

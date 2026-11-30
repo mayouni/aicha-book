@@ -14,13 +14,13 @@ research: research/ch28.md
 
 Three real projects set the constraints that the agent of this book answers. Each rule of the earlier chapters was first a demand of an organisation that could name who pays when the rule fails: a robotics company whose robot loses its radio link, a sales representative at the wheel, an organisation that accounts for every act. In this chapter I name the three. I show what each one asked, in its own diagrams and screens, and I run the program on the rule that each one left in it.
 
-## The field
+## What is usually done
 
-The field shows an AI agent by a demonstration: a task its builder chose, on data its builder prepared, filmed on the day it went well. A demonstration proves that a thing can be done once. The field knows the distance from there to a system in use, and it has a name for what closes it: deployment, with its pilots, its incidents and its reviews.
+The AI industry shows an AI agent by a demonstration: a task its builder chose, on data its builder prepared, filmed on the day it went well. A demonstration proves that a thing can be done once. The AI industry knows the distance from there to a system in use, and it has a name for what closes it: deployment, with its pilots, its incidents and its reviews.
 
 What a demonstration leaves out is the person who answers. In an organisation, someone signs for what the agent said. Someone is at the wheel while it speaks. Someone must explain, afterwards, why a machine moved.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -58,7 +58,7 @@ Four refusals, and each has its twin in this book. A kind that the language does
 
 ## Marbooha: a day in one conversation
 
-Marbooha is the application of a mobile sales representative, and the platform a company buys for its field team. A representative drives hundreds of kilometres and sees a dozen customers a day, and the report used to be written on paper each evening. In Marbooha, Aicha is the conversation.
+Marbooha is the application of a mobile sales representative, and the platform a company buys for its team on the road. A representative drives hundreds of kilometres and sees a dozen customers a day, and the report used to be written on paper each evening. In Marbooha, Aicha is the conversation.
 
 ::: figure marbooha-day.webp
 alt: Three phone screens. The first is a home screen with the day's round, the week's figures and a bar that says Ask Aicha. The second is a map with the round drawn through four numbered stops. The third is a conversation that shows the day's visits, orders and amounts, with a slider for the kilometres.
@@ -157,29 +157,29 @@ DIKO asked for three more things, and each is a chapter of this book. The organi
 
 **I refused to say that a design runs.** The rulebook and the court of the second diagram are a design. The project's mission language and its court run today on a desktop computer, on the runtime that runs the agent, and the diagram's own last line says so.
 
-## The court
+## How this chapter is checked
 
-Each rule of the table has its court in the chapter that built it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, the owner's list in chapter 19.
+Each rule of the table has its check in the chapter that built it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, the owner's list in chapter 19.
 
 The projects have courts of their own, and I give each at its size. The worked declarations of the IRIS project were judged on a desktop computer on 27 November 2026, and the last line of the record above is the count of that sitting: every text was answered as expected. Marbooha's voice dialogue was spoken to and heard on a phone on 24 November 2026. For DIKO, a study and two prototypes are delivered, and the assistant is designed as an extension of the platform.
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on reach. Its assistants are in daily use across every trade. This chapter has three projects.
+The AI industry is ahead in reach. Its assistants are in daily use across every trade. This chapter has three projects.
 
-The field leads on seeing. The large vision model of the second diagram reads a scene that no rulebook describes, and the robot needs it.
+The AI industry is ahead in seeing. The large vision model of the second diagram reads a scene that no rulebook describes, and the robot needs it.
 
-The field leads on the finished product. Its applications are installed in a minute. Each project of this chapter was built with its organisation, over weeks.
+The AI industry is ahead in the finished product. Its applications are installed in a minute. Each project of this chapter was built with its organisation, over weeks.
 
-Aicha leads on what an organisation can check: each rule names the project that set it, each answer names its line, and each limit is in the owner's words. And it leads where the link is cut, since what a person wrote down stays on board.
+Aicha is ahead in what an organisation can check: each rule names the project that set it, each answer names its line, and each limit is in the owner's words. And it leads where the link is cut, since what a person wrote down stays on board.
 
-## Where it stands
+## What is built, what is designed
 
 Three projects set the rules of this book, and the program holds each rule. For IRIS, the rulebook and the court on the robot are a design, and the mission language runs on a desktop computer. Marbooha runs on a phone, and its conversation was spoken to and heard there. For DIKO, a study and two prototypes are delivered, and the assistant is designed as an extension. Softanza Labs, my company, owns Aicha and the whole of Softanza.
 
-## In your hands
+## Try it yourself
 
 Take the organisation you chose in chapter 23, and write its three hardest constraints. For each one, name the person who pays on the day it fails: who signs, who is at the wheel, who explains afterwards.
 
@@ -206,4 +206,4 @@ Two facts, lines 9 and 10, and nothing beside them. A signer at DIKO, a represen
 
 The unfinished part is on a robot. The second diagram is a design, and the day a board beside a robot's computer holds the rulebook and the court, with the link cut, is the trial this chapter owes. Its verdict belongs to the people of IRIS, in their words.
 
-The next part sets this agent beside the agents the field builds, part by part.
+The next part sets this agent beside the agents the AI industry builds, part by part.

@@ -14,13 +14,13 @@ research: research/ch31.md
 
 Guards are the programs that hold this agent to what this book says of it. In this chapter I show what a guard is and what it cannot prove. Then I show the method that tests the guards themselves: deliberate faults, each a small break made in a copy of the program, to see whether any guard notices. I give the count, and four things the fault run found that no guard was looking for.
 
-## The field
+## What is usually done
 
-The field tests software with programs that run it and compare what it does with what is expected. For the parts of an agent that are ordinary code, it does the same. For the model at the centre, it cannot: the same input may give different outputs, and no line of code says why. So the field evaluates. It scores answers on test sets, with judges that are people or other models, and reports a rate.
+Programmers test software with programs that run it and compare what it does with what is expected. For the parts of an agent that are ordinary code, the AI industry does the same. For the model at the centre, it cannot: the same input may give different outputs, and no line of code says why. So the AI industry evaluates. It scores answers on test sets, with judges that are people or other models, and reports a rate.
 
-The field also knows a method for testing tests: change the program slightly, on purpose, and see whether a test fails. It calls this mutation testing, and uses it less than it praises it.
+Programmers also know a method for testing tests: change the program slightly, on purpose, and see whether a test fails. They call this mutation testing, and they use it less than they praise it.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -114,32 +114,32 @@ I keep these four in the chapter because they are the method working as it shoul
 
 **I refused to keep a fault that tests nothing.** A fault whose break changes no behaviour is removed, with its reason written in the file.
 
-## The court
+## How this chapter is checked
 
-This chapter is the court of the others, so its own court is thin, and I say so. The run is itself a program: it could be wrong. It is held by its own first step, which runs every guard on the unbroken program and refuses to go on if one fails, and by the three verdicts, each of which I have seen it give.
+This chapter is the check of the others, so its own check is thin, and I say so. The run is itself a program: it could be wrong. It is held by its own first step, which runs every guard on the unbroken program and refuses to go on if one fails, and by the three verdicts, each of which I have seen it give.
 
 The plate and the files of this page were read from the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on what it tests. Its evaluations cover fluency, tone, helpfulness and safety across thousands of cases. The guards cover what a sentence says, to the letter.
+The AI industry is ahead in what it tests. Its evaluations cover fluency, tone, helpfulness and safety across thousands of cases. The guards cover what a sentence says, letter by letter.
 
-The field leads on independence. Its test sets and its red teams are other people. The guards and the faults of this chapter were written at the desk that wrote the program, and a fault I could not imagine is a fault I did not write.
+The AI industry is ahead in independence. Its test sets and its red teams are other people. The guards and the faults of this chapter were written at the desk that wrote the program, and a fault I could not imagine is a fault I did not write.
 
-The field leads on rightness. A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 24 marked the places where only a person can.
+The AI industry is ahead in rightness. A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 24 marked the places where only a person can.
 
-Aicha leads on exactness: a guard fails on one changed word. It leads on the second question, whether the guards would notice, with a count for the answer. And it leads on speed: the guards run in under a minute, after every change.
+Aicha is ahead in exactness: a guard fails on one changed word. It is ahead in the second question, whether the guards would notice, with a count for the answer. And it is ahead in speed: the guards run in under a minute, after every change.
 
-## Where it stands
+## What is built, what is designed
 
 {{n:guards.count}} guards, {{n:guards.assertions}} assertions, {{n:faults.count}} faults, each caught. Faults written by someone who did not write the guards are designed, and so is a run started by every change of the program.
 
-## In your hands
+## Try it yourself
 
 Write a fault. Take the rule of chapter 6 that a unique relation is borne once, and the refusal that names both lines. In words, with no code: what small break would make the agent keep the second price in silence? And which question, asked of the shop's folder of chapter 7, would show it?
 
 The break is one condition read as always false: the check finds two prices and says nothing. The question is the price of tea, and the answer would be one of the two, with no sign of the other. A guard that plants two prices and expects a refusal catches it. Such a fault is in the file, and so is such a guard.
 
-Now the unfinished part. Think of a break that none of the chapters' courts would notice. Here is mine: a refusal sentence in which a line number is right and the file name is wrong. Most guards compare the whole sentence, so most would catch it. Would all? I do not know without writing the fault, and that is the honest state of any set of tests: its gaps are known one fault at a time.
+Now the unfinished part. Think of a break that none of the chapters' checks would notice. Here is mine: a refusal sentence in which a line number is right and the file name is wrong. Most guards compare the whole sentence, so most would catch it. Would all? I do not know without writing the fault, and that is the honest state of any set of tests: its gaps are known one fault at a time.
 
 The next chapter takes the agent out of its own folders, into four organisations it was not built for.

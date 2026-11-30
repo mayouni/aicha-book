@@ -12,15 +12,15 @@ status: draft
 research: research/ch9.md
 ---
 
-A semantic layer is a place where the meaning of an organisation's words is decided once, for every question that will be asked. In this chapter I show that an Aicha folder is such a layer, and that it stands where the field puts retrieval. I show the lexicon, the file that reads people's words as the organisation's own. I set the two approaches side by side, with the cost of each. I end on an answer of the program that I am not satisfied with, and its repair.
+A semantic layer is a place where the meaning of an organisation's words is decided once, for every question that will be asked. In this chapter I show that an Aicha folder is such a layer, and that it stands where the AI industry puts retrieval. I show the lexicon, the file that reads people's words as the organisation's own. I set the two approaches side by side, with the cost of each. I end on an answer of the program that I am not satisfied with, and its repair.
 
-## The field
+## What is usually done
 
-The field's word comes from business reporting. A company's data sits in tables, and each team once computed "revenue" or "active customer" in its own way. A semantic layer puts the definitions in one place, between the tables and the people, so that every report means the same thing by the same word.
+The term "semantic layer" comes from business reporting. A company's data sits in tables, and each team once computed "revenue" or "active customer" in its own way. A semantic layer puts the definitions in one place, between the tables and the people, so that every report means the same thing by the same word.
 
-For agents, the field's common practice is retrieval-augmented generation. The documents are cut into pieces and stored as vectors. A question pulls the pieces closest to it, and a model writes an answer from them. What a word means is left to the model, at the moment of each answer. Some teams now put a semantic layer or a knowledge graph under their agents for that reason.
+For agents, the AI industry's common practice is retrieval-augmented generation. The documents are cut into pieces and stored as vectors. A question pulls the pieces closest to it, and a model writes an answer from them. What a word means is left to the model, at the moment of each answer. Some teams now put a semantic layer or a knowledge graph under their agents for that reason.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -127,29 +127,29 @@ I hold that this work was always owed. An organisation that cannot say what "kee
 
 **I refused a word with two meanings.** One line gives a word one target, and a word that two lines read as two different things refuses the folder, with both lines named. If "keeps" should mean two things at one market, the owner has two words to find.
 
-## The court
+## How this chapter is checked
 
-Two of the market's golden questions hold the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two hold the texts. Each is compared to the letter at every compilation.
+Two of the market's golden questions hold the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two hold the texts. Each is compared letter by letter at every compilation.
 
 The deliberate faults break the layer: the words people use are not read, a text is shown even when a fact answers, a word is read as something the knowledge does not hold, a word is read as two things by two lines. Each was noticed.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the first day. Retrieval gives answers from a thousand documents the afternoon they are loaded. The folder gives answers when its knowledge is written.
+The AI industry is ahead in the first day. Retrieval gives answers from a thousand documents the afternoon they are loaded. The folder gives answers when its knowledge is written.
 
-The field leads on paraphrase. A vector finds a paragraph that says the thing in words nobody listed. The lexicon reads the words its owner wrote.
+The AI industry is ahead in paraphrase. A vector finds a paragraph that says the thing in words nobody listed. The lexicon reads the words its owner wrote.
 
-The field leads on long documents. A model reads a contract of forty pages and answers on a clause. The program quotes a passage that shares words with the question.
+The AI industry is ahead in long documents. A model reads a contract of forty pages and answers on a clause. The program quotes a passage that shares words with the question.
 
-Aicha leads on what a word means, which is written. It leads on the correction: one line, by the owner, with the same result ever after. And it leads on what remains when the agent is switched off: a folder in which an organisation has said what it knows and what its words mean.
+Aicha is ahead in what a word means, which is written. It is ahead in the correction: one line, by the owner, with the same result ever after. And it is ahead in what remains when the agent is switched off: a folder in which an organisation has said what it knows and what its words mean.
 
-## Where it stands
+## What is built, what is designed
 
 The folder fixes the meaning of names, relations and people's words, and compiles each against the others. A report of the words that people asked and the folder did not read is designed: the transcripts hold them already.
 
-## In your hands
+## Try it yourself
 
 Here is an answer of the program that I am not satisfied with. The market closes on Friday, and the knowledge says so. A person asks when it is shut.
 

@@ -14,11 +14,11 @@ research: research/ch10.md
 
 Texts are the larger part of what an organisation knows: its rules, its procedures, its notices. This chapter reads what the program does with them. It cuts nothing and rewrites nothing. It finds the passage that holds the question's words and gives it whole, with the document's title, its file and its line. I show how a passage is found, when it is refused, and why facts come first. I end on a rule of the market that answers a question without the agent saying yes or no.
 
-## The field
+## What is usually done
 
-The field prepares documents for an agent by cutting them into pieces of a set length, often with an overlap so that a sentence cut in two survives in one of them. Each piece is stored as a vector. A question pulls the closest few, and a model writes one answer from them, joining, shortening and rephrasing. To show sources, the model is asked to cite the pieces it used.
+The AI industry prepares documents for an agent by cutting them into pieces of a set length, often with an overlap so that a sentence cut in two survives in one of them. Each piece is stored as a vector. A question pulls the closest few, and a model writes one answer from them, joining, shortening and rephrasing. To show sources, the model is asked to cite the pieces it used.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -99,27 +99,27 @@ An organisation's documents are in many formats, and turning them into text is r
 
 **I refused to say a passage as a fact.** The sentence opens with where it was found, and the step is `text`. A product that must act only on knowledge can tell the two apart without reading a word.
 
-## The court
+## How this chapter is checked
 
-Two golden questions of the market hold its texts, and one of the French market holds its own: each must be answered by the same passage, to the letter, at every compilation. The guards hold the rule of two words, the title, and the order. The deliberate faults break them: a text is shown even when a fact answers, a passage counts from a single word, the passage shown is not the one that holds the most words. Each was noticed.
+Two golden questions of the market hold its texts, and one of the French market holds its own: each must be answered by the same passage, letter by letter, at every compilation. The guards hold the rule of two words, the title, and the order. The deliberate faults break them: a text is shown even when a fact answers, a passage counts from a single word, the passage shown is not the one that holds the most words. Each was noticed.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on long documents. A model reads forty pages and answers on what page thirty says of page three. The program quotes one paragraph.
+The AI industry is ahead in long documents. A model reads forty pages and answers on what page thirty says of page three. The program quotes one paragraph.
 
-The field leads on answers that span. A question whose answer is half in one document and half in another is joined by a model. Here the person asks twice.
+The AI industry is ahead in answers that span. A question whose answer is half in one document and half in another is joined by a model. Here the person asks twice.
 
-The field leads on formats. Its tools read a scanned page, a table, a figure. A text of the folder is a text.
+The AI industry is ahead in formats. Its tools read a scanned page, a table, a figure. A text of the folder is a text.
 
-Aicha leads on the quotation. What the person reads is what the organisation wrote, with the place to check it. It leads on the mark: a quotation is never dressed as knowledge. And it leads on what it does not do to a text, which is everything a careful clerk would not do either.
+Aicha is ahead in the quotation. What the person reads is what the organisation wrote, with the place to check it. It is ahead in the mark: a quotation is never dressed as knowledge. And it is ahead in what it does not do to a text, which is everything a careful clerk would not do either.
 
-## Where it stands
+## What is built, what is designed
 
 The texts are read as passages and quoted whole under the rule of two words. A stricter rule for a question that names something the knowledge holds is designed: chapter 9 ended on the plate that asks for it.
 
-## In your hands
+## Try it yourself
 
 Here is a question that wants a yes or a no, and that only the rules of the market can answer.
 

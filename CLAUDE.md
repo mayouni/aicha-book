@@ -1,7 +1,7 @@
 # The Aicha book: rules for whoever writes here
 
 This repository is one book of AYOUNI Press: *Aicha: Programmatic Intelligence and Domain Language Models for governed,
-sovereign AI agents*, by Mansour Ayouni, the fourth of the AYOUNI books. It instantiates the **AYOUNI Writing Framework 0.7**
+sovereign AI agents*, by Mansour Ayouni, the fourth of the AYOUNI books. It instantiates the **AYOUNI Writing Framework 0.8**
 (the house's `writing-framework/`): read its `FRAMEWORK.md` whole before touching prose. Where this file is silent, the
 framework rules; where the house's `CLAUDE.md` speaks of every book, it rules here too.
 
@@ -22,27 +22,27 @@ put AI into an enterprise or a critical system and answer for it.
 - No count is typed: a count is a token, `{{n:key}}`, read from `data/facts.json`, which `tools/book_facts.py` reads from
   the pin (counts) and from Aicha's own `doc/measures.json` (measures, with their day).
 - A sentence of the record is quoted with its source and its date, never reused as prose.
-- What the field holds is marked as general knowledge, in the sentence that says it.
+- What is usually done is marked as well known to people who build software, in the sentence that says it, when no dated source is named.
 
 ## The plan of the book (PLAN-06; the framework's C13, checked by the build)
 
 - The book opens on an **introduction that sets the scene** (`src/en/00-introduction.md`, number 0), before Part I. The preface is the author's, and is written last.
-- **Nine parts, each named for what it gives**: The Idea, The Knowledge, The Language, The Engines, The Governance, The Craft, The Adoption, The Field, The Evidence. The first chapter of a part is the thing its title names. No part is named for what is wrong.
+- **Nine parts, each named for what it gives**: The Idea, The Knowledge, The Language, The Engines, The Governance, The Craft, The Adoption, The Comparison, The Evidence. The first chapter of a part is the thing its title names. No part is named for what is wrong.
 - **Every part has one sentence that says what it says** (`says`, in `src/structure.yaml`), and every chapter has one: its principle. The contents print both, and the build fails on a part or a page with none. Read in a row, they are the book's argument: when a chapter's principle changes, read the contents again.
 - After a change of a title, a part or the order: a contents reading by a fresh reader, with the framework's `briefs/contents-reader.md`.
 
-## The shape of a chapter (SHAPE-01, checked by the build)
+## The shape of a chapter (SHAPE-02, checked by the build)
 
 1. The opening: in the first person, a few sentences; its first sentence says what the chapter's subject is.
-2. `## The field`: what the field holds, marked as general knowledge.
+2. `## What is usually done`: how the subject is handled today, and by whom, named in each sentence: programmers, knowledge engineering, databases, or the AI industry. Never "the field".
 3. `## The principle`: opens on one bold sentence.
 4. Free sections (a title of six words at most) that show and run the program: run, then read.
 5. `## What I refused`: the decisions on the record, with what was refused and why.
-6. `## The court`: the guards, the golden questions, the deliberate faults and the measures that hold the chapter's claims.
-7. `## Where the field leads`: the loss printed beside the win.
-8. `## Where it stands`: Built, Designed, Next, from the front matter's `stage`, then the claim at its true size in
+6. `## How this chapter is checked`: the guards, the golden questions, the deliberate faults and the measures that hold the chapter's claims, each word explained.
+7. `## Where the usual way is better`: the loss printed beside the win.
+8. `## What is built, what is designed`: Built, Designed, Next, from the front matter's `stage`, then the claim at its true size in
    affirmative sentences.
-9. `## In your hands`: something real and unfinished, named as such.
+9. `## Try it yourself`: an exercise on something real and unfinished, named as such.
 10. A closing bridge to the next chapter, never a summary.
 
 Front matter: `id`, `part`, `number`, `title` (six words at most), `subject` (the term the title and the first sentence
@@ -50,13 +50,14 @@ hold), `stage` (`built`, `designed`, `next`), `status: draft`, `research`.
 
 ## The voice
 
-**A page speaks to its reader, and to no one else** (`DECISIONS.md`, VOICE-02; the author, 30 November 2026: "the book is not a technical trial, it's a material for external people (and agents) to read"). Five rules follow, and they come before every other line of this section:
+**A page speaks to its reader, and to no one else** (`DECISIONS.md`, VOICE-02; the author, 30 November 2026: "the book is not a technical trial, it's a material for external people (and agents) to read"). Six rules follow, and they come before every other line of this section:
 
 1. **Never the builder's side.** No "the desk", no "I read", "I wrote" or "I measured" about the making of the book or the program, no sentence on what a chapter "owes", no "trial", no question to the author in a page. "I" is the author as teacher and as designer of Aicha.
 2. **Every new word is introduced.** The sentence that first uses a word of the book (door, head, harness, pack, exit code, act) says what it is, in each chapter that uses it.
 3. **Teach as he teaches.** A question to the reader, then the run, then the answer read line by line, then a verdict of a few words. Counted sets with names. A table when two things are set side by side.
 4. **Say which is Aicha and which is Softanza.** Aicha is one program and one folder, taken alone. Softanza is the platform under it and around it. A page that names a part of Softanza says that Aicha works without it, and what it adds.
 5. **No figure where a plain word exists** (VOICE-03; the author, 30 November 2026: "be simple, declarative and didactic"). The book says "organisation", never "house". An agent introduces no figure of its own (the framework's C5). A figure stays when it is the author's and is explained where it is first used (foundations and wings; the door), or when it names a command of the program (the court, the head, a guard).
+6. **The reader is met with care** (VOICE-04; the framework's C14; the author, 30 November 2026: "take the reader with care and compassion and explian things to him"). The reader may live anywhere, with no tradition of books on computing. A general word never stands where a precise thing is meant ("the field" is refused by the voice gate); every term is explained where a chapter first uses it; no stock expression of the trade and no English idiom ("leads on", "to answer for", "to the letter", "at scale"); nothing is assumed. Before a chapter is shown, a newcomer reads it: the framework's `briefs/newcomer-reader.md`, given the chapter's source and nothing else.
 
 - "I" is the witness and the opinion; "we" is the pair at the keyboard inside a worked example; "you" is the reader with
   the editor open. Imperatives are the spine: run, save, try, look.

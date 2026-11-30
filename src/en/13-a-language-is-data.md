@@ -14,11 +14,11 @@ research: research/ch13.md
 
 A language, for this program, is data: two files in the folder, one for the words the agent reads and one for the sentences it says. In this chapter I show a market that speaks French, a pharmacy that speaks Spanish and a bakery that speaks Arabic, all run by the same program, which knows none of the three. I open the two files. I show what the folder must give and what the check refuses. I end on a French sentence that is correct in its facts and wrong in its grammar.
 
-## The field
+## What is usually done
 
-The field's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the field calls the second kind low-resource languages. An organisation that works in one of those has little say in how the model reads and writes it.
+The AI industry's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the AI industry calls the second kind low-resource languages. An organisation that works in one of those has little say in how the model reads and writes it.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -145,27 +145,27 @@ Nothing in the program was changed for any of these folders. That is the claim o
 
 **I refused to let a translation lose a place.** A sentence whose `{1}` was dropped is refused by the check, with the key and the place named.
 
-## The court
+## How this chapter is checked
 
 Each folder holds its own golden questions, and each set is asked at every compilation: eight in French, six in Spanish, six in Arabic. A guard holds the two files: a key that names no sentence, a sentence that lost its place, a language named with no file to read it by. The deliberate faults break them: a language the program does not read is accepted with nothing to read it by, a sentence may lose the place for what the agent knows, the folder's small words are not taken. Each was noticed.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on having no file to write. A large model answers in French, Spanish and Arabic the moment it is asked. Here somebody who speaks the language writes two files first, a few dozen lines together.
+The AI industry is ahead in having no file to write. A large model answers in French, Spanish and Arabic the moment it is asked. Here somebody who speaks the language writes two files first, a few dozen lines together.
 
-The field leads on grammar. A model makes its words agree. The program says a fact in the order it was written, and the last section of this chapter shows the price.
+The AI industry is ahead in grammar. A model makes its words agree. The program says a fact in the order it was written, and the last section of this chapter shows the price.
 
-The field leads on mixing. A person who begins in French and ends in Arabic is followed by a model. A folder speaks one language.
+The AI industry is ahead in mixing. A person who begins in French and ends in Arabic is followed by a model. A folder speaks one language.
 
-Aicha leads on the languages the field serves least. The reading and the saying are files, and their quality is the care of the person who wrote them. It leads on the voice, which is the owner's sentence by sentence. And it leads on sameness: the step, the reason and the exit code do not depend on the language.
+Aicha is ahead in the languages the AI industry serves least. The reading and the saying are files, and their quality is the care of the person who wrote them. It is ahead in the voice, which is the owner's sentence by sentence. And it is ahead in sameness: the step, the reason and the exit code do not depend on the language.
 
-## Where it stands
+## What is built, what is designed
 
 A folder speaks the language its two files give it, and four languages are held by their golden questions. A way for the owner to write how a relation is said is designed.
 
-## In your hands
+## Try it yourself
 
 Here is a golden question of the French market, answered as written.
 

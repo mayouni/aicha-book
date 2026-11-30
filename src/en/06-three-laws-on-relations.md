@@ -14,11 +14,11 @@ research: research/ch6.md
 
 The laws on relations are the whole logic of a knowledge file: three words, transitive, symmetric and unique, each written once beside a relation. In this chapter I take them one at a time. For each I show the line that declares it, a question whose answer depends on it, and what the program does where the law stops. I end on a fourth law that the file has no word for.
 
-## The field
+## What is usually done
 
-The field's logics for knowledge are rich. They state that a relation is the inverse of another, that it holds between exactly two classes, that a thing has at most one or at least two of something, that two relations chained give a third. A program called a reasoner draws what follows, and for the richest of these logics the field has shown that some questions take a time that grows beyond use, or have no procedure that always ends. So each standard is a chosen trade between what can be said and what can be decided.
+The logics that knowledge engineering uses are rich. They state that a relation is the inverse of another, that it holds between exactly two classes, that a thing has at most one or at least two of something, that two relations chained give a third. A program called a reasoner draws what follows, and for the richest of these logics research has shown that some questions take a time that grows beyond use, or have no procedure that always ends. So each standard is a chosen trade between what can be said and what can be decided.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -151,7 +151,7 @@ This is the trade of the chapter. With three laws, each on one relation, every q
 
 **I refused a law that applies to nothing, in silence.** A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 7 shows it on the word `is-part-off`.
 
-## The court
+## How this chapter is checked
 
 The laws are held by the guards of the answering step and of the graph. They ask a transitive question upward and downward, a symmetric question from the unwritten side, and they plant a second edge of a unique relation before and after the first.
 
@@ -159,19 +159,19 @@ The deliberate faults then switch each law off in turn: a symmetric relation is 
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on what a logic can say. A relation chained with another, a count of how many, a class that excludes another: its standards state them and its reasoners draw the consequences. The well of this chapter would have been inside the market.
+Knowledge engineering is ahead in what a logic can say. A relation chained with another, a count of how many, a class that excludes another: its standards state them and its reasoners draw the consequences. The well of this chapter would have been inside the market.
 
-The field leads on rules. A rule engine holds "if this and this, then that" and fires it when the facts change. The drought rule of chapter 5 is kept here as a fact and applied by nobody.
+Knowledge engineering is ahead in rules. A rule engine holds "if this and this, then that" and fires it when the facts change. The drought rule of chapter 5 is kept here as a fact and applied by nobody.
 
-Aicha leads on the walk. Each law is decided along the facts in a time I measure in chapter 8, on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. It leads on the proof, which is the chain, printed. And it leads on the owner: three words, each understood after one example.
+Aicha is ahead in the walk. Each law is decided along the facts in a time I measure in chapter 8, on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. It is ahead in the proof, which is the chain, printed. And it is ahead in the owner: three words, each understood after one example.
 
-## Where it stands
+## What is built, what is designed
 
 The three laws are applied, and a contradiction of the unique law refuses the folder. The unique law read from the object's side is designed: one keeper for each stall.
 
-## In your hands
+## Try it yourself
 
 The market's file gives a law to four relations and leaves four plain. Go through the plain ones, `runs`, `sells`, `is-a`, `closes-on`, and decide for each whether it should bear a law. Then read what the program holds.
 

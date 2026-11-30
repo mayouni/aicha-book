@@ -33,8 +33,8 @@ ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 
 # The fixed headings of a chapter, in order (the book's CLAUDE.md, "The shape of a chapter"). Sections that show and run
 # the program sit between "The principle" and "What I refused", titled freely.
-SHAPE = ["The field", "The principle", "What I refused", "The court", "Where the field leads", "Where it stands",
-         "In your hands"]
+SHAPE = ["What is usually done", "The principle", "What I refused", "How this chapter is checked", "Where the usual way is better",
+         "What is built, what is designed", "Try it yourself"]
 
 # ============================================================================ UI words
 UI = {
@@ -55,6 +55,7 @@ UI = {
     "contents": "Contents", "not_drafted": "in writing", "words": "words",
     "decision": "Decisions on the record",
     "stage": {"built": "built", "designed": "designed", "next": "next"},
+    "stage_legend": "Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.",
     "plate": "Plate", "in_words": "In words:", "run_label": "Aicha", "file_label": "File",
     "file_all": "the whole file", "file_some": "lines {a} to {b}",
     "kept": "Answered as printed.", "differs": "The program answered otherwise: {why}", "not_run": "This run has no record.",
@@ -479,6 +480,7 @@ body{text-wrap:pretty;}
 h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.ce-part,.ce-title,.ce-says,.ce-say,.plate-h,th,td,.sl-text,.decision-tag,.ch-nav-btn{text-wrap:balance;}
 .hero-tagline span,.hero-subtitle span{display:inline-block;}
 .nb{white-space:nowrap;}
+.stage-legend{font-family:var(--sans);color:var(--soft);font-size:0.78em;line-height:1.5;margin:0 0 10px;text-indent:0;}
 
 @media (max-width: 600px) {
   .decision{margin-left:-16px;margin-right:-16px;padding:4px 16px 18px;}
@@ -735,7 +737,7 @@ NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "
 
 def convert_body(body, meta, ui, run_rec, snap, errors, where):
     """The Refine build's Markdown reading, with this book's chapter shape: the plate, the run, the file read from the
-    pin, the decision (boxed), the stage words at the head of "Where it stands"."""
+    pin, the decision (boxed), the stage words at the head of "What is built, what is designed"."""
     lines = body.split("\n")
     out, para, n = [], [], len(lines)
     recs = (run_rec or {}).get("blocks", [])
@@ -804,10 +806,11 @@ def convert_body(body, meta, ui, run_rec, snap, errors, where):
             if head == "What I refused":
                 out.append(f'<section class="decision"><div class="decision-tag">{ui["decision"]}</div>'); decision_open = True
             out.append(f'<h3 class="subsection-h">{inline(head)}</h3>')
-            if head == "Where it stands" and meta.get("stage"):
+            if head == "What is built, what is designed" and meta.get("stage"):
                 items = "".join(f'<li><span class="stage s-{k}">{ui["stage"].get(k, k)}</span><span>{inline(str(v))}</span></li>'
                                 for k, v in meta["stage"].items())
-                out.append(f'<ul class="stage-list">{items}</ul>')
+                # the three words are said once, in every chapter: a reader who opens the book here knows what each means
+                out.append(f'<p class="stage-legend">{ui["stage_legend"]}</p><ul class="stage-list">{items}</ul>')
             i += 1; continue
         if s.startswith("### "):
             flush(); out.append(f'<h4 class="subsubsection-h">{inline(s[4:].strip())}</h4>'); i += 1; continue

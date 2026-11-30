@@ -7,18 +7,18 @@ subject: agent
 stage:
   built: "the agent's file judged word by word: its name, its kind, what it covers, whether its acts can be undone, what it does not do; a refusal for each of these left unsaid; an act done only when a file of its own declares it; a request for an excluded act answered in the owner's words"
   designed: "what an act declared irreversible requires before it is done; the charter's lines bound to acts"
-  next: "the agent files of an organisation reviewed by the people who answer for the agent"
+  next: "the agent files of an organisation reviewed by the people who are responsible for the agent"
 status: draft
 research: research/ch19.md
 ---
 
 An agent, in this book, is declared in a file before it is anything else. The file says who the agent is, what it covers, whether what it does can be undone, and what it does not do. In this chapter I read that file as a contract. I show the refusal for each thing left unsaid, the answer to a request for an excluded act, and the second file that every act needs. I end on a refusal that the owner wrote and the program missed.
 
-## The field
+## What is usually done
 
-The field gives an agent its identity in prose. A system prompt, a text placed before every conversation, tells the model who it is and what it must never do. The tools it may call are listed in code. The prompt is an instruction, and the model follows it as it follows any text: usually. The field's own tests, which it calls red-teaming, are attempts to make a model set its prompt aside, and they succeed often enough to be a profession.
+The AI industry gives an agent its identity in prose. A system prompt, a text placed before every conversation, tells the model who it is and what it must never do. The tools it may call are listed in code. The prompt is an instruction, and the model follows it as it follows any text: usually. The AI industry's own tests, which it calls red-teaming, are attempts to make a model set its prompt aside, and they succeed often enough to be a profession.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -103,7 +103,7 @@ exit: 2
 In words: The program checks a folder whose act has no declaring file. It refuses the act, says which file to write and what the file must say, and refuses the folder.
 :::
 
-Why two files for one act? Because they answer two questions, to two readers. The conversation says how the act is done: what is asked, what is written. A programmer reads it. The skill says that the act exists, what it covers and whether it can be undone. The person who answers for the agent reads that one, and signs nothing else. A folder's `skills/` is the complete list of what the agent may do. An act that is not on the list cannot be done, whatever a conversation file says.
+Why two files for one act? Because they answer two questions, to two readers. The conversation says how the act is done: what is asked, what is written. A programmer reads it. The skill says that the act exists, what it covers and whether it can be undone. The person who is responsible for the agent reads that one, and signs nothing else. A folder's `skills/` is the complete list of what the agent may do. An act that is not on the list cannot be done, whatever a conversation file says.
 
 The check holds a skill as it holds the agent: a version, a name that is the file's name, and a word on undoing. The market's check line reads `skills/ accepted files: 1, acts declared: 1`.
 
@@ -122,11 +122,11 @@ What an agent must never become, in the owner's words. The check reads the file,
 
 **I refused a default for what is unsaid.** An agent with no coverage is not given a wide one. An agent with no word on undoing is not assumed reversible. It is refused, with the sentence that says what to write.
 
-**I refused the act that only a programmer has seen.** A conversation file alone does nothing. The act exists when a skill declares it, in a file short enough for the person who answers for the agent to read.
+**I refused the act that only a programmer has seen.** A conversation file alone does nothing. The act exists when a skill declares it, in a file short enough for the person who is responsible for the agent to read.
 
 **I refused to explain a refusal away.** The agent gives the owner's line and stops. It does not say why the owner decided so, because it does not know, and it does not offer the nearest thing it could do instead.
 
-## The court
+## How this chapter is checked
 
 The agent's file is held by the guard of the check: one planted folder for each word left out or malformed, and the refusal compared word for word. The skills are held by the guard of the conversation: an act that no skill declares, a skill that does not say whether its act can be undone, a skill whose name is not its file's name.
 
@@ -134,21 +134,21 @@ The deliberate faults break each rule: an agent need not say what it does not do
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on what a prompt can express. A paragraph tells a model to be patient with beginners and firm with abuse. The file of this chapter holds a name, a sentence and a list.
+The AI industry is ahead in what a prompt can express. A paragraph tells a model to be patient with beginners and firm with abuse. The file of this chapter holds a name, a sentence and a list.
 
-The field leads on judgement. A model decides, case by case, whether a request falls under an instruction. The program matches a line.
+The AI industry is ahead in judgement. A model decides, case by case, whether a request falls under an instruction. The program matches a line.
 
-The field leads on tools at hand. An agent of the field is given fifty functions in an afternoon. Here each act is two files and a review.
+The AI industry is ahead in tools at hand. An agent of the AI industry is given fifty functions in an afternoon. Here each act is two files and a review.
 
-Aicha leads on the moment of the check: before the agent starts, and by a program. It leads on the list, which is complete: what the agent may do is the content of one folder. And it leads on the answer to an excluded request, which is the owner's sentence and nothing else.
+Aicha is ahead in the moment of the check: before the agent starts, and by a program. It is ahead in the list, which is complete: what the agent may do is the content of one folder. And it is ahead in the answer to an excluded request, which is the owner's sentence and nothing else.
 
-## Where it stands
+## What is built, what is designed
 
 The agent's file and each skill are judged, and an act with no skill is refused. What an act declared irreversible requires, and the binding of the charter's lines to acts, are designed.
 
-## In your hands
+## Try it yourself
 
 The depot's owner wrote two refusals, and the first holds two things: the agent sells nothing and takes no order. A customer asks the second.
 

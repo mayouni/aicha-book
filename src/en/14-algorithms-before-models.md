@@ -12,13 +12,13 @@ status: draft
 research: research/ch14.md
 ---
 
-Algorithms, the classic ones that a student meets in a first course, have done almost all the work of this book so far. In this chapter I name them. They are the engines of this agent. For each I say what the agent uses it for, which chapter shows it, and why an exact method stands in a place where the field would put something learned. The three chapters that follow take what is left: the one learned step, the court that admits it, and the count that chooses among several folders. Then I look past the program, at the larger methods that the Softanza library holds and that an agent of this kind is designed to call.
+Algorithms, the classic ones that a student meets in a first course, have done almost all the work of this book so far. In this chapter I name them. They are the engines of this agent. For each I say what the agent uses it for, which chapter shows it, and why an exact method stands in a place where the AI industry would put something learned. The three chapters that follow take what is left: the one learned step, the court that admits it, and the count that chooses among several folders. Then I look past the program, at the larger methods that the Softanza library holds and that an agent of this kind is designed to call.
 
-## The field
+## What is usually done
 
-The field's attention is on models. A task that a system must do is first tried on a large model with a prompt, and often stays there: sorting requests, extracting a date, choosing a tool, checking an answer. Methods that were textbook material twenty years ago, a search of a graph, a linear programme, a decision tree, are used less often than they were for exactly the problems they solve, because a prompt is quicker to write.
+The AI industry's attention is on models. A task that a system must do is first tried on a large model with a prompt, and often stays there: sorting requests, extracting a date, choosing a tool, checking an answer. Methods that were textbook material twenty years ago, a search of a graph, a linear programme, a decision tree, are used less often than they were for exactly the problems they solve, because a prompt is quicker to write.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -111,27 +111,27 @@ That agent is designed. What is built is the place for it: a folder already decl
 
 **I refused the word "simple" as an apology.** A hash table and a walk are simple. They are also the reason every answer of this book has a line number under it.
 
-## The court
+## How this chapter is checked
 
 Each method of the table has its assertions in the guard of its chapter, and its deliberate faults: the index loses its keys when it grows, a run of words inside a longer run is counted as a second find, a walk takes an edge that reaches a node for one that leaves it, the court upholds on gains alone. Chapter 31 gives the whole list and its result.
 
 The plates of this page were run against the program at commit {{n:pin.short}}, and the figures are those of {{n:measures.day}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on learning from data. A learner finds a pattern in ten thousand records that no person wrote down. Every method of this chapter applies what a person wrote.
+The AI industry is ahead in learning from data. A learner finds a pattern in ten thousand records that no person wrote down. Every method of this chapter applies what a person wrote.
 
-The field leads on problems with no exact method: reading a sentence, writing one, recognising a voice. The agent has a model for the first, the owner's sentences for the second, and chapter 24 for the third.
+The AI industry is ahead in problems with no exact method: reading a sentence, writing one, recognising a voice. The agent has a model for the first, the owner's sentences for the second, and chapter 24 for the third.
 
-The field leads on scale of optimisation and of search, in systems built for them alone.
+The AI industry is ahead in scale of optimisation and of search, in systems built for them alone.
 
-Aicha leads on the fit: each step has the smallest method that does it exactly. It leads on the proof each method leaves. And it leads on what an organisation must understand to trust its agent, which is nine lines of a table.
+Aicha is ahead in the fit: each step has the smallest method that does it exactly. It is ahead in the proof each method leaves. And it is ahead in what an organisation must understand to trust its agent, which is nine lines of a table.
 
-## Where it stands
+## What is built, what is designed
 
 The agent's steps are exact methods, and one of them admits a learned one under a court. An agent that calls the library's planner, optimiser and learners is designed, each call a declared step with its reason.
 
-## In your hands
+## Try it yourself
 
 Take the table and one question, put to the depot's folder: "Who keeps the paint shelf?" Write, in order, the methods that run from the moment the line arrives to the moment the answer is printed.
 

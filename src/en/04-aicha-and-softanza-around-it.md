@@ -14,13 +14,13 @@ research: research/ch4.md
 
 Softanza is the platform inside which Aicha was first built, and the two are easy to take for one thing. They are two. In this chapter I draw both in one picture of five floors, and I say which floors are Aicha. I run Aicha alone, with no other part of Softanza on the machine. Then I name what Softanza puts under it and around it. I end with the two moments that every project lives, the day you build and the day it runs, which Part VII takes one by one.
 
-## The field
+## What is usually done
 
 An organisation that takes an AI agent today is seldom told where the agent ends. The agent comes with an AI model. The model comes with a service that runs it. The service comes with a platform, and the platform with its own way of building software. Each part may be good. They arrive as one block, and taking the agent means taking all of it.
 
 Builders solved this long ago for other software, with a picture of floors. Each floor has a name and an owner. You see which floor you are renting, and which one you could leave.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -89,7 +89,7 @@ What does Softanza put under Aicha? Three things.
 | The engine | A set of fast libraries for text, speech, pictures and numbers. | The ear, the eye and the voice of chapter 24. |
 | Harobanda | An operating system in which the whole behaviour of the machine is written in one short file, checked at every start. | A host on which the agent has the files, the model and the network that the file grants it, and nothing more. |
 
-The first comes in the box. The second is needed on the day your agent must hear, read a picture or speak. The third is for an organisation that wants to answer for the machine itself, and chapter 20 presents it, with its stage.
+The first comes in the box. The second is needed on the day your agent must hear, read a picture or speak. The third is for an organisation that wants to be responsible for the machine itself, and chapter 20 presents it, with its stage.
 
 ## The wings
 
@@ -100,7 +100,7 @@ And around Aicha? Four things, each for a need that one folder does not have.
 | The Softanza library | Thousands of ready-made definitions for writing programs, with an entrance made for AI agents. | When your programmers build the product itself on Softanza. |
 | Zayn, Prosa and Minwel | Three small languages that judge an interface, a text and a lesson before they reach a person. | When what people see and read must be governed too. |
 | Takamba | A harness: the rules and the files that hold a team of coding agents together on one body of work. | When several people and several AI agents build together. |
-| The Foundry | The part of Softanza that delivers a group of agents, supervises them, and keeps a record of every run. | When your product runs many agents and someone must answer for all of them. |
+| The Foundry | The part of Softanza that delivers a group of agents, supervises them, and keeps a record of every run. | When your product runs many agents and someone must be responsible for all of them. |
 
 Take none of them, and Aicha answers as you just saw. Take one, and that one need is met. This is what foundations and wings mean here: Softanza carries Aicha, and Aicha is free to work without it.
 
@@ -127,27 +127,27 @@ The left column is where everyone can start today, with one download. The right 
 
 **I refused a floor with no name.** Every floor of the picture has an owner: you, Aicha, the machine. You can point at any page of this book and say which floor it stands on.
 
-**I refused to put the model at the bottom.** In the field's picture, everything stands on a large model. In this one the knowledge stands in the middle, written by the organisation, and a model is one engine among others.
+**I refused to put the model at the bottom.** In the AI industry's picture, everything stands on a large model. In this one the knowledge stands in the middle, written by the organisation, and a model is one engine among others.
 
-## The court
+## How this chapter is checked
 
-Everything this chapter says of Aicha alone, you can repeat. The plate above was run by the build of this book with none of the other parts of Softanza within reach: no library, no engine, no AI model, no network. The program's own tests run the same way. There are {{n:guards.count}} of them. They are called guards, and each one asks the agent something and compares its answer to the letter.
+Everything this chapter says of Aicha alone, you can repeat. The plate above was run by the build of this book with none of the other parts of Softanza within reach: no library, no engine, no AI model, no network. The program's own tests run the same way. There are {{n:guards.count}} of them. They are called guards, and each one asks the agent something and compares its answer letter by letter.
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the single block. One contract, one bill and one support line are a real comfort, and an organisation that wants that comfort finds it there. Aicha asks you to know which floors you took.
+The AI industry is ahead in the single block. One contract, one bill and one support line are a real comfort, and an organisation that wants that comfort finds it there. Aicha asks you to know which floors you took.
 
-The field leads on reach. Its platforms connect to hundreds of services on the first day. Aicha connects to what you plug it into.
+The AI industry is ahead in reach. Its platforms connect to hundreds of services on the first day. Aicha connects to what you plug it into.
 
-Aicha leads on the choice: you take one floor or five. And it leads on the way out, since the knowledge and the agent are text files of yours, which you can read without Aicha.
+Aicha is ahead in the choice: you take one floor or five. And it is ahead in the way out, since the knowledge and the agent are text files of yours, which you can read without Aicha.
 
-## Where it stands
+## What is built, what is designed
 
 Aicha runs alone today, from one download, on a Windows machine. Every part of Softanza named in this chapter exists, each at its own stage, and the chapter that presents each one gives that stage. Hosting Aicha on Harobanda, and delivering it inside a pack of the Foundry, are designed.
 
-## In your hands
+## Try it yourself
 
 Take a product you know well, yours or one you use every day, and draw its five floors on a sheet of paper. Who owns each floor? Which floors could you move to another supplier next year without rewriting the rest?
 

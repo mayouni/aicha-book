@@ -14,11 +14,11 @@ research: research/ch8.md
 
 The graph is what the program answers from: a node for each name of the knowledge, and an edge for each fact. In this chapter I open it. I show what a node holds and what an edge holds, how a question finds its node without reading a line of text, and how a law becomes a walk from node to node. I give the measures on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts, and I end on a walk for you to do by hand.
 
-## The field
+## What is usually done
 
-The field has two ways to hold what an organisation knows for an agent. The first is the one most agents use: the documents are cut into pieces, each piece becomes a vector, a list of numbers, and a question is answered from the pieces whose vectors lie closest to its own. The second is the knowledge graph: names as nodes, facts as edges, kept in a graph database with a query language of its own, and served by a team that knows both.
+The AI industry has two ways to hold what an organisation knows for an agent. The first is the one most agents use: the documents are cut into pieces, each piece becomes a vector, a list of numbers, and a question is answered from the pieces whose vectors lie closest to its own. The second is the knowledge graph: names as nodes, facts as edges, kept in a graph database with a query language of its own, and served by a team that knows both.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -99,7 +99,7 @@ The index is a table of buckets written in the program itself, in Haro. A key is
 
 **I refused a graph the owner cannot see.** The two commands of this chapter print the relations with their laws, and any node with its edges. What the program answers from is on the screen, in the organisation's own words.
 
-## The court
+## How this chapter is checked
 
 The graph has a guard of its own. It builds a small knowledge and asserts the nodes, the edges and the relations one by one. It asserts the edges that leave and reach a node, each law as a walk, and the index under keys that collide. Then it builds the register of {{n:graph.large.facts}} facts, asks two hundred questions on it, and asserts that each is answered from its own edge.
 
@@ -107,21 +107,21 @@ The deliberate faults break the graph where it matters: an edge is not indexed b
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on queries. A graph database answers a question that joins five relations, filters on a number and sorts the result, in a language made for it. The program answers a question that names things and one relation, along one law.
+The AI industry is ahead in queries. A graph database answers a question that joins five relations, filters on a number and sorts the result, in a language made for it. The program answers a question that names things and one relation, along one law.
 
-The field leads on size. Its graphs hold billions of edges across many machines. The register of this chapter holds {{n:graph.huge.facts}} on one laptop.
+The AI industry is ahead in size. Its graphs hold billions of edges across many machines. The register of this chapter holds {{n:graph.huge.facts}} on one laptop.
 
-The field leads on text nobody structured. A vector finds a paragraph that says the thing in other words. A node is found by a name that the folder holds, or by a word of the lexicon.
+The AI industry is ahead in text nobody structured. A vector finds a paragraph that says the thing in other words. A node is found by a name that the folder holds, or by a word of the lexicon.
 
-Aicha leads on the weight: the graph needs no server and no second copy. It leads on exactness, since a lookup finds the node or nothing. And it leads on the proof, which is the edges crossed.
+Aicha is ahead in the weight: the graph needs no server and no second copy. It is ahead in exactness, since a lookup finds the node or nothing. And it is ahead in the proof, which is the edges crossed.
 
-## Where it stands
+## What is built, what is designed
 
 The knowledge is a graph, and every answer of this book is a set of lookups and walks on it. At the command line the graph is built for each question, in the times of the table above. On the chat page it is built once and kept for the whole conversation. Two walks joined on a node are designed.
 
-## In your hands
+## Try it yourself
 
 Here is the node of the village. One edge reaches it and none leaves it.
 

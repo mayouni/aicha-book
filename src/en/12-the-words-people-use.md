@@ -14,11 +14,11 @@ research: research/ch12.md
 
 The words people use are never quite the words an organisation wrote, and this chapter reads how the program gets from the first to the second. I show the rules, one at a time: the small words it sets aside, the forms of a name, the forms of a verb, the questions that want a yes. I show where the rules stop, and what the program says there. I end on a plural it does not read.
 
-## The field
+## What is usually done
 
-The field reads a sentence in one of two ways. The older one is rules: lists of words, patterns, grammars written by hand, exact and narrow. The newer one is learning: a model that has seen so much text that it reads any phrasing, with no rule anyone could point to. The agents the field builds today take the second way, and the first survives where an answer must be explained: a form, a command, a query.
+A program can read a sentence in one of two ways. The older one is rules: lists of words, patterns, grammars written by hand, exact and narrow. The newer one is learning: a model that has seen so much text that it reads any phrasing, with no rule anyone could point to. The agents the AI industry builds today take the second way, and the first survives where an answer must be explained: a form, a command, a query.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -168,33 +168,33 @@ The market's owner decided that "owns" means `runs` at this market. Another mark
 
 **I refused to read a word in part.** A name or a verb is found as a whole word. A match inside a longer word is how a reader of text finds "cat" in "category".
 
-**I refused the stem.** The field cuts words to a root, so that "running", "runner" and "runs" become one. I list the forms instead: the final s, the past in "ed", the verb alone. A runner is no relation of this market.
+**I refused the stem.** Many programs that read text cut words to a root, so that "running", "runner" and "runs" become one. I list the forms instead: the final s, the past in "ed", the verb alone. A runner is no relation of this market.
 
 **I refused the silent no.** A question that wants a yes gets one from a fact, or the sentence "I have no fact that says so" with what is known.
 
 **I refused to hide what was not read.** Every word that is neither small, nor a name, nor a relation is printed under the answer. The owner reads the transcripts and sees, word by word, what people say that the folder does not hold.
 
-## The court
+## How this chapter is checked
 
 The reading is held by the guards of the answering step: a name without its article, a name in the plural, a verb bent, a question that wants a yes, each with the answer it must get. The deliberate faults break the rules one by one: a name without its article is not read, a plural name is not read, a yes is given when a word was not read, the words left unread are not counted. Each was noticed.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on this whole chapter. A language model reads "who's in charge of the spices?", "the spice lady, what's her name?", and a sentence with three subordinate clauses. The rules read names, verbs in a few forms, and listed words.
+The AI industry is ahead in everything this chapter does. A language model reads "who's in charge of the spices?", "the spice lady, what's her name?", and a sentence with three subordinate clauses. The rules read names, verbs in a few forms, and listed words.
 
-The field leads on languages. A large model reads a hundred of them with no file written. The program reads English by itself and another language through two files of the folder.
+The AI industry is ahead in languages. A large model reads a hundred of them with no file written. The program reads English by itself and another language through two files of the folder.
 
-The field leads on mistakes of typing. A model reads through them. The program offers a near name and leaves the question open.
+The AI industry is ahead in mistakes of typing. A model reads through them. The program offers a near name and leaves the question open.
 
-Aicha leads on knowing what it read. The rules either found a name and a relation or they did not, and the answer says which. It leads on the list: every form is written somewhere a person can look. And it leads on the yes, which is given from a fact or not at all.
+Aicha is ahead in knowing what it read. The rules either found a name and a relation or they did not, and the answer says which. It is ahead in the list: every form is written somewhere a person can look. And it is ahead in the yes, which is given from a fact or not at all.
 
-## Where it stands
+## What is built, what is designed
 
 The reading rules are built, and their forms are those of this chapter. A report of the words people used and the folder did not read is designed. Reading in free words is the work of a small model under a court, in Part IV.
 
-## In your hands
+## Try it yourself
 
 Here is a plural that the final s does not make.
 

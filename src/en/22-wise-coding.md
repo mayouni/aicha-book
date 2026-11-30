@@ -14,11 +14,11 @@ research: research/ch22.md
 
 Wise Coding is the practice of whoever builds with a program that asks before it accepts. Vibe coding is the practice of prompting a model until the result looks right. In this chapter I set the two side by side, in the words that first named them. I show the three things a program can do with what a person says: accept it, ask which, or refuse with a reason. I show each on the agent of this book, and I say which side of the practice is built and which is designed.
 
-## The field
+## What is usually done
 
-The field has a name for building software by describing what is wanted to a model, running what comes back, and describing again until it works: vibe coding. It is fast, and it has put working programs in the hands of people who never wrote a line. What it leaves behind is the program and a history of prompts. The decisions that shaped the result were made by the model, between two tries, and are written nowhere.
+The AI industry has a name for building software by describing what is wanted to a model, running what comes back, and describing again until it works: vibe coding. It is fast, and it has put working programs in the hands of people who never wrote a line. What it leaves behind is the program and a history of prompts. The decisions that shaped the result were made by the model, between two tries, and are written nowhere.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -67,7 +67,7 @@ That is the practice in a minute of conversation. At no turn did the agent guess
 
 "Expression is free" is a promise to the person. Fatouma may give the act in pieces, as above, or in one line, as chapter 18 showed: a product, a stall and a price in a single sentence. She may say "new price" or "note a price", "the bread stall" or "the bakery", in English, and in French in the French market. The owner may add ways of saying to the lexicon on any day.
 
-What the agent never asks of a person is a form. There is no field to fill, no code to remember, no order to follow. The reading rules of chapter 12 take what they can from the line, and the agent asks for the rest.
+What the agent never asks of a person is a form. There is no form to fill, no code to remember, no order to follow. The reading rules of chapter 12 take what they can from the line, and the agent asks for the rest.
 
 ## Governed in admission
 
@@ -107,7 +107,7 @@ At the end of a day of the other practice there is a program and the memory of a
 
 **I refused to let ease decide.** It would be easier for a crafter if the compiler passed a folder with a warning. The decisions that a warning postpones are the ones an organisation pays for later.
 
-## The court
+## How this chapter is checked
 
 The three outcomes are held by the guard of the conversation: a thing with one reading is taken, a line in which two names fit is asked about, a word that fits none is refused with the choices. The crafter's side is held by the guards of the check and of the compilation, one planted fault for each refusal.
 
@@ -115,21 +115,21 @@ The deliberate faults break the asking: a slot is filled when two names fit, a k
 
 The plate of this page was run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the first hour. A person with an idea and a model has something running before a folder's first file is written.
+The AI industry is ahead in the first hour. A person with an idea and a model has something running before a folder's first file is written.
 
-The field leads on what it can build. Vibe coding makes whole applications: screens, databases, services. The practice of this chapter makes an agent that answers and notes.
+The AI industry is ahead in what it can build. Vibe coding makes whole applications: screens, databases, services. The practice of this chapter makes an agent that answers and notes.
 
-The field leads on forgiveness. A model takes a vague request and does something with it. The agent asks, and the compiler refuses.
+The AI industry is ahead in forgiveness. A model takes a vague request and does something with it. The agent asks, and the compiler refuses.
 
-Aicha leads on what is known at the end: every decision of the folder was put to a person. It leads on the second month, when something must be changed and the folder says where. And it leads on who can build: a person who knows the organisation and can write a sentence in three parts.
+Aicha is ahead in what is known at the end: every decision of the folder was put to a person. It is ahead in the second month, when something must be changed and the folder says where. And it is ahead in who can build: a person who knows the organisation and can write a sentence in three parts.
 
-## Where it stands
+## What is built, what is designed
 
 The practice is built on both sides of the agent: the compilation asks the crafter, and an act asks the person. In the Softanza library, Wise Coding goes one step further, to a conversation in which the system asks an owner for the knowledge itself and writes the knowledge base. For this agent, that conversation is designed: the program asking for the agent's file, the first facts and the first golden questions, and writing each on a yes.
 
-## In your hands
+## Try it yourself
 
 Open chapter 18 again and take its plates one turn at a time. For each turn of the agent, say which of the three outcomes it is: one reading taken, several enumerated, or none with a reason.
 

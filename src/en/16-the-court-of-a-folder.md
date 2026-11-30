@@ -14,11 +14,11 @@ research: research/ch16.md
 
 The court of a folder decides whether the agent may ask the model that its folder names. In this chapter I show its three parts: the lines it hears, the test it applies, and the verdict it writes. I run it on the depot. I say what the verdict is bound to, and what makes it fall. I give the figures of a second sitting on lines the first had never seen, and I end on two verdicts for you to compute.
 
-## The field
+## What is usually done
 
-The field chooses a model by its rank on public test sets, and then by trying it. To judge the answers of an agent at scale, it often asks a second, larger model to score them. Where it compares two versions, it runs both on live traffic and reads the difference. A small set of an organisation's own lines, with a test that says whether a difference could be chance, is rare.
+The AI industry chooses a model by its rank on public test sets, and then by trying it. To judge the answers of an agent in large numbers, it often asks a second, larger model to score them. Where it compares two versions, it runs both on live traffic and reads the difference. A small set of an organisation's own lines, with a test that says whether a difference could be chance, is rare.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -111,7 +111,7 @@ That second figure is the one I trust. It has two losses in it, which is what a 
 
 **I refused a verdict that travels.** The verdict names its model and marks its lines. It admits nothing else.
 
-## The court
+## How this chapter is checked
 
 The court is held by the guard of the model, with a stub in the model's place: a verdict given on another model does not count, a verdict given on other lines does not count, a verdict that refuses does not uphold, a line named as something else is counted as a loss. A second guard runs the real court on the real model.
 
@@ -119,21 +119,21 @@ The deliberate faults break the court itself: it upholds on gains alone, whateve
 
 The court of this page sat with {{n:court.model}} on {{n:measures.day}}, on {{n:measures.machine}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the size of its tests. Its public sets hold thousands of lines, and its live comparisons millions. The depot's court heard fourteen, then sixteen.
+The AI industry is ahead in the size of its tests. Its public sets hold thousands of lines, and its live comparisons millions. The depot's court heard fourteen, then sixteen.
 
-The field leads on what it measures. Fluency, helpfulness, tone: a judge model scores what no written answer could. The court scores one thing, a choice against a written meaning.
+The AI industry is ahead in what it measures. Fluency, helpfulness, tone: a judge model scores what no written answer could. The court scores one thing, a choice against a written meaning.
 
-The field leads on independence. Its test sets are written by people who did not build the system. The lines of this chapter were written at the desk that wrote the program.
+The AI industry is ahead in independence. Its test sets are written by people who did not build the system. The lines of this chapter were written at the desk that wrote the program.
 
-Aicha leads on whose test it is: the organisation's own lines. It leads on the losses, which are counted. And it leads on the binding: the verdict falls when the model or the lines change, without anyone having to remember.
+Aicha is ahead in whose test it is: the organisation's own lines. It is ahead in the losses, which are counted. And it is ahead in the binding: the verdict falls when the model or the lines change, without anyone having to remember.
 
-## Where it stands
+## What is built, what is designed
 
 A folder's model is heard on the folder's lines and upheld by an exact test, and the verdict is bound to both. A court that sits again by itself when either changes is designed. So is a second verdict on lines written by someone who did not write the first.
 
-## In your hands
+## Try it yourself
 
 Two courts have sat. Compute each verdict before you read mine.
 

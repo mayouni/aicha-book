@@ -18,7 +18,7 @@ This appendix lists the commands of the program, each with what it does and the 
 | `aicha ask <folder> "<question>"` | answers one question, with its reason and its step | 1 |
 | `aicha data <folder> "<question>"` | answers one question as one line of data, with each fact, its place and its source | 26 |
 | `aicha talk <folder> [as <name>]` | holds a conversation at the keyboard, in which acts may be done | 18 |
-| `aicha goldens <folder>` | asks every golden question and compares each answer to the letter | 7 |
+| `aicha goldens <folder>` | asks every golden question and compares each answer letter by letter | 7 |
 | `aicha court <folder>` | hears the folder's model on the folder's lines, and writes the verdict | 16 |
 | `aicha among <folder of folders> "<question>"` | sends one line to the folder that reads the most of it | 17 |
 | `aicha heads <folder of folders>` | measures the head on every golden question of the folders | 17 |

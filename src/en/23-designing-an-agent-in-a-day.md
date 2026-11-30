@@ -14,11 +14,11 @@ research: research/ch23.md
 
 Designing an agent, with this program, is a day's work of writing: eight small files, in an order that lets each be checked before the next is begun. In this chapter I follow that order. At each stage I say what is written, which command judges it, and what the agent can do when the stage is passed. I use the two folders you know: the bakery, which stops after the second stage, and the market, which goes to the end.
 
-## The field
+## What is usually done
 
-The field builds an agent in a week or in a quarter, and the time goes to assembly. A model is chosen and an account opened. Documents are gathered, cut and indexed. A framework is wired, prompts are written and rewritten, tools are connected, and an evaluation is set up to find out what the thing does. A first demonstration comes early, and the distance from that demonstration to something an organisation can answer for is where the months go.
+The AI industry builds an agent in a week or in a quarter, and the time goes to assembly. A model is chosen and an account opened. Documents are gathered, cut and indexed. A framework is wired, prompts are written and rewritten, tools are connected, and an evaluation is set up to find out what the thing does. A first demonstration comes early, and the distance from that demonstration to something an organisation can be responsible for is where the months go.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -99,7 +99,7 @@ The repair is the third file, and it is one line: the lexicon of chapter 9, `pri
 
 ## Stage four: write the questions down
 
-The compiler asked for golden questions, and now there are answers worth keeping. The crafter copies each good exchange into a file: the question, and the answer it must get, to the letter.
+The compiler asked for golden questions, and now there are answers worth keeping. The crafter copies each good exchange into a file: the question, and the answer it must get, letter by letter.
 
 From this stage on, the folder is under test. Every later change, a fact corrected, a word added, is followed by one command, and the command says whether everything that worked still works. The market has nine such questions, and chapter 7 ran them.
 
@@ -139,25 +139,25 @@ The nine folders of this book that compile were each written this way, and four 
 
 **I refused the demonstration.** At every stage of this chapter the agent is small and sound. At no stage does it appear to do more than it does.
 
-## The court
+## How this chapter is checked
 
 Each stage has its command, and each command its guards: the check, the compilation, the golden questions, the conversation. The folders of this chapter are themselves a court: all of them are compiled by the build of this book, and every plate above was run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on the first demonstration. A model with a prompt shows something impressive in an hour.
+The AI industry is ahead in the first demonstration. A model with a prompt shows something impressive in an hour.
 
-The field leads on breadth from the first day. Its agent speaks of anything in the documents it was given. The agent of this chapter speaks of what was written, and on the first morning that is seventeen facts.
+The AI industry is ahead in breadth from the first day. Its agent speaks of anything in the documents it was given. The agent of this chapter speaks of what was written, and on the first morning that is seventeen facts.
 
-The field leads on tools. Its frameworks connect an agent to the systems an organisation already runs.
+The AI industry is ahead in tools. Its frameworks connect an agent to the systems an organisation already runs.
 
-Aicha leads on the distance between the first answer and an agent an organisation can answer for, which is short because each stage was sound when it was passed. It leads on who can do the work. And it leads on the last hour of the day, when the owner reads the folder and finds nothing in it that they did not put there.
+Aicha is ahead in the distance between the first answer and an agent that an organisation can be responsible for, which is short because each stage was sound when it was passed. It is ahead in who can do the work. And it is ahead in the last hour of the day, when the owner reads the folder and finds nothing in it that they did not put there.
 
-## Where it stands
+## What is built, what is designed
 
 The path has seven stages, each judged by one command, and nine folders in four languages were written along it. The same path as a conversation, in which the program asks for each file, is designed.
 
-## In your hands
+## Try it yourself
 
 Take an organisation you know well: a shop, a class, an office. On paper, in the format of this book, write stage one and stage two.
 

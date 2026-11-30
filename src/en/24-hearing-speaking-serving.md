@@ -14,13 +14,13 @@ research: research/ch24.md
 
 Hearing is the first of four ways this chapter gives the agent to meet a person without a keyboard and a command line. The second is reading a picture, the third is speaking, and the fourth is a page. I show a recording turned into a question and answered. I show what the folder gives the ear so that it hears the organisation's own names. I show a note in a picture, read the same way. I describe the page a person uses, and what it does with a spoken line before anything is sent. And I say plainly what an instrument can report of all this, and what only a person can.
 
-## The field
+## What is usually done
 
-The field's assistants speak and listen through services. A recording of the person's voice goes to another company's machines, which return the words, and the answer comes back as sound the same way. The quality is high in the languages with much recorded speech. In the others it falls, and names of people, of places and of products are where it falls first.
+The AI industry's assistants speak and listen through services. A recording of the person's voice goes to another company's machines, which return the words, and the answer comes back as sound the same way. The quality is high in the languages with much recorded speech. In the others it falls, and names of people, of places and of products are where it falls first.
 
 Models that hear and speak on one machine now exist, small enough to run without a graphics card.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -161,7 +161,7 @@ This page is the one that Zayn's verifier judged in chapter 20. Its declaration 
 
 **I refused to call any of this finished on a figure.** Fourteen of fifteen is a count of files. Whether a clerk at a counter is understood, and whether the voice is one they would listen to, are questions for a person.
 
-## The court
+## How this chapter is checked
 
 The ear is held by a guard that works with no speech model on the machine: a recording that is not there, a file that is no sound file, a recording at another rate or on two channels, each with the sentence that says what the ear takes. A second guard loads the real model and hears the real recordings.
 
@@ -171,23 +171,23 @@ The eye has a guard of its own, which works with no reader on the machine: a fol
 
 The plates of this page were run with {{n:ear.model}} on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on hearing people. Its services were trained on years of human speech, in rooms and streets, and hear through noise and accent. The ear of this chapter was measured on fifteen clean recordings of a synthetic voice.
+The AI industry is ahead in hearing people. Its services were trained on years of human speech, in rooms and streets, and hear through noise and accent. The ear of this chapter was measured on fifteen clean recordings of a synthetic voice.
 
-The field leads on reading. Its services read handwriting, tables and whole pages, in a hundred scripts. The eye of this chapter reads lines of printed text, in the languages the machine's reader holds.
+The AI industry is ahead in reading. Its services read handwriting, tables and whole pages, in a hundred scripts. The eye of this chapter reads lines of printed text, in the languages the machine's reader holds.
 
-The field leads on the voice. Its speech sounds like a person and carries feeling. The agent uses a voice the machine came with.
+The AI industry is ahead in the voice. Its speech sounds like a person and carries feeling. The agent uses a voice the machine came with.
 
-The field leads on the conversation without turns: a person interrupts, and the assistant stops. The page of this chapter takes one line at a time.
+The AI industry is ahead in the conversation without turns: a person interrupts, and the assistant stops. The page of this chapter takes one line at a time.
 
-Aicha leads on where the sound goes, which is nowhere. It leads on the names of the organisation, given to the ear in a file. And it leads on the pause between hearing and acting, in which the person sees what was heard.
+Aicha is ahead in where the sound goes, which is nowhere. It is ahead in the names of the organisation, given to the ear in a file. And it is ahead in the pause between hearing and acting, in which the person sees what was heard.
 
-## Where it stands
+## What is built, what is designed
 
 The agent hears, reads a picture, speaks and serves a page, on the organisation's machine, and each of the four passes through every step of the earlier chapters. The instruments have reported what instruments can: a recording becomes the right line, a picture of a note becomes the right line, a sentence becomes a sound file, the page's declaration is judged clean. A named person who speaks to the agent and listens to it is the next court, and its verdict will be printed here in their words.
 
-## In your hands
+## Try it yourself
 
 Here is the list the French market gives its ear, and a question for it.
 

@@ -12,21 +12,23 @@ status: draft
 research: research/ch7.md
 ---
 
-The knowledge compiles: before the first question, one command judges every entry of the folder, builds the graph and asks the questions the owner wrote down. In this chapter I run that command on three folders. The first compiles. The second is refused for seven faults, and I read each. The third is accepted and does not compile, because the knowledge and the owner's questions disagree. I end on what the compilation leaves to the crafter's own eye.
+The knowledge compiles. To compile is to check a thing as a whole before it is used, and here the thing is an Aicha folder. Before the first question, one command does three things. It checks every entry of the folder: an entry is one file, or one group of files, that the folder may hold, such as the knowledge, the words people use, or what the agent may do. It builds the graph, which is the same knowledge held by the program as points joined by lines. And it asks the questions that the owner wrote down in advance, each with the answer it must get. In this chapter I run that command on three folders. The first compiles. The second is refused for seven faults, and I read each one. The third is accepted and still does not compile, because the knowledge and the owner's questions disagree. I end on what the compilation leaves for a person to check.
 
-## The field
+## What is usually done
 
-A compiler is the field's oldest safeguard. It reads a program before the program runs, and refuses it for a name that is not defined or a value of the wrong kind. Data has its own form of it: a schema that a record must fit before it is stored.
+Programmers have a tool that reads a program before the program runs. It is called a compiler. It refuses the program when a name is used that nobody defined, or when a value is of the wrong kind: a word where a number was expected. A fault found this way never reaches a user. The compiler is the oldest protection in programming.
 
-The agents the field builds from a large model have no stage of this kind. A prompt is a text and compiles against nothing. A store of document pieces accepts whatever is put into it. Faults are met when the agent is at work, by the people who use it, and the field measures quality afterwards, on sets of test questions scored after each change.
+Databases have the same idea. Before a line of data is stored, it is compared with a description of what such a line must hold: this part is a date, that part is a number. A line that does not fit is refused.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+Now take an AI agent as most companies build one today. At its centre is a large AI model: a program whose behaviour was learned from a great mass of text, which chapter 2 presented. Such an agent has no stage of this kind. What it is told to do is written in a prompt, a text of instructions in everyday language, and nothing checks that text. What the organisation knows is cut into pieces of documents and stored, and the store accepts whatever is put into it. So the faults are found late: when the agent is at work, by the people who use it. Its builders measure the quality afterwards, with lists of test questions that they score after each change.
+
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
 **A folder is compiled before it answers: every entry is judged against the others, and a folder with one fault answers nothing.**
 
-On 29 November 2026 I wrote what the compilation is for, as typed: "Aicha checks all that by compilation so the knlwoedge saty coherent with the converdational experience proposed to users (humans and AI agents)."
+The compilation has one purpose, and I can say it in one sentence. Aicha checks all of this by compilation, so that the knowledge stays coherent with the conversation offered to its users, people and AI agents alike.
 
 ## Three stages, one command
 
@@ -50,17 +52,17 @@ In words: The program compiles the market's folder. It accepts the entries, buil
 
 Compiled. The command worked in three stages, and each has its line.
 
-First, every entry is judged. This is the check of chapter 3: twelve entries, each accepted, kept, absent or refused. The folder is accepted when nothing is refused.
+First, every entry is checked. Chapter 3 presented this check. A folder may hold twelve entries, and each one receives a word: accepted, refused, absent when the folder does not hold it, or kept when the program reads a file and leaves it as it is. The folder is accepted when nothing is refused.
 
-Second, the knowledge is built into a graph. The eighteen facts became eighteen edges between sixteen nodes, under eight relations, four of which bear a law. The next chapter opens that graph.
+Second, the knowledge is built into a graph. A graph is made of points, and of lines that join them. Each name of the knowledge, the bakery or the market, becomes a point, called a node. Each fact becomes a line between two nodes, called an edge. The eighteen facts of the market became eighteen edges between sixteen nodes. They use eight relations, a relation being the middle part of a fact, such as `sells` or `costs`. Four of the eight carry a law, which was the subject of the last chapter. The next chapter opens that graph.
 
-Third, the golden questions are asked. The market's owner wrote nine questions, each with the answer it must get. The program asked all nine and compared each answer with what was written, to the letter.
+Third, the golden questions are asked. A golden question is a question that the owner wrote down in advance, with the exact answer it must get. The market's owner wrote nine. The program asked all nine and compared each answer with the written one, letter by letter.
 
-The exit code tells the three outcomes apart. It is 0 when the folder compiles, 2 when the folder is refused, and 1 when the folder is accepted and a golden question is answered differently. An organisation that changes one fact runs this command and reads one number.
+When a command ends, it gives back a number that another program can read. That number is called its exit code, and here it tells the three outcomes apart. It is 0 when the folder compiles, 2 when the folder is refused, and 1 when the folder is accepted and a golden question gets another answer than the written one. An organisation that changes one fact runs this command and reads one number.
 
 ## What a knowledge file may not hold
 
-Here is a shop's knowledge file with five faults in nineteen lines.
+Here is a shop's knowledge file of nineteen lines. Four of its lines hold a fault. A fifth holds a slip of one letter, which the program reports without refusing the folder.
 
 ```file lessons/unsound/knowledge/shop.zknw
 ```
@@ -90,29 +92,29 @@ Four refusals come from the file above. Read them against it.
 
 Line 14 opens a section called `rules`. A knowledge file has three sections, and a fourth is refused by name. Before this rule, the program passed over what it did not know, and an owner who had written twenty rules there would have believed them read.
 
-Line 19 is a source with four parts. A source has six, and the sentence spells them.
+A source is a line that says where a fact comes from. Line 19 is a source with four parts. A source has six, and the refusal lists them.
 
-Line 12 gives tea a second price. The unique law of the last chapter refuses it and names line 11.
+Line 12 gives tea a second price. The relation `costs` carries the law called unique: one thing has one price. Chapter 6 presented that law. The program refuses line 12 and names line 11, where the first price stands.
 
 Line 18 is a well-formed source for a fact the file does not hold: the price of coffee. The owner meant to write the fact and wrote only where it came from. A source with no fact is refused, and the sentence gives the two repairs.
 
-Then the notice. Line 5 sets a law on `is-part-off`, with one letter too many. No fact bears that relation, so the law applies to nothing, and the fact of line 8 is no longer transitive. A notice refuses nothing: an owner may set a law before the first fact that needs it. It says something true that would otherwise be found by a wrong answer, weeks later.
+Then the notice. Line 5 sets a law on `is-part-off`, with one letter too many. No fact uses that relation, so the law applies to nothing. The fact of line 8 uses the right spelling, and it has lost its law without anyone seeing it. A notice refuses nothing: an owner may set a law before the first fact that needs it. It says something true that would otherwise be found weeks later, by a wrong answer.
 
 ## Entries judged against each other
 
 Three refusals of that plate are not about one file. They are about two entries that must agree.
 
-The lexicon says which words people use for what the knowledge holds. Its one line reads `price | how much = cost`. The knowledge has a relation `costs`, and none called `cost`. A word can be read only as something the knowledge holds, so the line is refused. Had it been accepted, every question on a price would have been read as a relation that no fact bears.
+The lexicon is the file that says which words people use for what the knowledge holds. Its one line reads `price | how much = cost`. The knowledge has a relation `costs`, and none called `cost`. A word can be read only as something the knowledge holds, so the line is refused. Had it been accepted, every question on a price would have been read as a relation that no fact bears.
 
-The act asks which product, and accepts the names that some fact calls a drink: `known: is-a drink`. The knowledge calls tea and coffee products. No name fits, so the question could never be answered, and the act is refused before a person meets it.
+An act is something the agent may do for the organisation, such as noting a price. This one asks which product is meant, and it accepts the names that some fact calls a drink: `known: is-a drink`. The knowledge calls tea and coffee products. No name fits, so the question could never be answered, and the act is refused before a person meets it.
 
-And the act itself is declared nowhere. A folder may do only what a file of `skills/` declares, with a word on whether it can be undone. Part V reads that rule.
+And the act itself is declared nowhere. A folder may do only what a file of `skills/` declares, with a word on whether it can be undone. Part V presents that rule.
 
-This is what I mean by coherence. The knowledge, the lexicon, the acts and the skills are four entries written at four moments, perhaps by four people. The compilation holds them to each other.
+This is what I mean by coherence. The knowledge, the lexicon, the acts and the skills are four entries written at four moments, perhaps by four people. The compilation checks that they agree.
 
 ## The questions the owner wrote
 
-The last stage holds the knowledge to the conversation. Here is a folder that passes every judgement.
+The last stage compares the knowledge with the conversation that the owner expects. Here is a folder in which every entry is accepted.
 
 ```file lessons/disagree/goldens/shop.txt
 ```
@@ -142,39 +144,39 @@ A golden question is a sentence of the conversation, written in advance. The set
 
 ## What I refused
 
-**I refused the warning.** A fault refuses the folder. A notice is kept for one case: something true and lawful that an owner would want to know. There is no third level between them, because a warning is a fault that somebody decided to ship.
+**I refused the warning.** A fault refuses the folder. A notice is kept for one case: something true and lawful that an owner would want to know. There is no third level between them, because a warning is a fault that somebody decided to deliver anyway.
 
 **I refused to pass over what the program does not read.** An unknown section, a source with too few parts, a stray file: each was once skipped in silence, and each is now refused. What the owner wrote is either used or refused by name.
 
 **I refused the repair.** The program does not correct `cost` into `costs`, though it could guess. It says what is wrong and what to write. The owner's file is changed by the owner.
 
-**I refused a compiled file.** Nothing is written by the compilation. The graph is built in memory each time the program starts, in the time the next chapter measures, so the text is the only form of the knowledge and nothing can fall out of step with it.
+**I refused a compiled file.** Nothing is written by the compilation. The graph is built again, in the computer's memory, each time the program starts, in the time that the next chapter measures. So the text is the only form of the knowledge, and no second copy can differ from it.
 
-## The court
+## How this chapter is checked
 
-Each refusal of this chapter is held by a guard that plants a folder with that one fault and compares the refusal word for word. A second group of assertions holds laws that are true of every refusal: each has a code, a place and a sentence, and the exit code of a refused folder is 2.
+A guard is a small program that tests the main program. For each refusal of this chapter, a guard prepares a folder with that one fault, runs the command, and compares the refusal with the expected one, word for word. A second group of tests checks what is true of every refusal: each has a code, a place and a sentence, and the exit code of a refused folder is 2.
 
-The deliberate faults break the compilation itself: a section that is none of the three is read, a source for a fact the knowledge does not hold is kept, a law that applies to nothing is not said, a compilation passes when a golden question is answered differently. Each was noticed.
+The guards are tested too. A deliberate fault is a small change that breaks the program on purpose, to see whether a guard notices it. Four were made in the compilation: a section that is none of the three is read, a source for a fact the knowledge does not hold is kept, a law that applies to nothing is not reported, a compilation passes when a golden question gets another answer. A guard noticed each one.
 
-The plates of this page were run against the program at commit {{n:pin.short}}.
+The runs printed in this chapter were given to the program in the version numbered {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on consistency in rich logics. A reasoner finds that two statements about classes cannot both hold, across a chain of ten definitions. The compilation here finds the contradiction of one law: two objects for a unique relation.
+Knowledge engineering, the discipline that chapter 5 presented, has programs called reasoners. A reasoner can find that two statements contradict each other across a chain of ten definitions. The compilation here finds one contradiction: two values for a relation that allows one.
 
-The field leads on evaluation at scale. Its test sets hold thousands of cases with scores and statistics over time. The golden questions of a folder are tens, each compared to the letter.
+The AI industry tests in far larger numbers. Its lists of test questions hold thousands of cases, with scores followed over time. A folder has tens of golden questions, each compared letter by letter.
 
-The field leads on data in motion. A schema validates each record as it arrives. This compilation judges a folder as a whole, when someone runs it.
+Databases check data as it arrives, one line at a time. This compilation checks a folder as a whole, at the moment someone runs the command.
 
-Aicha leads on the moment: the faults of this chapter were found before any person asked anything. It leads on the unit, which is the whole folder, each entry held to the others. And it leads on the sentence: a code, a place, and what to write.
+Aicha is better at three things. The moment: the faults of this chapter were found before any person asked anything. The unit: the whole folder is checked, each entry against the others. And the sentence: each refusal gives a code, a place, and what to write.
 
-## Where it stands
+## What is built, what is designed
 
-The command has three stages and three exit codes. The list of the facts that no golden question reaches is designed, and so is an order of the refusals that puts first the one that hides others.
+The command is built, with its three stages and its three exit codes. Two things are designed: a list of the facts that no golden question reaches, and an order of the refusals that puts first the one that hides others.
 
-## In your hands
+## Try it yourself
 
-The market compiles with nine golden questions for eighteen facts. Here they are, asked one by one.
+The market compiles with nine golden questions for eighteen facts. Here they are, asked one by one. To run a command yourself, open a command window in the folder where you unpacked Aicha, and type what follows the `>` sign; in that folder the market is named `market`.
 
 ::: plate For you: the golden questions of the market
 ```aicha
@@ -194,7 +196,7 @@ exit: 0
 In words: The program asks the market's nine golden questions and finds each answered as written.
 :::
 
-Read the nine against the file of chapter 5. Which facts does no question touch? The day the market closes is one. Change `friday` to `sunday` in the knowledge, compile, and the folder compiles: nothing held that fact to an expected answer.
+Compare the nine questions with the market's knowledge file, which chapter 5 printed. Which facts does no question touch? The day the market closes is one. Change `friday` to `sunday` in the knowledge, compile, and the folder compiles: nothing held that fact to an expected answer.
 
 The last question is the weather. Its written answer is the refusal. A golden question may hold what the agent must not answer, and that is as much a part of the conversation as the rest.
 

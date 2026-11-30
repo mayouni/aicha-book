@@ -12,15 +12,15 @@ status: draft
 research: research/ch02.md
 ---
 
-A model that guesses stands at the centre of the agent the field builds, and this chapter reads what an organisation pays for it. I say where a guess comes from. I name four things that a generated answer lacks, and I show the program at each of the four places: the word it did not read, the name almost said, the act it does not do. I end on the place where the field is ahead, shown on a run that fails.
+A model that guesses stands at the centre of the agent the AI industry builds, and this chapter reads what an organisation pays for it. I say where a guess comes from. I name four things that a generated answer lacks, and I show the program at each of the four places: the word it did not read, the name almost said, the act it does not do. I end on the place where the AI industry is ahead, shown on a run that fails.
 
-## The field
+## What is usually done
 
 A language model computes one thing: given the words so far, how likely each next word is. It writes a likely word, adds it to the words so far, and computes again. It learned those likelihoods from a body of text larger than a person reads in many lives. It holds no register of facts with an address for each, so it has nothing to open when asked where an answer comes from. Asked the same question twice, it may write two answers.
 
-The field calls a fluent answer with nothing under it a hallucination, and it answers with four remedies. Retrieval pastes pieces of the organisation's documents in front of the question, chosen by their likeness to it. A prompt, the text given to the model before the question, instructs it to stay within those pieces. Safeguards filter what comes out. And reviews, by people or by a second model, sample the answers afterwards. The field has a word for building software by prompting a model until the result looks right: vibe coding.
+The AI industry calls a fluent answer with nothing under it a hallucination, and it answers with four remedies. Retrieval pastes pieces of the organisation's documents in front of the question, chosen by their likeness to it. A prompt, the text given to the model before the question, instructs it to stay within those pieces. Safeguards filter what comes out. And reviews, by people or by a second model, sample the answers afterwards. The AI industry has a word for building software by prompting a model until the result looks right: vibe coding.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -32,7 +32,7 @@ On 13 July 2026 the library's architecture of intelligence described the practic
 
 A guess is the model working as built. The likeliest next words after a question about a stall's price are the words of a price. Whether the organisation has that price is a second question, and the model has no step for it.
 
-Four things follow, and each is a cost for an organisation that must answer for what its agent says.
+Four things follow, and each is a cost for an organisation that is responsible for what its agent says.
 
 **The answer has no address.** A clerk who is asked "who told you that?" opens a file. A generated sentence has no file and no line. Retrieval adds pieces of documents beside it, and the sentence is still written by the model.
 
@@ -63,7 +63,7 @@ In words: The agent is asked whether to buy ginger or dried pepper. It says that
 
 Refused, and look at the line under the answer. `not read: 'buy'` is the program saying which word of the question it could give no meaning to. It knew two names. It found no relation of its knowledge in the rest, and one word was left over. The person now knows what happened: the question was understood as far as the two products, and no further.
 
-A model given the same question writes a paragraph on the merits of ginger. The paragraph can be a good one. The market's owner did not write it and cannot answer for it.
+A model given the same question writes a paragraph on the merits of ginger. The paragraph can be a good one. The market's owner did not write it and cannot be responsible for it.
 
 ## A name almost said
 
@@ -82,7 +82,7 @@ exit: 1
 In words: The agent is asked who runs "the spice stal". It answers that it has no fact for this, and says that it knows a name close to those words.
 :::
 
-The program saw the near name and offered it. It did not answer for it. The difference matters in an organisation where two names are one letter apart: two medicines, two account numbers, two clients. The person reads the offer, sees that it is the name meant, and asks again. One more line typed, and no answer given for a question that was not asked.
+The program saw the near name and offered it. It did not say that the name was right. The difference matters in an organisation where two names are one letter apart: two medicines, two account numbers, two clients. The person reads the offer, sees that it is the name meant, and asks again. One more line typed, and no answer given for a question that was not asked.
 
 Should the program correct in silence when only one name is close? I decided that it does not. The exit code is 1, and a product that calls the agent reads that code before it reads the sentence.
 
@@ -106,7 +106,7 @@ The second half of the sentence is the owner's line, word for word. The step has
 
 ## The same answer, twice
 
-Run any plate of this book again and the answer is the same, to the letter. That is how the book is built: each plate is given to the program when the book is assembled, and a plate whose answer differs stops the build. The first chapter's five plates and this chapter's were answered as printed on the day named under the title.
+Run any plate of this book again and the answer is the same, letter by letter. That is how the book is built: each plate is given to the program when the book is assembled, and a plate whose answer differs stops the build. The first chapter's five plates and this chapter's were answered as printed on the day named under the title.
 
 The program has nothing that draws at random. The same folder and the same question go through the same steps. Change one sentence of the knowledge and the answers that rest on it change; the others stay. An organisation can keep a list of questions with the answers they must get, and run it every morning. The folders of this book do: they hold {{n:golden.questions}} such questions, and chapter 11 reads them.
 
@@ -120,15 +120,15 @@ The program has nothing that draws at random. The same folder and the same quest
 
 **I refused a model as the judge of the answers.** The library's design of its model flow gives the rule for scoring a model in three words: "No LLM judge." What an answer must be is written beside its question, and a program compares the two.
 
-## The court
+## How this chapter is checked
 
 The four refusals are held by the guards that own the answering step. A guard asks a question whose answer is a refusal and compares the sentence, the step and the exit code. The deliberate faults then break the program one line at a time: the words left unread are no longer counted, a question outside the domain is marked as answered, an agent's file may omit what it does not do. Each of those faults was noticed by a guard on {{n:measures.day}}.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on free words, and here is the run that shows it. The depot is a second invented organisation: a builder's store with shelves and keepers. Its knowledge says that Salif keeps the paint shelf. A person does not say "keeps".
+The AI industry is ahead in free words, and here is the run that shows it. The depot is a second invented organisation: a builder's store with shelves and keepers. Its knowledge says that Salif keeps the paint shelf. A person does not say "keeps".
 
 ::: plate A question in words the folder does not hold
 ```aicha
@@ -147,15 +147,15 @@ The fact is in the file, and the program does not reach it. A large model reads 
 
 There are two repairs, and the book gives a part to each. The owner can write the words people use, one line in the lexicon: Part III. Or a small model can be asked to name what the line means, after a court has measured it on those fourteen lines: Part IV. With that model the same fourteen lines are all read.
 
-The field leads on tone as well. A model softens, encourages, rephrases. The program says the fact.
+The AI industry is ahead in tone as well. A model softens, encourages, rephrases. The program says the fact.
 
-Aicha leads on the address, the border, the repetition and the place. Every answer has a file and a line. Every refusal says which border was met. The same question gets the same answer. And the knowledge is a folder that the organisation owns and reads.
+Aicha is ahead in the address, the border, the repetition and the place. Every answer has a file and a line. Every refusal says which border was met. The same question gets the same answer. And the knowledge is a folder that the organisation owns and reads.
 
-## Where it stands
+## What is built, what is designed
 
 The program refuses in four ways and says which. It prints the words of a question it did not read. It offers a near name and leaves the question open. A refusal that proposes the nearest question the folder does answer is designed.
 
-## In your hands
+## Try it yourself
 
 Here is a question with two parts, one inside the market's knowledge and one outside. Say what you expect the agent to do with each part, then read the answer.
 

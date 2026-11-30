@@ -12,15 +12,15 @@ status: draft
 research: research/ch29.md
 ---
 
-Part by part, an agent built around a large AI model can be set beside the agent of this book. The field's agent is made of a dozen parts that every builder now names: skills, a context, a memory, retrieved files, vectors, tokens, prompts, a loop, guardrails. This book answered each of them along the way, in the chapter where the need arose. Here I put the two columns side by side. I say what an answer costs in each, and I show the three places where the two kinds of agent work together.
+Part by part, an agent built around a large AI model can be set beside the agent of this book. The AI industry's agent is made of a dozen parts that every builder now names: skills, a context, a memory, retrieved files, vectors, tokens, prompts, a loop, guardrails. This book answered each of them along the way, in the chapter where the need arose. Here I put the two columns side by side. I say what an answer costs in each, and I show the three places where the two kinds of agent work together.
 
-## The field
+## What is usually done
 
-The field builds an AI agent around a large AI model. The model reads a prompt, and everything else exists to fill that prompt or to act on what comes back. Tools are functions described in prose. The context is a window of tokens, sent again at every turn. Memory is what the model summarised for itself, and retrieval pastes the nearest pieces of documents into the window. A loop asks the model to plan, act and observe until it judges the task done, and guardrails filter what goes in and what comes out.
+The AI industry builds an AI agent around a large AI model. The model reads a prompt, and everything else exists to fill that prompt or to act on what comes back. Tools are functions described in prose. The context is a window of tokens, sent again at every turn. Memory is what the model summarised for itself, and retrieval pastes the nearest pieces of documents into the window. A loop asks the model to plan, act and observe until it judges the task done, and guardrails filter what goes in and what comes out.
 
 This is solid engineering. It gave one model a thousand uses, and its vocabulary is now the vocabulary of the trade.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -33,7 +33,7 @@ Another AYOUNI book states the same law in one sentence, and I quote it from its
 
 ## Thirteen parts, side by side
 
-The middle column is the field's agent, as the section above described it. The right column is this book, with the chapter that built each answer.
+The middle column is the AI industry's agent, as the section above described it. The right column is this book, with the chapter that built each answer.
 
 | The part | In a model-centred agent | In this book |
 |---|---|---|
@@ -47,7 +47,7 @@ The middle column is the field's agent, as the section above described it. The r
 | The loop | Plan, act, observe, and again, until the model judges the task done. | A fixed order of steps for an answer, each one printed. An act is a dialogue with a known end: yes, no, or a change. Chapters 15 and 18. |
 | Guardrails | Filters before and after the model, and instructions that it is trusted to follow. | The owner's list of what the agent leaves to others, the yes before any act, and a model that only names. Chapters 15, 18 and 19. |
 | Security | Keys, a network, and the organisation's data sent to a service. | One program and one folder on the organisation's machine. A model is a file whose digest is checked before it loads, and a product needs the organisation's key. Chapter 21. |
-| Evaluation | Sets of prompts, often judged by another model. | Golden questions held to the letter at every compilation, a court for the model on the organisation's own lines, and deliberate faults for the program. Chapters 7, 16 and 31. |
+| Evaluation | Sets of prompts, often judged by another model. | Golden questions held letter by letter at every compilation, a court for the model on the organisation's own lines, and deliberate faults for the program. Chapters 7, 16 and 31. |
 | Many agents | An orchestrating model decides who speaks next. | A head with no model: each folder reads the line with its own language, and the line goes to the folder that reads the most of it. Chapter 17. |
 | The trace | Logs of prompts and completions. | A transcript of every exchange with its step, and under every answer the fact, its file and its line. Chapter 21. |
 
@@ -93,7 +93,7 @@ exit: 0
 In words: The store's agent is asked, as data, what a refund needs. It prints one line that holds the step, the sentence, and the fact the sentence rests on with its file and its line.
 :::
 
-A refusal comes back the same way, with a word that says why. Chapter 26 read both lines field by field.
+A refusal comes back the same way, with a word that says why. Chapter 26 read both lines item by item.
 
 **As the judge of what a model writes.** A coding agent can write a whole folder of knowledge. Three commands judge it, and an exit code says whether it may go on: accepted, a promise broken, or refused. That was chapter 25.
 
@@ -101,9 +101,9 @@ A refusal comes back the same way, with a word that says why. Chapter 26 read bo
 
 A fourth join is designed: a large remote model admitted as one more reader of free lines, under the same court as a small one.
 
-## What the field does well
+## What the AI industry does well
 
-The field's best habits are in this agent, each with one thing added.
+The AI industry's best habits are in this agent, each with one thing added.
 
 Typed tools gave a call a name and a form. The agent keeps the form and adds the declaration: what the skill covers, and whether its act can be undone.
 
@@ -111,7 +111,7 @@ A person in the loop approves a risky step. Here the yes is the rule for every a
 
 Grounding taught models to cite the passage they read. Here the answer is computed from the fact, so the citation is the answer's own line.
 
-Evaluation sets measure a system on questions it must get right. Here they are held at every compilation, to the letter.
+Evaluation sets measure a system on questions it must get right. Here they are held at every compilation, letter by letter.
 
 ## What I refused
 
@@ -125,29 +125,29 @@ Evaluation sets measure a system on questions it must get right. Here they are h
 
 **I refused to set the two against each other.** An organisation that needs both gives the words to the model, and gives this agent what must be true and what may be done.
 
-## The court
+## How this chapter is checked
 
-Each row of the table has its court in the chapter that built it, and Part IX gives them together: the guards, the deliberate faults, the golden questions, the court of a folder's model, and the measures with their day.
+Each row of the table has its check in the chapter that built it, and Part IX gives them together: the guards, the deliberate faults, the golden questions, the court of a folder's model, and the measures with their day.
 
-The comparison has a court of its own size. Its middle column is general knowledge of the field. Its right column is what the program does today. The table sets a family of agents beside one agent, row by row. The one measure of this book on a common task is in chapter 25: a coding task answered with the library's door, and without it.
+The comparison has a court of its own size. Its middle column is common knowledge about how AI agents are built today. Its right column is what the program does today. The table sets a family of agents beside one agent, row by row. The one measure of this book on a common task is in chapter 25: a coding task answered with the library's door, and without it.
 
 The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on words. A large model writes, summarises, translates and holds an open conversation on any subject. This agent answers on what one organisation wrote down.
+The AI industry is ahead in words. A large model writes, summarises, translates and holds an open conversation on any subject. This agent answers on what one organisation wrote down.
 
-The field leads on the open task. Its loop plans over many steps and many tools. The agent of this book answers one question at a time, and an act is a dialogue with a known end.
+The AI industry is ahead in the open task. Its loop plans over many steps and many tools. The agent of this book answers one question at a time, and an act is a dialogue with a known end.
 
-The field leads on the first hour. A model answers on a pile of documents the day they are given to it. A folder is written, sentence by sentence.
+The AI industry is ahead in the first hour. A model answers on a pile of documents the day they are given to it. A folder is written, sentence by sentence.
 
-Aicha leads on the answer an organisation can sign: computed, with its fact and its line, the same on every run. It leads on cost, since no token is bought for it. And it leads on what stays: the folder is the organisation's, whatever model stands beside it.
+Aicha is ahead in the answer an organisation can sign: computed, with its fact and its line, the same on every run. It is ahead in cost, since no token is bought for it. And it is ahead in what stays: the folder is the organisation's, whatever model stands beside it.
 
-## Where it stands
+## What is built, what is designed
 
 Thirteen parts have an answer in the program, each built in the chapter that needed it. Three joins with a model stack are built: the line of data, the judges of a folder, the small model under a court. A large remote model as one more reader, under the same court, is designed.
 
-## In your hands
+## Try it yourself
 
 Take an AI agent you know, or one your organisation is building, and write its parts in a column: its tools, its context, its memory, its retrieved files, its prompts, its loop, its guardrails.
 
@@ -168,4 +168,4 @@ What do you tell the customer? The step is `outside`: the store's agent holds no
 
 The unfinished part is the fourth join. A large remote model that reads free lines for a folder, held by that folder's court like a small one, is drawn in the design and waits for an organisation that needs it. Which of your lines would you give it, and which would you keep for the rules?
 
-The next chapter gives these ideas their dates: when each one first stood as code, beside the field's own milestones.
+The next chapter gives these ideas their dates: when each one first stood as code, beside the AI industry's own milestones.

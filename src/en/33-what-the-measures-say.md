@@ -14,11 +14,11 @@ research: research/ch33.md
 
 The measures of this book are few, and this chapter sets every one of them on a single page. For each I give three things: the figure, how it was taken, and where it stops being true. A reader who has skipped to this chapter will find the book's whole evidence here. A reader who has come the long way will find nothing new, and that is the point: no figure was kept for the end.
 
-## The field
+## What is usually done
 
-The field reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one organisation's questions is left to that organisation to find out.
+The AI industry reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one organisation's questions is left to that organisation to find out.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -40,7 +40,7 @@ Every count on this page is read by the build from the program at commit {{n:pin
 |---|---|---|
 | {{n:guards.count}} guards, {{n:guards.assertions}} assertions, all passing | each guard run on the program, in about {{n:guards.seconds}} seconds for all | a guard proves that the program does what the guard says |
 | {{n:faults.count}} deliberate faults, {{n:faults.caught}} caught | each applied alone to a copy, the guards run on it | the faults are those their author could imagine |
-| {{n:golden.questions}} golden questions, {{n:golden.as-written}} answered as written | each asked at compilation and compared to the letter | the questions and the folders have one author |
+| {{n:golden.questions}} golden questions, {{n:golden.as-written}} answered as written | each asked at compilation and compared letter by letter | the questions and the folders have one author |
 
 ## The graph
 
@@ -98,27 +98,27 @@ That last property is the one I would ask a reader to weigh. A rate on a public 
 
 **I refused to turn a design into a measure.** Where this book says that something is designed, no figure stands beside it. The stage line of each chapter keeps the two apart.
 
-**I refused the comparison I did not make.** This book sets its agent beside "the field" in every chapter, as general knowledge. It measures no other agent, and claims no rank.
+**I refused the comparison I did not make.** This book sets its agent beside what the AI industry does, in every chapter, from common knowledge. It measures no other agent, and claims no rank.
 
-## The court
+## How this chapter is checked
 
 The court of this chapter is the build. It reads each figure from the program's record and each count from the program itself, and a token that names nothing stops it. The record is one file of the program's repository, with the day and the machine of every measure.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on comparison. Its public tables let a reader set ten systems side by side. This page describes one.
+The AI industry is ahead in comparison. Its public tables let a reader set ten systems side by side. This page describes one.
 
-The field leads on independence. Its figures are taken by third parties. Every figure here was taken where the program was written.
+The AI industry is ahead in independence. Its figures are taken by third parties. Every figure here was taken where the program was written.
 
-The field leads on scale of evidence: thousands of cases, many organisations, many months.
+The AI industry is ahead in scale of evidence: thousands of cases, many organisations, many months.
 
-Aicha leads on repetition: every figure can be taken again, exactly, by its reader. It leads on the bound, printed beside each figure. And it leads on what is measured: an answer compared to the letter with what an organisation wrote.
+Aicha is ahead in repetition: every figure can be taken again, exactly, by its reader. It is ahead in the bound, printed beside each figure. And it is ahead in what is measured: an answer compared letter by letter with what an organisation wrote.
 
-## Where it stands
+## What is built, what is designed
 
 The evidence of this book is one page of figures, each taken on one day at one desk, each with its method and its bound. The same page, taken by an organisation on its own folder and its own people, is the measure this book is written to make possible.
 
-## In your hands
+## Try it yourself
 
 Choose the figure of this page that matters most to you, and write how you would take it again in your own organisation.
 

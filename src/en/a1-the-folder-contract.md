@@ -79,7 +79,7 @@ The skill of the same name declares the act.
 
 ## Golden questions
 
-A line `Q:`, then a line `A:` with the answer the question must get, to the letter.
+A line `Q:`, then a line `A:` with the answer the question must get, letter by letter.
 
 ```file samples/depot/goldens/depot.txt
 ```

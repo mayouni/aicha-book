@@ -28,7 +28,7 @@ This glossary gives the words of the book, each in one or two sentences, with th
 | **fact** | A sentence of three parts: a subject, a relation, an object. | 5 |
 | **fleet** | Several agents at work on one body of work, each with its own part and its own limits, under supervision. | 27 |
 | **folder** | Everything an agent is: twelve entries of plain text, two of them required. | 3 |
-| **golden question** | A question kept with the answer it must get, to the letter. | 7 |
+| **golden question** | A question kept with the answer it must get, letter by letter. | 7 |
 | **guard** | A program that asks the agent something and compares the result with what was written. | 31 |
 | **harness** | The rules and the files that hold a team of coding agents together on one body of work. Softanza's is Takamba. | 25 |
 | **head** | What sends a line to one of several folders: each folder's own reading, counted. | 17 |
@@ -39,7 +39,7 @@ This glossary gives the words of the book, each in one or two sentences, with th
 | **node** | A name, in the graph. | 8 |
 | **notice** | Something true and lawful that the check tells the owner, and that refuses nothing. | 3 |
 | **ontology** | The section of a knowledge file that gives each relation its law. | 5 |
-| **owner** | The person of an organisation who writes the folder and answers for the agent. | 3 |
+| **owner** | The person of an organisation who writes the folder and is responsible for the agent. | 3 |
 | **pack** | An agentic solution as it is delivered: its agents, their capabilities and their composition in one signed folder. | 27 |
 | **passage** | A paragraph of the organisation's texts, quoted whole with its place. | 10 |
 | **persona** | The name people read, the greeting, and the sentences the agent says. | 3 |

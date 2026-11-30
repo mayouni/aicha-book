@@ -14,13 +14,13 @@ research: research/ch15.md
 
 A model has a place in this agent, and this chapter says exactly where: last. I give the order of the steps an answer goes through, and the one question a model is ever asked. I show the same line of free words refused without a model and read with one. I show what the model's answer is allowed to be: a reading of the person's words, said back aloud, and never a fact. I end on a line the model declines to read.
 
-## The field
+## What is usually done
 
-The field puts the model first. A request arrives, the model reads it, decides what to do, calls its tools and writes the answer. Everything else is arranged around that centre. For the reading of free words, nothing the field has built comes close to a language model, and a small one, of a few billion learned numbers or fewer, now runs on an ordinary machine with no graphics card.
+The AI industry puts the model first. A request arrives, the model reads it, decides what to do, calls its tools and writes the answer. Everything else is arranged around that centre. For the reading of free words, nothing the AI industry has built comes close to a language model, and a small one, of a few billion learned numbers or fewer, now runs on an ordinary machine with no graphics card.
 
-The field also knows that small models err more than large ones, and it measures them on public test sets that no organisation wrote.
+The AI industry also knows that small models err more than large ones, and it measures them on public test sets that no organisation wrote.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -111,7 +111,7 @@ exit: 0
 In words: The depot's agent is asked what a bag of cement "will set me back". It reads the line as the relation "costs", and gives the price of cement with its fact, its line and its source.
 :::
 
-No word of "set me back" is near "costs". No lexicon line would have been written for it. This is the reading that the field leads on, brought into the agent for the one step where it is needed.
+No word of "set me back" is near "costs". No lexicon line would have been written for it. This is the reading in which the AI industry is ahead, brought into the agent for the one step where it is needed.
 
 ## An act named, and still a yes
 
@@ -148,7 +148,7 @@ The reading started the act, and the act went on as in chapter 18: its questions
 
 **I refused a model that no court has heard.** A folder may name a model, and the agent still does not ask it until the court of the next chapter has upheld it on the folder's own lines.
 
-## The court
+## How this chapter is checked
 
 The step is held by the guard of the model, which stands a stub in the model's place so that every path is tried with no model on the machine: a line named as a relation, a line named as an act, a line named as none, a choice outside those offered. A second guard loads the real model and asks real lines.
 
@@ -156,21 +156,21 @@ The deliberate faults break the gate: a model with no verdict of the court is as
 
 The plates of this page marked as needing the model were run with {{n:court.model}} on {{n:measures.day}}; the first was run with none. All were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on this step, plainly. The reading of free words is what a language model does better than any rule, and the plates above use one for it.
+The AI industry is ahead in this step, plainly. The reading of free words is what a language model does better than any rule, and the plates above use one for it.
 
-The field leads on what else a model can do. It drafts, summarises, translates. In this agent it chooses among a few relations.
+The AI industry is ahead in what else a model can do. It drafts, summarises, translates. In this agent it chooses among a few relations.
 
-The field leads on size. A large model reads harder lines than a small one. The agent uses a model of one billion learned numbers, on a machine with no graphics card, at {{n:court.seconds.a.line}} seconds a line.
+The AI industry is ahead in size. A large model reads harder lines than a small one. The agent uses a model of one billion learned numbers, on a machine with no graphics card, at {{n:court.seconds.a.line}} seconds a line.
 
-Aicha leads on the place. The model is the last step and a narrow one. It leads on the display: the reading is said. And it leads on the fall-back: the first plate of this section is what the agent does without its model, and it is a true answer.
+Aicha is ahead in the place. The model is the last step and a narrow one. It is ahead in the display: the reading is said. And it is ahead in the fall-back: the first plate of this section is what the agent does without its model, and it is a true answer.
 
-## Where it stands
+## What is built, what is designed
 
 A folder may name a small model, and the agent asks it one closed question after every other step. A model taught from the folder's own sentences is designed, and so is a model that rephrases an answer behind the same gate.
 
-## In your hands
+## Try it yourself
 
 Here is a line that names something of the depot and asks for nothing the knowledge holds. Say what you expect the model to choose, and what the agent then says.
 

@@ -14,13 +14,13 @@ research: research/ch11.md
 
 A language of the domain is what a folder becomes once it compiles: a closed set of names, relations and words, in which every sentence the agent reads has one meaning. I call it the Domain Language Model of the organisation. In this chapter I say why a folder of text deserves the name of a model, and what it has that a model trained on text has not. I show its border, its test set, and its two rungs. I end on a count for you to make.
 
-## The field
+## What is usually done
 
-A language model, in the field, is a program that has learned from a great body of text how words follow each other. A large one covers every subject. A small one, of a few billion learned numbers or fewer, runs on one machine. To make a model speak of one organisation, the field tunes it: the model is trained further on the organisation's documents, and it then writes more like them.
+A language model, in the AI industry, is a program that has learned from a great body of text how words follow each other. A large one covers every subject. A small one, of a few billion learned numbers or fewer, runs on one machine. To make a model speak of one organisation, the AI industry tunes it: the model is trained further on the organisation's documents, and it then writes more like them.
 
 Tuning needs data, a machine with a graphics card, and a way to tell whether the tuned model is better. What comes out is still a model of how words follow each other. It is more likely to say the organisation's things, and it has no list of them.
 
-This is general knowledge of the field, set down as I hold it and read at no dated source for this page.
+What this section describes is well known to people who build software. I give it as I know it, and I name no dated source for it.
 
 ## The principle
 
@@ -86,7 +86,7 @@ exit: 0
 In words: The agent is asked who runs the spice stall, in capitals and with no question mark. It gives the same answer as in chapter 1, from the same fact.
 :::
 
-The same answer as the first plate of this book, to the letter. The sentence belongs to the language whatever its capitals, and its meaning is the same edge.
+The same answer as the first plate of this book, letter by letter. The sentence belongs to the language whatever its capitals, and its meaning is the same edge.
 
 ## The test set
 
@@ -109,7 +109,7 @@ In words: The program asks the six golden questions of a bakery's folder written
 
 Six of six. The folders of this book hold {{n:golden.questions}} golden questions in four languages, and on {{n:measures.day}} all {{n:golden.as-written}} were answered as written.
 
-Read what that figure is. A trained model scores a percentage on its test set, and a score of ninety leaves one answer in ten unknown. Here the comparison is to the letter, and anything under the whole is a folder that does not compile. The golden set does not measure the model. It is a part of it.
+Read what that figure is. A trained model scores a percentage on its test set, and a score of ninety leaves one answer in ten unknown. Here the comparison is letter by letter, and anything under the whole is a folder that does not compile. The golden set does not measure the model. It is a part of it.
 
 ## Two rungs
 
@@ -131,27 +131,27 @@ In Aicha the first rung is built and is the whole of what answers. Where a folde
 
 **I refused the score.** A golden question is answered as written or the folder does not compile. There is no ninety per cent.
 
-## The court
+## How this chapter is checked
 
 The golden questions are the court of this chapter, and they are run at every compilation of every folder. The guards hold the border: a question outside the domain gets the sentence with its two counts and the exit code 1. The deliberate faults break both: a question outside the domain is marked answered, a golden question answered differently is passed as written. Each was noticed.
 
 The plates of this page were run against the program at commit {{n:pin.short}}.
 
-## Where the field leads
+## Where the usual way is better
 
-The field leads on fluency. A tuned model writes a paragraph in the organisation's tone, and rephrases on request. The first rung says the fact.
+The AI industry is ahead in fluency. A tuned model writes a paragraph in the organisation's tone, and rephrases on request. The first rung says the fact.
 
-The field leads on what was never written. A model answers a question nobody foresaw, from what it absorbed. The folder answers what its language holds.
+The AI industry is ahead in what was never written. A model answers a question nobody foresaw, from what it absorbed. The folder answers what its language holds.
 
-The field leads on reading. A model understands a long, tangled sentence. The program reads names, relations and listed words, and prints what is left over.
+The AI industry is ahead in reading. A model understands a long, tangled sentence. The program reads names, relations and listed words, and prints what is left over.
 
-Aicha leads on the cost, which is the writing of the folder and nothing else. It leads on ownership: the model is a set of files, and the organisation can read, correct and carry every one. And it leads on the border, which the model itself states in figures.
+Aicha is ahead in the cost, which is the writing of the folder and nothing else. It is ahead in ownership: the model is a set of files, and the organisation can read, correct and carry every one. And it is ahead in the border, which the model itself states in figures.
 
-## Where it stands
+## What is built, what is designed
 
 The first rung is built: a folder that compiles is a Domain Language Model, tested by its golden set at every compilation. The second rung, a small model taught from the folder's own checked sentences, is designed.
 
-## In your hands
+## Try it yourself
 
 Measure the market's language yourself. It has sixteen names and eight relations, and its lexicon adds nine ways of saying. How many different questions can it answer with a fact?
 
