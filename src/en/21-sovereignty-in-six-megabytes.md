@@ -5,42 +5,34 @@ number: 21
 title: Sovereignty in six megabytes
 subject: sovereignty
 stage:
-  built: "an agent that is three things an organisation holds: a runtime of one file, a program of one file of text, a folder of text; a chat page served on the machine's own address and to that page only; a product admitted by a key the organisation holds, to ask and never to act; a model that is a file on the organisation's disk, named in the folder and pinned by its digest; an agent that answers without a model that is absent"
-  designed: "the runtime and the program delivered as one file that bears the organisation's name; a folder signed by its owner; the key of a product declared in the folder with what that product may ask"
+  built: "an agent made of three things that an organisation holds: a runtime of one file, a program of one file of text, and a folder of text; a chat page that the program gives on the computer's own address, to that page only; a program of the organisation admitted by a key that the organisation holds, to ask questions and never to act; an AI model that is a file on the organisation's disk, named in the folder and verified by its digest; an agent that answers when its model is absent"
+  designed: "the runtime and the program delivered as one file that carries the organisation's name; a folder marked by its owner, so that any later change is seen; the key of a program that uses the agent, declared in the folder with what that program may ask"
   next: "an organisation that has run its agent for a year and changed nothing but its own files"
 status: draft
 research: research/ch21.md
 ---
 
-Sovereignty, for an organisation and its agent, is a plain test: every piece is a file the organisation holds, can read and can move, and nobody else can switch a piece off. In this chapter I apply the test to Aicha, piece by piece. I count the files and their bytes. I show what the agent does when a model it names is absent from the machine. I show who can speak to it and who cannot. I end on an inventory for you to write.
+Sovereignty, for an organisation, means that it decides alone about its agent. I give the word a simple test: every piece of the agent is a file that the organisation holds, can read and can move, and nobody else can stop a piece from working. In this chapter I apply that test to Aicha, the AI agent of this book, piece by piece. I show what the agent does when an AI model that its folder names is absent from the computer. I count the files and their sizes. I show who can speak to the agent, and who cannot. I end with a list for you to write.
 
 ## What is usually done
 
-The AI industry delivers intelligence as a service. An organisation sends its question to another company's machines and pays for each answer by its length. The model behind the address changes when its owner decides, and an old one is withdrawn on a date the organisation did not choose. The question, and the documents pasted beside it, cross a border.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. This industry sells intelligence as a service. An organisation sends its question to the computers of another company, and it pays for each answer according to its length.
 
-The AI industry's answer to the worry is called sovereign AI: large models and the machines to run them, placed inside a country or a company. It asks for graphics cards by the hundred, the people to run them, and the power to feed them.
+Three things follow. The model behind the service changes when its owner decides. An older model is withdrawn on a date that the organisation did not choose. And the question, with the documents that go with it, leaves the organisation, and often its country.
+
+The industry has an answer to this worry, which it calls sovereign AI: large models, and the computers that run them, placed inside one country or one company. This answer requires hundreds of processors made for AI models, the people who operate them, and the electricity that they use.
 
 ## The principle of this chapter
 
-**An organisation is sovereign over its agent when every piece is a file it holds, can read and can move, and no one else can switch a piece off; the program that runs them all is one file of six megabytes.**
+**An organisation is sovereign over its agent when every piece is a file that it holds, can read and can move, and nobody else can stop a piece from working; the runtime, the one file that runs everything, weighs six megabytes.**
 
-The Softanza site says it of the whole platform in four words: "nothing anyone else can withdraw." And it says what the phrase about data really requires: "'The data stays here' is not a sentence in a contract; it is a property of a system whose every piece you can read, build and move."
+Three words need a line each. Haro is the programming language in which Aicha is written. The runtime is the file that the computer starts: it reads the text of the program and carries it out. And a megabyte is a unit for the size of a file: about one million bytes, where a byte is the smallest piece of a file. One photograph taken with a telephone is often two or three megabytes.
 
-## Three things to hold
+## An agent with a piece missing
 
-On 29 November 2026 I described the agent by its weight, as typed: "made simply of a few MB executable running on a text folder containing all the necessary knowledge".
+I begin with the hardest case for the test: a piece that comes from outside the organisation, and that is missing.
 
-The runtime is one file of {{n:runtime.bytes}} bytes: {{n:runtime.megabytes}} megabytes. It is the Haro runtime at version {{n:runtime.version}}, and it runs any Haro program.
-
-The program is one file of text: {{n:program.bytes}} bytes, {{n:program.lines}} lines. It is the whole of Aicha.
-
-The folder is the organisation's: the market's is eleven small text files.
-
-To move an agent to another machine is to copy those three. Nothing is installed, registered or activated. The copy answers the same questions with the same sentences, because nothing in an answer depends on the machine.
-
-## A model that is absent
-
-The depot's folder names two models: a small language model for free words, and a speech model for hearing. Neither is on the machine where this book is built, which is run without them on purpose. Here is the check.
+The folder of the depot, the shop of building materials of Part IV, names two AI models. The first is the small language model of chapter 15, which reads sentences in free words. The second is a model for speech, with which the agent hears a voice. Take a computer that has neither of them. The command `check` examines a folder, and here is what it says.
 
 ::: plate A folder that names two models, on a machine that has neither
 ```aicha
@@ -58,9 +50,15 @@ exit: 0
 In words: The program checks the depot's folder on a machine that holds neither of the two models it names. It accepts the folder, and gives two notices: the agent answers without the language model, and hears nothing without the speech model.
 :::
 
-Accepted. The folder is sound, and two notices say what this machine lacks. The program did not fetch a model. It has no step that reaches another machine for anything. A model is a file: the folder names it, the organisation puts it on the disk, and the folder may pin it by its digest, a number computed from the file's every byte, so that a different file under the same name is refused.
+Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, the command `check`, and the place of the depot's folder. The second line names the folder that is examined, and each line `…` stands for lines that I left out.
 
-And the agent answers.
+The line that begins with `models/` concerns the part of the folder that names the models. The word `accepted` says that this part is correct. Then the program says what it found on this computer: no model file. The first model is absent, and the agent answers without it. The speech model is absent, and the agent hears nothing. The two long names, `granite-4.0-1b-Q8_0.gguf` and `ggml-small.bin`, are the names of the files of these models.
+
+The program repeats these two things as notices, after the line `Notices: 2`. A notice is a remark that does not stop the agent. Each one begins, between square brackets, with its name and the file that it concerns. The line before the last says that the folder is accepted, and `exit: 0` is a number for a program that uses Aicha: 0 means that all went well.
+
+Look at what the program did not do. It did not fetch a model from another computer. It has no step that reaches another computer for anything. A model is a file: the folder names it, and the organisation puts it on the disk. The folder can also record the digest of the file. A digest is a number computed from every byte of a file. A different file gives a different digest, so the program refuses another file that has the same name.
+
+And the agent answers. I ask it a question with the command `ask`.
 
 ::: plate The same folder, asked a question with no model present
 ```aicha
@@ -76,66 +74,112 @@ exit: 0
 In words: The depot's agent is asked the price of cement with no model on the machine. It answers from its knowledge, with the fact, its line and its source.
 :::
 
-The library's second law, from the first chapter, is this plate: every capability has a floor that needs nothing, and a model sharpens it when one is present. An organisation whose model is withdrawn, corrupted or forbidden keeps its agent. It loses the reading of free words, which Part IV measures, and nothing else.
+The agent, named Awa, gives the price. Under `why:` it gives the fact, with its file, its line and its source: the owner wrote that this price comes from the price board. The word `knowledge` after `step:` means that the answer was found in the facts.
 
-## Who can speak to it
+So an organisation whose model is withdrawn, damaged or forbidden keeps its agent. It loses the reading of sentences in free words, which chapter 15 showed. Without its speech model, the agent also stops hearing a voice. And it keeps every answer that comes from a fact.
 
-The agent can be reached in three ways, and each is closed by default.
+## Three things to hold
 
-At the command line, by whoever sits at the machine. That is every plate of this book.
+What does an organisation hold, when it has Aicha? Three things, and a fourth when its folder names a model: the file of that model. The folder of the market names none.
 
-Through a chat page, which the program serves itself when asked. It listens on the machine's own address, the one no other machine can reach, and for one conversation at a time. The page is given a word when it opens, and a request without that word is refused. So is a request for another address, and a request from another page: a second page open in the same browser cannot make the agent write.
+| The piece | What it is | Its size |
+|---|---|---|
+| The runtime | One file, which runs any program written in the language Haro. It is the Haro runtime, in its version {{n:runtime.version}}. | {{n:runtime.bytes}} bytes, which is {{n:runtime.megabytes}} megabytes: a little more than six |
+| The program | One file of text, of {{n:program.lines}} lines. It is the whole of Aicha. | {{n:program.bytes}} bytes |
+| The folder | The text files of the organisation. The folder of the market has eleven of them. | A few thousand bytes |
 
-By a product, another program of the organisation. The organisation sets a key, in a variable of the machine and never in a file, and a key under twenty-four characters is refused. A product that presents the key may ask who the agent is and ask a question. It starts no act. A request that comes from a page in a browser is refused there too, because a page is not a product.
+To move an agent to another computer, the organisation copies these three things. Nothing is installed, nothing is registered with another company, and no secret word from another company is needed to start. The copy answers the same questions with the same sentences, when the files of the models are copied too.
 
-The transcripts are the last piece. Every exchange is appended to a text file of the folder, with its hour and its step. No one else holds a copy, because no copy is sent.
+Does every piece pass my test? The program and the folder pass all of it: the organisation holds them, reads them and moves them. The runtime passes two parts of it: the organisation holds it, and moves it. It cannot read it as a text, and the exercise at the end of this chapter says why.
+
+## Who can speak to the agent
+
+The agent can be reached in three ways, and each one is closed unless the organisation opens it. Three words first. An address is a number by which programs find a computer, and one address is reserved: only the programs of the same computer can use it. A request is a message that asks a program for something. And a key is a long secret word, which a program shows to be accepted.
+
+| The way | Who can use it | What protects it |
+|---|---|---|
+| The command window, in which commands are typed | The person who sits at the computer. Every run of this book is made in this way. | The computer itself |
+| The chat page | A person, in a web browser on the same computer. The program gives this page itself, when it is started with the command `serve`. | The program waits for requests only on the computer's own address. The page receives a secret word when it opens, and a request without this word is refused. A page of another website, open in the same browser, could send questions to the agent without the person knowing: such a request is refused too. |
+| A program of the organisation | Another program, such as the website of the organisation, which holds a key | The organisation puts the key in a value that the computer keeps for its programs, and never in a file, because a file would be copied with the folder. A key of less than twenty-four characters is refused. |
+
+A program that presents the key can do two things: ask who the agent is, and ask a question. It begins no act, so nothing is written at the request of a program. Chapter 18 gave that rule.
+
+One more piece belongs to the organisation: the record of the exchanges. The agent adds every question and every answer to a text file of the folder, with the hour and the word after `step:`. Nobody else has a copy, because no copy is sent.
 
 ## What changes the agent
 
-An agent of the AI industry changes when its provider updates the model. An organisation learns of it when the answers shift.
+An agent that is bought as a service changes when the company that sells it changes the model. The organisation learns it when the answers are different.
 
-This agent changes when a file changes, and only then. A fact is added: the answers that rest on it change, and the compilation of chapter 7 says whether the golden questions still hold. A new version of the program is a new file, which the organisation installs on the day it chooses, after running the same golden questions on it. Between two changes of a file, the agent is the same on every morning.
+Aicha changes when a file changes, and only then.
 
-That sameness is the plainest form of sovereignty, and the least discussed. An organisation that cannot say what its agent will answer tomorrow does not own it, wherever the machine stands.
+| What changes | What follows |
+|---|---|
+| A fact is added to the knowledge | The answers that use this fact change. The check of chapter 7 says whether the prepared questions still receive their written answers. |
+| A new version of the program arrives | It is a new file. The organisation copies it in the place of the old one on the day that it chooses, after it has asked the same prepared questions. |
+| No file changes | The agent gives the same answers every morning. |
+
+That last row is the simplest form of sovereignty, and people speak about it the least. An organisation that cannot say what its agent will answer tomorrow does not own that agent, wherever the computer stands.
 
 ## What I chose not to do
 
-**I refused the activation.** The program asks no one's permission to start. No licence is checked against another machine, and no account exists.
+**I refused the activation.** Activation is the moment when a program asks the computer of its seller for permission to start. Aicha asks nobody for permission, and no account exists.
 
-**I refused the model fetched at run time.** A program that downloads its model has a supplier who can change it or withhold it. The model is a file the organisation placed, under a digest the organisation recorded.
+**I refused a model that is fetched while the program runs.** A program that downloads its model has a supplier, who can change the model or keep it back. Here the model is a file that the organisation placed, with a digest that the organisation recorded.
 
-**I refused the report home.** The program sends nothing: no count of questions, no error, no version. What an organisation wants to know of its agent is in the transcripts, on its disk.
+**I refused the report to the author.** The program sends nothing: no count of questions, no error, no version. What an organisation wants to know about its agent is in the record of the exchanges, on its own disk.
 
-**I refused the open door for products.** A product needs the organisation's key, gets answers and no acts, and is refused when it comes from a browser. Each of the three was a line to write, and a fault to plant in chapter 31.
+**I refused a way in that is open to any program.** A program needs the key of the organisation. It receives answers, and it begins no act. And a request that comes from a page of a browser is refused, because a page is not a program of the organisation.
 
 ## The tests behind this chapter
 
-The page and the service are held by the two guards that start the agent as a server on the machine's own address: a request without the page's word, a request for another address, a request from another page, a key that is missing, wrong or too short, an act asked by a product. The model's absence is held by the guard of the model: a folder that names a model the machine lacks is accepted, says so, and answers.
+A guard is a small program that tests Aicha. Two guards start the agent as a server, which is a program that waits for requests, on the computer's own address. They try each wrong request: a request without the word of the page, a request for another address, a request from another page, a key that is missing, wrong or too short, and an act that a program asks for. Another guard tests the absent model: a folder that names a model which the computer does not have is accepted, says so, and answers.
 
-The deliberate faults open each door: the page is given at every address, a request from another page is answered, a product's line may start an act, the product's key is printed when the service starts. Each was noticed.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are four of them, each in its own broken copy.
 
-The plates of this page were run against the program at commit {{n:pin.short}}, on a machine with no model.
+1. In the first copy, the page is given at every address of the computer.
+2. In the second copy, a request from another page is answered.
+3. In the third copy, a sentence sent by a program can begin an act.
+4. In the fourth copy, the key is printed on the screen when the agent starts for a program.
+
+A guard noticed each one.
 
 ## Where the usual way is better
 
-The AI industry is ahead in capability. Its largest models write, summarise and reason across any subject. The agent of this chapter answers on one organisation, from what the organisation wrote.
+The usual way does three things better.
 
-The AI industry is ahead in operations. A service is patched, scaled and watched by its provider. Here the organisation copies a file when it wants a new version.
+| | The usual way | Aicha |
+|---|---|---|
+| What the agent can do | The largest models write, summarise and reason about any subject. | The agent answers about one organisation, from what the organisation wrote. |
+| The daily work | The company that sells the service repairs it, enlarges it and watches it. | The organisation copies a file when it wants a new version. |
+| Access from anywhere | A service answers on any device, in any place. | The agent answers at its computer. Access from other computers is designed and not built: chapter 20 presents it. |
 
-The AI industry is ahead in reach. A service answers from any device, anywhere. This agent answers at its machine, and reaching it from elsewhere is a declaration the last chapter left to be written.
+And here is where Aicha does more.
 
-Aicha is ahead in the bill: a question costs what the machine costs to stay on. It is ahead in the border, which nothing crosses. It is ahead in tomorrow: the same files give the same answers. And it is ahead in the exit, since an organisation that stops using the program still holds its knowledge, in text that needs no program to be read.
+| | Aicha |
+|---|---|
+| The cost | A question costs what the computer costs while it is switched on. |
+| The border | Nothing leaves the computer. |
+| Tomorrow | The same files give the same answers. |
+| Leaving | An organisation that stops using the program keeps its knowledge, as text that needs no program to be read. |
 
 ## What is built, what is designed
 
-The agent is a runtime, a program and a folder, reached by three doors that are each closed by default, and it answers with or without a model. Delivering the runtime and the program as one file under the organisation's own name is designed. So are a folder signed by its owner and a product's key declared with what that product may ask.
+The agent is a runtime, a program and a folder. It is reached in three ways, each one closed unless the organisation opens it, and it answers with or without an AI model.
+
+Three things are designed, which means that their plan is written and that they are not built. The first is the runtime and the program delivered as one file, which carries the name of the organisation. The second is a folder marked by its owner, so that any later change is seen. The third is the key of a program that uses the agent, declared in the folder with what that program may ask.
 
 ## Try it yourself
 
-Write the inventory of the market's agent as an organisation would hold it: every file, in three groups. What the organisation wrote. What the agent wrote. What came from outside the organisation.
+Write the list of everything that makes the agent of the market, as an organisation would hold it. Put each file in one of three groups: what the organisation wrote, what the agent wrote, and what came from outside the organisation. Write your three groups before you read mine.
 
-The first group is the ten entries of chapter 3's table that belong to the owner. The second is the memory and the transcripts. The third has two lines: the runtime and the program. Now mark, beside each line of the third group, who could change it without the organisation knowing. If your answer is "nobody", say what makes it so: a file changes only when someone copies a new one over it.
+| The group | What it contains |
+|---|---|
+| What the organisation wrote | The files of the folder that the owner writes: the knowledge, the documents, the words that people use, the file of the agent, its acts, its prepared questions |
+| What the agent wrote | The memory, which keeps what people told it, and the record of the exchanges |
+| What came from outside | Two files: the runtime and the program. A folder that names a model has a third: the file of that model. |
 
-Then the unfinished part, and it is the honest end of this chapter. Two lines in your third group came from me. An organisation that takes this agent trusts those two files as it trusts any program it runs, and it can read one of them, the program, from its first line to its last. The runtime it holds as a file it can keep and copy. Rebuilding that one from its sources is the work of Haro's own project, and it is what the Softanza site means by "read, build and move". Of the pieces of this agent, the runtime is the one an organisation takes as built, and I would rather say so than leave it uncounted.
+Now take the third group. Beside each of its two files, write who could change it without the organisation knowing. If your answer is "nobody", say why. Here is mine: nobody outside the organisation. The program reaches no other computer, so a file changes only when a person of the organisation copies a new file in its place.
 
-The next part turns from what the agent is to how it is made: the practice I call Wise Coding, and a day spent building an agent.
+One thing must be said: the organisation cannot read the runtime as it reads the program. The two files of the third group come from outside the organisation: from the authors of Haro and of Aicha. The program is a text, and the organisation can read it from its first line to its last. The runtime is not a text that a person can read: its authors made it from their own texts, with a tool. The organisation holds it as a file that it can keep and copy. To make the runtime again from those texts is the work of the people who make Haro.
+
+The next part goes from what the agent is to how it is made: the practice that I call Wise Coding, and one day spent building an agent.

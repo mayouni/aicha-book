@@ -5,116 +5,245 @@ number: 20
 title: The declared stack
 subject: declared stack
 stage:
-  built: "five declarations around one agent, each judged by its own program on 29 November 2026: the program in Haro, the machine in Harobanda, the chat page in Zayn, the site and this book in Prosa, the first part of this book in Minwel; what three of those verdicts changed"
-  designed: "the box built from its declaration and started with an agent in it; the chat page served to the other machines of an organisation through a declared network; the person at the page proven to the organisation"
-  next: "one organisation running its agent on its declared box, with the five verdicts kept beside the folder"
+  built: "four declarations around one agent, each judged by its own program: the computer in Harobanda, the chat page in Zayn, the site and this book in Prosa, the first part of this book in Minwel; the language of the program, Haro; a page that has an act and no way to take it back is refused"
+  designed: "the computer built from its declaration and started with an agent in it; the chat page given to the other computers of an organisation through a declared network; a way for the organisation to know for certain which person is writing at the page"
+  next: "one organisation that runs its agent on its declared computer, with the verdicts kept beside the folder"
 status: draft
 research: research/ch20.md
 ---
 
-The declared stack is what stands around an agent of this book: a language, a machine, a law of interfaces, a law of text and a law of instruction, each written as data and each judged by a program. In this chapter I go round the five. For each I show the declaration and its verdict, as given on one day. Three verdicts were refusals, and I say what each refusal changed: in the agent, in the site, in this book.
+The declared stack is everything that stands around Aicha, the AI agent of this book, when each part is written in a file, called a declaration, and checked by a program, called a checker. Programmers call stack the layers on which a program rests: the language in which it is written, the computer on which it runs, its screens. In this chapter I go round five layers: the computer, the screens, the published texts, the lessons and the language. Two of the five are words about the agent: the pages of its site, and the chapters that teach it, such as this book. For the computer and the screens, I show the declaration itself. For four layers, I show the command that checks and the answer of the checker. And twice I change a copy, to show you a refusal.
 
 ## What is usually done
 
-The AI industry secures an agent from outside. The agent runs in a container, a network policy limits what it reaches, a gateway watches its calls, and a filter reads what it says. Its interface is reviewed by designers, its texts by editors, and the review lives in documents and in meetings. Each layer is a product or a practice, and what holds them together is the team.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. This industry places protections around an agent, so that the agent does no harm. It has four usual means.
+
+| The means | What it does |
+|---|---|
+| A container | A closed space of software in which the agent runs |
+| Network rules | A list of the places that the agent may reach |
+| A gateway | A program that watches each request of the agent |
+| A filter | A program that reads what the agent says |
+
+The screens of the agent are reviewed by designers, and its texts by editors. These reviews are kept in documents, and they are made in meetings. Each layer is a product or a habit, and the team is what holds them together.
 
 ## The principle of this chapter
 
 **Each layer around the agent, the language it is written in, the machine it runs on, its screens, its texts and its lessons, is declared as data and judged by a program before it runs; what a layer does not declare, it does not have.**
 
-On 29 November 2026 I wrote the five names in one sentence, as typed: "security is better governed since Aicha and all it's AI agents can be hosted on Harobanda, the decalred machine, writen in Haro, the declared languge, and verified by Zayn if they touch UI, Prosa to write text in a mastered style and Minwel to convey meaning always in didactic way!" The library's note on agents gives the reason behind all five: "We will not build safe agents. We will build a safe world, and let ordinary agents loose inside it."
+To declare is to write in a file what a thing is and what it may do. Data is information kept in a file, apart from the program that uses it. And the last words of the principle are the important ones: a computer that does not declare a network has no network.
 
-## The language: Haro
+## The computer: Harobanda
 
-The program of this book is one file written in Haro, the foundational language of the Softanza family. A world is declared in Haro, a court made from that declaration judges every sentence, and a refusal is named. The runtime that runs the program is one file, of {{n:runtime.megabytes}} megabytes.
+I begin with the computer, because its declaration is the easiest to read. Harobanda is a tool that describes a whole computer in one file. The computer of this chapter is a virtual one: a computer made of software, which runs inside a real computer. The file calls it a box.
 
-For the agent, that means three things an organisation can check. The program is text, {{n:program.lines}} lines of it, and can be read. It needs nothing installed beside its runtime. And every guard of chapter 31 is itself a Haro program that calls the agent's own functions.
-
-## The machine: Harobanda
-
-Harobanda declares a whole machine in one file. Here is the box for one agent.
-
-```file house/aicha_box.machine
+```file machine/aicha_box.machine
 ```
 
-Read it as a list of grants. The machine is granted a file system, with the reason: the agent reads its folder and writes its memory and its transcripts. It is granted inference, the right to run a model, with its reason. It mounts one disk, which holds the folder. It runs one service, the agent in conversation, within 2,048 mebibytes of memory and two cores at most.
+You do not need every word of this file. Read it as five blocks. Each block ends with the word `RATIONALE`, followed by the reason for the block, written by the person who declared it.
 
-Now read what is not there. The file has no network block. In Harobanda, a network that is not declared does not exist: no address is configured and nothing listens. The sentence "nothing leaves this box" is a property of the declaration, checked by a program, and the last line of the file says so in its own rationale.
+| The block | What it declares |
+|---|---|
+| `MACHINE` | The computer: a common type of processor, with Linux. Linux is a common operating system, which is the basic program of a computer. |
+| `CAPABILITY filesystem` | The right to read and to write files. `GRANT yes` gives it: the agent reads its folder, and writes there what people told it. |
+| `CAPABILITY inference` | The right to make an AI model work. `GRANT yes` gives it. The reason in the file says, in other words: the model that passed the folder's test works here, when the program read nothing in a sentence. |
+| `MOUNT folder` | One disk, which holds the folder of the agent |
+| `SERVICE aicha` | The one program that runs: the agent in conversation. It receives 2,048 megabytes of the computer's working memory at most, and a limited share of the processor. |
 
-Harobanda's checker judged the file on 29 November 2026, in one line: "judged, no refusal". Its second command prints the plan it would build.
+Now read what is not in the file. It has no block for a network. In Harobanda, a network that is not declared does not exist: no other computer can find this one, and no program in it waits for a message from outside. So the sentence "nothing leaves this box" is a property of the declaration, and a program can verify it.
 
-```file house/aicha_box.plan.txt
+I ask Harobanda's checker to read the file. A checker is a program that reads a declaration, and accepts it or refuses it.
+
+```
+> harb check machine/aicha_box.machine
+machine aicha_box -- hosted / x86_64 / kernel linux -- 1 service(s), 2 capabilities, 1 mount(s), 0 pin(s), 0 network(s), 0 peer(s) -- judged, no refusal
 ```
 
-## The interface: Zayn
+The answer is one line. It counts what the file declares: one service, two capabilities, which are the two rights, and one disk. The other counts, at zero, are for things that this file does not use. It says "0 network(s)": no network. And it ends with the verdict: "judged, no refusal".
 
-Zayn is the family's law for interfaces. A declaration says what a person is doing on a page and what each control promises, and a verifier holds it to numbered rules before anything is drawn. The agent's chat page was declared on 29 November 2026. Here is the part of the declaration that covers an act.
+A second command prints the plan of the computer that would be built.
+
+```file machine/aicha_box.plan.txt
+```
+
+The plan says the same things in the order in which the computer would do them: it attaches the disk, it gives the two rights, and it starts the agent. The words "within 2048 MiB" and "at most 200% of a core" are the two limits of the service. MiB is a unit close to the megabyte. A processor has several cores, which are its units of computation, and 200% of a core means two of them.
+
+One thing must be said plainly. The checker accepted the declaration. Building the computer from it, and starting it with an agent inside, is designed, which means that its plan is written and that it is not built.
+
+## Five layers, five tools
+
+The computer is one of five layers. Each has a tool of the Softanza project, with a name of its own. Softanza is a library, which is a collection of ready-made pieces of program, and chapter 4 presented it with the tools that surround it.
+
+| The layer | The tool | What is declared | What judges it |
+|---|---|---|---|
+| The computer | Harobanda | A whole computer, in one file | A checker |
+| The screens | Zayn | What a person does on a page, and what each control promises | A verifier |
+| The published texts | Prosa | The style of an organisation, for the pages that it publishes | A court |
+| The lessons | Minwel | The readers of a lesson, and what they will be able to do | A court |
+| The language of the program | Haro | The program itself: one file of text | The runtime, which is the small program that runs it |
+
+Checker, verifier and court are three names for the same thing: a program that reads a declaration, and accepts it or refuses it.
+
+## The screens: Zayn
+
+Zayn is the tool for screens. A declaration says what a person does on a page, and what each control promises. A control is a button, or any place where the person acts. A verifier compares the declaration with numbered rules, before anything is drawn.
+
+Aicha has a chat page, which chapter 24 shows. Here is the part of its declaration that concerns an act. An act is something that the agent does for the organisation, such as noting a price. Chapter 18 showed that an act waits for the yes of a person, and that the word "undo" takes back what a yes wrote.
 
 ```file page/chat.zayn 46-62
 ```
 
-The control that answers the agent's summary promises to be `reversible`: what it changes can be taken back. `ALWAYS_REACHABLE` lists what the person can always get to, and it lists `UNDO`.
+| The words | What they say |
+|---|---|
+| `INTERACTION answer_the_summary` | The moment when the person answers the sentence that the agent said back |
+| `SATISFIES [UNDERSTAND, CONFIRM, ACT]` | What the person does at this moment: understand, confirm, act |
+| `ALWAYS_REACHABLE [CANCEL, UNDO]` | What the person can always do: cancel, and take back |
+| `ROLE reversible` | The promise of this moment: what it changes can be taken back |
+| `ACTOR person` | Who answers: a person |
+| `INTENT_FLOW act` | The whole act, with its three steps |
 
-It did not, at first. The first declaration was honest about the page as it was: an act with a yes, a no and a change, and no way back after the yes. The verifier refused it, in these words: "An act declares no way back: SATISFIES holds ACT, ALWAYS_REACHABLE lacks UNDO." It cited its Rule 79, which the law calls the Undo Covenant.
+I ask Zayn's verifier to read this file.
 
-The finding was true of the agent, and of more than the page. Every act of every folder in this book is declared `reversible`, and a fact written on a yes could only be written over. The declaration of the act and the behaviour of the program disagreed, and nothing in the agent's own guards said so. A law written for interfaces found it.
+```
+> zayn check page/chat.zayn
+clean — 1 file(s), 0 violations at level 2 against Zayn v3.17
+```
 
-So the way back was built the same day: the undo of chapter 18, with its own yes. The page offers it after each act. The declaration now says what the page does, and the verifier's answer is one line: clean, at level 2, against version 3.17 of the law.
+The verifier found nothing against its rules. The level, here 2, says how strict the check is. Now, what does it say when a page has an act and no way to take it back? I removed the word `UNDO` from the first block of a copy of the file, and I asked again.
 
-## The text: Prosa
+```
+> zayn check chat_no_undo.zayn
+chat_no_undo.zayn:49  error  MISSING_UNDO  answer_the_summary
+    An act declares no way back: SATISFIES holds ACT, ALWAYS_REACHABLE lacks UNDO.
+    Rule 79 · The Undo Covenant · Article IV · the right to reverse
 
-Prosa is the family's law for written text. A style is declared, and a court refuses every sentence the declaration forbids, by name. The pages of the Aicha site and the chapters of this book are each bound to the style of their organisation by a declaration.
+1 error(s), 0 warning(s) across 1 file(s) at level 2
+```
 
-The site's first verdict was a list of errors of three kinds. Titles ran over the six words the organisation allows. A statement stood twice in the opening lines of a page. And one page used a word that the organisation's list of confusions flags for its nearness to another. Each was reworded, and the verdict now holds no error and no warning.
+Read the answer. The first line gives the place, line 49 of the copy, and the name of the error: `MISSING_UNDO`. The second line says what is wrong: the page has an act, and the person cannot reach a way back. The third line names the rule that was broken, rule 79, which Zayn calls the Undo Covenant. A covenant is a solemn promise.
 
-This book's first verdict was two warnings, both hedges, phrases that soften a claim: one in chapter 5, one in chapter 18. Both sentences were made to say what they meant.
+This rule about screens is the reason for the word "undo" of chapter 18. An agent whose acts are declared reversible must give a way back, and the verifier of its page requires one. A rule that was written for screens protects the agent itself.
 
-## The instruction: Minwel
+## The published texts: Prosa
 
-Minwel is the family's law for anything that teaches. A lesson declares its audience, what it teaches and what the learner will be able to do, and a court holds it to thirty-seven rules taken from what is known of learning.
+Prosa is the tool for the texts that an organisation publishes. The organisation declares its style: the words that it refuses, the length of a title, the length of a sentence. A court refuses each sentence that breaks the declaration, and it names the rule that was broken.
 
-I declared the first part of this book: three chapters as three units, with what each defines, demonstrates and asks. The first verdict named real gaps. Five of the nine objectives had no exercise in which the reader produces an answer unaided. Seven were never practised again in a later chapter. The chapters told and showed, and asked too little.
+The pages of the Aicha site are tied to such a declaration, and so are the chapters of this book. Here are three rules of that style, as examples.
 
-Six exercises were added, and you met them at the ends of chapters 1, 2 and 3: a chain to predict, a sentence of your own on the principle, three steps to name before reading, the four lacks recalled and linked, the entries of the folder set against them, a question put to the smallest folder. The court now passes twenty of its twenty-one mechanical rules, and the last is excused by name, with its reason: one objective returns in chapter 7, outside the part that was declared.
+| The rule | What the court refuses |
+|---|---|
+| A title has six words at most | A longer title |
+| A statement is said once in the first lines of a page | The same statement said twice |
+| A claim is stated at its true size | A phrase that softens a claim, such as `kind of` |
 
-The court ends its report with a sentence I leave as it stands: "trial: none recorded. Nothing here says the artefact teaches." It is right. Whether these chapters teach is for readers to show.
+When a sentence contains the phrase `kind of`, the court answers with these words: "State the claim at its true size." Here is its verdict on the pages of the Aicha site.
+
+```
+> prosa check site/site.proz
+0 error(s), 0 warning(s) across 16 file(s) at level 4
+```
+
+The court read sixteen files of the site, and it found no error and no warning. In this book, it finds no error.
+
+## The lessons: Minwel
+
+Minwel is the tool for anything that teaches. A lesson declares its readers, what it teaches, and what the learner will be able to do afterwards. A court compares the lesson with rules that come from what is known about learning. Here is one of them: each thing that a lesson promises must have an exercise in which the learner produces an answer alone.
+
+Part I of this book is declared in this way: three chapters as three lessons. The exercises at the ends of chapters 1, 2 and 3 answer this court. You met them: a chain of facts to predict, a sentence of your own about the principle, three steps to name before you read.
+
+Here are three lines of the court's report on Part I.
+
+```
+> minwel check book.minwel
+  judged mechanically: 21 of 21 rules: 20 passed, 0 passed in part, 0 violated, 1 excused
+  trial: none recorded. Nothing here says the artefact teaches.
+0 error(s), 0 warning(s), 1 excused
+```
+
+The first line counts the rules that a program can verify: 21, of which 20 passed. One rule is excused: the declaration sets it aside for one place, and it gives the reason.
+
+Read the second line with care. A trial is a test with real learners, and the artefact is the lesson. The court says that no such test is recorded, and that nothing in its report shows that these chapters teach. It is right. A court can verify that an exercise exists. Whether a chapter teaches, only readers can show.
+
+## The language: Haro
+
+The last layer is under all the others. Haro is the programming language in which Aicha is written.
+
+| | In Haro |
+|---|---|
+| The program | One file of text, of {{n:program.lines}} lines, which a programmer can read |
+| The runtime | One file of {{n:runtime.megabytes}} megabytes, which runs the program |
+| What must be installed | Nothing else |
+| The tests of the agent | Each of them is itself a program in Haro, and chapter 31 presents them |
+
+This chapter shows no verdict for this layer, because each command printed in this book was run by the Haro runtime.
 
 ## What I chose not to do
 
-**I refused security as a wrapper.** A container around an agent that can reach anything is a wall around an open door. The box declares what the agent is granted, and the agent's own file declares what it does.
+**I refused protection from the outside alone.** A container closes the agent in, and it does not say what the agent may do. The declared computer says what the agent receives, and the file of the agent says what the agent does.
 
-**I refused the review that leaves no rule.** A remark on a page, a title or an exercise corrects one case. Each of the three refusals of this chapter came from a rule that will be applied to the next page as well.
+**I refused the review that leaves no rule.** A remark on one page, one title or one exercise corrects one case. Each refusal of this chapter comes from a rule, and the rule is applied to the next page too.
 
-**I refused the excuse with no reason.** Where a rule is set aside, the declaration names the rule, the place and the reason, and the court prints the excuse in every report. An excuse that excuses nothing is itself refused.
+**I refused the exception with no reason.** When a rule is set aside, the declaration names the rule, the place and the reason, and the court prints the exception in every report. An exception that excuses nothing is itself refused.
 
-**I refused to pass a verdict I did not like.** The first three verdicts of this chapter were refusals of my own work, on the day it was meant to be finished. Each is told here as it was given.
+**I refused to hide a verdict.** The report of Minwel's court says that nothing shows that these chapters teach, and this chapter prints that sentence.
 
 ## The tests behind this chapter
 
-This chapter is its own court: five programs, five verdicts, one day. Harobanda's checker: judged, no refusal. Zayn's verifier, in two implementations: clean on the chat page and on the site's menu. Prosa's court: no error and no warning on the site and on the chapters of this book. Minwel's court: twenty of twenty-one mechanical rules on Part I, one place excused. The agent's own guards and faults are the subject of chapter 31.
+This chapter is tested by the four programs that it presents. Here are their verdicts on 30 November 2026.
 
-The files of this page were read from the program's repository at commit {{n:pin.short}}.
+| The program | What it judged | Its verdict |
+|---|---|---|
+| Harobanda's checker | The file of the computer | "judged, no refusal" |
+| Zayn's verifier | The chat page | "clean", with 0 violations |
+| Prosa's court | The Aicha site, and this book | No error |
+| Minwel's court | Part I of this book | 20 rules passed of 21, and one excused |
+
+The tests of the agent itself are the subject of chapter 31.
 
 ## Where the usual way is better
 
-The AI industry is ahead in running things. Its containers, its orchestration and its networks carry the world's services today, with years of hardening. The box of this chapter is a declaration that a checker accepts.
+The usual way does three things better.
 
-The AI industry is ahead in certification. Its platforms carry attestations that auditors know how to read. A verdict of this family is read by whoever reads the rule.
+| | The usual way | Aicha |
+|---|---|---|
+| Running at a large size | Its containers and its networks carry very large services today, after years of use. | The computer of this chapter is a declaration that a checker accepts. |
+| Certificates | An outside examiner gives a large company a document that its customers trust. | No such document exists for these verdicts. A verdict means something only to a person who has read the rule. |
+| What a program cannot see | Designers test a page with real people. | The chat page was judged as a declaration. What a person feels in front of it, only a person can say. |
 
-The AI industry is ahead in what a court cannot see. Zayn's own site says it of testing with people: "Nothing replaces it. No instrument here perceives for a person." The chat page was judged as a declaration. A person at the page judges the rest.
+And here is where Aicha does more.
 
-Aicha is ahead in the form: the same three words at every layer, declared, judged, refused. It is ahead in the moment, which is before anything runs. And it is ahead in what a refusal does: three of this chapter's five verdicts changed the thing they judged.
+| | Aicha |
+|---|---|
+| One form | The same three words at every layer: declared, judged, refused |
+| The moment | Before anything runs |
+| The reach of a rule | A rule about screens requires that the agent itself can take back an act. |
 
 ## What is built, what is designed
 
-Five declarations stand around the agent, and each was judged on 29 November 2026. Building the box from its declaration and starting it with an agent inside is designed. So is a declared network through which the other machines of an organisation reach the chat page, and the proof of who is at the page.
+Four declarations stand around the agent, and a program judged each of them. The language of the program is the fifth layer.
+
+Three things are designed, which means that their plan is written and that they are not built. The first is the computer, built from its declaration and started with an agent inside. The second is a declared network, through which the other computers of an organisation reach the chat page. The third is a way for the organisation to know for certain which person is writing at the page.
 
 ## Try it yourself
 
-Go back to the machine's file and find the grant of inference. Suppose an organisation wants an agent with no model at all, whatever its folder says. Which line changes, and to what?
+Go back to the file of the computer, and find the right named `inference`. Suppose that an organisation wants an agent with no AI model at all, whatever its folder says. Before you read on, say which line you would change.
 
-One word: the grant becomes a refusal. The folder may still name a model. On a machine that does not grant inference, the model stays a file on the disk, and you know from chapter 3 what the agent then says of it: it answers without it. Two declarations, the folder's and the machine's, and the stricter one holds.
+The line is `GRANT yes`, under `CAPABILITY inference`: it becomes `GRANT no`. I changed it on a copy of the file, and I asked the checker.
 
-Now the unfinished part. The service of this box talks with the person at the box. An organisation will want the chat page on the desks of ten people, and that needs a network in the file: which machines, which port, and nothing else. Write the three things you would want that block to say, and the one thing you would want it to be unable to say. I have not written that block. It is the next declaration of this chapter, and it will be judged before it is trusted.
+```
+> harb check box_no_inference.machine
+machine (line 24): aicha needs inference, which is declared and refused (GRANT no)
+```
 
-The next chapter counts what an organisation owns at the end: the files, the bytes, and the things nobody can take away.
+The checker refused my copy, and it is right. Look at line 24 of the file, in its last block. The service says `NEEDS [filesystem, inference]`: it asks for a right that the computer no longer gives. I removed `inference` from that line, and I asked again.
+
+```
+> harb check box_no_inference.machine
+machine aicha_box -- hosted / x86_64 / kernel linux -- 1 service(s), 2 capabilities, 1 mount(s), 0 pin(s), 0 network(s), 0 peer(s) -- judged, no refusal
+```
+
+So the change is two lines, and the checker did not let me forget the second one. What happens then to a folder that names a model? On a computer that does not give this right, the model stays a file on the disk. The agent answers without it, as chapter 15 showed. There are two declarations, the folder's and the computer's, and the stricter one wins.
+
+The last exercise has no answer in this book. The service of this computer talks with the person who sits in front of it. An organisation will want the chat page on the desks of ten people, and that needs a block for a network in the file. Such a block would name the computers that may reach the page, and the one door by which they reach it. Write the three things that you would want this block to say, and the one thing that it must never be able to say. My own answer to the second question is: "any computer".
+
+The next chapter counts what an organisation holds at the end: the files, their sizes, and the things that nobody can take away.
