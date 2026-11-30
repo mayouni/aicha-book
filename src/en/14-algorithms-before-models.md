@@ -5,52 +5,30 @@ number: 14
 title: Algorithms before models
 subject: algorithms
 stage:
-  built: "the classic methods that do the agent's work, each exact: a hash table for the index, the longest match for a name, a breadth-first walk for a law, a check of uniqueness, a count of shared words for a near name and for a passage, a weighted count for the head, an exact test for the court, a digest for a model's file"
-  designed: "an agent that calls the planner, the optimiser and the classic learners of the Softanza library, each as a step with its own reason"
-  next: "an organisation whose agent plans a week of deliveries from its knowledge, and shows the plan's reason as it shows a fact's line"
+  built: "the nine exact methods that do the agent's work: an index that finds a key immediately, the longest group of words for a name, a walk from node to node for a law, a count for a contradiction, shared words for a close name and for a passage, points for the choice of a folder, an exact computation of chance for the admission of a model, a mark computed from every byte of a model's file"
+  designed: "an agent that calls the larger methods of the Softanza library, a planner, an optimiser and methods that learn from tables of numbers, each as a step that gives its reason"
+  next: "an organisation whose agent plans a week of deliveries from its knowledge, and shows the reason for the plan as it shows the line of a fact"
 status: draft
 research: research/ch14.md
 ---
 
-Algorithms, the classic ones that a student meets in a first course, have done almost all the work of this book so far. In this chapter I name them. They are the engines of this agent. For each I say what the agent uses it for, which chapter shows it, and why an exact method stands in a place where the AI industry would put something learned. The three chapters that follow take what is left: the one learned step, the court that admits it, and the count that chooses among several folders. Then I look past the program, at the larger methods that the Softanza library holds and that an agent of this kind is designed to call.
+Algorithms do almost all the work of Aicha, the AI agent of this book. An algorithm is a method that a program follows step by step, and that gives the same result each time. The algorithms of this chapter are old and well known: a student of programming meets them in a first course. In this chapter I show three of them at work on one question, and then I name the nine that Aicha uses. For each one I say what the agent does with it, and which chapter shows it. Then I look beyond this program, at the larger methods of Softanza, a library of ready-made pieces of program. I end with a question for which you name the methods yourself.
 
 ## What is usually done
 
-The AI industry's attention is on models. A task that a system must do is first tried on a large model with a prompt, and often stays there: sorting requests, extracting a date, choosing a tool, checking an answer. Methods that were textbook material twenty years ago, a search of a graph, a linear programme, a decision tree, are used less often than they were for exactly the problems they solve, because a prompt is quicker to write.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. What it learned is kept as a long list of numbers, and no rule can be read in them. The attention of this industry is on models. When a system must do a task, the task is first given to a large model with a prompt: a text that tells the model what to do. Often the task stays there. In this way a model sorts requests, finds a date in a letter, chooses which program to start, or verifies an answer.
+
+Many of these tasks have an exact method, which a first course of computing teaches: a search for a path, the computation of the best plan, a series of yes-or-no questions that leads to a decision. A prompt is quicker to write, so the model often does the task in the place of the method.
 
 ## The principle of this chapter
 
-**The engines of this agent are exact methods: where one exists for a step, the agent uses it, and a model is kept for the steps where none does.**
+**The engines of this agent are exact methods: where an exact method exists for a step, the agent uses it, and it uses an AI model only for the steps that have none.**
 
-The doctrine of 13 July 2026, quoted in the first chapter, names the ingredients: intelligence "is KNOWLEDGE + search + optimization + learning + rules + NEW KNOWLEDGE", "running locally, explaining itself, costing nothing". And the library's note on the needs of its intelligence states the division of work in one sentence: "The deterministic core of each area stays the answer; the model explains, chooses and drafts."
+Two words of this sentence need a line each. I call engine a method that computes a part of an answer. And a method is exact when it gives the right result every time, and that result is the same at every run. The opposite of an exact method is a learned one: no person wrote its rule, and its numbers come from examples, as in an AI model.
 
-## The methods at work
+## One question, three methods
 
-| What the agent does | The method | Shown in |
-|---|---|---|
-| finds a name, an edge, a law, a source | a hash table: a key leads to its bucket | chapter 8 |
-| reads a name in a question | the longest run of words that is a key | chapters 8 and 12 |
-| derives along a law | a walk over the graph, breadth first, that remembers where it stood | chapters 6 and 8 |
-| refuses a contradiction | a count of the edges that leave one node under one relation | chapter 6 |
-| offers a near name | whole words shared between the question and a name | chapter 2 |
-| chooses a passage | a count of the question's words in each passage and its title | chapter 10 |
-| routes a line among folders | a weighted count for each folder, and the largest | chapter 17 |
-| admits a model | an exact tail of the binomial distribution: the sign test | chapter 16 |
-| pins a model's file | a digest of every byte of the file | chapter 21 |
-
-Nine lines, and not one learned number in them. Each method is in any textbook, each fits in a page of the program, and each gives the same result on every run.
-
-Three properties follow, and they are the reason for the order in this chapter's title.
-
-The first is the proof. A walk leaves the edges it crossed. A count leaves its terms. Every method of the table can show its work, and the agent prints it: the `why` of an answer, the head line of a routing, the gains and losses of a court.
-
-The second is the cost. The index takes {{n:index.insertions}} keys in {{n:index.milliseconds}} milliseconds. A knowledge of {{n:graph.huge.facts}} facts is compiled in {{n:graph.huge.judge.seconds}} seconds. The head read {{n:head.questions}} questions against six folders in {{n:head.milliseconds}} milliseconds. The one learned step of the agent costs {{n:court.seconds.a.line}} seconds a line.
-
-The third is the failure. The failure of an exact method can be stated. The walk does not join two relations. The plural rule does not know "bakeries". The passage rule gave an answer beside the question in chapter 9. Each of those was shown in this book on a plate, with the rule that caused it, because each can be shown.
-
-## One node, read by three methods
-
-Here is one node of the depot's graph.
+This chapter uses another folder of the book: a depot that sells building materials. It has a paint shelf, a cement bay and a wall of tools, and its agent is named Awa. Its knowledge is a graph, as chapter 8 showed: every name is a point, called a node, and every fact is a line between two nodes, called an edge. I ask the program for the node of cement.
 
 ::: plate The node of cement
 ```aicha
@@ -66,7 +44,11 @@ exit: 0
 In words: The program shows the node of cement in the depot's graph: three edges leave it and one reaches it, each with its line.
 :::
 
-The hash table found the node from its name. Now a question about it.
+Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, `aicha`, then the command `graph`, which shows one node, then the place of the depot's folder, and the name that I ask for. The second line counts the graph of the depot: 18 nodes and 20 edges, with 8 relations, of which 3 have a law. The word "compiles" means that the knowledge was checked, and then built into a graph. The third line says that cement is node 10. Then come its four edges: three leave it, and one reaches it, from the cement bay. Each edge is a fact, with its file and its line. One of them also has a source: the owner wrote that the price of cement comes from the price board. The last line, `exit: 0`, is a number for a program that uses Aicha: 0 means that all went well.
+
+How did the program find this node among eighteen? It did not read the eighteen names one after the other. It keeps a list in which it looks up a word, called its index. The word that is looked up is called a key: here, the name "cement". The method behind the index is the first method of this chapter, and its usual name is the hash table. The program computes a number from the letters of the key, and that number gives the place where the node is kept. So one computation finds the node, among eighteen names or among a hundred thousand.
+
+Now I ask a question about the same name.
 
 ::: plate The same node, asked about
 ```aicha
@@ -85,58 +67,138 @@ exit: 0
 In words: The depot's agent is asked about cement. It gives the four facts at that node, in the order the file wrote them.
 :::
 
-The longest match read "cement" in the question. The index gave the edges that leave the node and those that reach it, and a merge put the two lists back in the order of the file: line 17, then 21, 23 and 25. Three small methods, and the answer is the node itself, said in sentences.
+The command is now `ask`, which asks one question. The second line gives the name of the agent, Awa, and its subject, the depot. The line `Q:` repeats the question, and the line `A:` is the answer: the four facts of the node, said as four sentences. The lines under `why:` give each fact with its line. The word `knowledge` after `step:` means that the answer was found in the facts. And `exit: 0` says again that all went well: the agent answered.
 
-The unique law is the third reading. `costs` is unique in the depot's ontology, so the check of chapter 6 counted the edges that leave node 10 under that relation, found one, and let the folder pass.
+Three methods are behind this answer. Here they are, in the order of time.
 
-## Past the program
+**Before any question, a count.** When the folder was checked, the program applied the law `unique` of the relation `costs`, which chapter 6 presented: a product has one price. It counted the edges that leave node 10 with `costs`. It found one, and it accepted the folder. With two prices for cement, it would have refused the folder.
 
-The table above is what this program holds. The doctrine asks for more: search, optimisation, learning. The Softanza library holds them, as modules of its own, and the same July document says with what: classic learners to perceive, a planner and an optimiser to decide, rules to react, "WITHOUT any LLM".
+**When the question arrived, the longest match.** The program took each group of words of the question, and asked its index whether the group is a name. It kept the longest group that is one. Here the name is one word, "cement". The depot also has a name "the cement bay". In a question about the cement bay, the program keeps these three words together, and it does not count "cement" as a second name.
 
-Take the organisation named at the head of this chapter: a depot that must plan a week of deliveries. Its knowledge holds the clients, the days, the loads. The question "which client on which day?" has no fact for an answer and needs no model either. It is an optimisation, a problem with an exact method, and the library's optimiser returns a plan with the reason for each choice.
+**Then, the hash table again.** The index gave the four edges of the node, and the program put them in the order of the file: line 17, then 21, 23 and 25.
 
-An agent that calls that optimiser would answer as this one answers a question on a price: a result, and under it the reason. The step would have a name of its own. And nothing in the order of chapter 15 would change: the exact steps first, and a model last.
+## The nine methods of Aicha
 
-That agent is designed. What is built is the place for it: a folder already declares what an agent may do, one file for each act, and a new step is a new file of that folder.
+Here are all the exact methods of the program. They are its algorithms, and the engines of the agent. You have just seen three of them: rows 1, 2 and 4 of this table.
+
+| What the agent does | How, in plain words | The usual name | Chapter |
+|---|---|---|---|
+| It finds a name, a fact, a law or a source | A number computed from the letters of a key gives the place where the key is kept | Hash table | 8 |
+| It reads a name in a question | It keeps the longest group of words that is a name | Longest match | 8 and 12 |
+| It applies a law | It walks from node to node along the edges, the nearest nodes first, and it remembers the nodes that it visited | Breadth-first search, which this book calls a walk | 6 and 8 |
+| It refuses a contradiction | It counts the edges that leave one node with one relation | A count | 6 |
+| It proposes a close name | When it did not read a word of the question, it looks for the names that contain this word | Shared words | 2 and 12 |
+| It chooses a passage of a document | It counts the words of the question in each passage and in its title | A count | 9 and 10 |
+| It chooses a folder among several | Each folder receives points for what it reads in the question, and the largest total is chosen | A weighted count | 17 |
+| It tests an AI model before the agent may use it | It counts the prepared sentences that the model reads better and worse than the program alone, and it computes exactly how often luck alone gives such a result | The sign test | 16 |
+| It verifies the file of an AI model | It computes a mark from every byte of the file, and compares it with the mark that was written. A byte is the smallest piece of a file: change one, and the mark changes. | A digest | 21 |
+
+The table has nine rows, and no row contains a number learned from examples. Each method is in any textbook of programming. Each one takes less than a page of the program. And each one gives the same result every time.
+
+## What an exact method gives
+
+An exact method gives three things that a learned one does not give.
+
+**A proof.** The walk of row 3 keeps the list of the edges that it followed, and a count keeps the things that it counted. So every method of the table can show its work, and the agent prints it. You have seen the lines under `why:`. Chapter 17 prints the points of each folder. And chapter 16 prints, for a model, the sentences that it read better than the program alone, and those that it read worse.
+
+**A small cost.** Here are four measures, taken on {{n:measures.day}} on {{n:measures.machine}}.
+
+| What was measured | The time |
+|---|---|
+| {{n:index.insertions}} keys put into the index | {{n:index.milliseconds}} milliseconds |
+| A knowledge file of {{n:graph.huge.facts}} facts, checked and built into a graph | {{n:graph.huge.judge.seconds}} seconds |
+| {{n:head.questions}} questions, each one sent to one folder among six | {{n:head.milliseconds}} milliseconds for all of them |
+| One question read by the small AI model of chapter 15 | {{n:court.seconds.a.line}} seconds |
+
+The last row is the one step of Aicha that is not an exact method. It takes more than a second for a single question.
+
+**A failure that can be explained.** When an exact method fails, the reason is stated in one sentence. The walk follows one relation only: it did not answer "Who runs the stall that sells ginger?", which needs two, and chapter 8 showed it. The rule for plurals does not know "bakeries": chapter 12 showed it. The rule for passages quoted a passage that did not answer "When is the market shut?": chapter 9 showed it. This book printed each of these failures, with the rule that caused it. The failure of a model cannot be printed in this way: a model prints no reason with its answer.
+
+## Beyond this program
+
+Aicha is one program, and it contains the nine methods of the table. Chapter 4 presented Softanza: a library, which is a collection of ready-made pieces of program. Softanza contains larger methods. Most of them are exact, like those of the table. Some search for a path. Some compute the best choice within limits, such as the size of a lorry or the hours of a day: this is called optimisation. Some build a plan. A few others learn a rule from tables of numbers: they are learned methods of a small and old kind, with no AI model that reads or writes text.
+
+Take the depot. It must plan its deliveries of the week: which client, on which day, with which load. No fact of its knowledge answers that question, and no AI model is needed for it either. It is a problem of optimisation, and optimisation has exact methods. Softanza has an optimiser for such problems. I do not show it at work here, because this book runs Aicha only.
+
+An agent that calls this optimiser would answer as Aicha answers a question about a price: a result, and under it the reason. The step would have its own word after `step:`. And the order of the steps would not change: the exact methods first, and an AI model last.
+
+That agent is designed, which means that its plan is written and that it is not built. One part of it exists today. A folder already declares each act that its agent may do, in one file for each act, as Part V shows. An act is something that the agent does for the organisation. A new step would be a new file of that kind.
 
 ## What I chose not to do
 
-**I refused a model for a step that has a method.** Finding a name, following a chain, counting a tie: each has an exact answer, and a model's answer to the same question is the same answer most of the time.
+**I refused an AI model for a step that has an exact method.** Finding a name, following a chain of facts, counting the edges of a node: each of these has one right result. A model gives that result most of the time, and an exact method gives it every time.
 
-**I refused the method nobody can explain to the owner.** Each line of the table can be told to a shop's owner in two sentences. A method that needs a specialist to say why it chose is a model by another name.
+**I refused a method that cannot be explained to the owner.** The owner is the person of the organisation who writes the folder. Each row of the table can be explained to the owner of a shop in two sentences. A method that needs a specialist to say why it chose is, for the owner, the same thing as a model.
 
-**I refused to tune by hand what a court can decide.** The head's weights, three for a name and two for a relation, were set once and are held by the measure of chapter 17. A change to them is judged by that measure and by nothing else.
+**I refused a number that no measure verifies.** When several folders can answer, a name counts three points and a relation two, because a name says more than a relation about the folder where a question belongs. Chapter 17 prints these points with every choice, and it measures the result on every question that the owners of the folders prepared.
 
-**I refused the word "simple" as an apology.** A hash table and a walk are simple. They are also the reason every answer of this book has a line number under it.
+**I refused to treat a simple method as a weak one.** A hash table and a walk are simple. They are also the reason why every answer of this book has the number of a line under it.
 
 ## The tests behind this chapter
 
-Each method of the table has its assertions in the guard of its chapter, and its deliberate faults: the index loses its keys when it grows, a run of words inside a longer run is counted as a second find, a walk takes an edge that reaches a node for one that leaves it, the court upholds on gains alone. Chapter 31 gives the whole list and its result.
+A guard is a small program that tests Aicha. Each method of the table is tested by the guard of its own chapter.
 
-The plates of this page were run against the program at commit {{n:pin.short}}, and the figures are those of {{n:measures.day}}.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are four of them, each in its own broken copy.
+
+1. In the first copy, the index loses keys when it grows.
+2. In the second copy, a group of words inside a longer name is counted as a second name.
+3. In the third copy, a walk takes an edge that reaches a node where it should take an edge that leaves it.
+4. In the fourth copy, an AI model is accepted for the sentences that it reads better, and the sentences that it reads worse are not counted.
+
+A guard noticed each one. Chapter 31 gives the whole list of the deliberate faults.
 
 ## Where the usual way is better
 
-The AI industry is ahead in learning from data. A learner finds a pattern in ten thousand records that no person wrote down. Every method of this chapter applies what a person wrote.
+The usual way does three things better.
 
-The AI industry is ahead in problems with no exact method: reading a sentence, writing one, recognising a voice. The agent has a model for the first, the owner's sentences for the second, and chapter 24 for the third.
+| | The usual way | Aicha |
+|---|---|---|
+| Learning from data | A method that learns finds, in ten thousand records, a rule that no person wrote down. | Every method of this chapter applies what a person wrote. |
+| Tasks that have no exact method | A model reads a sentence in any wording, writes a sentence, and recognises a voice. | Aicha uses a small model for the first task and the owner's sentences for the second. Chapter 24 shows the third. |
+| Size | Some systems are built for search or for optimisation alone, on many computers. | The methods of the table work on one computer. |
 
-The AI industry is ahead in scale of optimisation and of search, in systems built for them alone.
+And here is where Aicha does more.
 
-Aicha is ahead in the fit: each step has the smallest method that does it exactly. It is ahead in the proof each method leaves. And it is ahead in what an organisation must understand to trust its agent, which is nine lines of a table.
+| | Aicha |
+|---|---|
+| The right size | Each step has the smallest method that does it exactly. |
+| The proof | Each method keeps what it did, and the agent prints it. |
+| What the organisation must understand | The nine rows of one table. |
 
 ## What is built, what is designed
 
-The agent's steps are exact methods, and one of them admits a learned one under a court. An agent that calls the library's planner, optimiser and learners is designed, each call a declared step with its reason.
+The nine methods are built, and every answer of this book comes from them. One of them, the test of chapter 16, decides whether the one learned step may be used.
+
+One thing is designed, which means that its plan is written and that it is not built: an agent that calls the planner, the optimiser and the learning methods of Softanza, each as a declared step that gives its reason.
 
 ## Try it yourself
 
-Take the table and one question, put to the depot's folder: "Who keeps the paint shelf?" Write, in order, the methods that run from the moment the line arrives to the moment the answer is printed.
+Take the table of the nine methods, and one question for the depot: "Who keeps the paint shelf?" Before you read the answer, write the methods that work, in their order, from the moment the question arrives to the moment the answer is printed.
 
-The longest match and the hash table run first: the folder looks for its names and its relations in the line. One more lookup gives the edge. No walk, since `keeps` bears no law. No model, since a fact answered.
+::: plate For you: a question, and the methods behind its answer
+```aicha
+> aicha ask samples/depot "Who keeps the paint shelf?"
+Awa · depot
+Q: Who keeps the paint shelf?
+A: Salif keeps the paint shelf.
+why:
+  - salif | keeps | the paint shelf   (knowledge/depot.zknw, line 12)
+step: knowledge
+exit: 0
+```
+In words: The depot's agent is asked who keeps the paint shelf. It answers that Salif keeps it, with the fact and its line.
+:::
 
-Now change the line to "who looks after the paint shelf". What is left for an exact method to do? The depot's own reading finds the name and no relation, and the texts give nothing. Here, and only here, stands the one learned step of this agent: on a machine that holds the depot's model, the model is asked one closed question. One learned step, after the exact ones, and the table tells you which is which.
+Here is the order.
 
-The unfinished part is the tenth line of the table. Write it for an organisation you know: a step that its agent would need, with an exact method that nobody would call intelligence, a schedule, a route, a total. That line is where this program stops and the library's larger methods begin.
+1. The longest match finds the name "the paint shelf" and the relation `keeps` in the question.
+2. The hash table gives the node of the paint shelf.
+3. The hash table gives the edge that reaches this node with `keeps`, and the agent says it.
 
-The next chapter comes to that one learned step: a small AI model, asked last, one closed question.
+No walk was needed, because `keeps` has no law. For the same reason, the count of row 4 had nothing to verify when the folder was checked. And no model was asked, because a fact answered.
+
+Now change the question to "who looks after the paint shelf". The program finds the name. It finds no relation, because the depot's owner did not list the words "looks after". And the depot has no documents to quote. What remains for an exact method to do? Nothing. Here, and only here, the one learned step of Aicha can work: a small AI model receives one question, with a list of possible answers. The next chapter shows it.
+
+The last exercise has no answer in this book. Write a tenth row of the table for an organisation that you know: a step that its agent would need, with an exact method that nobody would call intelligence, such as a timetable, a route or a total.
+
+The next chapter presents that one learned step: a small AI model, asked last, with one question and a list of possible answers.

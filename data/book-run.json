@@ -1,7 +1,7 @@
 {
   "run": {
     "date": "30 November 2026",
-    "stamp": "2026-11-30 17:15 UTC+01:00",
+    "stamp": "2026-11-30 20:41 UTC+01:00",
     "aicha": {
       "commit": "a89b647c231205fbab7178353cbea2a3cb99a15c",
       "short": "a89b647"
@@ -532,12 +532,18 @@
           "command": "aicha ask samples/depot \"Tell me about cement\"",
           "verdict": "kept",
           "exit": 0
+        },
+        {
+          "hash": "f6efcb6a09d6",
+          "command": "aicha ask samples/depot \"Who keeps the paint shelf?\"",
+          "verdict": "kept",
+          "exit": 0
         }
       ],
-      "runnable": 2,
-      "kept": 2,
+      "runnable": 3,
+      "kept": 3,
       "ran": "30 November 2026",
-      "stamp": "2026-11-30 13:07 UTC+01:00"
+      "stamp": "2026-11-30 17:42 UTC+01:00"
     },
     "en/15-the-model-comes-last": {
       "blocks": [
@@ -566,16 +572,22 @@
           "exit": 0
         },
         {
+          "hash": "9c33c9adcd86",
+          "command": "aicha ask samples/depot \"is the cement any good\"",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
           "hash": "014d312ee94b",
           "command": "aicha ask samples/depot \"tell me a story about paint\"",
           "verdict": "kept",
           "exit": 1
         }
       ],
-      "runnable": 5,
-      "kept": 5,
+      "runnable": 6,
+      "kept": 6,
       "ran": "30 November 2026",
-      "stamp": "2026-11-30 13:07 UTC+01:00"
+      "stamp": "2026-11-30 17:42 UTC+01:00"
     },
     "en/16-the-court-of-a-folder": {
       "blocks": [

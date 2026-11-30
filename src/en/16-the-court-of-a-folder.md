@@ -5,39 +5,63 @@ number: 16
 title: The court that admits a model
 subject: court
 stage:
-  built: "a court for the model a folder names: the folder's own lines of free words, each with what it means; the program alone and the program with the model heard on every line; an exact test on the lines only one of them reads; a verdict kept in the folder, bound to that model and to those lines"
-  designed: "a court that sits again by itself when the lines or the model change; a second verdict on lines written by someone who did not write the first"
-  next: "the court of an organisation, on a hundred lines its people said, with as many lines that mean nothing as lines that mean something"
+  built: "a test of the model that a folder names, which the program calls a court: the folder's own sentences in free words, each with its meaning; the program alone and the program with the model heard on every sentence; an exact computation of chance on the sentences where the two differ; a verdict kept in the folder, tied to that model and to those sentences"
+  designed: "a court that runs again by itself when the sentences or the model change; a second verdict on sentences written by another person than the first"
+  next: "the court of one organisation, on a hundred sentences that its people said, with as many sentences that mean nothing as sentences that mean something"
 status: draft
 research: research/ch16.md
 ---
 
-The court of a folder decides whether the agent may ask the model that its folder names. In this chapter I show its three parts: the lines it hears, the test it applies, and the verdict it writes. I run it on the depot. I say what the verdict is bound to, and what makes it fall. I give the figures of a second sitting on lines the first had never seen, and I end on two verdicts for you to compute.
+The court is the test that decides whether Aicha, the AI agent of this book, may ask the AI model that its folder names. The program gives this test the name of a court because it hears two sides, the program alone and the program with the model, and writes a verdict, which is the decision of a court. In this chapter I show its three parts: the sentences that it hears, the count that it makes, and the verdict that it writes. I run it on the depot of the two chapters before. I say what the verdict is tied to, and what cancels it. I give the result of a second court, on sentences that the first had never heard. I end with two verdicts for you to compute.
 
 ## What is usually done
 
-The AI industry chooses a model by its rank on public test sets, and then by trying it. To judge the answers of an agent in large numbers, it often asks a second, larger model to score them. Where it compares two versions, it runs both on live traffic and reads the difference. A small set of an organisation's own lines, with a test that says whether a difference could be chance, is rare.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. This industry chooses a model in three usual ways.
+
+| The usual way | What it is |
+|---|---|
+| The public rank | Models are compared on public lists of questions, and a team takes a model that stands high in the list. |
+| A model as the judge | To judge thousands of answers of an agent, a second and larger model gives each answer a score. |
+| Two versions, side by side | Two versions of a system answer real users, and the team compares the results. |
+
+None of these three ways uses the organisation's own sentences, each with its written meaning, and a computation that says whether a difference could be luck.
 
 ## The principle of this chapter
 
 **A model is admitted to a folder by a court: the model is tried on the organisation's own sentences, beside the program working alone, and it is kept only when its gains are too large to be chance.**
 
-The rule is the library's, from its note on governing models, of November 2026: a challenger is upheld "only when its gains g among the n = g + l discordant items are improbable as chance: the exact one-sided sign test". The library's design of its model flow adds who may judge: "No LLM judge."
+No model judges anything in this court. The right meaning of each sentence is written in a file by the owner, who is the person of the organisation that writes the folder. A program compares. At the end, the court says of the model that it is upheld, which means accepted, or that it is refused.
 
-## The lines
+## The sentences
 
-A folder that names a model keeps a file of lines said in free words, each with what it means.
+A folder that names a model keeps a file of sentences in free words: sentences that people say, and that the program does not read by itself. Each sentence is written with its meaning. In this chapter, to read a sentence is to find its meaning, and to read it as written is to find the meaning that the owner wrote. The file is named `intents.txt`, because an intent is what a person means, and the folder keeps it in `goldens/`, the part of the folder for the questions whose right answers the owner wrote in advance. Here are its first two sentences, at the depot.
 
-```file samples/depot/goldens/intents.txt 3-30
+```file samples/depot/goldens/intents.txt 3-6
 ```
 
-Fourteen lines. Each `Q` is something a person says at the depot, in words the program does not read by itself. Each `A` is its meaning, in one of three forms: `ask` and a relation of the knowledge, `do` and an act of the folder, or `none`.
+Each line `Q:` is something that a person says at the depot. Each line `A:` is its meaning. Here the meaning is `ask keeps`: the person asks a question about the relation `keeps`. A relation is the word that links two names in a fact, as in "Salif keeps the paint shelf".
 
-The owner writes this file, and it is the hardest file of the folder to write well. The lines must be what people really say. The meanings must be what the organisation wants understood. And the last two lines matter as much as the first twelve: a line that means nothing the folder holds, where the right reading is to decline.
+A meaning has three possible forms, and here is the second one.
 
-The check holds the file to the folder. A meaning that names a relation the knowledge does not hold, or an act the folder does not declare, is refused.
+```file samples/depot/goldens/intents.txt 21-22
+```
 
-## The sitting
+The meaning is `do count-the-stock`: the person begins an act that the folder declares. An act is something that the agent does for the organisation, and at the depot the one act is to count the stock.
+
+And here are the last two sentences of the file.
+
+```file samples/depot/goldens/intents.txt 27-30
+```
+
+Their meaning is `none`: the sentence means nothing that the folder contains, and the model must name nothing.
+
+The depot's file has fourteen sentences: nine that ask about a relation, three that begin the act, and two that mean nothing. The owner writes this file, and it is the hardest file of the folder to write well. The sentences must be what people really say. The meanings must be what the organisation wants the agent to understand. And the two sentences with `none` are as important as the twelve others.
+
+The program checks this file against the rest of the folder. A meaning that names a relation which the knowledge does not contain, or an act which the folder does not declare, is refused.
+
+## The court at work
+
+The command is `court`, followed by the folder. I run it on a computer that has the model.
 
 ::: plate The court sits on the depot's model
 ```aicha needs=model
@@ -53,94 +77,181 @@ Lines: 14; the reading with no model right on 2; the model right on 14; gained 1
 The model granite-4.0-1b-Q8_0.gguf is upheld. The verdict is in models/court.txt.
 exit: 0
 ```
-In words: The court gives each of the depot's fourteen lines to the model. The model reads all fourteen as written, where the program alone read two. Twelve lines are gained and none lost, a result with one chance in 4,096 of arising by luck, and the model is upheld.
+In words: The court gives each of the depot's fourteen sentences to the model. The model reads all fourteen as written, where the program alone read two. Twelve sentences are gained and none lost, a result with one chance in 4,096 of arising by luck, and the model is upheld.
 :::
 
-Upheld! Read the summary line, figure by figure.
+Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, the command `court`, and the place of the depot's folder. Then the court prints one line for each sentence. I show five of the fourteen, and each line `…` stands for lines that I left out.
 
-The court heard every line twice. Once with the program alone: it read {{n:court.floor.right}} of the fourteen, the two whose right answer is `none`, since it reads nothing in them and says so. Once with the model: {{n:court.model.right}} of fourteen.
+A line begins with `[RIGHT]` when the model gave the meaning that is written in the file. After the sentence comes an arrow, and then the meaning that the model gave. When the model gives another meaning, the line begins with `[WRONG]`, and the written meaning is printed beside it. Here all fourteen lines begin with `[RIGHT]`.
 
-Then it set aside the lines on which the two agree, and counted the others. A line the model reads and the program does not is a gain. A line the program reads and the model spoils is a loss. Twelve gains, no loss.
+The line that begins with `Lines:` is the summary, and I read its numbers one by one.
 
-## The test
+| In the summary | What it means |
+|---|---|
+| `Lines: 14` | The court heard the fourteen sentences. The program calls each sentence a line. |
+| `the reading with no model right on 2` | Without the model, the program gave the written meaning for {{n:court.floor.right}} sentences. |
+| `the model right on 14` | The model gave the written meaning for {{n:court.model.right}} sentences. |
+| `gained 12, lost 0` | On twelve sentences, the model did better than the program alone. On none, it did harm. |
+| `chance 1 in 4096` | A result as good as this would come by luck one time in 4,096. |
 
-The question is whether twelve to nothing could be luck. Suppose the model were worth no more than the program alone. Each line on which they differ would then fall to one side or the other like a coin. Twelve coins all falling on the same side has one chance in 4,096: a half, multiplied by itself twelve times.
+Why is the program alone right on two sentences? Because it reads nothing in any of the fourteen: that is why the owner put them in this file. So it is right on the two sentences whose written meaning is `none`, and on no other.
 
-The court upholds a model when it gained more than it lost and that chance is one in twenty at most. It is an exact count, with no approximation in it, and it has a name in statistics: the sign test.
+The line before the last gives the verdict. It names the file of the model, and it says that the model is upheld. It also says where the verdict is written: in the file `models/court.txt` of the folder. And `exit: 0` means that the command ended well.
 
-Two things about this test are worth more than its arithmetic.
+## Gains and losses
 
-It looks only at the lines where the two differ. A model that reads fourteen lines the program also reads has proved nothing, and the court says so by ignoring them.
+The court hears each sentence twice, once with the program alone and once with the model. Then it counts.
 
-And a loss counts against the model as much as a gain counts for it. A model that reads ten new lines and spoils four that the program read has gained six lines on the page and little in the test. A lost line is the costly one: the organisation had a right answer, and the model took it away.
+| On one sentence | What the court counts |
+|---|---|
+| The model gives the written meaning, and the program alone did not | A gain |
+| The model gives a meaning, and it is not the written one | A loss |
+| Any other case: both are right, or neither finds a meaning | Nothing: this sentence does not separate them |
 
-No model judges anything in this court. The right meaning of each line is written in the file, by the owner. A program compares.
+A loss is the costly case. The model named something, the agent would answer with it, and the person would receive an answer that does not fit their question.
+
+Two things about this count matter more than its arithmetic.
+
+It looks only at the sentences where the two differ. A model that reads fourteen sentences which the program also reads has proved nothing, and the court ignores them.
+
+And a loss counts against the model as much as a gain counts for it. Suppose that a model gains ten sentences and loses four others, so that fourteen sentences differ. The difference is six sentences in its favour, and that looks good. But the computation of the next section gives 1,471 ways of 16,384 for such a result to be luck, which is about one chance in eleven. The court refuses that model.
+
+## Could it be luck?
+
+The depot's model gained twelve sentences and lost none. Could that be luck?
+
+Suppose that the model is useless: it harms as often as it helps. Then each sentence where the two differ is a gain or a loss with equal chance, like a coin that is thrown and that falls on one of its two faces. Twelve coins that all fall on the side of the gain: the chance is one half, multiplied by itself twelve times. That is 1 in 4,096.
+
+When there are losses too, the court counts all the ways in which the coins can fall, and among them the ways that are as good for the model as its result, or better. The exercise at the end of this chapter does that count by hand.
+
+The court upholds a model on two conditions. The model gained more sentences than it lost. And the chance that the result is luck is one in twenty at most. One in twenty is the usual limit in statistics, and the program takes it. Here the chance is far smaller, so the model is upheld.
+
+This computation is exact: it counts the ways in which the coins can fall, and it uses no approximation. Statistics calls it the sign test.
 
 ## The verdict
+
+The court writes its verdict in a file of the folder.
 
 ```file samples/depot/models/court.txt 2-12
 ```
 
-The verdict is a file of the folder, eleven lines long. It names the model, the lines it was heard on, the two scores, the gains, the losses, the chance, the cost of a line, the day, and the word: `upheld`.
+| The line | What it says |
+|---|---|
+| `model` | The file of the model that was tested |
+| `intents` | A mark that the program computed from the text of the file of sentences |
+| `lines` | The number of sentences |
+| `floor right` | The sentences that the program alone read as written. The program calls this result the floor: the level that the model must improve. |
+| `model right` | The sentences that the model read as written |
+| `gained` and `lost` | The gains and the losses |
+| `chance` | The chance that the result is luck |
+| `milliseconds a line` | The time that the model took for one sentence, in thousandths of a second |
+| `date` | The day of the court |
+| `verdict` | `upheld`, or `refused` |
 
-The agent reads this file each time it starts, and the verdict is bound twice.
+The agent reads this file each time it starts, and the verdict is tied to two things.
 
-It is bound to the model. A verdict given on one file does not admit another, even of the same family.
+It is tied to the model. A verdict that was given on one file of a model does not admit another file, even a model of the same family, which is a group of models made by the same company.
 
-And it is bound to the lines. The entry `intents` is a mark computed from the words of the lines file. Change one line, add one, and the mark no longer matches: the verdict falls, and the agent answers without the model until the court has sat again. The check says which of the three states a folder is in: the model is absent from the machine, the model has no verdict for these lines, or the model was upheld.
+And it is tied to the sentences. The mark after `intents` is a number that the program computes from every letter of the file of sentences. Change one sentence, or add one, and the mark no longer agrees. The verdict is then cancelled, and the agent answers without the model until the court has run again.
 
-So a model cannot be slipped into a folder, and the lines cannot be changed under a verdict. Whoever reads the folder reads what was tested, on which day, with what result.
+The command `check`, which examines a folder, says in which of three states the model is.
 
-## A second sitting
+| The state | What the agent does |
+|---|---|
+| The model's file is not on this computer | It answers without the model. |
+| The model has no verdict for these sentences | It answers without the model. |
+| The model was upheld | It asks the model, as the last step. |
 
-Fourteen right of fourteen deserves suspicion, and I had a reason for it. Between the first sitting and this one, the way the program puts its question to the model was changed. At the first sitting the model read {{n:court.first.right}} of the fourteen. The choices were then worded as questions, and it read fourteen. The model was the same. The lines had been looked at while the wording was repaired, and lines that have been looked at are no longer a fair test.
+So a model enters a folder only through this test, and a changed sentence cancels the verdict. A person who reads the folder reads what was tested, on which day, and with what result.
 
-So {{n:court.fresh.lines}} lines were written afterwards, by the same hand, and judged once. The model read {{n:court.fresh.right}} of them. It gained {{n:court.fresh.gained}} lines and lost {{n:court.fresh.lost}}, and the chance of that is {{n:court.fresh.chance}}: about one in ninety, still under one in twenty.
+## A second court, on sentences never heard
 
-That second figure is the one I trust. It has two losses in it, which is what a real model looks like. And it has a bound of its own: the same person wrote both sets of lines.
+Fourteen right answers of fourteen is a result to doubt, and here is why. These fourteen sentences served to prepare the depot's folder: the list of choices that the model receives was corrected while they were being tried. Sentences that served for a repair cannot judge that repair.
+
+So a new list of {{n:court.fresh.lines}} sentences was written afterwards, and the court heard it once. The table gives the result of that one hearing.
+
+| | The list of this chapter | The new list, never heard before |
+|---|---|---|
+| Sentences | {{n:court.lines}} | {{n:court.fresh.lines}} |
+| Read as written by the model | {{n:court.model.right}} | {{n:court.fresh.right}} |
+| Gained | {{n:court.gained}} | {{n:court.fresh.gained}} |
+| Lost | {{n:court.lost}} | {{n:court.fresh.lost}} |
+| The chance of luck | {{n:court.chance}} | {{n:court.fresh.chance}}, about 1 in 90 |
+
+Where does 92 come from? On the new list, thirteen sentences differ: eleven gains and two losses. Thirteen coins can fall in 8,192 ways. In 1 of these ways, no coin is against the model. In 13 ways, one coin is against it. In 78 ways, two coins are against it. That is 1 + 13 + 78 = 92 ways.
+
+The column of the new list is the one that I trust. It has two losses, as a real model has. Its chance of luck is still smaller than one in twenty, so the model is upheld on these sentences too. And it has a limit of its own: the same person wrote the two lists.
+
+The rule is for you as well. When you repair a folder after you looked at its test sentences, write new sentences before you believe the result.
 
 ## What I chose not to do
 
-**I refused the public rank.** A model's place on a test set that no organisation wrote says little about the depot's fourteen lines. The court hears the folder's lines and no others.
+**I refused the public rank.** The place of a model in a public list, which no organisation wrote, says little about the fourteen sentences of the depot. The court hears the sentences of the folder, and no others.
 
-**I refused a model as the judge.** The meaning of each line is written by the owner, and the comparison is a program's.
+**I refused a model as the judge.** The owner writes the meaning of each sentence, and a program compares.
 
-**I refused to uphold on gains alone.** A count of new lines read is the figure a seller quotes. The court counts the losses beside them and asks whether the difference could be chance.
+**I refused to admit a model on its gains alone.** The number of new sentences that a model reads is the number that a seller gives. The court counts the losses beside it, and asks whether the difference could be luck.
 
-**I refused a verdict that travels.** The verdict names its model and marks its lines. It admits nothing else.
+**I refused a verdict that can be carried elsewhere.** The verdict names its model and carries the mark of its sentences. It admits nothing else.
 
 ## The tests behind this chapter
 
-The court is held by the guard of the model, with a stub in the model's place: a verdict given on another model does not count, a verdict given on other lines does not count, a verdict that refuses does not uphold, a line named as something else is counted as a loss. A second guard runs the real court on the real model.
+A guard is a small program that tests Aicha. One guard tests the court on a computer with no model: a small piece of program stands in the place of the model, and answers what the guard chose. It verifies four things: a verdict given on another model does not count, a verdict given on other sentences does not count, a verdict `refused` admits nothing, and a sentence that the model names wrongly is counted as a loss. A second guard runs the real court with the real model.
 
-The deliberate faults break the court itself: it upholds on gains alone, whatever the chance; it writes no verdict; it sits with no model on the machine; the mark of the lines does not follow their words. Each was noticed.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are four of them, each in its own broken copy.
 
-The court of this page sat with {{n:court.model}} on {{n:measures.day}}, on {{n:measures.machine}}.
+1. In the first copy, the court upholds a model on its gains alone, whatever the chance.
+2. In the second copy, the court writes no verdict.
+3. In the third copy, the court runs although the computer has no model.
+4. In the fourth copy, the mark of the sentences does not change when a sentence changes.
+
+A guard noticed each one.
+
+The court of this chapter ran with {{n:court.model}} on {{n:measures.day}}, on {{n:measures.machine}}.
 
 ## Where the usual way is better
 
-The AI industry is ahead in the size of its tests. Its public sets hold thousands of lines, and its live comparisons millions. The depot's court heard fourteen, then sixteen.
+The usual way does three things better.
 
-The AI industry is ahead in what it measures. Fluency, helpfulness, tone: a judge model scores what no written answer could. The court scores one thing, a choice against a written meaning.
+| | The usual way | Aicha |
+|---|---|---|
+| The size of the test | Public lists hold thousands of questions, and comparisons on real users hold millions. | The depot's court heard fourteen sentences, and then sixteen. |
+| What is measured | A model that judges gives a mark for the ease of a text, for its usefulness, for its tone. | The court measures one thing: a choice, compared with a written meaning. |
+| Independence | The public lists are written by people who did not build the system. | The sentences of this chapter were written by the person who wrote the folder. |
 
-The AI industry is ahead in independence. Its test sets are written by people who did not build the system. The lines of this chapter were written at the desk that wrote the program.
+And here is where Aicha does more.
 
-Aicha is ahead in whose test it is: the organisation's own lines. It is ahead in the losses, which are counted. And it is ahead in the binding: the verdict falls when the model or the lines change, without anyone having to remember.
+| | Aicha |
+|---|---|
+| Whose test it is | The organisation's own sentences |
+| The losses | They are counted, beside the gains. |
+| The tie | The verdict is cancelled when the model or the sentences change, and no person has to remember it. |
 
 ## What is built, what is designed
 
-A folder's model is heard on the folder's lines and upheld by an exact test, and the verdict is bound to both. A court that sits again by itself when either changes is designed. So is a second verdict on lines written by someone who did not write the first.
+The court is built: it hears the model of a folder on the folder's own sentences, it admits the model by an exact computation of chance, and its verdict is tied to the model and to the sentences.
+
+Two things are designed, which means that their plan is written and that they are not built. The first is a court that runs again by itself when the model or the sentences change. The second is a second verdict, on sentences written by another person than the first.
 
 ## Try it yourself
 
-Two courts have sat. Compute each verdict before you read mine.
+Two courts have run. Compute each verdict before you read mine. Remember the two conditions: more gains than losses, and a chance of luck of one in twenty at most.
 
-The first model gained five lines and lost one. Six lines differ. For the model to do this well by luck, five or six coins of six must fall its way. There are sixty-four ways for six coins to fall. Six of them have exactly five on one side, and one has all six. Seven in sixty-four: about one in nine. Not upheld.
+**The first model gained five sentences and lost one.** Six sentences differ, so think of six coins. Each coin has two faces, so six coins can fall in 2 × 2 × 2 × 2 × 2 × 2 ways, which is 64. For the model to do this well by luck, five coins or six must fall on its side. With five, one coin is against the model, and that coin can be any of the six: 6 ways.
 
-The second gained eight and lost one. Nine lines differ, and there are 512 ways. Nine of them have eight on the model's side, one has all nine. Ten in 512: about one in fifty. Upheld.
+| | The number of ways |
+|---|---|
+| Six coins can fall in | 64 ways |
+| Exactly five fall on the side of the model in | 6 ways |
+| All six fall on the side of the model in | 1 way |
+| So five or six fall on its side in | 7 ways of 64 |
 
-Now look at what separated them: three more lines. The first model may be exactly as good as the second, and the court could not tell on six lines. A court does not say that a model is bad. It says that six lines are too few to tell, and the remedy is more lines.
+Seven in 64 is about one in nine. One in nine is a larger chance than one in twenty, which is the limit of the court, so the model is not upheld.
 
-That is the unfinished part, and it is the organisation's work. How many lines should the depot's file hold before its verdict means what a manager thinks it means? And how many of them should mean `none`? The depot has two. I have set no minimum in the program, and I think one is owed.
+**The second model gained eight sentences and lost one.** Nine sentences differ, and nine coins can fall in 512 ways: 2 multiplied by itself nine times. Eight fall on the side of the model in 9 ways, because the one coin against it can be any of the nine. All nine fall on its side in 1 way. That is 10 ways of 512: about one in fifty, which is a smaller chance than one in twenty. The model is upheld.
 
-The next chapter leaves the single folder: several bodies of knowledge side by side, and the question of which one a line belongs to.
+Now look at what separated the two models: three more sentences. The first model is perhaps as good as the second, and the court could not know it from six sentences. A court does not say that a model is bad. It says that six sentences are too few to know, and the remedy is to write more sentences.
+
+One question remains, and it belongs to the organisation. How many sentences must the depot's file contain before a manager can rely on its verdict? And how many of them must mean `none`? The depot has two. The program sets no minimum, and the arithmetic above tells you what a small number of sentences can prove.
+
+The next chapter leaves the single folder. An organisation often keeps several folders side by side, and a question must go to the right one.
