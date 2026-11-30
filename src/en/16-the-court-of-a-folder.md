@@ -22,7 +22,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**A model is admitted to a folder by a court, the program's name for a test: the model is tried on the organisation's own sentences, beside the program working alone, and it is kept only when its gains are too large to be chance.**
+**A model is admitted to a folder by a court: the model is tried on the organisation's own sentences, beside the program working alone, and it is kept only when its gains are too large to be chance.**
 
 The rule is the library's, from its note on governing models, of November 2026: a challenger is upheld "only when its gains g among the n = g + l discordant items are improbable as chance: the exact one-sided sign test". The library's design of its model flow adds who may judge: "No LLM judge."
 

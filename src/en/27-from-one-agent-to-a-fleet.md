@@ -24,7 +24,7 @@ This is general knowledge of the field, set down as I hold it and read at no dat
 
 ## The principle
 
-**One agent can be the door of a product to a fleet of agents, and whichever agent proposes an act, a governed actor commits it: a person, or someone that a person entitled.**
+**One agent can be the door of a product to a fleet of agents, and whichever agent proposes an act, a governed actor commits it.**
 
 The Softanza site says the second half in one line, on its way of building systems of agents: the agent proposes, and it does not commit. I take that line whole. To commit is to make a change that stays: a price written, a payment sent, a file deleted. The safety of a fleet is in what stands around its agents. An agent that holds no power to commit can be wrong, or fooled, and the world stays as it was.
 

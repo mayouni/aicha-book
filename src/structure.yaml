@@ -52,7 +52,7 @@ parts:
       - [4, "Aicha, and Softanza around it"]
   - number: 2
     title: The Knowledge
-    says: "An organisation writes what it knows as plain sentences; the program compiles them into a graph, answers from it with the fact, its file and its line, and quotes the organisation's texts whole: this is knowledge engineering."
+    says: "The knowledge of an organisation is written by its own people, as plain sentences; the program compiles them into a graph, answers from it with the fact, its file and its line, and quotes the organisation's texts whole: this is knowledge engineering."
     chapters:
       - [5, Sentences cut in three]
       - [6, Three laws on relations]
