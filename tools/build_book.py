@@ -254,6 +254,23 @@ def check_colours(page):
 
 
 # ============================================================================ the book's own CSS
+def groups(text, parts):
+    """A title made of groups of sense (src/structure.yaml, subtitle_sense), each in a span that stays whole on its line where it
+    fits: the title is on one line where the window has room, and it breaks between two groups, never inside one."""
+    if not parts:
+        return html.escape(text)
+    if " ".join(parts) != text:
+        raise SystemExit("structure.yaml: the groups of subtitle_sense, joined by a space, are not the subtitle")
+    return " ".join(f"<span>{html.escape(s)}</span>" for s in parts)
+
+
+def sentences(text):
+    """A title of several sentences, each in a span that stays whole on its line (the Zayn design system's rule B: a line of
+    a title never holds the end of one sentence and the start of the next)."""
+    parts = re.findall(r"[^.!?]+[.!?]+|[^.!?]+$", text)
+    return " ".join(f"<span>{html.escape(s.strip())}</span>" for s in parts if s.strip())
+
+
 BOOK_CSS = """
 /* ---- from the Refine build's additions (web/build.py EXTRA_CSS), through the Softanza book, colours as variables ---- */
 .ch-lede{font-style:italic;color:var(--soft);font-size:1.04em;line-height:1.55;margin:0 0 1.7em;padding-bottom:1.1em;border-bottom:1px solid var(--rule);}
@@ -454,6 +471,15 @@ body.spine-only .ce-say:not(.is-spine){display:none;}
 .contents-listing .ce-row a.ce-title:hover{text-decoration:underline;}
 .contents-listing .ce-spine{font-family:var(--sans);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--paper);background:var(--ink);border-radius:3px;padding:1px 6px;margin-left:8px;}
 
+/* The last line (the Zayn design system's rule B and its check K11 BALANCE; the author, 30 November 2026, on a subtitle
+   that ended on the word "agents" alone). Balance is on for every block of text, by default, as on Zayn's own pages: the
+   page's text never ends on a short line, a title is balanced, and each sentence of a title of several sentences stays
+   whole. tools/balance_measure.mjs reads every page at six widths after a build. */
+body{text-wrap:pretty;}
+h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.ce-part,.ce-title,.ce-says,.ce-say,.plate-h,th,td,.sl-text,.decision-tag,.ch-nav-btn{text-wrap:balance;}
+.hero-tagline span,.hero-subtitle span{display:inline-block;}
+.nb{white-space:nowrap;}
+
 @media (max-width: 600px) {
   .decision{margin-left:-16px;margin-right:-16px;padding:4px 16px 18px;}
   .plate{margin-left:-10px;margin-right:-10px;padding:12px 8px 10px;}
@@ -576,6 +602,10 @@ def inline(text):
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", text)
     text = re.sub(r"\x00C(\d+)\x00", lambda m: "<code>" + codes[int(m.group(1))] + "</code>", text)
+    # a sign that touches a piece of code stays on its line: the browser may break a line on either side of the box a
+    # piece of code is drawn in, and a full stop then stood alone on the last line of a paragraph
+    text = re.sub(r"([(\u201c]*)(<code>[^<]*</code>)([.,;:!?)\u201d]*)",
+                  lambda m: f'<span class="nb">{m.group(0)}</span>' if m.group(1) or m.group(3) else m.group(0), text)
     # the author's open questions stay visible on the page until answered
     text = re.sub(r"\[AUTHOR:(.*?)\]", r'<span class="author-q">[AUTHOR:\1]</span>', text)
     return text
@@ -1145,8 +1175,8 @@ def render_reader(st, pages, runs, stale_keys):
 <div class="hero-info">
 <p class="hero-series">{html.escape(st["series"])}</p>
 <h1 class="hero-title">{html.escape(st["title"])}</h1>
-<p class="hero-subtitle">{html.escape(st["subtitle"])}</p>
-<p class="hero-tagline">{html.escape(st["tagline"])}</p>
+<p class="hero-subtitle">{groups(st["subtitle"], st.get("subtitle_sense") or [])}</p>
+<p class="hero-tagline">{sentences(st["tagline"])}</p>
 <p class="hero-author">Mansour Ayouni</p>
 {spine_btn}
 <div class="view-mode-toggle" role="group" aria-label="View mode">

@@ -1123,6 +1123,15 @@ body.spine-only .ce-say:not(.is-spine){display:none;}
 .contents-listing .ce-row a.ce-title:hover{text-decoration:underline;}
 .contents-listing .ce-spine{font-family:var(--sans);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--paper);background:var(--ink);border-radius:3px;padding:1px 6px;margin-left:8px;}
 
+/* The last line (the Zayn design system's rule B and its check K11 BALANCE; the author, 30 November 2026, on a subtitle
+   that ended on the word "agents" alone). Balance is on for every block of text, by default, as on Zayn's own pages: the
+   page's text never ends on a short line, a title is balanced, and each sentence of a title of several sentences stays
+   whole. tools/balance_measure.mjs reads every page at six widths after a build. */
+body{text-wrap:pretty;}
+h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.ce-part,.ce-title,.ce-says,.ce-say,.plate-h,th,td,.sl-text,.decision-tag,.ch-nav-btn{text-wrap:balance;}
+.hero-tagline span,.hero-subtitle span{display:inline-block;}
+.nb{white-space:nowrap;}
+
 @media (max-width: 600px) {
   .decision{margin-left:-16px;margin-right:-16px;padding:4px 16px 18px;}
   .plate{margin-left:-10px;margin-right:-10px;padding:12px 8px 10px;}
@@ -1258,8 +1267,8 @@ body.spine-only .ce-say:not(.is-spine){display:none;}
 <div class="hero-info">
 <p class="hero-series">Fourth of the AYOUNI books</p>
 <h1 class="hero-title">Aicha</h1>
-<p class="hero-subtitle">Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents</p>
-<p class="hero-tagline">Write the knowledge. The model proposes. A governed actor commits.</p>
+<p class="hero-subtitle"><span>Programmatic Intelligence and Domain Language Models</span> <span>for governed, sovereign AI agents</span></p>
+<p class="hero-tagline"><span>Write the knowledge.</span> <span>The model proposes.</span> <span>A governed actor commits.</span></p>
 <p class="hero-author">Mansour Ayouni</p>
 <div class="spine-switch" role="group" aria-label="Which chapters to show"><button type="button" class="spine-opt" data-spine="0" aria-pressed="true">Every chapter</button><button type="button" class="spine-opt" data-spine="1" aria-pressed="false">The spine: 6 chapters</button></div>
 <div class="view-mode-toggle" role="group" aria-label="View mode">
@@ -1431,7 +1440,7 @@ body.spine-only .ce-say:not(.is-spine){display:none;}
 <section class="overview-contents">
 <h2>Contents</h2>
 <div class="contents-listing">
-<div class="ce-row is-spine"><span class="ce-num"></span><a class="ce-title" href="#introduction">Introduction · An AI you can answer for</a></div><p class="ce-say">This book shows how an organisation gives itself an AI agent that it can answer for. It is written for the person who decides, the person who designs a product and the person who writes the software, and the introduction sets the scene: one run, the three sentences on the cover, what Aicha is, where to get the program, and the map of the nine parts.</p>
+<div class="ce-row is-spine"><span class="ce-num"></span><a class="ce-title" href="#introduction">Introduction · An AI you can answer for</a></div><p class="ce-say">This book shows how an organisation gives itself an AI agent that it can answer for; its introduction sets the scene for the person who decides, the person who designs a product and the person who writes the software, with one run, the three sentences on the cover, what Aicha is, where to get the program and the map of the nine parts.</p>
 <div class="ce-part">Part I · The Idea</div>
 <p class="ce-says">Programmatic Intelligence computes an answer from what the people of an organisation wrote down, and Aicha is the agent that works this way, with one program and one folder.</p>
 <div class="ce-row is-spine"><span class="ce-num">1</span><a class="ce-title" href="#ch1-what-programmatic-intelligence-is">What Programmatic Intelligence is</a><span class="ce-spine">Spine</span></div><p class="ce-say is-spine">Intelligence is computed from knowledge that a person wrote and a program checked; a model, where there is one, proposes and never decides.</p>
@@ -1601,7 +1610,7 @@ step: knowledge</code></pre>
 <table class="book-table"><thead><tr><th>Part</th><th>What it gives you</th></tr></thead><tbody><tr><td class="one">I · The Idea</td><td>An answer computed from what your own people wrote down, and the agent that carries it.</td></tr><tr><td class="one">II · The Knowledge</td><td>How an organisation writes what it knows, as plain sentences, and how its texts are quoted whole.</td></tr><tr><td class="one">III · The Language</td><td>How the agent learns the words of your organisation.</td></tr><tr><td class="one">IV · The Engines</td><td>What computes an answer: rules first, a small AI model last.</td></tr><tr><td class="one">V · The Governance</td><td>Why the agent does nothing before a person says yes.</td></tr><tr><td class="one">VI · The Craft</td><td>How an agent is built in a day, and how people speak to it.</td></tr><tr><td class="one">VII · The Adoption</td><td>How to take it: on the day you build, and on the day your product runs.</td></tr><tr><td class="one">VIII · The Field</td><td>Where Aicha stands beside the agents that the field builds.</td></tr><tr><td class="one">IX · The Evidence</td><td>What was run and measured, each with its date.</td></tr></tbody></table>
 <p>Parts II to VI build the agent, one piece at a time. Parts VII to IX are for the day you decide to take it: how, beside what, and on what proof.</p>
 <h3 class="subsection-h">How to read it</h3>
-<p>Every command printed in this book was given to the program on the day the book was built, and what you read under it is what the program answered. So read with the program open, and run what you read. The program is one download for a Windows machine, from the Aicha site, at <code>https://mayouni.github.io/aicha-site/</code>. Appendix C lists its commands.</p>
+<p>Every command printed in this book was given to the program on the day the book was built, and what you read under it is what the program answered. So read with the program open, and run what you read. The program is one download for a Windows machine, from the Aicha site, at <span class="nb"><code>https://mayouni.github.io/aicha-site/</code>.</span> Appendix C lists its commands.</p>
 <p>Each chapter ends on something left in your hands. Do it before you turn the page: it is where the chapter becomes yours.</p>
 <p>The first part begins with the idea itself.</p>
 </article>
@@ -1727,7 +1736,7 @@ step: no-fact</code></pre>
 </figure>
 <p>A third refusal, and the most useful to an owner: the name is known, the fact is missing. One sentence of three parts would close it. Which sentence? And who has the right to write it: you, the stall's owner, or the agent itself when the owner says the price aloud? That question is unfinished on purpose, and Part V answers it.</p>
 <p>Two more, before you turn the page.</p>
-<p>The law. The cloth stall is part of the market. Is it part of Zindara Village? Write the facts you expect under <code>why</code>, in the order you expect them.</p>
+<p>The law. The cloth stall is part of the market. Is it part of Zindara Village? Write the facts you expect under <span class="nb"><code>why</code>,</span> in the order you expect them.</p>
 <figure class="plate" id="plate-1-6"><figcaption class="plate-h"><span class="plate-n">Plate 1.6</span><span class="plate-t">For you: a chain to predict</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -1817,7 +1826,7 @@ step: not-mine</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The second half of the sentence is the owner's line, word for word. The step has its own name, <code>not-mine</code>, so that a product reading the answer can tell three refusals apart: the question is outside what the agent knows, the name is known and the fact is missing, or the act is one that its owner excluded. Chapter 19 reads the file where those lines are written.</p>
+<p>The second half of the sentence is the owner's line, word for word. The step has its own name, <span class="nb"><code>not-mine</code>,</span> so that a product reading the answer can tell three refusals apart: the question is outside what the agent knows, the name is known and the fact is missing, or the act is one that its owner excluded. Chapter 19 reads the file where those lines are written.</p>
 <h3 class="subsection-h">The same answer, twice</h3>
 <p>Run any plate of this book again and the answer is the same, to the letter. That is how the book is built: each plate is given to the program when the book is assembled, and a plate whose answer differs stops the build. The first chapter's five plates and this chapter's were answered as printed on the day named under the title.</p>
 <p>The program has nothing that draws at random. The same folder and the same question go through the same steps. Change one sentence of the knowledge and the answers that rest on it change; the others stay. An organisation can keep a list of questions with the answers they must get, and run it every morning. The folders of this book do: they hold 49 such questions, and chapter 11 reads them.</p>
@@ -1871,7 +1880,7 @@ step: knowledge</code></pre>
 </div>
 </figure>
 <p>Both parts were inside. Two facts, two lines, and on the second a source: the market's board. Now replace the second part with "and is it a good stall?", and say what the answer becomes. The program reads the first part and has one word left over. Does it answer the half it knows and print the rest as unread, or does it refuse the whole? Both are defensible. The program answers the half, and prints the word. Whether a critical system should prefer the whole refusal is a decision I have left open, with this plate as its first piece of evidence.</p>
-<p>Now three questions for the market's agent. Before each plate, write the step you expect: <code>outside</code>, <code>no-fact</code>, <code>not-mine</code> or <code>knowledge</code>.</p>
+<p>Now three questions for the market's agent. Before each plate, write the step you expect: <span class="nb"><code>outside</code>,</span> <span class="nb"><code>no-fact</code>,</span> <code>not-mine</code> or <span class="nb"><code>knowledge</code>.</span></p>
 <figure class="plate" id="plate-2-6"><figcaption class="plate-h"><span class="plate-n">Plate 2.6</span><span class="plate-t">For you: a name the knowledge holds</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -1910,8 +1919,8 @@ step: outside</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The second is the one to check. The owner wrote that the agent sells nothing, and you may have expected <code>not-mine</code>. The program read a relation and a name of the knowledge in the question, and the knowledge comes first: it said who sells ginger. The owner's refusals are looked at when no fact answers.</p>
-<p>Last, without looking back: name the four things that a generated answer lacks. Then, for each, find the line of a plate of chapter 1 that supplies it. The address is the line under <code>why</code>. The border is the sentence of a refusal, with its two counts. The repetition is the note under each plate, which says that it was answered as printed. And the place is the file that the reason names.</p>
+<p>The second is the one to check. The owner wrote that the agent sells nothing, and you may have expected <span class="nb"><code>not-mine</code>.</span> The program read a relation and a name of the knowledge in the question, and the knowledge comes first: it said who sells ginger. The owner's refusals are looked at when no fact answers.</p>
+<p>Last, without looking back: name the four things that a generated answer lacks. Then, for each, find the line of a plate of chapter 1 that supplies it. The address is the line under <span class="nb"><code>why</code>.</span> The border is the sentence of a refusal, with its two counts. The repetition is the note under each plate, which says that it was answered as printed. And the place is the file that the reason names.</p>
 <p>The next chapter opens the folder: twelve entries, one program, and the check that accepts or refuses them before a single question is asked.</p>
 </article>
 <article class="chapter-page" id="page-ch3-an-agent-in-one-folder" data-slug="ch3-an-agent-in-one-folder" data-title="An agent in one folder" data-prev="ch2-the-model-that-guesses" data-next="ch4-aicha-and-softanza-around-it">
@@ -1938,7 +1947,7 @@ speaks: en
 refuses:
   - sets no price and takes no order
   - changes nothing in the bakery's records</code></pre></div>
-<p>Nine lines. <code>pia</code> is the version of the format. <code>name</code> names the agent in files, in small letters. <code>kind</code> says which agent this is: <code>pi</code>, for Programmatic Intelligence, an agent that answers from its knowledge. <code>coverage</code> is one sentence on what it answers. <code>reversibility</code> says whether what it does can be undone. <code>speaks</code> names its language. And under <code>refuses</code> stands each thing it does not do, in the owner's words. Chapter 19 reads this file as a contract. Now the check.</p>
+<p>Nine lines. <code>pia</code> is the version of the format. <code>name</code> names the agent in files, in small letters. <code>kind</code> says which agent this is: <span class="nb"><code>pi</code>,</span> for Programmatic Intelligence, an agent that answers from its knowledge. <code>coverage</code> is one sentence on what it answers. <code>reversibility</code> says whether what it does can be undone. <code>speaks</code> names its language. And under <code>refuses</code> stands each thing it does not do, in the owner's words. Chapter 19 reads this file as a contract. Now the check.</p>
 <figure class="plate" id="plate-3-1"><figcaption class="plate-h"><span class="plate-n">Plate 3.1</span><span class="plate-t">The smallest folder, checked</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -1964,7 +1973,7 @@ The folder is accepted.</code></pre>
 </div>
 </figure>
 <p>Accepted. Two entries are there and ten are absent, and absent is a lawful state. An agent with a file and seventeen facts answers questions. Everything else is added when the organisation needs it.</p>
-<p>Take either of the two away and the folder is refused. With no <code>aicha.zpia</code>, the check says: "an agent must say who it is". With no <code>knowledge/</code>, it says: "the agent has nothing to answer from".</p>
+<p>Take either of the two away and the folder is refused. With no <span class="nb"><code>aicha.zpia</code>,</span> the check says: "an agent must say who it is". With no <span class="nb"><code>knowledge/</code>,</span> it says: "the agent has nothing to answer from".</p>
 <h3 class="subsection-h">Twelve entries</h3>
 <p>The market's folder uses ten of the twelve.</p>
 <figure class="plate" id="plate-3-2"><figcaption class="plate-h"><span class="plate-n">Plate 3.2</span><span class="plate-t">A full folder, checked</span></figcaption>
@@ -2025,7 +2034,7 @@ step: hello</code></pre>
 <p><strong>I refused a database for the knowledge.</strong> A fact in a text file can be read by its owner, compared between two days by any tool that compares text, and carried on a key. Chapter 8 shows that this costs nothing in speed: the program compiles the files into a graph when it starts.</p>
 <p><strong>I refused a file the program does not know.</strong> A note left in the folder is refused by name, with the sentence "Move it out." Everything in the folder is something the agent is. A folder where files lie around is a folder nobody can audit.</p>
 <p><strong>I refused the half-loaded agent.</strong> One malformed entry refuses the whole folder, and a refused folder answers no question. An agent that started without its lexicon, or with half its facts, would answer wrongly in a confident voice.</p>
-<p><strong>I refused to let the agent write in the owner's entries.</strong> What the agent learns goes to <code>memory/</code>, with who told it and when. The knowledge the organisation wrote stays as the organisation wrote it.</p>
+<p><strong>I refused to let the agent write in the owner's entries.</strong> What the agent learns goes to <span class="nb"><code>memory/</code>,</span> with who told it and when. The knowledge the organisation wrote stays as the organisation wrote it.</p>
 </section>
 <h3 class="subsection-h">The court</h3>
 <p>The check is held by two guards of its own. One calls the program's judging step on folders built for the purpose, each with one fault, and compares the refusal word for word. The other runs the command as a person does and reads the exit code: 0 for an accepted folder, 2 for a refused one. Together the program's 18 guards make 1054 assertions.</p>
@@ -2066,12 +2075,12 @@ The folder is refused.</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 2</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Four refusals came from the five lines. Did you find all four? A word that is no word of the format. A name with a capital and a space. No coverage. And nothing under <code>refuses</code>: an agent that does not say what it does not do is refused, because an agent with no stated limit is the kind this book is written against.</p>
-<p>Each refusal has three parts: a code, a place, and a sentence that says what to do. Now the unfinished part. Six refusals are left behind the two lines marked <code>…</code>, in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry. A person repairing a folder may want the one that hides others first. Ordering the refusals that way is designed; today their order is the order of the entries, and where to begin is yours to choose.</p>
+<p>Four refusals came from the five lines. Did you find all four? A word that is no word of the format. A name with a capital and a space. No coverage. And nothing under <span class="nb"><code>refuses</code>:</span> an agent that does not say what it does not do is refused, because an agent with no stated limit is the kind this book is written against.</p>
+<p>Each refusal has three parts: a code, a place, and a sentence that says what to do. Now the unfinished part. Six refusals are left behind the two lines marked <span class="nb"><code>…</code>,</span> in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry. A person repairing a folder may want the one that hides others first. Ordering the refusals that way is designed; today their order is the order of the entries, and where to begin is yours to choose.</p>
 <p>Two more exercises close this part.</p>
 <p>The folder. Cover the table of the twelve entries, and take the four things that a generated answer lacks, from chapter 2: an address, a border, a repetition, a place. For each, name the entry of the folder that supplies it, and say who writes that entry.</p>
-<p>The address is <code>knowledge/</code>: each fact is kept with its file and its line. The border is drawn by two entries, <code>knowledge/</code> for what the agent knows and <code>aicha.zpia</code> for what it does not do. The repetition is held by <code>goldens/</code>: the questions and the answers they must get. And the place is the folder itself. The owner writes all four. The agent writes only its memory and its transcripts.</p>
-<p>The smallest folder. It knows a bakery, and its knowledge has no relation <code>runs</code>. Write the step and the unread word you expect for the question below.</p>
+<p>The address is <span class="nb"><code>knowledge/</code>:</span> each fact is kept with its file and its line. The border is drawn by two entries, <code>knowledge/</code> for what the agent knows and <code>aicha.zpia</code> for what it does not do. The repetition is held by <span class="nb"><code>goldens/</code>:</span> the questions and the answers they must get. And the place is the folder itself. The owner writes all four. The agent writes only its memory and its transcripts.</p>
+<p>The smallest folder. It knows a bakery, and its knowledge has no relation <span class="nb"><code>runs</code>.</span> Write the step and the unread word you expect for the question below.</p>
 <figure class="plate" id="plate-3-5"><figcaption class="plate-h"><span class="plate-n">Plate 3.5</span><span class="plate-t">For you: a question the smallest folder cannot read</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2129,7 +2138,7 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Read what came back, line by line. The answer first: millet cake costs 250 francs. Under it, the reason: one fact, in the file <code>bakery.zknw</code>, at line 18, with the source that the bakery's owner wrote beside it. And the last line but one, <code>step: knowledge</code>, says how the answer was made: from a fact, with no AI model.</p>
+<p>Read what came back, line by line. The answer first: millet cake costs 250 francs. Under it, the reason: one fact, in the file <span class="nb"><code>bakery.zknw</code>,</span> at line 18, with the source that the bakery's owner wrote beside it. And the last line but one, <span class="nb"><code>step: knowledge</code>,</span> says how the answer was made: from a fact, with no AI model.</p>
 <p>Now count what you needed. Did you write a line in a programming language? No. Did you install the Softanza library? No. Did the question leave the machine? No.</p>
 <p>That is Aicha alone.</p>
 <p>One detail, so that nothing is hidden. The program is written in Haro, the language of Softanza, and the small runtime that runs it is a piece of Softanza. It comes in the same download, and you never open it. A team that builds its product in Python, in Java or in JavaScript keeps doing so. Aicha is a program beside theirs, and chapter 26 shows the three ways to plug it in.</p>
@@ -2229,11 +2238,11 @@ facts
 
 provenance
     the market | opens-at | 7 in the morning | source | text | the market's board</code></pre></div>
-<p>The first line names the domain: <code>market</code>. That name is the one the agent prints after its own, and the one it gives when a question is outside: "That is outside the 'market' domain". Then come three sections, each opened by its name alone on a line: <code>ontology</code>, <code>facts</code>, <code>provenance</code>. A line that begins with <code>#</code> is a comment. The indentation is for the eye.</p>
+<p>The first line names the domain: <span class="nb"><code>market</code>.</span> That name is the one the agent prints after its own, and the one it gives when a question is outside: "That is outside the 'market' domain". Then come three sections, each opened by its name alone on a line: <span class="nb"><code>ontology</code>,</span> <span class="nb"><code>facts</code>,</span> <span class="nb"><code>provenance</code>.</span> A line that begins with <code>#</code> is a comment. The indentation is for the eye.</p>
 <p>A folder may hold several such files, one for the stalls and one for the prices. The program reads them as one knowledge.</p>
 <h3 class="subsection-h">A fact has three parts</h3>
-<p>A fact is one line under <code>facts</code>: a subject, a relation, an object. <code>fatouma | runs | the spice stall</code>. The subject and the object are names, written as the organisation says them. The relation is a word of the organisation too, with hyphens where it has several words: <code>is-part-of</code>, <code>opens-at</code>.</p>
-<p>The object is sometimes a name of the knowledge and sometimes a value: <code>4000 francs a length</code>, <code>7 in the morning</code>. The program does not tell them apart and does not need to. It keeps what was written.</p>
+<p>A fact is one line under <span class="nb"><code>facts</code>:</span> a subject, a relation, an object. <span class="nb"><code>fatouma | runs | the spice stall</code>.</span> The subject and the object are names, written as the organisation says them. The relation is a word of the organisation too, with hyphens where it has several words: <span class="nb"><code>is-part-of</code>,</span> <span class="nb"><code>opens-at</code>.</span></p>
+<p>The object is sometimes a name of the knowledge and sometimes a value: <span class="nb"><code>4000 francs a length</code>,</span> <span class="nb"><code>7 in the morning</code>.</span> The program does not tell them apart and does not need to. It keeps what was written.</p>
 <p>Now a question that two facts answer.</p>
 <figure class="plate" id="plate-5-1"><figcaption class="plate-h"><span class="plate-n">Plate 5.1</span><span class="plate-t">Two facts for one question</span></figcaption>
 <div class="code-cell shell-cell">
@@ -2253,7 +2262,7 @@ step: knowledge</code></pre>
 <p>Compare each sentence with its fact. The bars are gone, the first letter is a capital, a full stop closes it. Nothing else changed. The agent's sentence is the organisation's sentence, said back. That is why a fact is written as a person would say it: <code>the spice stall | sells | ginger</code> reads aloud.</p>
 <p>A name is found whatever its capitals, and it is said as it was first written. A fact written twice is held once.</p>
 <h3 class="subsection-h">What a thing is</h3>
-<p>One relation has a reading of its own: <code>is-a</code>. It says what a thing is.</p>
+<p>One relation has a reading of its own: <span class="nb"><code>is-a</code>.</span> It says what a thing is.</p>
 <figure class="plate" id="plate-5-2"><figcaption class="plate-h"><span class="plate-n">Plate 5.2</span><span class="plate-t">The relation that says what a thing is</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2290,11 +2299,11 @@ step: knowledge</code></pre>
 </figure>
 <p>Five facts, and in one of them the stall is the object: Fatouma runs it. The program gathered every fact that touches the name, from either side. Chapter 8 shows why that costs one lookup.</p>
 <h3 class="subsection-h">The ontology</h3>
-<p>The first section is short: four lines in the market's file. Each gives a relation and a law. <code>is-part-of | transitive</code>. <code>is-next-to | symmetric</code>. <code>opens-at | unique</code>. <code>costs | unique</code>.</p>
+<p>The first section is short: four lines in the market's file. Each gives a relation and a law. <span class="nb"><code>is-part-of | transitive</code>.</span> <span class="nb"><code>is-next-to | symmetric</code>.</span> <span class="nb"><code>opens-at | unique</code>.</span> <span class="nb"><code>costs | unique</code>.</span></p>
 <p>A law says how a relation behaves, and the program applies it to every fact of that relation. There are three laws and no more. Transitive: what holds from a first name to a second and from the second to a third holds from the first to the third. Symmetric: what holds in one direction holds in the other. Unique: a name bears the relation once.</p>
 <p>In the field, an ontology is a large construction. Here it is a list of relations with one word beside each. A relation with no line in the ontology is a plain relation: it holds where it is written, and nowhere else. <code>runs</code> and <code>sells</code> are plain. The next chapter reads the three laws one by one.</p>
 <h3 class="subsection-h">The provenance</h3>
-<p>The third section says where a fact comes from. A line of it repeats the fact and adds three parts: the word <code>source</code>, a kind, and the source itself.</p>
+<p>The third section says where a fact comes from. A line of it repeats the fact and adds three parts: the word <span class="nb"><code>source</code>,</span> a kind, and the source itself.</p>
 <figure class="plate" id="plate-5-4"><figcaption class="plate-h"><span class="plate-n">Plate 5.4</span><span class="plate-t">A fact with its source</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2368,7 +2377,7 @@ step: knowledge</code></pre>
 <p><strong>A relation bears one of three laws, transitive, symmetric or unique, or none; each law is applied by following the facts one after another, and every derived answer shows the facts it followed.</strong></p>
 <p>The library's architecture of intelligence, in its third law of July 2026, asks it of every verdict: "Every verdict explains itself".</p>
 <h3 class="subsection-h">Transitive: a chain is followed</h3>
-<p><code>is-part-of | transitive</code>. One line in the ontology, and every fact of that relation can now be chained. The first chapter asked whether the bakery is part of the village, and the program went up: bakery, market, village. Here I ask the question from the other end.</p>
+<p><span class="nb"><code>is-part-of | transitive</code>.</span> One line in the ontology, and every fact of that relation can now be chained. The first chapter asked whether the bakery is part of the village, and the program went up: bakery, market, village. Here I ask the question from the other end.</p>
 <figure class="plate" id="plate-6-1"><figcaption class="plate-h"><span class="plate-n">Plate 6.1</span><span class="plate-t">A transitive relation, followed downward</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2390,7 +2399,7 @@ step: knowledge</code></pre>
 <p>That choice is deliberate. A derived sentence printed like a fact would look like one, and the owner would search the file for a line that is not there. The chain is the answer.</p>
 <p>Remove the law from the ontology and the same question gets one fact: the market. The stalls are no longer reached. One word in one line carries that difference.</p>
 <h3 class="subsection-h">Symmetric: read from either side</h3>
-<p><code>is-next-to | symmetric</code>. The file says that the spice stall is next to the bakery. It does not say that the bakery is next to the spice stall.</p>
+<p><span class="nb"><code>is-next-to | symmetric</code>.</span> The file says that the spice stall is next to the bakery. It does not say that the bakery is next to the spice stall.</p>
 <figure class="plate" id="plate-6-2"><figcaption class="plate-h"><span class="plate-n">Plate 6.2</span><span class="plate-t">A symmetric relation, read from its other side</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2424,7 +2433,7 @@ step: knowledge</code></pre>
 </figure>
 <p>The fact is one edge with two ends, and a question may hold either end. That is true of every relation and needs no law. Symmetry says more: that the relation itself holds in both directions, so that the bakery is next to whatever is next to it.</p>
 <h3 class="subsection-h">Unique: one, or a refusal</h3>
-<p><code>costs | unique</code>. A product has one price, the market has one opening hour. The unique law does not help to answer. It forbids. Here are two lines of a shop's file, written to be refused.</p>
+<p><span class="nb"><code>costs | unique</code>.</span> A product has one price, the market has one opening hour. The unique law does not help to answer. It forbids. Here are two lines of a shop's file, written to be refused.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">lessons/unsound/knowledge/shop.zknw · lines 11 to 12</span></div><pre><code>    tea | costs | 500 francs a box
     tea | costs | 550 francs a box</code></pre></div>
 <figure class="plate" id="plate-6-4"><figcaption class="plate-h"><span class="plate-n">Plate 6.4</span><span class="plate-t">A unique relation borne twice</span></figcaption>
@@ -2466,7 +2475,7 @@ step: partial</code></pre>
 <p><strong>I refused to settle a contradiction.</strong> Two prices for one product are refused with both lines. A program that picked the later one would be deciding a fact of the organisation.</p>
 <p><strong>I refused to infer a law from the facts.</strong> If every neighbour in a file happens to be written from both sides, the relation is still plain until the ontology says symmetric. A law is a decision of the owner, and the facts of one morning do not make it.</p>
 <p><strong>I refused the derived fact printed as a fact.</strong> A conclusion is shown as its chain. The file stays the only place where a fact is written.</p>
-<p><strong>I refused a law that applies to nothing, in silence.</strong> A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 7 shows it on the word <code>is-part-off</code>.</p>
+<p><strong>I refused a law that applies to nothing, in silence.</strong> A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 7 shows it on the word <span class="nb"><code>is-part-off</code>.</span></p>
 </section>
 <h3 class="subsection-h">The court</h3>
 <p>The laws are held by the guards of the answering step and of the graph. They ask a transitive question upward and downward, a symmetric question from the unwritten side, and they plant a second edge of a unique relation before and after the first.</p>
@@ -2480,7 +2489,7 @@ step: partial</code></pre>
 <ul class="stage-list"><li><span class="stage s-built">built</span><span>the three laws, transitive, symmetric and unique, each applied by a walk on the graph; a derived answer printed with its chain; a contradiction of the unique law refused with both lines; the runs of this page</span></li><li><span class="stage s-designed">designed</span><span>a fourth law, the unique law read from the object's side: one keeper for each stall</span></li><li><span class="stage s-next">next</span><span>the laws that an organisation at work asks for, taken from its refusals</span></li></ul>
 <p>The three laws are applied, and a contradiction of the unique law refuses the folder. The unique law read from the object's side is designed: one keeper for each stall.</p>
 <h3 class="subsection-h">In your hands</h3>
-<p>The market's file gives a law to four relations and leaves four plain. Go through the plain ones, <code>runs</code>, <code>sells</code>, <code>is-a</code>, <code>closes-on</code>, and decide for each whether it should bear a law. Then read what the program holds.</p>
+<p>The market's file gives a law to four relations and leaves four plain. Go through the plain ones, <span class="nb"><code>runs</code>,</span> <span class="nb"><code>sells</code>,</span> <span class="nb"><code>is-a</code>,</span> <span class="nb"><code>closes-on</code>,</span> and decide for each whether it should bear a law. Then read what the program holds.</p>
 <figure class="plate" id="plate-6-6"><figcaption class="plate-h"><span class="plate-n">Plate 6.6</span><span class="plate-t">For you: the relations and their laws</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2499,7 +2508,7 @@ The knowledge compiles into a graph: 16 nodes, 18 edges, 8 relations, 4 laws.
 </div>
 </figure>
 <p><code>sells</code> stays plain: a stall sells several things. <code>is-a</code> could be transitive if the organisation had kinds of kinds, and here it has none. <code>closes-on</code> is the interesting one. Should it be unique? A market that closes on Friday and on a feast day would then be refused. The law is a statement about the organisation, and only its owner can make it.</p>
-<p>Now <code>runs</code>. You want to say that a stall has one keeper. Write <code>runs | unique</code> and read the law again: it says that Fatouma runs one stall, which is another promise. The promise you wanted reads from the object's side, and the file has no word for it. It is the first candidate for a fourth law, and it is unfinished: I have not decided its name.</p>
+<p>Now <span class="nb"><code>runs</code>.</span> You want to say that a stall has one keeper. Write <code>runs | unique</code> and read the law again: it says that Fatouma runs one stall, which is another promise. The promise you wanted reads from the object's side, and the file has no word for it. It is the first candidate for a fourth law, and it is unfinished: I have not decided its name.</p>
 <p>The next chapter compiles the file: what is checked before the first question, and what each refusal says.</p>
 </article>
 <article class="chapter-page" id="page-ch7-the-knowledge-compiles" data-slug="ch7-the-knowledge-compiles" data-title="The knowledge compiles" data-prev="ch6-three-laws-on-relations" data-next="ch8-the-graph-answers">
@@ -2583,15 +2592,15 @@ The folder is refused.</code></pre>
 </div>
 </figure>
 <p>Four refusals come from the file above. Read them against it.</p>
-<p>Line 14 opens a section called <code>rules</code>. A knowledge file has three sections, and a fourth is refused by name. Before this rule, the program passed over what it did not know, and an owner who had written twenty rules there would have believed them read.</p>
+<p>Line 14 opens a section called <span class="nb"><code>rules</code>.</span> A knowledge file has three sections, and a fourth is refused by name. Before this rule, the program passed over what it did not know, and an owner who had written twenty rules there would have believed them read.</p>
 <p>Line 19 is a source with four parts. A source has six, and the sentence spells them.</p>
 <p>Line 12 gives tea a second price. The unique law of the last chapter refuses it and names line 11.</p>
 <p>Line 18 is a well-formed source for a fact the file does not hold: the price of coffee. The owner meant to write the fact and wrote only where it came from. A source with no fact is refused, and the sentence gives the two repairs.</p>
-<p>Then the notice. Line 5 sets a law on <code>is-part-off</code>, with one letter too many. No fact bears that relation, so the law applies to nothing, and the fact of line 8 is no longer transitive. A notice refuses nothing: an owner may set a law before the first fact that needs it. It says something true that would otherwise be found by a wrong answer, weeks later.</p>
+<p>Then the notice. Line 5 sets a law on <span class="nb"><code>is-part-off</code>,</span> with one letter too many. No fact bears that relation, so the law applies to nothing, and the fact of line 8 is no longer transitive. A notice refuses nothing: an owner may set a law before the first fact that needs it. It says something true that would otherwise be found by a wrong answer, weeks later.</p>
 <h3 class="subsection-h">Entries judged against each other</h3>
 <p>Three refusals of that plate are not about one file. They are about two entries that must agree.</p>
-<p>The lexicon says which words people use for what the knowledge holds. Its one line reads <code>price | how much = cost</code>. The knowledge has a relation <code>costs</code>, and none called <code>cost</code>. A word can be read only as something the knowledge holds, so the line is refused. Had it been accepted, every question on a price would have been read as a relation that no fact bears.</p>
-<p>The act asks which product, and accepts the names that some fact calls a drink: <code>known: is-a drink</code>. The knowledge calls tea and coffee products. No name fits, so the question could never be answered, and the act is refused before a person meets it.</p>
+<p>The lexicon says which words people use for what the knowledge holds. Its one line reads <span class="nb"><code>price | how much = cost</code>.</span> The knowledge has a relation <span class="nb"><code>costs</code>,</span> and none called <span class="nb"><code>cost</code>.</span> A word can be read only as something the knowledge holds, so the line is refused. Had it been accepted, every question on a price would have been read as a relation that no fact bears.</p>
+<p>The act asks which product, and accepts the names that some fact calls a drink: <span class="nb"><code>known: is-a drink</code>.</span> The knowledge calls tea and coffee products. No name fits, so the question could never be answered, and the act is refused before a person meets it.</p>
 <p>And the act itself is declared nowhere. A folder may do only what a file of <code>skills/</code> declares, with a word on whether it can be undone. Part V reads that rule.</p>
 <p>This is what I mean by coherence. The knowledge, the lexicon, the acts and the skills are four entries written at four moments, perhaps by four people. The compilation holds them to each other.</p>
 <h3 class="subsection-h">The questions the owner wrote</h3>
@@ -2625,7 +2634,7 @@ The folder does not compile: the knowledge and the golden questions disagree.</c
 <h3 class="subsection-h">What I refused</h3>
 <p><strong>I refused the warning.</strong> A fault refuses the folder. A notice is kept for one case: something true and lawful that an owner would want to know. There is no third level between them, because a warning is a fault that somebody decided to ship.</p>
 <p><strong>I refused to pass over what the program does not read.</strong> An unknown section, a source with too few parts, a stray file: each was once skipped in silence, and each is now refused. What the owner wrote is either used or refused by name.</p>
-<p><strong>I refused the repair.</strong> The program does not correct <code>cost</code> into <code>costs</code>, though it could guess. It says what is wrong and what to write. The owner's file is changed by the owner.</p>
+<p><strong>I refused the repair.</strong> The program does not correct <code>cost</code> into <span class="nb"><code>costs</code>,</span> though it could guess. It says what is wrong and what to write. The owner's file is changed by the owner.</p>
 <p><strong>I refused a compiled file.</strong> Nothing is written by the compilation. The graph is built in memory each time the program starts, in the time the next chapter measures, so the text is the only form of the knowledge and nothing can fall out of step with it.</p>
 </section>
 <h3 class="subsection-h">The court</h3>
@@ -2700,12 +2709,12 @@ node 3: the bakery
 <h3 class="subsection-h">One lookup</h3>
 <p>A graph on paper is a drawing. In a program it is useful only if a node and its edges are found at once, however large the file. The program keeps an index for that: a table in which a key leads straight to what it names.</p>
 <p>The keys are few. A name leads to its node. A node and a relation lead to the edges that leave that node under that relation, and to the edges that reach it. A fact, written as its three parts, leads to its edge. A relation leads to its edges, and to its laws. A fact leads to its sources.</p>
-<p>Follow one question through it. "Who runs the spice stall?" The program takes the words of the question, and looks up each run of consecutive words as a possible name: "the spice stall" is a key of the index, and it leads to a node. The word "runs" is a relation. So the question is: the edges that reach this node under <code>runs</code>. That is one more key, and it leads to one edge: <code>fatouma | runs | the spice stall</code>. The answer is that edge, said as a sentence, with its line.</p>
+<p>Follow one question through it. "Who runs the spice stall?" The program takes the words of the question, and looks up each run of consecutive words as a possible name: "the spice stall" is a key of the index, and it leads to a node. The word "runs" is a relation. So the question is: the edges that reach this node under <span class="nb"><code>runs</code>.</span> That is one more key, and it leads to one edge: <span class="nb"><code>fatouma | runs | the spice stall</code>.</span> The answer is that edge, said as a sentence, with its line.</p>
 <p>A handful of lookups. The file was read once, when the program started, and not one line of it was read again for the question. The same is true with eighteen facts and with a hundred thousand.</p>
 <p>A name inside a longer name is one name. "The spice stall" holds the word "spice", and a folder may also have a product called spice. The program keeps the longest run of words that is a name, and does not count the shorter one inside it as a second find.</p>
 <h3 class="subsection-h">A law is a walk</h3>
 <p>The last chapter's laws are movements on this structure.</p>
-<p>A transitive question is a walk. "What is part of Zindara Village?" starts at the node of the village and takes the edges that reach it under <code>is-part-of</code>: one edge, from the market. It then stands on the market and takes the edges that reach it under the same relation: three edges, from the three stalls. It stands on each stall, finds no edge, and stops. The four edges it crossed are the answer, in the order it crossed them.</p>
+<p>A transitive question is a walk. "What is part of Zindara Village?" starts at the node of the village and takes the edges that reach it under <span class="nb"><code>is-part-of</code>:</span> one edge, from the market. It then stands on the market and takes the edges that reach it under the same relation: three edges, from the three stalls. It stands on each stall, finds no edge, and stops. The four edges it crossed are the answer, in the order it crossed them.</p>
 <p>The walk remembers the nodes it has stood on. A knowledge in which river a flows to river b, b to c and c back to a is a circle, and the walk ends after one turn.</p>
 <p>A symmetric relation changes one thing: at each node, the walk takes the edges that leave it and the edges that reach it. A unique relation is checked when the graph is built: a node from which two edges leave under that relation is the contradiction of the last chapter.</p>
 <p>So a law costs what its walk costs: the edges it crosses, and one lookup at each node.</p>
@@ -2748,7 +2757,7 @@ node 2: zindara village
 </div>
 </figure>
 <p>Do the walk of "What is part of Zindara Village?" by hand, with the file of chapter 5 open. Start on node 2. Which edges do you take, in which order, and where do you stop? You should cross four edges and stand on five nodes.</p>
-<p>Now the same walk for a question the program refuses to conclude: "Is the well part of the market?" Start on the well. Under <code>is-part-of</code>, which edges leave it? None. The walk ends where it began, and the answer of chapter 6 is the honest report of an empty walk.</p>
+<p>Now the same walk for a question the program refuses to conclude: "Is the well part of the market?" Start on the well. Under <span class="nb"><code>is-part-of</code>,</span> which edges leave it? None. The walk ends where it began, and the answer of chapter 6 is the honest report of an empty walk.</p>
 <p>One thing here is unfinished, and the program shows it itself. Ask for the keeper of the stall that sells ginger.</p>
 <figure class="plate" id="plate-8-3"><figcaption class="plate-h"><span class="plate-n">Plate 8.3</span><span class="plate-t">For you: a question that needs two walks</span></figcaption>
 <div class="code-cell shell-cell">
@@ -2765,7 +2774,7 @@ step: partial</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>One walk out of two. The program found ginger, crossed the edge under <code>sells</code>, and stopped on the spice stall. The question wanted a second walk from there, under <code>runs</code>. The answer is honest: it is marked partial, it prints the word left unread, and the person now has the name to ask the second question with. Joining two walks on a node is the next step on this structure, and it is designed.</p>
+<p>One walk out of two. The program found ginger, crossed the edge under <span class="nb"><code>sells</code>,</span> and stopped on the spice stall. The question wanted a second walk from there, under <span class="nb"><code>runs</code>.</span> The answer is honest: it is marked partial, it prints the word left unread, and the person now has the name to ask the second question with. Joining two walks on a node is the next step on this structure, and it is designed.</p>
 <p>The next chapter looks at the same graph from the side of the people who ask: the words they use, and what it means for an organisation to have fixed their meaning in advance.</p>
 </article>
 <article class="chapter-page" id="page-ch9-a-semantic-layer" data-slug="ch9-a-semantic-layer" data-title="A semantic layer, where retrieval was" data-prev="ch8-the-graph-answers" data-next="ch10-texts-quoted-whole">
@@ -2785,13 +2794,13 @@ step: partial</code></pre>
 <h3 class="subsection-h">Three places for meaning</h3>
 <p>A folder fixes meaning in three places, and the last three chapters built two of them.</p>
 <p>The names are the nodes of the graph. "The bakery" is one thing, and every fact about it is an edge at one node.</p>
-<p>The relations are the labels of the edges. <code>runs</code>, <code>costs</code>, <code>is-part-of</code>: each is a word the organisation chose, and the ontology says how it behaves.</p>
-<p>The third place is the lexicon. People do not ask in the organisation's chosen words. They say "price" and "how much" where the knowledge says <code>costs</code>. They say "the bread stall" where it says "the bakery". The lexicon is the file where the owner writes those words, each line ending on what it means.</p>
+<p>The relations are the labels of the edges. <span class="nb"><code>runs</code>,</span> <span class="nb"><code>costs</code>,</span> <span class="nb"><code>is-part-of</code>:</span> each is a word the organisation chose, and the ontology says how it behaves.</p>
+<p>The third place is the lexicon. People do not ask in the organisation's chosen words. They say "price" and "how much" where the knowledge says <span class="nb"><code>costs</code>.</span> They say "the bread stall" where it says "the bakery". The lexicon is the file where the owner writes those words, each line ending on what it means.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/market/lexicon/says.txt · lines 2 to 5</span></div><pre><code>price | how much = costs
 keeps | owner of | owns = runs
 shut on | closed on = closes-on
 the baker's | the bread stall = the bakery</code></pre></div>
-<p>Four lines. On the left of the equals sign, the words people use, with a bar between two ways of saying. On the right, one name or one relation of the knowledge. <code>price | how much = costs</code> reads: when a person says "price" or "how much", read the relation <code>costs</code>.</p>
+<p>Four lines. On the left of the equals sign, the words people use, with a bar between two ways of saying. On the right, one name or one relation of the knowledge. <code>price | how much = costs</code> reads: when a person says "price" or "how much", read the relation <span class="nb"><code>costs</code>.</span></p>
 <h3 class="subsection-h">People's words, the organisation's meaning</h3>
 <figure class="plate" id="plate-9-1"><figcaption class="plate-h"><span class="plate-n">Plate 9.1</span><span class="plate-t">A question in a word the knowledge does not hold</span></figcaption>
 <div class="code-cell shell-cell">
@@ -2807,7 +2816,7 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The knowledge has no word "price". The lexicon turned it into <code>costs</code>, the graph gave the edge, and the answer is the fact, in the organisation's words. Now a question in which neither the name nor the relation is the organisation's.</p>
+<p>The knowledge has no word "price". The lexicon turned it into <span class="nb"><code>costs</code>,</span> the graph gave the edge, and the answer is the fact, in the organisation's words. Now a question in which neither the name nor the relation is the organisation's.</p>
 <figure class="plate" id="plate-9-2"><figcaption class="plate-h"><span class="plate-n">Plate 9.2</span><span class="plate-t">Two lexicon lines at work in one question</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2822,11 +2831,11 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Answered! "Keeps" was read as <code>runs</code>, "the bread stall" as "the bakery". The person asked in their words and was answered in the organisation's: Amina runs the bakery. Nobody is left to wonder whether the bread stall and the bakery are two places. The answer teaches the organisation's vocabulary to whoever asks.</p>
+<p>Answered! "Keeps" was read as <span class="nb"><code>runs</code>,</span> "the bread stall" as "the bakery". The person asked in their words and was answered in the organisation's: Amina runs the bakery. Nobody is left to wonder whether the bread stall and the bakery are two places. The answer teaches the organisation's vocabulary to whoever asks.</p>
 <p>This is what a semantic layer does. The meaning of "keeps" at this market was decided by its owner, in one line that anyone can read, and it is the same for every question on every day.</p>
-<p>A lexicon line is compiled like the rest. Chapter 7 showed a line that read "price" as <code>cost</code>, a relation the knowledge does not hold: the folder was refused. A word can only mean something that exists.</p>
+<p>A lexicon line is compiled like the rest. Chapter 7 showed a line that read "price" as <span class="nb"><code>cost</code>,</span> a relation the knowledge does not hold: the folder was refused. A word can only mean something that exists.</p>
 <h3 class="subsection-h">A passage, where no fact answers</h3>
-<p>An organisation also has documents: rules, procedures, notices. The folder keeps them in <code>texts/</code>, and the program reads them as passages, each with its file and its line. A passage is given when no fact answers.</p>
+<p>An organisation also has documents: rules, procedures, notices. The folder keeps them in <span class="nb"><code>texts/</code>,</span> and the program reads them as passages, each with its file and its line. A passage is given when no fact answers.</p>
 <figure class="plate" id="plate-9-3"><figcaption class="plate-h"><span class="plate-n">Plate 9.3</span><span class="plate-t">A passage of the organisation's rules, quoted with its place</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -2840,7 +2849,7 @@ step: text</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The passage is quoted, never rewritten. The answer says "I found this in", names the document, and gives the line. The step is <code>text</code>, so that a product knows the answer is a quotation and no derivation. Chapter 10 reads how a passage is chosen.</p>
+<p>The passage is quoted, never rewritten. The answer says "I found this in", names the document, and gives the line. The step is <span class="nb"><code>text</code>,</span> so that a product knows the answer is a quotation and no derivation. Chapter 10 reads how a passage is chosen.</p>
 <p>This is the nearest the program comes to retrieval, and the differences are the subject of the next section.</p>
 <h3 class="subsection-h">Where retrieval was</h3>
 <table class="book-table"><thead><tr><th></th><th>Retrieval and generation</th><th>The layer of this book</th></tr></thead><tbody><tr><td class="one">What is stored</td><td>pieces of documents, as vectors</td><td>facts as edges, words as keys, passages with their place</td></tr><tr><td>How an answer is found</td><td>by closeness to the question</td><td>by a name or a word that the folder holds</td></tr><tr><td class="one">What is answered</td><td>a text written by a model from the pieces</td><td>the fact, or the passage, as written</td></tr><tr><td class="one">What a word means</td><td>what the model makes of it, each time</td><td>what one line of a file says</td></tr><tr><td>Where a wrong answer is corrected</td><td>in the prompt, the pieces or the model, by trial</td><td>in the fact or the lexicon line, by its owner</td></tr><tr><td>What the organisation does first</td><td>nothing</td><td>it writes its knowledge</td></tr></tbody></table>
@@ -2879,7 +2888,7 @@ step: text</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>A true sentence of the organisation, quoted with its place, and it is not the answer. The fact was one word away. Look at the lexicon above: it reads "shut on" and "closed on" as <code>closes-on</code>. The person said "shut", alone. No relation was read, so the program went to the texts, and a passage with the words "market" and "shut" was there.</p>
+<p>A true sentence of the organisation, quoted with its place, and it is not the answer. The fact was one word away. Look at the lexicon above: it reads "shut on" and "closed on" as <span class="nb"><code>closes-on</code>.</span> The person said "shut", alone. No relation was read, so the program went to the texts, and a passage with the words "market" and "shut" was there.</p>
 <p>The repair is one word. Add <code>shut</code> to that line of the lexicon, and the same question is answered: the market closes on Friday. It was run so, on a copy of the folder. The layer was corrected where it was wrong, by one edit that a person can read, and the correction holds for every later question.</p>
 <p>The unfinished part is the rule behind the plate. Should a passage be given when the question names something the knowledge holds and one word was left over? The program gave it, and marked the step as <code>text</code> so that nobody takes it for a fact. A stricter rule would have refused and offered the passage as a second choice. I have not ruled on it.</p>
 <p>The next chapter turns from facts to the organisation's documents: how a passage is found, and why it is quoted whole or not at all.</p>
@@ -2903,7 +2912,7 @@ step: text</code></pre>
 Water for the stalls is drawn from the well before the market opens. No stall draws water while buyers are queuing at the well.
 
 Waste is carried to the pit behind the cloth stall at closing time. Nothing is burned inside the market.</code></pre></div>
-<p>A title and two paragraphs. The program reads each paragraph as one passage, and keeps with it the document's title, the file, and the line where the paragraph begins. A title is a line that opens with <code>#</code>, or the first line of a file that has none. The check of chapter 3 counted the market's texts: two files, six passages.</p>
+<p>A title and two paragraphs. The program reads each paragraph as one passage, and keeps with it the document's title, the file, and the line where the paragraph begins. A title is a line that opens with <span class="nb"><code>#</code>,</span> or the first line of a file that has none. The check of chapter 3 counted the market's texts: two files, six passages.</p>
 <p>The paragraph is the unit because the person who wrote the document made it one. A rule of the market is a paragraph. Cut at a set length, it would begin in the middle of one rule and end in the middle of the next.</p>
 <h3 class="subsection-h">Found by its words</h3>
 <p>A passage is offered when the question holds at least two of its words, small words aside. Among several, the program takes the one that holds the most, and the first among equals.</p>
@@ -2920,7 +2929,7 @@ step: text</code></pre>
 </div>
 </figure>
 <p>Quoted whole. The answer to the question is the second sentence, and the program gives the first too: it does not cut a paragraph, because it cannot know which sentence the person needs. The reader of the answer does what a reader of the rules would do.</p>
-<p>The sentence opens with "I found this in". The agent does not say that the elders announce the feast days one week before. It says that the market's rules say so, at line 7. The difference is the difference between a fact the organisation wrote as knowledge and a document the organisation keeps. The step says it too: <code>text</code>.</p>
+<p>The sentence opens with "I found this in". The agent does not say that the elders announce the feast days one week before. It says that the market's rules say so, at line 7. The difference is the difference between a fact the organisation wrote as knowledge and a document the organisation keeps. The step says it too: <span class="nb"><code>text</code>.</span></p>
 <p>A word of the question is found in a passage as a whole word, with or without a final s, as a name is.</p>
 <h3 class="subsection-h">One word is not enough</h3>
 <figure class="plate" id="plate-10-2"><figcaption class="plate-h"><span class="plate-n">Plate 10.2</span><span class="plate-t">A question that shares one word with a passage</span></figcaption>
@@ -2942,14 +2951,14 @@ step: outside</code></pre>
 <p>The order is a rule of governance. A fact was written as knowledge, compiled, held to the laws and to the golden questions. A passage was written as prose, for people, and nothing checked it against the rest. So the fact wins, and the passage is marked for what it is.</p>
 <p>A question in which the program read a relation asks for a fact, and one word shared with a passage and its title is then too little to show a text in a fact's place.</p>
 <h3 class="subsection-h">Text files, and nothing else</h3>
-<p><code>texts/</code> holds files that end in <code>.txt</code> or <code>.md</code>. The folder made to be refused in chapter 3 holds a PDF there, and the check says: "texts/ holds files of these kinds: .txt .md. Rename this file, or move it out."</p>
+<p><code>texts/</code> holds files that end in <code>.txt</code> or <span class="nb"><code>.md</code>.</span> The folder made to be refused in chapter 3 holds a PDF there, and the check says: "texts/ holds files of these kinds: .txt .md. Rename this file, or move it out."</p>
 <p>An organisation's documents are in many formats, and turning them into text is real work. I have kept it outside this program. A document becomes a text of the folder when a person has read the result and agrees that it says what the document says. A page turned into text by a machine, with a table gone wrong and a heading lost, would be quoted with the same confidence as a clean one.</p>
 <section class="decision"><div class="decision-tag">Decisions on the record</div>
 <h3 class="subsection-h">What I refused</h3>
 <p><strong>I refused the summary.</strong> A rule of the organisation said in other words is another rule. The passage is given as written.</p>
 <p><strong>I refused to join two passages.</strong> Two paragraphs from two documents, set side by side in one answer, read as one statement that nobody wrote. The program gives one passage.</p>
 <p><strong>I refused to cut by length.</strong> The paragraph is the author's unit, and the program keeps it.</p>
-<p><strong>I refused to say a passage as a fact.</strong> The sentence opens with where it was found, and the step is <code>text</code>. A product that must act only on knowledge can tell the two apart without reading a word.</p>
+<p><strong>I refused to say a passage as a fact.</strong> The sentence opens with where it was found, and the step is <span class="nb"><code>text</code>.</span> A product that must act only on knowledge can tell the two apart without reading a word.</p>
 </section>
 <h3 class="subsection-h">The court</h3>
 <p>Two golden questions of the market hold its texts, and one of the French market holds its own: each must be answered by the same passage, to the letter, at every compilation. The guards hold the rule of two words, the title, and the order. The deliberate faults break them: a text is shown even when a fact answers, a passage counts from a single word, the passage shown is not the one that holds the most words. Each was noticed.</p>
@@ -3162,7 +3171,7 @@ step: knowledge</code></pre>
 <p>Both found, and the answer says the name as the organisation wrote it. These forms are not tried one after the other against the question. When the graph is built, each form of each name is put into the index of chapter 8, and the words of the question are looked up there.</p>
 <p>A name is a whole word, or whole words. "Stall" inside "stalls" was found because the final s is a listed form. "Pit" would not be found inside "pitch".</p>
 <h3 class="subsection-h">The forms of a verb</h3>
-<p>A relation is a verb, most often, and a question bends it. The file says <code>runs</code>. People ask "who runs", "does she run".</p>
+<p>A relation is a verb, most often, and a question bends it. The file says <span class="nb"><code>runs</code>.</span> People ask "who runs", "does she run".</p>
 <figure class="plate" id="plate-12-4"><figcaption class="plate-h"><span class="plate-n">Plate 12.4</span><span class="plate-t">A question that wants a yes, with the verb bent</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3178,7 +3187,7 @@ step: knowledge</code></pre>
 </div>
 </figure>
 <p>Two rules worked here. The relation <code>runs</code> was read in "run": a verb is found with or without its final s. And the question began with "does", one of the words that open a question wanting a yes or a no. The program then looks for the edge between the two names under the relation, finds it, and says yes with the fact.</p>
-<p>A relation of several words has more forms. <code>is-part-of</code> is read in "is part of" and in "part of". <code>opens-at</code> is read in "opens at", "open at", and in the verb alone, "opens" or "open": that is how "When does the market open?" found its fact. A verb written in the past, <code>delivered</code>, is read in "deliver" too.</p>
+<p>A relation of several words has more forms. <code>is-part-of</code> is read in "is part of" and in "part of". <code>opens-at</code> is read in "opens at", "open at", and in the verb alone, "opens" or "open": that is how "When does the market open?" found its fact. A verb written in the past, <span class="nb"><code>delivered</code>,</span> is read in "deliver" too.</p>
 <p>Those are all the forms. Here is one that is not among them.</p>
 <figure class="plate" id="plate-12-5"><figcaption class="plate-h"><span class="plate-n">Plate 12.5</span><span class="plate-t">A form of the verb that the rules do not hold</span></figcaption>
 <div class="code-cell shell-cell">
@@ -3193,7 +3202,7 @@ step: no-fact</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Not read, and the program says which word. The repair is the owner's, in one line of the lexicon: <code>running = runs</code>. I have kept the list of forms short on purpose. Each added form is a chance to read a word as a relation it is not, and a form that is missing costs one printed word and one line.</p>
+<p>Not read, and the program says which word. The repair is the owner's, in one line of the lexicon: <span class="nb"><code>running = runs</code>.</span> I have kept the list of forms short on purpose. Each added form is a chance to read a word as a relation it is not, and a form that is missing costs one printed word and one line.</p>
 <h3 class="subsection-h">A yes is never guessed</h3>
 <p>The question above wanted a yes and got one. Now ask it of the wrong person.</p>
 <figure class="plate" id="plate-12-6"><figcaption class="plate-h"><span class="plate-n">Plate 12.6</span><span class="plate-t">A question whose yes the knowledge does not hold</span></figcaption>
@@ -3263,7 +3272,7 @@ step: no-fact</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>"Bakery" with a final s is "bakerys", and nobody writes that. You have two repairs. The owner's: one line in the lexicon, <code>the bakeries = the bakery</code>. The program's: a rule that a name ending in y takes "ies". Which would you choose?</p>
+<p>"Bakery" with a final s is "bakerys", and nobody writes that. You have two repairs. The owner's: one line in the lexicon, <span class="nb"><code>the bakeries = the bakery</code>.</span> The program's: a rule that a name ending in y takes "ies". Which would you choose?</p>
 <p>The second repairs every folder at once, and it is English only: in French the plural of "journal" is "journaux", and in Arabic a plural can change the inside of the word. The first is one line for one name, in any language, written by someone who knows the word. I have added no plural rule since the final s. The unfinished question is where the line falls between what a program should know of a language and what an organisation should say of its own words.</p>
 <p>The next chapter takes the same reading to French, Spanish and Arabic, where the program knows nothing by itself and the folder says everything.</p>
 </article>
@@ -3290,7 +3299,7 @@ speaks: fr
 refuses:
   - ne vend rien et ne tient aucune caisse
   - ne change le prix d'aucun étal</code></pre></div>
-<p><code>speaks: fr</code>. The program reads English by itself: its small words, its question forms and its sentences are inside it. For any other value of <code>speaks</code>, the folder must give the two files, and a folder that names a language and gives neither is refused, with a sentence that names both: <code>lexicon/reading.txt</code>, the words the agent reads, and <code>persona/sentences.txt</code>, what the agent says.</p>
+<p><span class="nb"><code>speaks: fr</code>.</span> The program reads English by itself: its small words, its question forms and its sentences are inside it. For any other value of <span class="nb"><code>speaks</code>,</span> the folder must give the two files, and a folder that names a language and gives neither is refused, with a sentence that names both: <span class="nb"><code>lexicon/reading.txt</code>,</span> the words the agent reads, and <span class="nb"><code>persona/sentences.txt</code>,</span> what the agent says.</p>
 <p>The knowledge needs nothing special. It was always the organisation's words.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/knowledge/marche.zknw · lines 9 to 14</span></div><pre><code>facts
     le marché | fait-partie-de | le village de Zindara
@@ -3324,7 +3333,7 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Read from the folder alone. "Qui" and "de" are small words of the first file. "S'occupe de" is a line of the French lexicon, which gives it to the relation <code>tient</code>. "La boulangerie" is a name of the knowledge. Even the word for "line" in the reason is French: <code>ligne</code>.</p>
+<p>Read from the folder alone. "Qui" and "de" are small words of the first file. "S'occupe de" is a line of the French lexicon, which gives it to the relation <span class="nb"><code>tient</code>.</span> "La boulangerie" is a name of the knowledge. Even the word for "line" in the reason is French: <span class="nb"><code>ligne</code>.</span></p>
 <h3 class="subsection-h">The sentences it says</h3>
 <p>The second file holds every sentence the agent says that is not a fact.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/persona/sentences.txt · lines 2 to 9</span></div><pre><code>outside: Cela sort du domaine « {1} » (je connais {2} noms et {3} relations).
@@ -3335,7 +3344,7 @@ near-also: Près de vos mots, je connais aussi {1}.
 no-link: Je n'ai aucun fait qui relie « {1} » et « {2} » par « {3} ».
 not-so: Je n'ai aucun fait qui le dise. Ce que je sais :
 yes: Oui.</code></pre></div>
-<p>Eight of its lines. Each key names one situation of the program, and each sentence is the owner's. The places <code>{1}</code>, <code>{2}</code>, <code>{3}</code> receive what the agent knows: the domain's name and its two counts, in the first line.</p>
+<p>Eight of its lines. Each key names one situation of the program, and each sentence is the owner's. The places <span class="nb"><code>{1}</code>,</span> <span class="nb"><code>{2}</code>,</span> <code>{3}</code> receive what the agent knows: the domain's name and its two counts, in the first line.</p>
 <figure class="plate" id="plate-13-2"><figcaption class="plate-h"><span class="plate-n">Plate 13.2</span><span class="plate-t">A refusal in French</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3528,7 +3537,7 @@ step: knowledge</code></pre>
 <p>The Softanza library keeps a record of the small models it measured, task by task, against a plain program doing the same task. Of the models under one billion learned numbers, on three tasks, it concludes in four words: "none earns a place". The record then names the first model that did. The agent of this chapter uses that one.</p>
 <h3 class="subsection-h">The order of an answer</h3>
 <p>A question goes through the same steps in the same order, and the answer names the step that gave it.</p>
-<ol><li>The knowledge. A fact, or a chain of facts along a law. Steps <code>knowledge</code> and <code>partial</code>.</li><li>The texts. A passage of the organisation's documents, quoted whole. Step <code>text</code>.</li><li>The library's door, in a folder that declares it: the Softanza library's own definitions, for an agent that answers on the library. Step <code>library</code>.</li><li>The model, in a folder that names one and whose court upheld it. Step <code>named</code>.</li><li>The owner's refusals. Step <code>not-mine</code>.</li><li>The refusal: <code>no-fact</code> or <code>outside</code>.</li></ol>
+<ol><li>The knowledge. A fact, or a chain of facts along a law. Steps <code>knowledge</code> and <span class="nb"><code>partial</code>.</span></li><li>The texts. A passage of the organisation's documents, quoted whole. Step <span class="nb"><code>text</code>.</span></li><li>The library's door, in a folder that declares it: the Softanza library's own definitions, for an agent that answers on the library. Step <span class="nb"><code>library</code>.</span></li><li>The model, in a folder that names one and whose court upheld it. Step <span class="nb"><code>named</code>.</span></li><li>The owner's refusals. Step <span class="nb"><code>not-mine</code>.</span></li><li>The refusal: <code>no-fact</code> or <span class="nb"><code>outside</code>.</span></li></ol>
 <p>Each step is tried only when those before it gave nothing. So a question that a fact answers never reaches a model, and on the folders of this book most questions end at the first step.</p>
 <p>The order is a ranking of trust. A fact was written, compiled and held to golden questions. A passage was written by the organisation. A model was written by nobody: its behaviour was learned. It is asked when everything the organisation wrote has been tried.</p>
 <h3 class="subsection-h">The same line, without and with</h3>
@@ -3566,7 +3575,7 @@ step: named</code></pre>
 <p>Answered, and read the answer in two halves.</p>
 <p>The first half is new: "I read this as: keeps." The agent says aloud what the model made of the person's words. If the reading is wrong, the person sees it before they see anything else.</p>
 <p>The second half is chapter 1. The fact, its file, its line. The model did not write that sentence and did not see the price of anything. It was shown the name the program had found, the relations the knowledge holds for that name, and the person's line, and it was asked which relation the line means, or none. It answered with one of the choices. The program then looked up the edge, as it does for every question.</p>
-<p>The step is <code>named</code>, so that a product can tell an answer that passed through a model from one that did not.</p>
+<p>The step is <span class="nb"><code>named</code>,</span> so that a product can tell an answer that passed through a model from one that did not.</p>
 <h3 class="subsection-h">One closed question</h3>
 <p>What the model is asked is narrow by design.</p>
 <p>It is asked to choose, and the choices are the folder's own: the relations that the name said in the line bears in the graph, the acts the folder declares, and "none of these". It cannot answer with a relation the knowledge does not hold, because that is no choice. It cannot write a fact, because it is never asked for one.</p>
@@ -3690,7 +3699,7 @@ Q: is the cement any good
 A: none
 Q: tell me a story about paint
 A: none</code></pre></div>
-<p>Fourteen lines. Each <code>Q</code> is something a person says at the depot, in words the program does not read by itself. Each <code>A</code> is its meaning, in one of three forms: <code>ask</code> and a relation of the knowledge, <code>do</code> and an act of the folder, or <code>none</code>.</p>
+<p>Fourteen lines. Each <code>Q</code> is something a person says at the depot, in words the program does not read by itself. Each <code>A</code> is its meaning, in one of three forms: <code>ask</code> and a relation of the knowledge, <code>do</code> and an act of the folder, or <span class="nb"><code>none</code>.</span></p>
 <p>The owner writes this file, and it is the hardest file of the folder to write well. The lines must be what people really say. The meanings must be what the organisation wants understood. And the last two lines matter as much as the first twelve: a line that means nothing the folder holds, where the right reading is to decline.</p>
 <p>The check holds the file to the folder. A meaning that names a relation the knowledge does not hold, or an act the folder does not declare, is refused.</p>
 <h3 class="subsection-h">The sitting</h3>
@@ -3712,7 +3721,7 @@ The model granite-4.0-1b-Q8_0.gguf is upheld. The verdict is in models/court.txt
 </div>
 </figure>
 <p>Upheld! Read the summary line, figure by figure.</p>
-<p>The court heard every line twice. Once with the program alone: it read two of the fourteen, the two whose right answer is <code>none</code>, since it reads nothing in them and says so. Once with the model: 14 of fourteen.</p>
+<p>The court heard every line twice. Once with the program alone: it read two of the fourteen, the two whose right answer is <span class="nb"><code>none</code>,</span> since it reads nothing in them and says so. Once with the model: 14 of fourteen.</p>
 <p>Then it set aside the lines on which the two agree, and counted the others. A line the model reads and the program does not is a gain. A line the program reads and the model spoils is a loss. Twelve gains, no loss.</p>
 <h3 class="subsection-h">The test</h3>
 <p>The question is whether twelve to nothing could be luck. Suppose the model were worth no more than the program alone. Each line on which they differ would then fall to one side or the other like a coin. Twelve coins all falling on the same side has one chance in 4,096: a half, multiplied by itself twelve times.</p>
@@ -3733,7 +3742,7 @@ chance: 1 in 4096
 milliseconds a line: 1294
 date: 2026-11-29
 verdict: upheld</code></pre></div>
-<p>The verdict is a file of the folder, eleven lines long. It names the model, the lines it was heard on, the two scores, the gains, the losses, the chance, the cost of a line, the day, and the word: <code>upheld</code>.</p>
+<p>The verdict is a file of the folder, eleven lines long. It names the model, the lines it was heard on, the two scores, the gains, the losses, the chance, the cost of a line, the day, and the word: <span class="nb"><code>upheld</code>.</span></p>
 <p>The agent reads this file each time it starts, and the verdict is bound twice.</p>
 <p>It is bound to the model. A verdict given on one file does not admit another, even of the same family.</p>
 <p>And it is bound to the lines. The entry <code>intents</code> is a mark computed from the words of the lines file. Change one line, add one, and the mark no longer matches: the verdict falls, and the agent answers without the model until the court has sat again. The check says which of the three states a folder is in: the model is absent from the machine, the model has no verdict for these lines, or the model was upheld.</p>
@@ -3766,7 +3775,7 @@ verdict: upheld</code></pre></div>
 <p>The first model gained five lines and lost one. Six lines differ. For the model to do this well by luck, five or six coins of six must fall its way. There are sixty-four ways for six coins to fall. Six of them have exactly five on one side, and one has all six. Seven in sixty-four: about one in nine. Not upheld.</p>
 <p>The second gained eight and lost one. Nine lines differ, and there are 512 ways. Nine of them have eight on the model's side, one has all nine. Ten in 512: about one in fifty. Upheld.</p>
 <p>Now look at what separated them: three more lines. The first model may be exactly as good as the second, and the court could not tell on six lines. A court does not say that a model is bad. It says that six lines are too few to tell, and the remedy is more lines.</p>
-<p>That is the unfinished part, and it is the organisation's work. How many lines should the depot's file hold before its verdict means what a manager thinks it means? And how many of them should mean <code>none</code>? The depot has two. I have set no minimum in the program, and I think one is owed.</p>
+<p>That is the unfinished part, and it is the organisation's work. How many lines should the depot's file hold before its verdict means what a manager thinks it means? And how many of them should mean <span class="nb"><code>none</code>?</span> The depot has two. I have set no minimum in the program, and I think one is owed.</p>
 <p>The next chapter leaves the single folder: several bodies of knowledge side by side, and the question of which one a line belongs to.</p>
 </article>
 <article class="chapter-page" id="page-ch17-routing-among-folders" data-slug="ch17-routing-among-folders" data-title="Routing among folders" data-prev="ch16-the-court-of-a-folder" data-next="ch18-nothing-before-the-yes">
@@ -3800,7 +3809,7 @@ step: knowledge</code></pre>
 </div>
 </figure>
 <p>The first line is the head at work, and it hides nothing. Each folder's name is followed by its count. The depot scored 5, the market 2, the others nothing, and the arrow gives the choice.</p>
-<p>The count is a reading. Each folder is given the line and reads it with its own knowledge and its own words, as it would read a question. A name it knows counts 3. A relation it knows, or a word its lexicon gives to one, counts 2. Words that start one of its acts count 4. A passage of its texts that the line would call up counts 2. The depot knows "white paint" and reads "how much" as <code>costs</code>: 3 and 2. The market's lexicon also reads "how much", and it knows no paint: 2.</p>
+<p>The count is a reading. Each folder is given the line and reads it with its own knowledge and its own words, as it would read a question. A name it knows counts 3. A relation it knows, or a word its lexicon gives to one, counts 2. Words that start one of its acts count 4. A passage of its texts that the line would call up counts 2. The depot knows "white paint" and reads "how much" as <span class="nb"><code>costs</code>:</span> 3 and 2. The market's lexicon also reads "how much", and it knows no paint: 2.</p>
 <p>So the head has no description of the folders and nothing to keep up to date. A folder that learns a new name starts to attract the lines that say it. Each folder is routed by its own language, the Domain Language Model of Part III doing one more job.</p>
 <p>Then the chosen folder answers, exactly as if it had been asked alone: under its own persona, with its fact, its line and its step.</p>
 <h3 class="subsection-h">Other organisations, other languages</h3>
@@ -4094,7 +4103,7 @@ step: act</code></pre>
 <p>An act asks, says back, waits and writes, what it wrote can be taken back on a second yes, and the organisation's knowledge is closed to it. Today the yes is said by the person in the conversation, under the name given when the conversation opens. A second agent declared and authorised to say the yes for acts of a named kind is designed, and I wrote it on the same day as the rule: "or if other subagents were decalred and authorised to do so."</p>
 <h3 class="subsection-h">In your hands</h3>
 <p>Look again at Idrissa's plate. He runs the cloth stall, and he was refused: the organisation's knowledge held the price. Now suppose he had said ginger. Ginger is sold at the spice stall, which Fatouma runs. The agent would have asked its three questions, said the act back, and written on his yes: "told by Idrissa".</p>
-<p>The program records who spoke. It does not check that the speaker is entitled. The knowledge holds what is needed for the check: <code>fatouma | runs | the spice stall</code>. An act could say "only who runs the stall", and the agent could read the answer from the graph.</p>
+<p>The program records who spoke. It does not check that the speaker is entitled. The knowledge holds what is needed for the check: <span class="nb"><code>fatouma | runs | the spice stall</code>.</span> An act could say "only who runs the stall", and the agent could read the answer from the graph.</p>
 <p>That is the unfinished part, and it is the next rule of this chapter. How would you write it in the act's file? One more line, perhaps: who may do this, as a relation between the speaker and something said. Then ask who tells the agent that the person typing is Fatouma. The program takes the name it is given when the conversation opens. Proving it is the work of the organisation the agent runs in, and chapter 20 goes there.</p>
 <p>The next chapter reads the file that declares an agent, and the smaller files that declare each of its acts.</p>
 </article>
@@ -4122,10 +4131,10 @@ refuses:
   - sells nothing and takes no order
   - promises no delivery date</code></pre></div>
 <p>The depot's agent, in nine lines. The format has seven words, and the check judges each.</p>
-<p><code>pia</code> is the version of the format. <code>name</code> is the agent's name in files: small letters, digits and hyphens. The name people read is the persona's, as chapter 3 showed. <code>kind</code> is <code>pi</code>: an agent that answers from its knowledge. <code>speaks</code> is its language.</p>
+<p><code>pia</code> is the version of the format. <code>name</code> is the agent's name in files: small letters, digits and hyphens. The name people read is the persona's, as chapter 3 showed. <code>kind</code> is <span class="nb"><code>pi</code>:</span> an agent that answers from its knowledge. <code>speaks</code> is its language.</p>
 <p>Three words are the contract.</p>
 <p><code>coverage</code> is one sentence on what the agent answers. An agent with none is refused: "an agent must say WHAT IT COVERS." The sentence is for people, the owner first: an agent whose coverage cannot be said in a line covers too much.</p>
-<p><code>reversibility</code> says whether what the agent does can be undone. It takes one of three values: <code>reversible</code>, <code>compensable</code>, when a second act can make up for the first, or <code>irreversible</code>. An agent that does not say is refused: "an agent must say WHETHER ITS ACTS CAN BE UNDONE".</p>
+<p><code>reversibility</code> says whether what the agent does can be undone. It takes one of three values: <span class="nb"><code>reversible</code>,</span> <span class="nb"><code>compensable</code>,</span> when a second act can make up for the first, or <span class="nb"><code>irreversible</code>.</span> An agent that does not say is refused: "an agent must say WHETHER ITS ACTS CAN BE UNDONE".</p>
 <p><code>refuses</code> is the list of what the agent does not do, one line for each thing, in the owner's words. An agent with an empty list is refused: "an agent must say WHAT IT DOES NOT DO". The capitals are the program's.</p>
 <p>The folder made to be refused in chapter 3 broke four of these at once. An agent that states no limit does not start. That is the whole difference with a prompt: the prompt asks a model to keep within limits, and this file is judged by a program before anything runs.</p>
 <h3 class="subsection-h">What it does not do</h3>
@@ -4142,7 +4151,7 @@ step: not-mine</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The second half of the answer is line 10 of the file. The agent did not explain, apologise or offer something close. It said what its owner said, and the step, <code>not-mine</code>, tells a product that the refusal comes from the agent's contract and not from a gap in its knowledge.</p>
+<p>The second half of the answer is line 10 of the file. The agent did not explain, apologise or offer something close. It said what its owner said, and the step, <span class="nb"><code>not-mine</code>,</span> tells a product that the refusal comes from the agent's contract and not from a gap in its knowledge.</p>
 <p>The same rule in another folder, whose agent answers questions on the Softanza library.</p>
 <figure class="plate" id="plate-19-2"><figcaption class="plate-h"><span class="plate-n">Plate 19.2</span><span class="plate-t">The same refusal, in another agent's words</span></figcaption>
 <div class="code-cell shell-cell">
@@ -4164,7 +4173,7 @@ name: note-a-price
 kind: pi
 coverage: notes a stall's new price when its owner says it
 reversibility: reversible</code></pre></div>
-<p>Five lines for the act of chapter 18. It has its own name, which is the name of its conversation in <code>dialogues/</code>. It has its own coverage: what the act does, and on whose word. And it has its own reversibility: what a yes wrote can be taken back on a second yes, as chapter 18 showed, so the act is <code>reversible</code>.</p>
+<p>Five lines for the act of chapter 18. It has its own name, which is the name of its conversation in <span class="nb"><code>dialogues/</code>.</span> It has its own coverage: what the act does, and on whose word. And it has its own reversibility: what a yes wrote can be taken back on a second yes, as chapter 18 showed, so the act is <span class="nb"><code>reversible</code>.</span></p>
 <p>The rule is strict. A conversation of <code>dialogues/</code> with no file of the same name in <code>skills/</code> is refused, and the agent cannot do the act. Chapter 7 showed the sentence on a shop's folder.</p>
 <figure class="plate" id="plate-19-3"><figcaption class="plate-h"><span class="plate-n">Plate 19.3</span><span class="plate-t">An act that no file declares</span></figcaption>
 <div class="code-cell shell-cell">
@@ -4180,12 +4189,12 @@ The folder is refused.</code></pre>
 </div>
 </figure>
 <p>Why two files for one act? Because they answer two questions, to two readers. The conversation says how the act is done: what is asked, what is written. A programmer reads it. The skill says that the act exists, what it covers and whether it can be undone. The person who answers for the agent reads that one, and signs nothing else. A folder's <code>skills/</code> is the complete list of what the agent may do. An act that is not on the list cannot be done, whatever a conversation file says.</p>
-<p>The check holds a skill as it holds the agent: a version, a name that is the file's name, and a word on undoing. The market's check line reads <code>skills/ accepted files: 1, acts declared: 1</code>.</p>
+<p>The check holds a skill as it holds the agent: a version, a name that is the file's name, and a word on undoing. The market's check line reads <span class="nb"><code>skills/ accepted files: 1, acts declared: 1</code>.</span></p>
 <h3 class="subsection-h">The charter</h3>
-<p>A folder may hold one more file that bounds the agent: <code>charter.pset</code>. The market's has two lines.</p>
+<p>A folder may hold one more file that bounds the agent: <span class="nb"><code>charter.pset</code>.</span> The market's has two lines.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/market/charter.pset · the whole file</span></div><pre><code>never sets a price
 never speaks for a stall's owner</code></pre></div>
-<p>What an agent must never become, in the owner's words. The check reads the file, keeps it with the folder, and gives the notice of chapter 3: what binds the agent is the list under <code>refuses</code>. I chose to say so in the check itself. An owner who wrote a charter and believed it enforced would be worse off than one who wrote none.</p>
+<p>What an agent must never become, in the owner's words. The check reads the file, keeps it with the folder, and gives the notice of chapter 3: what binds the agent is the list under <span class="nb"><code>refuses</code>.</span> I chose to say so in the check itself. An owner who wrote a charter and believed it enforced would be worse off than one who wrote none.</p>
 <section class="decision"><div class="decision-tag">Decisions on the record</div>
 <h3 class="subsection-h">What I refused</h3>
 <p><strong>I refused the prompt as the place of an agent's limits.</strong> A limit written as an instruction to a model is kept as often as the model keeps instructions. A limit written as data is applied by a program, and the program has no reason to set it aside.</p>
@@ -4303,9 +4312,9 @@ DEFINE INTENT_FLOW act (
   STEPS [say_what_is_missing, read_the_summary, answer_the_summary],
   ACTOR person
 )</code></pre></div>
-<p>The control that answers the agent's summary promises to be <code>reversible</code>: what it changes can be taken back. <code>ALWAYS_REACHABLE</code> lists what the person can always get to, and it lists <code>UNDO</code>.</p>
+<p>The control that answers the agent's summary promises to be <span class="nb"><code>reversible</code>:</span> what it changes can be taken back. <code>ALWAYS_REACHABLE</code> lists what the person can always get to, and it lists <span class="nb"><code>UNDO</code>.</span></p>
 <p>It did not, at first. The first declaration was honest about the page as it was: an act with a yes, a no and a change, and no way back after the yes. The verifier refused it, in these words: "An act declares no way back: SATISFIES holds ACT, ALWAYS_REACHABLE lacks UNDO." It cited its Rule 79, which the law calls the Undo Covenant.</p>
-<p>The finding was true of the agent, and of more than the page. Every act of every folder in this book is declared <code>reversible</code>, and a fact written on a yes could only be written over. The declaration of the act and the behaviour of the program disagreed, and nothing in the agent's own guards said so. A law written for interfaces found it.</p>
+<p>The finding was true of the agent, and of more than the page. Every act of every folder in this book is declared <span class="nb"><code>reversible</code>,</span> and a fact written on a yes could only be written over. The declaration of the act and the behaviour of the program disagreed, and nothing in the agent's own guards said so. A law written for interfaces found it.</p>
 <p>So the way back was built the same day: the undo of chapter 18, with its own yes. The page offers it after each act. The declaration now says what the page does, and the verifier's answer is one line: clean, at level 2, against version 3.17 of the law.</p>
 <h3 class="subsection-h">The text: Prosa</h3>
 <p>Prosa is the family's law for written text. A style is declared, and a court refuses every sentence the declaration forbids, by name. The pages of the Aicha site and the chapters of this book are each bound to the style of their organisation by a declaration.</p>
@@ -4485,7 +4494,7 @@ Kadi: Goodbye.</code></pre>
 <p>A model stands outside all four. Where a folder admits one, it may propose that her words mean this act, and the four gates then apply to what follows as to any other line.</p>
 <h3 class="subsection-h">The same practice, for the crafter</h3>
 <p>The person who builds the agent is treated as Fatouma is. The crafter writes a folder in plain text, in any order, with any tool. That is the free side. The compilation is the governed side: chapter 7 showed seven refusals on one small folder, each with its line and a sentence that says what to write.</p>
-<p>Read those refusals again as questions. "A source has six parts": which part did you leave out? "'cost' is neither a name nor a relation of the knowledge": did you mean <code>costs</code>? "An act is declared before it is done": will you declare it? The compiler is asking. A crafter who answers each of its questions has a sound folder at the end, and has made every decision of that folder knowingly.</p>
+<p>Read those refusals again as questions. "A source has six parts": which part did you leave out? "'cost' is neither a name nor a relation of the knowledge": did you mean <span class="nb"><code>costs</code>?</span> "An act is declared before it is done": will you declare it? The compiler is asking. A crafter who answers each of its questions has a sound folder at the end, and has made every decision of that folder knowingly.</p>
 <p>Set that against the other practice. A crafter who prompts a model for "an agent for my market" receives something that runs. Which relations are unique in it? What does "keeps" mean? What does it refuse to do? Each of those was decided, by the model, and none was asked.</p>
 <h3 class="subsection-h">What stays at the end</h3>
 <p>The library's sentence on this is its plainest: the work "ends with real artifacts". At the end of a day of Wise Coding there is a folder. Each fact in it was written or accepted by a named person. Each law was chosen. Each refusal of the agent is a line someone wrote. A new member of the organisation reads the folder and knows what the agent knows, and why.</p>
@@ -4586,7 +4595,7 @@ step: knowledge</code></pre>
 </div>
 </figure>
 <p>The price is in the answer, among three other things. The agent read "bread" and nothing else: "how much" is no word of this folder. So it gave everything it holds on the name, which is what it does when a person names a thing and asks nothing it can read.</p>
-<p>The repair is the third file, and it is one line: the lexicon of chapter 9, <code>price | how much = costs</code>. With it, the market's agent answers the same form of question with one fact. A crafter writes the lexicon exactly this way: by asking as people ask, and adding a line each time the agent read less than was said.</p>
+<p>The repair is the third file, and it is one line: the lexicon of chapter 9, <span class="nb"><code>price | how much = costs</code>.</span> With it, the market's agent answers the same form of question with one fact. A crafter writes the lexicon exactly this way: by asking as people ask, and adding a line each time the agent read less than was said.</p>
 <h3 class="subsection-h">Stage four: write the questions down</h3>
 <p>The compiler asked for golden questions, and now there are answers worth keeping. The crafter copies each good exchange into a file: the question, and the answer it must get, to the letter.</p>
 <p>From this stage on, the folder is under test. Every later change, a fact corrected, a word added, is followed by one command, and the command says whether everything that worked still works. The market has nine such questions, and chapter 7 ran them.</p>
@@ -4661,7 +4670,7 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Heard! The first line is the ear's whole work: <code>heard:</code> and the words. Everything after it is the agent you know. The question is printed again under <code>Q</code>, so that the answer is tied to the words that were understood and not to the sound.</p>
+<p>Heard! The first line is the ear's whole work: <code>heard:</code> and the words. Everything after it is the agent you know. The question is printed again under <span class="nb"><code>Q</code>,</span> so that the answer is tied to the words that were understood and not to the sound.</p>
 <p>That order is the principle of the chapter. The ear's reading is a claim, and it is put in front of the person before anything rests on it.</p>
 <h3 class="subsection-h">The organisation's names, first</h3>
 <p>A speech model hears "Tamba Depot" as it hears any sound: by what is likely. A name it has never met comes out as the nearest common words. So the folder gives the ear a short list.</p>
@@ -4693,7 +4702,7 @@ step: knowledge</code></pre>
 <p>A question does not always come as a sound. It comes as a note left on a counter, a label, a line of a form held up to a camera. The French market's folder names a reader of pictures beside its ear.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/models/use.txt · lines 3 to 4</span></div><pre><code># Ce que l'agent lit dans une image : le lecteur de la machine elle-même.
 eye: platform</code></pre></div>
-<p>One word, <code>platform</code>: the reader is the one the machine already has. Nothing is downloaded for it, and the picture stays on the organisation's disk. The command below gives the agent a picture in place of a typed line.</p>
+<p>One word, <span class="nb"><code>platform</code>:</span> the reader is the one the machine already has. Nothing is downloaded for it, and the picture stays on the organisation's disk. The command below gives the agent a picture in place of a typed line.</p>
 <figure class="plate" id="plate-24-3"><figcaption class="plate-h"><span class="plate-n">Plate 24.3</span><span class="plate-t">A note in a picture, read and answered</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -4804,7 +4813,7 @@ step: library</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Three things to read in that answer. The name: <code>RemoveSpaces</code>, on the class <code>stzString</code>. The sentence after the colon: the library's own description of the method. And the place: a file, and the line 22883, where you can open the definition yourself.</p>
+<p>Three things to read in that answer. The name: <span class="nb"><code>RemoveSpaces</code>,</span> on the class <span class="nb"><code>stzString</code>.</span> The sentence after the colon: the library's own description of the method. And the place: a file, and the line 22883, where you can open the definition yourself.</p>
 <p>Then comes a fourth sentence, the one I like best: "I found no example of it that I could run." The agent says what it did, and what it did not do.</p>
 <p>Some questions meet an example that stands alone: a few lines of the library that need nothing else. Then the agent goes one step further.</p>
 <figure class="plate" id="plate-25-2"><figcaption class="plate-h"><span class="plate-n">Plate 25.2</span><span class="plate-t">A question answered with an example the agent ran</span></figcaption>
@@ -4849,7 +4858,7 @@ The folder is refused.</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 2</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Two means refused: stop. Each refusal stands on one line, in a shape that a program can take apart. The rule is between brackets. The place comes after the <code>@</code>. And the sentence says what to do: "Rename this file, or move it out" is an instruction, and a coding agent can carry it out.</p>
+<p>Two means refused: stop. Each refusal stands on one line, in a shape that a program can take apart. The rule is between brackets. The place comes after the <span class="nb"><code>@</code>.</span> And the sentence says what to do: "Rename this file, or move it out" is an instruction, and a coding agent can carry it out.</p>
 <figure class="plate" id="plate-25-4"><figcaption class="plate-h"><span class="plate-n">Plate 25.4</span><span class="plate-t">Exit code 1: the knowledge and a promise disagree</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -4945,9 +4954,9 @@ The knowledge compiles into a graph: 16 nodes, 18 edges, 8 relations, 4 laws.
 </figure>
 <p>One line, in a form that every language reads. Take it apart, name by name.</p>
 <p><code>who</code> is the name the owner gave the agent. <code>step</code> says how the answer was made: <code>knowledge</code> here, from a fact. <code>words</code> is the sentence a person would have read.</p>
-<p>Then <code>why</code>, which is the reason this chapter exists. It is a list, with one entry for each fact the answer rests on. Each entry holds the fact in its three parts, the file and the line where it is written, and its source: who said so.</p>
+<p>Then <span class="nb"><code>why</code>,</span> which is the reason this chapter exists. It is a list, with one entry for each fact the answer rests on. Each entry holds the fact in its three parts, the file and the line where it is written, and its source: who said so.</p>
 <p>What can your program do with that? It shows the sentence to the customer. It keeps the rest. It can pass the fact on to another program, whole. And on the day an auditor asks, it can open <code>bakery.zknw</code> at line 18.</p>
-<p>The last name, <code>notRead</code>, lists the words of the question that the agent did not read. It is empty here. When it holds a word, your program knows that its question was understood in part.</p>
+<p>The last name, <span class="nb"><code>notRead</code>,</span> lists the words of the question that the agent did not read. It is empty here. When it holds a word, your program knows that its question was understood in part.</p>
 <p>Nothing in this line was made for programs alone. The sentence, the reason and the step are the ones a person reads at the keyboard. A program and a person are told the same thing.</p>
 <h3 class="subsection-h">A refusal your program can act on</h3>
 <p>What if the agent has no answer? It says so, in a line of the same form.</p>
@@ -4960,7 +4969,7 @@ The knowledge compiles into a graph: 16 nodes, 18 edges, 8 relations, 4 laws.
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Your program does not need to read the sentence. Two signals are enough. The command ended with 1: there is no answer. And the step is <code>outside</code>: this agent is the wrong one to ask.</p>
+<p>Your program does not need to read the sentence. Two signals are enough. The command ended with 1: there is no answer. And the step is <span class="nb"><code>outside</code>:</span> this agent is the wrong one to ask.</p>
 <p>There is a second refusal, and it means something else.</p>
 <figure class="plate" id="plate-26-3"><figcaption class="plate-h"><span class="plate-n">Plate 26.3</span><span class="plate-t">What the owner excluded, as data</span></figcaption>
 <div class="code-cell shell-cell">
@@ -4984,7 +4993,7 @@ The knowledge compiles into a graph: 16 nodes, 18 edges, 8 relations, 4 laws.
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Nothing started. Look at the name <code>written</code>: it is in the line, and it is empty.</p>
+<p>Nothing started. Look at the name <span class="nb"><code>written</code>:</span> it is in the line, and it is empty.</p>
 <p>Why? A command holds no conversation. With no conversation there is no place for a yes, and in this program an act without a yes does not exist. The service follows the same rule: a product that holds the organisation's key gets answers, and its line starts no act.</p>
 <h3 class="subsection-h">Where your data lives</h3>
 <p>Chapter 4 left you with a question. The picture of five floors has no floor for the bakery's till, where every sale is recorded. Where would you draw it? And may the agent write in it?</p>
@@ -5020,7 +5029,7 @@ The knowledge compiles into a graph: 16 nodes, 18 edges, 8 relations, 4 laws.
 </div>
 </figure>
 <p>What do you, the program, now know? Before you read on, list it from the names alone, without the sentence.</p>
-<p>Four things. The command ended with 1: you have no answer. The step is <code>no-fact</code>: the agent was the right one to ask, for it knows ginger. <code>notRead</code> holds the price: the agent took your sentence for a question, and did not read the figure. And <code>written</code> is empty: no price was recorded, whatever you intended.</p>
+<p>Four things. The command ended with 1: you have no answer. The step is <span class="nb"><code>no-fact</code>:</span> the agent was the right one to ask, for it knows ginger. <code>notRead</code> holds the price: the agent took your sentence for a question, and did not read the figure. And <code>written</code> is empty: no price was recorded, whatever you intended.</p>
 <p>A program that reads these four names does not tell its user "price recorded". It tells the user that recording a price is an act, and that an act needs a conversation and a yes.</p>
 <p>One thing is left for you to decide, and no chapter can decide it for you. In your shop, which person is asked to say that yes?</p>
 <p>The next chapter goes from one agent in your product to many, and to what must stand around them.</p>
@@ -5056,7 +5065,7 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Read the first line: it is new. Each folder read your question with its own words, and counted how much of it it understood. The bakery, whose folder is named <code>amina</code>, counted 5. The depot and the market counted 2. The question went to the bakery, and the bakery answered as it always does.</p>
+<p>Read the first line: it is new. Each folder read your question with its own words, and counted how much of it it understood. The bakery, whose folder is named <span class="nb"><code>amina</code>,</span> counted 5. The depot and the market counted 2. The question went to the bakery, and the bakery answered as it always does.</p>
 <p>The part of Aicha that does this is called the head. Ask something else.</p>
 <figure class="plate" id="plate-27-2"><figcaption class="plate-h"><span class="plate-n">Plate 27.2</span><span class="plate-t">Another question, another folder</span></figcaption>
 <div class="code-cell shell-cell">
@@ -5391,7 +5400,7 @@ The knowledge compiles into a graph: 10 nodes, 9 edges, 8 relations, 2 laws.
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>What do you tell the customer? The step is <code>outside</code>: the store's agent holds nothing on the weather, and says so in one word that you read without parsing its sentence. A model would have written a likely answer. This line lets you say where the store's knowledge ends, or ask another agent.</p>
+<p>What do you tell the customer? The step is <span class="nb"><code>outside</code>:</span> the store's agent holds nothing on the weather, and says so in one word that you read without parsing its sentence. A model would have written a likely answer. This line lets you say where the store's knowledge ends, or ask another agent.</p>
 <p>The unfinished part is the fourth join. A large remote model that reads free lines for a folder, held by that folder's court like a small one, is drawn in the design and waits for an organisation that needs it. Which of your lines would you give it, and which would you keep for the rules?</p>
 <p>The next chapter gives these ideas their dates: when each one first stood as code, beside the field's own milestones.</p>
 </article>
@@ -5630,7 +5639,7 @@ step: not-mine</code></pre>
 </div>
 </figure>
 <p>The first repair of this finding was itself wrong, and the campaign caught it on the next sitting. It matched any word of a refusal, and a member who asked a price was told that the agent sets no price. The rule now matches the act of the refusal alone. This is the step named <code>not-mine</code> throughout this book, and it exists because of one line typed in a cooperative that does not exist.</p>
-<p><strong>Two marks were not read as marks.</strong> A Spanish question opens with <code>¿</code>, and the first word of the pharmacy's questions was read with the mark attached: "¿el" is no word of any folder. An Arabic question ends with its own mark. The program now reads past the marks of both.</p>
+<p><strong>Two marks were not read as marks.</strong> A Spanish question opens with <span class="nb"><code>¿</code>,</span> and the first word of the pharmacy's questions was read with the mark attached: "¿el" is no word of any folder. An Arabic question ends with its own mark. The program now reads past the marks of both.</p>
 <figure class="plate" id="plate-32-5"><figcaption class="plate-h"><span class="plate-n">Plate 32.5</span><span class="plate-t">A question in Spanish that wants a yes</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -5686,9 +5695,9 @@ step: knowledge</code></pre>
 <p>Four folders, 105 lines, 11 findings, each closed by a change and held by a guard. A campaign written by the people of four real organisations is the next one, and its findings will be theirs.</p>
 <h3 class="subsection-h">In your hands</h3>
 <p>Three things the campaign met and left as they are. For each, decide whether you would change the program, the folder, or nothing.</p>
-<p>A plural with "is". The cooperative's knowledge says <code>onions | is-stored-in | the cold room</code>, and the agent says: "Onions is stored in the cold room." It says a fact in the order of its three parts.</p>
+<p>A plural with "is". The cooperative's knowledge says <span class="nb"><code>onions | is-stored-in | the cold room</code>,</span> and the agent says: "Onions is stored in the cold room." It says a fact in the order of its three parts.</p>
 <p>A verb that changes with who acts. In Arabic and in Spanish, the verb of a question may differ from the verb of the fact. The owner writes the other form in the lexicon, one line each.</p>
-<p>A relation said in another order. "Since when is Lamine a member?" where the fact reads <code>lamine | is-a-member-since | 2021</code>. The same file, one more line.</p>
+<p>A relation said in another order. "Since when is Lamine a member?" where the fact reads <span class="nb"><code>lamine | is-a-member-since | 2021</code>.</span> The same file, one more line.</p>
 <p>My answers: nothing, the folder, the folder. The first is the French "de le" of chapter 13 in English clothes, and I gave my reasons there. The other two are the organisation's own words, and the lexicon is where they belong.</p>
 <p>Yours may differ, and the first one should trouble you as it troubles me. An agent that says "onions is" has told the truth in bad grammar. In an organisation where the agent's voice is part of how the organisation is seen, that is a real cost, and the design that would pay it, a sentence for each relation, is chapter 13's open question still.</p>
 <p>The last chapter sets every figure of this book on one page, with what each one says and where it stops.</p>
@@ -5758,9 +5767,9 @@ step: knowledge</code></pre>
 <p class="proof">Printed at build on 30 November 2026 from the files of Aicha at commit a89b647.</p>
 <div class="ch-rule"></div>
 <p>The folder contract is given here entry by entry: what each entry of an agent's folder is, the form of its files, and one file of each kind, read from the program's repository at the commit named under the title. Two entries are required, the agent's file and the knowledge. A file that is none of the twelve entries is refused by name.</p>
-<table class="book-table"><thead><tr><th>Entry</th><th>Its files</th><th>Written by</th><th>Read in chapter</th></tr></thead><tbody><tr><td class="one"><code>aicha.zpia</code></td><td>one file: lines of <code>key: value</code></td><td>the owner</td><td>19</td></tr><tr><td class="one"><code>knowledge/</code></td><td><code>*.zknw</code>: an ontology, facts, a provenance</td><td>the owner</td><td>5</td></tr><tr><td class="one"><code>texts/</code></td><td><code>*.txt</code> and <code>*.md</code>: paragraphs, with a title or headings</td><td>the owner</td><td>10</td></tr><tr><td class="one"><code>lexicon/</code></td><td><code>says.txt</code>, <code>reading.txt</code>, <code>words.txt</code></td><td>the owner</td><td>9, 12, 13, 24</td></tr><tr><td class="one"><code>persona/</code></td><td><code>persona.txt</code>, and <code>sentences.txt</code> for a language other than English</td><td>the owner</td><td>3, 13</td></tr><tr><td class="one"><code>skills/</code></td><td><code>*.zpia</code>: one file for each thing the agent may do</td><td>the owner</td><td>19</td></tr><tr><td class="one"><code>dialogues/</code></td><td><code>*.txt</code>: one file for each act</td><td>the owner</td><td>18</td></tr><tr><td class="one"><code>goldens/</code></td><td><code>*.txt</code>: questions with their answers; <code>intents.txt</code> for a model</td><td>the owner</td><td>7, 16</td></tr><tr><td class="one"><code>models/</code></td><td><code>use.txt</code>; <code>court.txt</code>, written by the court</td><td>the owner and the court</td><td>15, 16, 24</td></tr><tr><td class="one"><code>charter.pset</code></td><td>one file: what the agent must never become</td><td>the owner</td><td>19</td></tr><tr><td class="one"><code>memory/</code></td><td><code>told.zknw</code>: what the agent was told, one fact for each yes</td><td>the agent</td><td>18</td></tr><tr><td class="one"><code>transcripts/</code></td><td>one file a day: every exchange, with its hour and its step</td><td>the agent</td><td>21</td></tr></tbody></table>
+<table class="book-table"><thead><tr><th>Entry</th><th>Its files</th><th>Written by</th><th>Read in chapter</th></tr></thead><tbody><tr><td class="one"><code>aicha.zpia</code></td><td>one file: lines of <code>key: value</code></td><td>the owner</td><td>19</td></tr><tr><td class="one"><code>knowledge/</code></td><td><span class="nb"><code>*.zknw</code>:</span> an ontology, facts, a provenance</td><td>the owner</td><td>5</td></tr><tr><td class="one"><code>texts/</code></td><td><code>*.txt</code> and <span class="nb"><code>*.md</code>:</span> paragraphs, with a title or headings</td><td>the owner</td><td>10</td></tr><tr><td class="one"><code>lexicon/</code></td><td><span class="nb"><code>says.txt</code>,</span> <span class="nb"><code>reading.txt</code>,</span> <code>words.txt</code></td><td>the owner</td><td>9, 12, 13, 24</td></tr><tr><td class="one"><code>persona/</code></td><td><span class="nb"><code>persona.txt</code>,</span> and <code>sentences.txt</code> for a language other than English</td><td>the owner</td><td>3, 13</td></tr><tr><td class="one"><code>skills/</code></td><td><span class="nb"><code>*.zpia</code>:</span> one file for each thing the agent may do</td><td>the owner</td><td>19</td></tr><tr><td class="one"><code>dialogues/</code></td><td><span class="nb"><code>*.txt</code>:</span> one file for each act</td><td>the owner</td><td>18</td></tr><tr><td class="one"><code>goldens/</code></td><td><span class="nb"><code>*.txt</code>:</span> questions with their answers; <code>intents.txt</code> for a model</td><td>the owner</td><td>7, 16</td></tr><tr><td class="one"><code>models/</code></td><td><span class="nb"><code>use.txt</code>;</span> <span class="nb"><code>court.txt</code>,</span> written by the court</td><td>the owner and the court</td><td>15, 16, 24</td></tr><tr><td class="one"><code>charter.pset</code></td><td>one file: what the agent must never become</td><td>the owner</td><td>19</td></tr><tr><td class="one"><code>memory/</code></td><td><span class="nb"><code>told.zknw</code>:</span> what the agent was told, one fact for each yes</td><td>the agent</td><td>18</td></tr><tr><td class="one"><code>transcripts/</code></td><td>one file a day: every exchange, with its hour and its step</td><td>the agent</td><td>21</td></tr></tbody></table>
 <h3 class="subsection-h">The agent's file</h3>
-<p>Seven words: <code>pia</code>, <code>name</code>, <code>kind</code>, <code>coverage</code>, <code>reversibility</code>, <code>speaks</code>, <code>refuses</code>. Under <code>refuses</code>, one line for each thing the agent does not do.</p>
+<p>Seven words: <span class="nb"><code>pia</code>,</span> <span class="nb"><code>name</code>,</span> <span class="nb"><code>kind</code>,</span> <span class="nb"><code>coverage</code>,</span> <span class="nb"><code>reversibility</code>,</span> <span class="nb"><code>speaks</code>,</span> <span class="nb"><code>refuses</code>.</span> Under <span class="nb"><code>refuses</code>,</span> one line for each thing the agent does not do.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/market/aicha.zpia · lines 2 to 11</span></div><pre><code>pia: 3
 name: market-guide
 kind: pi
@@ -5772,7 +5781,7 @@ refuses:
   - changes no stall's price
   - gives no advice on what to buy</code></pre></div>
 <h3 class="subsection-h">A knowledge file</h3>
-<p>A first line names the domain. Three sections follow, each opened by its name alone on a line. A law is <code>relation | law</code>, and the laws are <code>transitive</code>, <code>symmetric</code> and <code>unique</code>. A fact is <code>subject | relation | object</code>. A source repeats its fact and adds <code>| source | text |</code> and where the fact comes from. In a part, a bar is written <code>\p</code>.</p>
+<p>A first line names the domain. Three sections follow, each opened by its name alone on a line. A law is <span class="nb"><code>relation | law</code>,</span> and the laws are <span class="nb"><code>transitive</code>,</span> <code>symmetric</code> and <span class="nb"><code>unique</code>.</span> A fact is <span class="nb"><code>subject | relation | object</code>.</span> A source repeats its fact and adds <code>| source | text |</code> and where the fact comes from. In a part, a bar is written <span class="nb"><code>\p</code>.</span></p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/depot/knowledge/depot.zknw · the whole file</span></div><pre><code>knowledge "depot"
 
 ontology
@@ -5815,7 +5824,7 @@ the baker's | the bread stall = the bakery</code></pre></div>
 Mariam
 Oumar
 Tamba Depot</code></pre></div>
-<p><code>reading.txt</code> gives the words the agent reads in a language other than English, one line for each key: <code>small</code>, <code>what-is</code>, <code>about</code>, <code>articles</code>, <code>ask-first</code>, <code>ask-open</code>, <code>yes</code>, <code>no</code>, <code>cancel</code>, <code>change</code>, <code>undo</code>, <code>bye</code>, <code>is-a</code>, <code>is</code>, <code>hello</code>.</p>
+<p><code>reading.txt</code> gives the words the agent reads in a language other than English, one line for each key: <span class="nb"><code>small</code>,</span> <span class="nb"><code>what-is</code>,</span> <span class="nb"><code>about</code>,</span> <span class="nb"><code>articles</code>,</span> <span class="nb"><code>ask-first</code>,</span> <span class="nb"><code>ask-open</code>,</span> <span class="nb"><code>yes</code>,</span> <span class="nb"><code>no</code>,</span> <span class="nb"><code>cancel</code>,</span> <span class="nb"><code>change</code>,</span> <span class="nb"><code>undo</code>,</span> <span class="nb"><code>bye</code>,</span> <span class="nb"><code>is-a</code>,</span> <span class="nb"><code>is</code>,</span> <span class="nb"><code>hello</code>.</span></p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/lexicon/reading.txt · lines 2 to 15</span></div><pre><code>small: le la les l un une des du de d à au aux en et ou est sont a ont que qu qui quoi quel quelle quels quelles où quand comment combien ce cet cette ces c je j tu il elle on nous vous ils elles me m te se s y ne n pas plus moi toi lui son sa ses mon ma mes dans sur sous pour par avec sans chez dis donne montre parle sais connais fait font peut peux est-ce s'il te plaît svp il y est-il est-elle sont-ils peut-il peut-elle a-t-il y a-t-il
 what-is: qu est ce que | qu est-ce que | c est quoi | qui est | qu est | qu est ce qu | qu est-ce qu
 about: parle moi de | parle-moi de | à propos de | parle moi d | parle-moi d | sur
@@ -5835,7 +5844,7 @@ hello: bonjour | bonsoir | salut | bonjour aïcha</code></pre></div>
 languages: en
 tone: short and plain
 greeting: Good morning. Ask me about the market.</code></pre></div>
-<p><code>sentences.txt</code> gives each sentence the agent says in the folder's language. The places <code>{1}</code>, <code>{2}</code>, <code>{3}</code> receive what the agent knows.</p>
+<p><code>sentences.txt</code> gives each sentence the agent says in the folder's language. The places <span class="nb"><code>{1}</code>,</span> <span class="nb"><code>{2}</code>,</span> <code>{3}</code> receive what the agent knows.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/persona/sentences.txt · lines 2 to 14</span></div><pre><code>outside: Cela sort du domaine « {1} » (je connais {2} noms et {3} relations).
 no-fact: Je n'ai aucun fait qui réponde à cela.
 know-no-fact: Je connais {1}, et je n'ai aucun fait qui réponde à cela.
@@ -5850,7 +5859,7 @@ text: J'ai trouvé ceci dans {1} :
 cancelled: Annulé. Rien n'est écrit.
 nothing: Rien n'est écrit.</code></pre></div>
 <h3 class="subsection-h">An act, and its declaration</h3>
-<p>A conversation: the words that start it, one <code>ask</code> for each thing it needs, what the agent says back, and what a yes writes. The kinds of thing an act may ask for are <code>text</code>, <code>amount</code>, <code>number</code>, <code>known</code>, <code>known:</code> with a relation and an object, and <code>one of:</code> with its choices.</p>
+<p>A conversation: the words that start it, one <code>ask</code> for each thing it needs, what the agent says back, and what a yes writes. The kinds of thing an act may ask for are <span class="nb"><code>text</code>,</span> <span class="nb"><code>amount</code>,</span> <span class="nb"><code>number</code>,</span> <span class="nb"><code>known</code>,</span> <code>known:</code> with a relation and an object, and <code>one of:</code> with its choices.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/market/dialogues/note-a-price.txt · lines 2 to 8</span></div><pre><code>when: note a price | new price | note the price
 ask product: Which product? | known: is-a product
 ask stall: At which stall? | known: is-part-of the market
@@ -5865,7 +5874,7 @@ kind: pi
 coverage: notes a stall's new price when its owner says it
 reversibility: reversible</code></pre></div>
 <h3 class="subsection-h">Golden questions</h3>
-<p>A line <code>Q:</code>, then a line <code>A:</code> with the answer the question must get, to the letter.</p>
+<p>A line <span class="nb"><code>Q:</code>,</span> then a line <code>A:</code> with the answer the question must get, to the letter.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/depot/goldens/depot.txt · the whole file</span></div><pre><code>Q: Who keeps the paint shelf?
 A: Salif keeps the paint shelf.
 Q: What does cement cost?
@@ -5964,7 +5973,7 @@ The folder is refused.</code></pre>
 <div class="status-banner st-draft" title="Written, its conversations run and compared, read by fresh readers; awaiting the author&#x27;s review">Draft</div>
 <p class="proof"><strong>Run on 30 November 2026 by the Aicha program at commit a89b647: it answered as printed in 2 of 2 runs.</strong></p><p class="proof-engine">Each command line on this page was given by the build to the Aicha program at the commit named above, in a fresh copy of its folders, under the Haro runtime. Every line printed under a command is a line the program printed, in that order, and the build fails when one is missing. A run that names a model, an ear or the library uses the one on the build&#x27;s machine.</p>
 <div class="ch-rule"></div>
-<p>This appendix lists the commands of the program, each with what it does and the chapter that shows it. The program is one file, run by one runtime, and every command takes a folder. In the plates of this book the two are written as one word, <code>aicha</code>.</p>
+<p>This appendix lists the commands of the program, each with what it does and the chapter that shows it. The program is one file, run by one runtime, and every command takes a folder. In the plates of this book the two are written as one word, <span class="nb"><code>aicha</code>.</span></p>
 <table class="book-table"><thead><tr><th>Command</th><th>What it does</th><th>Chapter</th></tr></thead><tbody><tr><td class="one"><code>aicha check &lt;folder&gt;</code></td><td>judges every entry of the folder, and accepts or refuses it</td><td>3</td></tr><tr><td class="one"><code>aicha compile &lt;folder&gt;</code></td><td>judges the folder, builds the graph, and asks the golden questions</td><td>7</td></tr><tr><td class="one"><code>aicha graph &lt;folder&gt;</code></td><td>prints the relations of the graph, each with its edges and its law</td><td>6</td></tr><tr><td><code>aicha graph &lt;folder&gt; "&lt;name&gt;"</code></td><td>prints one node, with the edges that leave it and those that reach it</td><td>8</td></tr><tr><td><code>aicha ask &lt;folder&gt; "&lt;question&gt;"</code></td><td>answers one question, with its reason and its step</td><td>1</td></tr><tr><td><code>aicha data &lt;folder&gt; "&lt;question&gt;"</code></td><td>answers one question as one line of data, with each fact, its place and its source</td><td>26</td></tr><tr><td><code>aicha talk &lt;folder&gt; [as &lt;name&gt;]</code></td><td>holds a conversation at the keyboard, in which acts may be done</td><td>18</td></tr><tr><td class="one"><code>aicha goldens &lt;folder&gt;</code></td><td>asks every golden question and compares each answer to the letter</td><td>7</td></tr><tr><td class="one"><code>aicha court &lt;folder&gt;</code></td><td>hears the folder's model on the folder's lines, and writes the verdict</td><td>16</td></tr><tr><td><code>aicha among &lt;folder of folders&gt; "&lt;question&gt;"</code></td><td>sends one line to the folder that reads the most of it</td><td>17</td></tr><tr><td><code>aicha heads &lt;folder of folders&gt;</code></td><td>measures the head on every golden question of the folders</td><td>17</td></tr><tr><td><code>aicha hear &lt;folder&gt; &lt;recording&gt;</code></td><td>turns a recording into a line, shows it, and answers it</td><td>24</td></tr><tr><td><code>aicha read &lt;folder&gt; &lt;picture&gt;</code></td><td>reads the text of a picture into a line, shows it, and answers it</td><td>24</td></tr><tr><td><code>aicha say &lt;folder&gt; "&lt;question&gt;" &lt;sound file&gt;</code></td><td>answers a question and says the answer into a sound file</td><td>24</td></tr><tr><td><code>aicha serve &lt;folder&gt; [port &lt;number&gt;] [as &lt;name&gt;]</code></td><td>serves the chat page on the machine's own address</td><td>21, 24</td></tr></tbody></table>
 <h3 class="subsection-h">What a command reads from the machine</h3>
 <p>Four variables, and nothing else. One names the folders where models are kept. One names the folder of the library's engine, through which the ear, the eye and the voice are called. One names the folder of the Softanza library's door, for an agent that answers on the library. One holds the key of a product, and makes <code>serve</code> a service for that product. A folder that needs none of the four is run with none set, and every plate of this book that is not marked otherwise was run so.</p>

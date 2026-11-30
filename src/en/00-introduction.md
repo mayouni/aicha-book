@@ -4,7 +4,7 @@ part: 0
 number: 0
 title: An AI you can answer for
 subject: AI
-says: "This book shows how an organisation gives itself an AI agent that it can answer for. It is written for the person who decides, the person who designs a product and the person who writes the software, and the introduction sets the scene: one run, the three sentences on the cover, what Aicha is, where to get the program, and the map of the nine parts."
+says: "This book shows how an organisation gives itself an AI agent that it can answer for; its introduction sets the scene for the person who decides, the person who designs a product and the person who writes the software, with one run, the three sentences on the cover, what Aicha is, where to get the program and the map of the nine parts."
 status: draft
 ---
 

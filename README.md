@@ -40,6 +40,7 @@ a file of this repository.
 python tools/book_facts.py      # the counts and the measures, read from Aicha at the pin
 python tools/build_book.py      # runs every plate, then writes en/index.html
 python tools/make_cover.py      # draws the covers on the three grounds
+node tools/balance_measure.mjs  # reads every page at six widths: no title or block of text ends on one word alone
 ```
 
 The build needs Python 3 with PyYAML; the covers need Pillow, numpy, segno and OpenCV.

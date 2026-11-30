@@ -10,6 +10,9 @@
 title: Aicha
 subtitle: Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents
 tagline: Write the knowledge. The model proposes. A governed actor commits.
+# The subtitle's groups of sense: each stays whole on its line where it fits, so the subtitle is on one line where the window
+# has room and breaks between the two groups where it has not (the Zayn design system's rule B).
+subtitle_sense: ["Programmatic Intelligence and Domain Language Models", "for governed, sovereign AI agents"]
 author: Mansour Ayouni
 series: Fourth of the AYOUNI books
 
