@@ -5,30 +5,34 @@ number: 22
 title: Wise Coding
 subject: wise coding
 stage:
-  built: "the practice as the program enforces it: the compilation asks the crafter for what is missing, with the line and the repair; an act asks the person for each thing it needs, offers what it accepts, and refuses the rest; a person may say everything at once, and nothing is admitted that the knowledge, the laws and the yes do not admit"
-  designed: "a conversation that builds a folder: the program asks the owner for the agent's file, the first facts and the first golden questions, and writes each on a yes"
-  next: "a crafter who is no programmer, building a first agent by this practice, with what they found hard written down"
+  built: "the practice, as the program applies it: the check asks the person who writes a folder for what is missing, with the line and the repair; an act asks the person who speaks for each thing that it needs, gives the names that it accepts, and refuses the rest; a person can say everything at once, and nothing is accepted that the knowledge, the laws and the yes do not accept"
+  designed: "a conversation that builds a folder: the program asks the owner for the file of the agent, the first facts and the first golden questions, and writes each one after a yes"
+  next: "a person who is no programmer, building a first agent in this way, with what they found hard written down"
 status: draft
 research: research/ch22.md
 ---
 
-Wise Coding is the practice of whoever builds with a program that asks before it accepts. Vibe coding is the practice of prompting a model until the result looks right. In this chapter I set the two side by side, in the words that first named them. I show the three things a program can do with what a person says: accept it, ask which, or refuse with a reason. I show each on the agent of this book, and I say which side of the practice is built and which is designed.
+Wise Coding is my name for a way of building with a program that asks before it accepts. Coding means writing programs. Here, to build is to fill the folder of an agent: its owner writes it, and people add facts to it by speaking. In this chapter I compare it with another way, called vibe coding, in which a person describes what they want to an AI model until the result seems right. I show one conversation with Aicha, the AI agent of this book, in which the agent does the three things that a program can do with the words of a person: accept them, ask which meaning is meant, or refuse with a reason. Then I show that the person who writes a folder is treated in the same way. I end with a question about a long list.
 
 ## What is usually done
 
-The AI industry has a name for building software by describing what is wanted to a model, running what comes back, and describing again until it works: vibe coding. It is fast, and it has put working programs in the hands of people who never wrote a line. What it leaves behind is the program and a history of prompts. The decisions that shaped the result were made by the model, between two tries, and are written nowhere.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. This industry has a name for building software with such a model: vibe coding. A person describes in ordinary words what they want. The model writes a program. The person runs it, and describes again, until the result seems right. The English word "vibe" means a feeling: the person judges by the feeling that the program works.
+
+This way is fast, and it has given working programs to people who never wrote one line of a program.
+
+What does it leave at the end? A program, and the list of the descriptions that the person typed. The decisions that shaped the program were taken by the model, each time it wrote the program again, and they are written nowhere.
 
 ## The principle of this chapter
 
-**Wise Coding replaces guessing by asking: the program asks for what it needs and refuses what it cannot admit, the person is free in how they say a thing, and nothing they say is taken on a guess.**
+**Wise Coding replaces guessing by asking: the program asks for what it needs and refuses what it cannot accept, the person is free in how they say a thing, and nothing they say is taken on a guess.**
 
-On 13 July 2026 the library's architecture of intelligence described both practices. Of the first: "the human prompts and the machine guesses. Structure is whatever survives the guessing; the knowledge lives nowhere". Of its own: "Guessing is replaced by asking; vibes are replaced by governance. WISE CODING, not vibe coding." And it gave the rule in five words, in its own capitals: "EXPRESSION IS FREE, ADMISSION IS GOVERNED."
+The principle has two halves. The person is free in the way of saying. The program is strict in what it accepts. The conversation below shows both.
 
-## Three outcomes
+## One conversation, three outcomes
 
-The same document says what happens to anything a person offers the system. It is weighed against what the system holds, and there are three outcomes. One acceptable reading: it is "accepted, written, narrated". Several: the system "ENUMERATES them and the user chooses (informed choice, never a silent guess)". None: a "refusal with the reason and the nearest acceptable alternatives".
+The agent of the market can note a price, when the owner of a stall says it. Chapter 18 showed this act: the agent asks, says the act back, and writes only after a yes. Fatouma runs the spice stall, and this time she speaks without care, on purpose.
 
-Here are the three, in one conversation with the market's agent. Fatouma is vague on purpose.
+The command is `talk`, followed by the folder, the word `as` and the name of the person. In the run, each line that begins with `>` after the first one is what Fatouma types, and each line that begins with `Kadi:` is what the agent answers. Kadi is the name of the market's agent.
 
 ::: plate One conversation, three outcomes
 ```aicha
@@ -53,86 +57,146 @@ exit: 0
 In words: Fatouma asks the agent to note a price "for ginger or dried pepper", then answers "stall" when asked which stall. The agent asks which product, names the three stalls it accepts, takes her clear answers, says the act back, and writes on her yes.
 :::
 
-Several. She named two products in one breath. Both are products of the market, and the agent did not pick one. It asked, and offered the names it accepts.
+Read three of Fatouma's lines, and what the agent did with each.
 
-None. "Stall" names no stall. The agent refused the word, gave its reason in three names, and asked again. The alternatives are the knowledge's own: the three things that some fact says are part of the market.
+| What Fatouma said | How many meanings the program found | What the agent did |
+|---|---|---|
+| "a price for ginger or dried pepper" | Several: she named two products | It did not choose one. It asked which product, and it gave the names that it accepts. |
+| "stall" | None: no stall has this word alone as its name | It refused the word, gave the three names that it accepts, and asked again. |
+| "ginger", "the spice stall", "250 francs a bag" | One, each time | It took each of them. |
 
-One. "Ginger", "the spice stall", "250 francs a bag": each has one reading, and each was taken. The whole was then said back, and written on the yes with her name and the hour.
+The agent's first list has three names, although Fatouma named two: the agent always gives every name that it accepts.
 
-That is the practice in a minute of conversation. At no turn did the agent guess, and at no turn was Fatouma told how to phrase anything.
+Then the agent said the whole act back in one sentence. Its question ended with the three possible answers: yes, no, or the word "change" with what must change. After her yes, it wrote two facts, and after each one, between brackets, it named the file where it wrote. A fact is a sentence of three parts, as chapter 5 showed. The last line, `exit: 0`, is a number for a program that uses Aicha: 0 means that all went well.
 
-## Free in expression
+This is the whole practice, in one minute of conversation. The agent guessed nothing. And it never asked Fatouma to say a thing in another way: it named only the names that it accepts.
 
-"Expression is free" is a promise to the person. Fatouma may give the act in pieces, as above, or in one line, as chapter 18 showed: a product, a stall and a price in a single sentence. She may say "new price" or "note a price", "the bread stall" or "the bakery", in English, and in French in the French market. The owner may add ways of saying to the lexicon on any day.
+## Free in the way of saying
 
-What the agent never asks of a person is a form. There is no form to fill, no code to remember, no order to follow. The reading rules of chapter 12 take what they can from the line, and the agent asks for the rest.
+The first half of the principle is a promise to the person who speaks.
 
-## Governed in admission
+| What Fatouma is free to do | An example |
+|---|---|
+| Give the act in several pieces, or in one sentence | Chapter 18 showed a product, a stall and a price in one sentence |
+| Begin the act with several wordings | "note a price" or "new price" |
+| Name a thing with her own word | "the bread stall" for the bakery |
+| Speak the language of her folder | French, at the French market |
 
-"Admission is governed" is a promise to the organisation. What Fatouma says passes four gates before it becomes a fact.
+The owner of the folder can add new ways of saying on any day, in the lexicon: the file of the words that people use. The French market is the market of chapter 13, whose folder is written in French. The owner is the person of the organisation who writes the folder.
 
-What each thing is. A product must be a name that some fact calls a product. A price must hold a number. The act's file says which, and the knowledge says who qualifies.
+The agent never asks a person for a fixed form. There is no form to fill, no code to remember, and no order to follow. The reading rules of chapter 12, by which the program finds names and relations in a sentence, take what they can, and the agent asks for what is missing.
 
-The laws. A second price for a product whose price the organisation wrote is refused, with the line of the first: chapter 18's refusal to Idrissa.
+## Strict in what is accepted
 
-The declaration. The act exists because a file of `skills/` declares it. Words that start no declared act start nothing.
+The second half of the principle is a promise to the organisation. What Fatouma says must meet four conditions before it becomes a fact.
 
-And the yes.
+| The condition | What it requires | The chapter that shows it |
+|---|---|---|
+| The kind of each thing | A product must be a name that a fact calls a product, as the fact "ginger is a product" does. A price must contain a number. | This chapter |
+| The laws, which are the rules on relations of chapter 6 | A product has one price. If the organisation's file already gives a price for a product, a second price is refused, and the agent shows the line of the first. Ginger had no price in that file, so its price was accepted. | 18 |
+| The declaration | The act exists because a file of the folder declares it. If no file declares an act, the agent does not do it. | 19 |
+| The yes | A person read the act in words, and accepted it. | 18 |
 
-A model stands outside all four. Where a folder admits one, it may propose that her words mean this act, and the four gates then apply to what follows as to any other line.
+An AI model cannot go around these four conditions. If the owner allows a small AI model in the folder, the model only proposes which act the person wants, as chapter 15 showed. The four conditions then apply, as they do for any other sentence.
 
-## The same practice, for the crafter
+## The same practice for the owner of a folder
 
-The person who builds the agent is treated as Fatouma is. The crafter writes a folder in plain text, in any order, with any tool. That is the free side. The compilation is the governed side: chapter 7 showed seven refusals on one small folder, each with its line and a sentence that says what to write.
+The person who writes a folder is treated as Fatouma is.
 
-Read those refusals again as questions. "A source has six parts": which part did you leave out? "'cost' is neither a name nor a relation of the knowledge": did you mean `costs`? "An act is declared before it is done": will you declare it? The compiler is asking. A crafter who answers each of its questions has a sound folder at the end, and has made every decision of that folder knowingly.
+The free half: the owner writes the folder as ordinary text, in any order, with any tool for writing text.
 
-Set that against the other practice. A crafter who prompts a model for "an agent for my market" receives something that runs. Which relations are unique in it? What does "keeps" mean? What does it refuse to do? Each of those was decided, by the model, and none was asked.
+The strict half: the program checks the folder, with the command `check`. Here is a shop's folder with faults, which chapter 7 examined, and three of its seven refusals. Two words first. The knowledge is the facts of the folder. And a source is a line of the knowledge that says where a fact comes from: it repeats the fact, then gives the word `source` and the place.
 
-## What stays at the end
+::: plate Three refusals, which are three questions to the owner
+```aicha
+> aicha check lessons/unsound
+Aicha folder: lessons/unsound
+…
+  [zknw-source @ knowledge/shop.zknw, line 19] a source has six parts: subject | relation | object | source | text | where the fact comes from.
+…
+  [says-target @ lexicon/says.txt, line 1] 'cost' is neither a name nor a relation of the knowledge: words are read only as something the knowledge holds.
+  [act-undeclared @ dialogues/note-a-price.txt] an act is declared before it is done: write skills/note-a-price.zpia, an agent file that names the act, says what it covers and whether it can be undone.
+…
+The folder is refused.
+exit: 2
+```
+In words: The program checks a shop's folder that has faults. Among its refusals, it says that a source lacks a part, that a word of the lexicon is read as something the knowledge does not contain, and that an act has no file that declares it. The folder is refused.
+:::
 
-The library's sentence on this is its plainest: the work "ends with real artifacts". At the end of a day of Wise Coding there is a folder. Each fact in it was written or accepted by a named person. Each law was chosen. Each refusal of the agent is a line someone wrote. A new member of the organisation reads the folder and knows what the agent knows, and why.
+Each refusal begins, between square brackets, with the name of the fault, the file and the line. Then comes a sentence that says what is wrong, or what to write. Each line `…` stands for lines that I left out, and `exit: 2` is the number of a refused folder.
 
-At the end of a day of the other practice there is a program and the memory of a conversation with a model.
+Read these three refusals as questions that the program asks the owner.
+
+| What the program says | The question behind it |
+|---|---|
+| "a source has six parts" | Which part did you leave out? |
+| "'cost' is neither a name nor a relation of the knowledge" | Did you mean `costs`? |
+| "an act is declared before it is done" | Will you declare this act? |
+
+An owner who answers each question has a correct folder at the end. And that owner took every decision of the folder knowingly.
+
+Now compare with the other way. A person asks a model for "an agent for my market", and receives something that works. Does a product have one price in it, or several? At the market of this book, the owner decided that "keeps" means `runs`: what does "keeps" mean in the agent that the model wrote? And what does that agent refuse to do? In this way of working, the model usually decides such things itself, and it asks none of them.
+
+## What remains at the end
+
+| | After a day of Wise Coding | After a day of vibe coding |
+|---|---|---|
+| What exists | A folder of text | A program, and the list of the descriptions that were typed |
+| Who decided | Each fact was written or accepted by a named person, and each law was chosen | The model decided alone, each time it wrote the program again |
+| What a new person can do | Read the folder, and know what the agent knows, and why | Read the program, if they can read programs |
 
 ## What I chose not to do
 
-**I refused the form.** A person speaks as they speak. The work of fitting their words to what the organisation holds is the program's.
+**I refused the fixed form.** A person speaks as they speak. To fit their words to what the organisation wrote is the work of the program.
 
-**I refused the silent choice.** Two products named, and the agent asks. A program that picked the first would be right half the time and never know which half.
+**I refused the choice that is made in silence.** When two products are named, the agent asks. A program that took the first one would be right one time in two, and it would not know which time.
 
-**I refused the bare refusal.** "Stall" is refused with the three names that would be accepted. A refusal that does not say what would pass sends the person away.
+**I refused the refusal with no help.** The word "stall" is refused with the three names that are accepted. A refusal that does not say what is accepted sends the person away.
 
-**I refused to let ease decide.** It would be easier for a crafter if the compiler passed a folder with a warning. The decisions that a warning postpones are the ones an organisation pays for later.
+**I refused the easier way.** It would be easier for an owner if the check accepted a folder with a warning. A warning would let a folder with a fault pass. The decision would wait, and it would cost the organisation more later.
 
 ## The tests behind this chapter
 
-The three outcomes are held by the guard of the conversation: a thing with one reading is taken, a line in which two names fit is asked about, a word that fits none is refused with the choices. The crafter's side is held by the guards of the check and of the compilation, one planted fault for each refusal.
+A guard is a small program that tests Aicha. The guard of the conversation verifies the three outcomes: a thing with one meaning is taken, a sentence in which two names fit receives a question, and a word that fits no name is refused with the choices. Other guards test the check of a folder, with one prepared fault for each refusal.
 
-The deliberate faults break the asking: a slot is filled when two names fit, a known thing that no fact gives is accepted, any word at the summary counts as a yes. Each was noticed.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are three of them, each in its own broken copy.
 
-The plate of this page was run against the program at commit {{n:pin.short}}.
+1. In the first copy, the agent takes one of two names that fit, and asks nothing.
+2. In the second copy, the agent accepts a name that no fact gives.
+3. In the third copy, any word counts as a yes.
+
+A guard noticed each one.
 
 ## Where the usual way is better
 
-The AI industry is ahead in the first hour. A person with an idea and a model has something running before a folder's first file is written.
+Vibe coding does three things better.
 
-The AI industry is ahead in what it can build. Vibe coding makes whole applications: screens, databases, services. The practice of this chapter makes an agent that answers and notes.
+| | Vibe coding | Wise Coding with Aicha |
+|---|---|---|
+| The first hour | A person with an idea and a model has something that works before the first file of a folder is written. | The first hour is spent writing. |
+| What can be built | Whole applications, with their screens and the places where they keep their information. | An agent that answers and notes. |
+| Tolerance | A model takes a vague request, and does something with it. | The agent asks, and the check refuses. |
 
-The AI industry is ahead in forgiveness. A model takes a vague request and does something with it. The agent asks, and the compiler refuses.
+And here is where Wise Coding does more.
 
-Aicha is ahead in what is known at the end: every decision of the folder was put to a person. It is ahead in the second month, when something must be changed and the folder says where. And it is ahead in who can build: a person who knows the organisation and can write a sentence in three parts.
+| | Wise Coding with Aicha |
+|---|---|
+| What is known at the end | Every decision of the folder was put to a person. |
+| The second month | When something must change, the folder says where. |
+| Who can build | A person who knows the organisation, and who can write a sentence in three parts. |
 
 ## What is built, what is designed
 
-The practice is built on both sides of the agent: the compilation asks the crafter, and an act asks the person. In the Softanza library, Wise Coding goes one step further, to a conversation in which the system asks an owner for the knowledge itself and writes the knowledge base. For this agent, that conversation is designed: the program asking for the agent's file, the first facts and the first golden questions, and writing each on a yes.
+The practice is built on both sides of the agent: the check asks the owner of a folder, and an act asks the person who speaks.
+
+One thing is designed, which means that its plan is written and that it is not built: a conversation that builds a folder. The program would ask the owner for the file of the agent, for the first facts and for the first golden questions, which are the questions that an owner prepares with their answers. It would write each one after a yes.
 
 ## Try it yourself
 
-Open chapter 18 again and take its plates one turn at a time. For each turn of the agent, say which of the three outcomes it is: one reading taken, several enumerated, or none with a reason.
+Look again at the first run of chapter 18. There Fatouma says "note a price", and the first question of the agent is "Which product?", with a list: the three products of the market. Fatouma had named no product yet. Before you read on, say which of the three outcomes this is: one meaning, several, or none.
 
-You will find that the first question of every act is an enumeration: the agent offers the products before the person has named any. Is that an outcome of the three, or a fourth thing? I read it as the second, applied in advance: with nothing said, every product is acceptable, so the agent lists them.
+I read it as the second outcome, used before the person speaks. Nothing was said, so every product fits, and the agent gives all the names that it accepts.
 
-Now the unfinished part. The list is offered when it is short: eight names at most. A depot has two thousand products. What should an agent say then? "Which product?" with no list helps nobody, and a list of two thousand helps less. The honest answer is that the agent needs a narrowing question first: a shelf, a kind. That question is the next thing this practice owes a larger organisation.
+Now a question with no answer in this book. The agent gives the list of names when there are eight names at most. With more names, it asks its question with no list. A depot has two thousand products. What must an agent say then? "Which product?" with no list helps nobody, and a list of two thousand names helps less. My own answer is that the agent must first ask a question that makes the list shorter: which shelf, or which kind of product. What would you ask?
 
-The next chapter follows the practice through one day: a folder from its first file to its first conversation.
+The next chapter follows this practice through one day: a folder, from its first file to its first conversation.
