@@ -5,43 +5,69 @@ number: 5
 title: Sentences cut in three
 subject: sentences cut in three
 stage:
-  built: "the knowledge file: three sections, a fact of three parts, a law of two, a source of six; every fact kept with its file and its line; several files read as one knowledge; the runs of this page"
-  designed: "rules of derivation written in the same file, beside the three laws"
-  next: "the first hundred facts of an organisation, written by its own people and compiled without help"
+  built: "the knowledge file, with its three sections: a fact has three parts, a law has two, a source has six; every fact is kept with its file and its line; several files are read as one knowledge; every example of this chapter"
+  designed: "rules that compute a new fact from several others, written in the same file beside the three laws"
+  next: "the first hundred facts of an organisation, written by its own people"
 status: draft
 research: research/ch5.md
 ---
 
-Sentences cut in three are how an organisation writes what it knows: a subject, a relation and an object, with a bar between them. In this chapter I read one knowledge file from its first line to its last. I show what a fact is, what the program says from it, and what the two other sections add: the ontology, which says what a relation means, and the provenance, which says who said so. I end on a rule that the file can hold and the program cannot yet apply.
+Sentences cut in three: that is how an organisation writes what it knows for Aicha, the AI agent of this book. Each sentence has a subject, a relation and an object, with a bar, the sign `|`, between them. In this chapter I read one knowledge file from its first line to its last. I show what a fact is, and what the program says from it. Then I show the two other sections of the file: one says how a relation behaves, and the other says where a fact comes from. I end with a rule that the file can keep and that the program cannot apply.
 
 ## What is usually done
 
-Knowledge engineering is the discipline that writes down what people know so that a machine can reason on it. Its expert systems of the 1980s held rules taken from specialists, one interview at a time, and its own people named the obstacle they met: the knowledge acquisition bottleneck. Its later standards write knowledge as triples, a subject, a predicate and an object, and describe the classes and the properties of a domain in an ontology, with a language of logic to state what follows from what. Large companies hold graphs of billions of such triples. The work asks for specialists, the ontologists, and for tools made for them.
+Writing down what people know, so that a computer can reason with it, is an old discipline. It is called knowledge engineering.
+
+In the 1980s, its programs were called expert systems. An engineer interviewed a specialist, a doctor for example, and wrote the specialist's rules into a program. It worked, and it was slow: one interview at a time.
+
+Today the discipline writes knowledge as triples: a subject, a link, and an object. It also writes a description of the whole domain, which is called an ontology. A domain is the subject that the knowledge covers: a market, a hospital. An ontology lists the categories of things that exist in the domain, and what may be said about each. Large companies keep billions of triples this way.
+
+This work is done by specialists, with tools made for specialists.
 
 ## The principle of this chapter
 
 **An organisation writes what it knows as sentences of three parts, a subject, a relation and an object, in one file of three sections, and a person who knows the organisation can write it.**
 
-On 29 November 2026 I described what this does to knowledge engineering, as typed: knowledge engineering "is turned to a simple file and strcture that asks you to fill your domain knowledge on a list of sentences cut in three : ontlogy, facts, and provenance."
+The last words matter most: knowledge engineering becomes one simple file, which you fill with sentences about your own organisation. You do not need a specialist to write "Fatouma runs the spice stall".
 
 ## The file, whole
 
-Here is the knowledge of the market, every line of it.
+Here is the knowledge of the market, every line of it. A file whose name ends with `.zknw` is a knowledge file.
 
 ```file samples/market/knowledge/market.zknw
 ```
 
-The first line names the domain: `market`. That name is the one the agent prints after its own, and the one it gives when a question is outside: "That is outside the 'market' domain". Then come three sections, each opened by its name alone on a line: `ontology`, `facts`, `provenance`. A line that begins with `#` is a comment. The indentation is for the eye.
+Read it from the top.
 
-A folder may hold several such files, one for the stalls and one for the prices. The program reads them as one knowledge.
+The first line gives the knowledge a name: `market`. The agent prints this name after its own. It also uses it when a question is outside its domain: "That is outside the 'market' domain".
+
+Then come three sections, each of which begins with its name, alone on a line.
+
+| The section | What it contains |
+|---|---|
+| `ontology` | In Aicha, a short list: how some relations behave |
+| `facts` | What the organisation knows, one sentence on each line |
+| `provenance` | Where some facts come from |
+
+A line that begins with the sign `#` is a comment: a note for people, which the program does not read. The spaces at the beginning of a line are there to make the file easy to read.
+
+A folder may contain several knowledge files, for example one for the stalls and one for the prices. The program reads them together, as if they were one file.
 
 ## A fact has three parts
 
-A fact is one line under `facts`: a subject, a relation, an object. `fatouma | runs | the spice stall`. The subject and the object are names, written as the organisation says them. The relation is a word of the organisation too, with hyphens where it has several words: `is-part-of`, `opens-at`.
+A fact is one line under the word `facts`. Take this one: `fatouma | runs | the spice stall`. It has three parts, separated by a bar.
 
-The object is sometimes a name of the knowledge and sometimes a value: `4000 francs a length`, `7 in the morning`. The program does not tell them apart and does not need to. It keeps what was written.
+| The part | What it is | In the example |
+|---|---|---|
+| The subject | Who or what the sentence is about | `fatouma` |
+| The relation | What links the subject to the object | `runs` |
+| The object | The other end of the sentence | `the spice stall` |
 
-Now a question that two facts answer.
+The subject and the object are names, written as the people of the organisation say them. The relation is one of their words too. When it has several words, they are joined by hyphens: `is-part-of`, `opens-at`.
+
+The object is sometimes a name, and sometimes a value: `4000 francs a length`, which is the price of a length of cloth, or `7 in the morning`. The program does not distinguish them: it keeps what was written.
+
+Now I ask a question that two facts answer.
 
 ::: plate Two facts for one question
 ```aicha
@@ -58,13 +84,17 @@ exit: 0
 In words: The agent is asked what the spice stall sells. It answers with two sentences, one for each fact, and shows both facts with their lines.
 :::
 
-Compare each sentence with its fact. The bars are gone, the first letter is a capital, a full stop closes it. Nothing else changed. The agent's sentence is the organisation's sentence, said back. That is why a fact is written as a person would say it: `the spice stall | sells | ginger` reads aloud.
+First the lines that you know from chapter 1. Kadi is the name that the market's owner gave to the agent, `step: knowledge` says that the answer was found in the facts, and `exit: 0` says that the agent answered.
 
-A name is found whatever its capitals, and it is said as it was first written. A fact written twice is held once.
+Now compare each sentence of the answer with its fact, under `why:`. The bars are gone, the first letter is a capital, and a full stop ends the sentence. Where a relation has hyphens, as in `is-part-of`, they become spaces. That is all.
+
+So the agent's sentence is the organisation's own sentence, said back, and this is why a fact is written as a person would say it. Read `the spice stall | sells | ginger` aloud: it is already a sentence.
+
+Two details: the program finds a name whether you type it with capital letters or without, and a fact that is written twice is kept once.
 
 ## What a thing is
 
-One relation has a reading of its own: `is-a`. It says what a thing is.
+One relation has a special role: `is-a`, which says what a thing is.
 
 ::: plate The relation that says what a thing is
 ```aicha
@@ -80,9 +110,9 @@ exit: 0
 In words: The agent is asked what ginger is. It answers that ginger is a product, from the fact that says so.
 :::
 
-`is-a` gives the organisation its kinds: products, stalls, keepers. Nothing declares a kind in advance. A kind exists when a fact names it. Chapter 18 uses it: an act that asks "which product?" accepts the names that some fact calls a product, and no other.
+With `is-a`, the organisation names its categories: products, stalls, people. You do not announce a category in advance: it exists as soon as one fact names it.
 
-And a person may ask for everything about one name.
+A person may also ask for everything about one name.
 
 ::: plate Everything the knowledge holds on one name
 ```aicha
@@ -102,19 +132,38 @@ exit: 0
 In words: The agent is asked about the spice stall. It gives the five facts in which the stall stands, as subject or as object.
 :::
 
-Five facts, and in one of them the stall is the object: Fatouma runs it. The program gathered every fact that touches the name, from either side. Chapter 8 shows why that costs one lookup.
+The agent gave five facts. The agent is the program at work, so I use both words. Look at the second fact: Fatouma runs the spice stall. There the stall is the object, at the end of the sentence. The program collected every fact that contains the name, whether the name is at the beginning or at the end. Chapter 8 shows how it finds them immediately.
 
 ## The ontology
 
-The first section is short: four lines in the market's file. Each gives a relation and a law. `is-part-of | transitive`. `is-next-to | symmetric`. `opens-at | unique`. `costs | unique`.
+The first section of the file is short: in the market's file it has four lines. Each line gives a relation, and one word that says how this relation behaves. That word is called a law.
 
-A law says how a relation behaves, and the program applies it to every fact of that relation. There are three laws and no more. Transitive: what holds from a first name to a second and from the second to a third holds from the first to the third. Symmetric: what holds in one direction holds in the other. Unique: a name bears the relation once.
+There are three laws, and no more.
 
-In knowledge engineering, an ontology is a large construction. Here it is a list of relations with one word beside each. A relation with no line in the ontology is a plain relation: it holds where it is written, and nowhere else. `runs` and `sells` are plain. The next chapter reads the three laws one by one.
+| The law | What it means | In the market |
+|---|---|---|
+| `transitive` | If A is linked to B, and B to C, then A is linked to C. | The bakery is part of the market, and the market is part of the village. So the bakery is part of the village. |
+| `symmetric` | If A is linked to B, then B is linked to A. | The spice stall is next to the bakery. So the bakery is next to the spice stall. |
+| `unique` | A subject has this relation once. | The market opens at one hour, and a product has one price. |
+
+The program applies a law to every fact that uses the relation.
+
+In knowledge engineering, an ontology is a large construction. Here it is a list of relations, with one word beside each. And a relation that has no line in the ontology has no law. The program concludes nothing from it beyond the line itself. `runs` and `sells` are such relations.
+
+The next chapter studies the three laws, one by one.
 
 ## The provenance
 
-The third section says where a fact comes from. A line of it repeats the fact and adds three parts: the word `source`, a kind, and the source itself.
+The third section says where a fact comes from. Provenance means origin. A line of this section has six parts. Here is the one of the market, cut into its parts.
+
+| The part | In the market's file |
+|---|---|
+| 1. The subject | `the market` |
+| 2. The relation | `opens-at` |
+| 3. The object | `7 in the morning` |
+| 4. The word `source` | `source` |
+| 5. What the source is | `text`, for something written |
+| 6. The source itself | `the market's board` |
 
 ::: plate A fact with its source
 ```aicha
@@ -130,52 +179,71 @@ exit: 0
 In words: The agent is asked when the market opens. It answers from one fact, and gives the line of the fact and the source its owner wrote for it.
 :::
 
-The reason now has two addresses. The line says where the fact is written in the folder. The source says where the organisation took it from: the market's board. A person who doubts the answer goes to the board.
+Look at the line under `why:`. It now gives two things. The line number says where the fact is written in the folder. The source says where the organisation took the fact from: the notice board of the market. A person who doubts the answer can go and read the board.
 
-Not every fact needs a source. Who runs a stall is known to everyone at the market. An opening hour, a price, a rule are the facts a visitor may contest, and those are the ones an owner gives a source to. In the bakery's folder, the two prices cite the baker's price board and the drought rule cites the elders' meeting.
+Does every fact need a source? No: everyone at the market knows who runs a stall. But a visitor may dispute an opening hour, a price or a rule. Those are the facts to which an owner gives a source.
 
-A source is the source of a fact. A line of provenance that names a fact the file does not hold is refused, and chapter 7 shows the refusal.
+One rule protects this section. A source must be the source of a fact that the file contains. If a line of provenance names a fact that is not in the file, the program refuses it. Chapter 7 shows that refusal.
 
 ## What I chose not to do
 
-**I refused a language of classes and types.** The ontologies of knowledge engineering declare classes, properties, domains and ranges before the first fact. A shop's owner does not think in those words. A kind appears when a fact names it, and a relation gets a law when it needs one.
+**I refused to make the owner announce everything in advance.** In knowledge engineering, an ontology must list every category and every relation before the first fact is written. The owner of a shop does not think that way. Here a category appears when a fact names it, and a relation receives a law when it needs one.
 
-**I refused free text as knowledge.** A paragraph of the organisation's rules is not a fact, and the program does not reason on it. It can be quoted whole, with its place, and chapter 10 shows how. What the program derives from is written in three parts.
+**I refused ordinary paragraphs as knowledge.** A paragraph of the organisation's rules is not a fact, and the program does not reason with it. The program can quote the paragraph whole, with its place, and chapter 10 shows how. But it computes only from sentences of three parts.
 
-**I refused to compute on values.** `4000 francs a length` is kept and said as written. The program does not add two prices or compare two hours, because nothing in a sentence of three parts says what the unit is. A total is the work of an engine made for numbers.
+**I refused to compute with values.** `4000 francs a length` is kept and said as it was written. The program does not add two prices or compare two hours. Nothing in a sentence of three parts tells it what the unit is.
 
-**I refused a fact with no place.** Every fact is kept with its file and its line from the moment it is read, and every answer prints them.
+**I refused a fact without a place.** From the moment a fact is read, it is kept with its file and its line. Every answer shows them.
 
 ## The tests behind this chapter
 
-The reading of the knowledge is held by the guard that owns it, with its assertions on what a file may hold and what each question gets from it. A fact of two parts is refused with its line. A bar written inside a part is read back as a bar. A fact written three times is held once. A source is shown for its own fact only.
+A guard is a small program that tests Aicha. One guard tests how the knowledge file is read. Here are four of the things that it verifies.
 
-The deliberate faults break the reading one line at a time: a fact of two parts is accepted, a source that has not six parts is passed over, the reason of an answer is never kept. Each was noticed.
+1. A fact with two parts is refused, and the refusal gives its line.
+2. A name is found whether it is typed with capital letters or without.
+3. A fact written twice is kept once.
+4. A source is shown only for its own fact.
 
-The plates of this page were run against the program at commit {{n:pin.short}}.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Three of them concern this chapter. Each one makes the copy do something wrong.
+
+1. The copy accepts a fact with two parts.
+2. The copy silently skips a source that does not have six parts.
+3. The copy does not keep the reason for an answer.
+
+A guard noticed each one.
 
 ## Where the usual way is better
 
-Knowledge engineering is ahead in what can be stated. Its languages say that every stall has exactly one keeper, that a keeper is a person, that two classes share no member, and a reasoner draws the consequences. The three laws of this file say three things about a relation.
+Knowledge engineering, with its specialists and its tools, does three things better.
 
-Knowledge engineering is ahead in exchange. A graph written in its standards is read by many tools. This file is read by this program, and it is plain enough for any other to read.
+| | Knowledge engineering | Aicha |
+|---|---|---|
+| What can be said | It has special languages, which can say that every stall has exactly one keeper, or that a keeper is a person. A program then computes what follows. | The three laws say three things about a relation. |
+| Exchange | A file written in its standard forms is read by many tools. | The file is read by Aicha. It is plain enough for another program to read. |
+| Numbers and dates | It computes with numbers, and it knows when a fact was true. | A fact has no date, and its values are words. |
 
-Knowledge engineering is ahead in numbers and in time. A fact here has no date and its values are words.
+And here is where Aicha does more.
 
-Aicha is ahead in who can write it. The file asks for sentences, and whoever knows the organisation has them. It is ahead in the place of each fact. And it is ahead in what happens next: the file is compiled, and a fault in it is refused with its line.
+| | Aicha |
+|---|---|
+| Who can write it | The file asks for sentences. Whoever knows the organisation has them. |
+| The place of each fact | Every fact is kept with its file and its line. |
+| What happens next | The file is checked as a whole, and a fault is refused with its line. Chapter 7 shows it. |
 
 ## What is built, what is designed
 
-The file has three sections, and the program reads every line of each or refuses it. Rules of derivation written in the same file, beside the three laws, are designed.
+The file has three sections. The program reads every line of each section, or refuses it.
+
+One thing is designed, which means that its plan is written and that it is not built: a way to write, in the same file, a rule that computes a new fact from several others. For example: if there is a drought, and a family already bought two loaves today, then that family may not buy a third. The exercise below starts from that rule.
 
 ## Try it yourself
 
-Here is a fact from the bakery's folder that is a rule. The elders of the village decided it, and the baker wrote it down with its source.
+Here is a fact from the bakery's folder. It is a rule: the elders of the village decided it, and the baker wrote it down, with its source.
 
 ```file samples/amina/knowledge/bakery.zknw 26-27
 ```
 
-Ask the agent what the rule says, and it answers.
+Ask the agent what the rule says.
 
 ::: plate For you: a rule kept as a fact
 ```aicha
@@ -191,8 +259,12 @@ exit: 0
 In words: The agent is asked what the drought rule says. It quotes the rule from the fact, with the elders' meeting as its source.
 :::
 
-The agent can say the rule and name who set it. Now ask yourself what it answers to "May a family buy three loaves today?". It knows the rule as an object of three parts. It does not know what a loaf is to a family, or whether today is a drought. The rule is kept. It is not applied.
+The agent of the bakery kept the name Aicha. It can say the rule, and it can name who decided it.
 
-That is the unfinished part, and it is real. How would you write this rule so that a program could apply it? Try it in sentences of three parts. You will need a count, a day and a condition, and you will see why I have kept derivation rules as a design until the three laws have served an organisation for a season.
+Now a question for you. What does the agent answer to "May a family buy three loaves today?" Think before you read on.
 
-The next chapter reads those three laws, one relation at a time.
+It cannot answer, because for the agent the rule is the object of a fact: a group of words. It does not know what a loaf is for a family, or whether there is a drought today. The rule is kept, and it is not applied.
+
+Here is the exercise. Write this rule so that a program could apply it, in sentences of three parts. You will need a number, a day, and a condition: something that must be true for the rule to apply, which here is the drought. You can begin with `the drought rule | allows | two loaves a day`, and then try to say when the rule applies. I give no solution, because there are several. You will see why such rules are still a design in Aicha, and why the three laws come first.
+
+The next chapter studies those three laws, one relation at a time.

@@ -164,7 +164,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 2. A question outside the subject is marked as answered.
 3. The check accepts an agent's file that does not say what the agent does not do.
 
-On {{n:measures.day}}, a guard noticed each one. The examples of this chapter were given to Aicha in its version numbered {{n:pin.short}}.
+On {{n:measures.day}}, a guard noticed each one.
 
 ## Where the usual way is better
 

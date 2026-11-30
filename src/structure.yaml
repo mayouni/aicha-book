@@ -61,7 +61,7 @@ parts:
       - [6, Three laws on relations]
       - [7, The knowledge compiles]
       - [8, The graph answers]
-      - [9, "A semantic layer, where retrieval was"]
+      - [9, A semantic layer replaces retrieval]
       - [10, Texts quoted whole]
   - number: 3
     title: The Language

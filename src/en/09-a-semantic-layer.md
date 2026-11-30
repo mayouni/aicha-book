@@ -2,46 +2,54 @@
 id: a-semantic-layer
 part: 2
 number: 9
-title: "A semantic layer, where retrieval was"
+title: A semantic layer replaces retrieval
 subject: semantic layer
 stage:
-  built: "the meaning of an organisation's words fixed in files: the names and the relations of the knowledge, the lexicon that reads people's words as one of them, the passages of the organisation's texts quoted with their place; each lexicon line compiled against the knowledge"
-  designed: "a report of the words that people asked and the folder did not read, taken from the transcripts, for the owner to add to the lexicon"
-  next: "the lexicon of an organisation at work, grown for a season from what its people asked"
+  built: "the meaning of an organisation's words, decided in files: the names and the relations of the knowledge, the lexicon that reads people's words as one of them, the passages of the organisation's texts quoted with their place; each line of the lexicon checked against the knowledge"
+  designed: "a list of the words that people used and that the folder did not read, taken from the record of the exchanges, so that the owner can add them to the lexicon"
+  next: "the lexicon of a working organisation, grown for some months from what its people really asked"
 status: draft
 research: research/ch9.md
 ---
 
-A semantic layer is a place where the meaning of an organisation's words is decided once, for every question that will be asked. In this chapter I show that an Aicha folder is such a layer, and that it stands where the AI industry puts retrieval. I show the lexicon, the file that reads people's words as the organisation's own. I set the two approaches side by side, with the cost of each. I end on an answer of the program that I am not satisfied with, and its repair.
+A semantic layer is a place where an organisation decides, once, what its words mean. Semantic means "about meaning". And it is called a layer because it stands between two things: the questions of people, and the knowledge. In this chapter I show that the folder of Aicha, the AI agent of this book, is such a layer. I show the lexicon: the file that reads the words of people as the words of the organisation. I compare this way with the usual one, which is called retrieval, and I give the cost of each. I end with an answer that does not say what was asked, and I repair it with one word.
 
 ## What is usually done
 
-The term "semantic layer" comes from business reporting. A company's data sits in tables, and each team once computed "revenue" or "active customer" in its own way. A semantic layer puts the definitions in one place, between the tables and the people, so that every report means the same thing by the same word.
+The words "semantic layer" come from the world of business reports. A company keeps its figures in tables. For years, each team computed "the sales of the month" in its own way, and two reports did not agree. A semantic layer puts the definitions in one place, between the tables and the people. After that, the same word means the same thing in every report.
 
-For agents, the AI industry's common practice is retrieval-augmented generation. The documents are cut into pieces and stored as vectors. A question pulls the pieces closest to it, and a model writes an answer from them. What a word means is left to the model, at the moment of each answer. Some teams now put a semantic layer or a knowledge graph under their agents for that reason.
+AI agents are usually built around an AI model: a program that learned its behaviour from a very large amount of text. With such agents, the usual practice is called retrieval. To retrieve is to go and fetch. The documents of the organisation are cut into pieces. Each piece is turned into a list of numbers that stands for its meaning. When a question comes, a program fetches the pieces that are closest to it, and an AI model writes an answer from them. How can numbers stand for a meaning? Another AI model computes them, in such a way that two texts with a similar meaning receive similar numbers. So "closest" means: with the most similar numbers.
+
+Take the market. With retrieval, the question "When is the market shut?" would fetch the pieces of the market's documents that speak of shutting. A model would then write a sentence from them. The sentence might be right. But nobody could say which line it came from.
+
+In that practice, nobody decides what a word means. The model decides, at the moment of each answer. This is why some teams now add a semantic layer to their agents.
 
 ## The principle of this chapter
 
-**A semantic layer is what an organisation's words mean, decided once, in files, before any question; the answer is then the fact or the passage found by a name or a word, as written, where most AI systems retrieve the nearest pieces of text and let a model write.**
+**An organisation decides once, in files, what its words mean; every answer is then a fact or a passage found by one of those words, and given as it was written.**
 
-On 29 November 2026 I named what this makes of a folder, as typed: "knwledge orientation in Aicha represents a defacto semantic layer, turns the RAG chaotic practic to a disciplined knowled engeneering that AI solutions builders must deal with before".
+I can say it in another way. The knowledge in an Aicha folder is a semantic layer. It replaces the uncertain practice of retrieval with an organised practice, called knowledge engineering: the people who build the agent first write down what the organisation knows.
 
 ## Three places for meaning
 
-A folder fixes meaning in three places, and the last three chapters built two of them.
+A folder decides the meaning of words in three places. You already know two of them.
 
-The names are the nodes of the graph. "The bakery" is one thing, and every fact about it is an edge at one node.
+**The names.** "The bakery" is one thing. Chapter 8 showed that it is one node of the graph, and that every fact about it is an edge at that node.
 
-The relations are the labels of the edges. `runs`, `costs`, `is-part-of`: each is a word the organisation chose, and the ontology says how it behaves.
+**The relations.** `runs`, `costs`, `is-part-of`: the organisation chose each of these words, and the ontology says how each one behaves.
 
-The third place is the lexicon. People do not ask in the organisation's chosen words. They say "price" and "how much" where the knowledge says `costs`. They say "the bread stall" where it says "the bakery". The lexicon is the file where the owner writes those words, each line ending on what it means.
+**The lexicon.** This is the new one. People do not ask with the words that the organisation chose. They say "price" or "how much", where the knowledge says `costs`. They say "the bread stall", where the knowledge says "the bakery". The lexicon is the file where the owner writes those words, with what each one means.
+
+Here are four lines of the market's lexicon.
 
 ```file samples/market/lexicon/says.txt 2-5
 ```
 
-Four lines. On the left of the equals sign, the words people use, with a bar between two ways of saying. On the right, one name or one relation of the knowledge. `price | how much = costs` reads: when a person says "price" or "how much", read the relation `costs`.
+Each line has an equals sign. On its left are the words that people use, with a bar between two ways of saying the same thing. On its right is one name or one relation of the knowledge. So `price | how much = costs` reads: when a person says "price" or "how much", understand the relation `costs`.
 
 ## People's words, the organisation's meaning
+
+I ask a question with a word that the knowledge does not contain.
 
 ::: plate A question in a word the knowledge does not hold
 ```aicha
@@ -57,7 +65,9 @@ exit: 0
 In words: The agent is asked the price of indigo cloth. It reads "price" as the relation "costs", and answers from the fact.
 :::
 
-The knowledge has no word "price". The lexicon turned it into `costs`, the graph gave the edge, and the answer is the fact, in the organisation's words. Now a question in which neither the name nor the relation is the organisation's.
+The knowledge has no word "price". The lexicon turned it into `costs`. The graph gave the fact. And the answer is the fact, in the organisation's own words.
+
+Now a question where neither the name nor the relation is the organisation's word.
 
 ::: plate Two lexicon lines at work in one question
 ```aicha
@@ -73,15 +83,19 @@ exit: 0
 In words: The agent is asked who keeps the bread stall. It reads "keeps" as "runs" and "the bread stall" as "the bakery", and answers from the fact.
 :::
 
-Answered! "Keeps" was read as `runs`, "the bread stall" as "the bakery". The person asked in their words and was answered in the organisation's: Amina runs the bakery. Nobody is left to wonder whether the bread stall and the bakery are two places. The answer teaches the organisation's vocabulary to whoever asks.
+It answered! "Keeps" was read as `runs`, and "the bread stall" as "the bakery".
 
-This is what a semantic layer does. The meaning of "keeps" at this market was decided by its owner, in one line that anyone can read, and it is the same for every question on every day.
+Look at what the person received. They asked in their own words, and they were answered in the organisation's words: Amina runs the bakery. They do not have to wonder whether the bread stall and the bakery are two places. The answer teaches them the vocabulary of the market.
 
-A lexicon line is compiled like the rest. Chapter 7 showed a line that read "price" as `cost`, a relation the knowledge does not hold: the folder was refused. A word can only mean something that exists.
+This is what a semantic layer does. The owner decided what "keeps" means at this market, in one line that anyone can read. It means the same thing for every question, on every day.
 
-## A passage, where no fact answers
+A line of the lexicon is checked like everything else in the folder. Chapter 7 showed a line that read "price" as `cost`, a relation that the knowledge did not contain. The folder was refused. A word can only mean something that exists in the knowledge.
 
-An organisation also has documents: rules, procedures, notices. The folder keeps them in `texts/`, and the program reads them as passages, each with its file and its line. A passage is given when no fact answers.
+## A passage, when no fact answers
+
+An organisation also has documents: rules, procedures, notices. The folder keeps them in an entry named `texts/`. The program reads each document as passages. A passage is one paragraph, kept with its file and its line.
+
+The program gives a passage when no fact answers the question.
 
 ::: plate A passage of the organisation's rules, quoted with its place
 ```aicha
@@ -96,62 +110,79 @@ exit: 0
 In words: The agent is asked what happens when a weight is short. It finds a passage of the market's rules and quotes it whole, with the document's title, its file and its line.
 :::
 
-The passage is quoted, never rewritten. The answer says "I found this in", names the document, and gives the line. The step is `text`, so that a product knows the answer is a quotation and no derivation. Chapter 10 reads how a passage is chosen.
+Read the answer. It begins with "I found this in", then the title of the document, then the file and the line. Then comes the passage, exactly as it was written. The program never rewrites a passage. The line `not read:` shows the word "happens": the program did not understand it, and it says so.
 
-This is the nearest the program comes to retrieval, and the differences are the subject of the next section.
+Look at the line `step:`. The word is `text`. An agent is often used by another program, a shop's website for example. This word tells that program that the answer is a quotation, and that it was not computed from facts. Chapter 10 shows how a passage is chosen.
 
-## Where retrieval was
+Here Aicha does something that resembles retrieval: it looks for a text. The next section compares the two ways.
 
-| | Retrieval and generation | The layer of this book |
+## The two ways, side by side
+
+| | Retrieval, then an AI model | The semantic layer of this book |
 |---|---|---|
-| What is stored | pieces of documents, as vectors | facts as edges, words as keys, passages with their place |
-| How an answer is found | by closeness to the question | by a name or a word that the folder holds |
-| What is answered | a text written by a model from the pieces | the fact, or the passage, as written |
-| What a word means | what the model makes of it, each time | what one line of a file says |
-| Where a wrong answer is corrected | in the prompt, the pieces or the model, by trial | in the fact or the lexicon line, by its owner |
-| What the organisation does first | nothing | it writes its knowledge |
+| What is kept | Pieces of documents, each as a list of numbers | Facts, words with their meaning, and passages with their place |
+| How an answer is found | By resemblance to the question | By a name or a word that the folder contains |
+| What the person receives | A text written by a model from the pieces | The fact, or the passage, as it was written |
+| What a word means | What the model makes of it, each time | What one line of a file says |
+| Where a wrong answer is corrected | Someone changes the text given to the model, or the pieces, and tries again | In the fact or in the line of the lexicon, by its owner |
+| What the organisation does first | Nothing | It writes its knowledge |
 
-The last row is the cost, and I do not hide it. Retrieval asks nothing of an organisation before the first question: the documents are loaded as they are. The layer asks the organisation to write what it knows, a sentence at a time, and to say what its words mean.
+The last row is the cost of this way. Retrieval asks nothing of an organisation before the first question: the documents are loaded as they are. The semantic layer asks the organisation to write what it knows, one sentence at a time, and to say what its words mean.
 
-I hold that this work was always owed. An organisation that cannot say what "keeps" means at its own market has that problem with or without an agent. Retrieval postpones the work and hands it to a model at each question. The folder asks for it once, and what is written serves people as much as the program: a new clerk reads the file and knows the market.
+My view is that this work was always necessary. Suppose that an organisation cannot say what "keeps" means at its own market. It has that problem with an agent, and without one. Retrieval delays the work, and gives it to a model at each question. The folder asks for the work once. And what is written serves people as much as the program: a new employee reads the file, and knows the market.
 
 ## What I chose not to do
 
-**I refused to find by likeness.** A question reaches a fact through a name or a word that the folder holds. A fact that merely resembles the question is not offered as its answer.
+**I refused to find by resemblance.** A question reaches a fact through a name or a word that the folder contains. A fact that only looks like the question is not offered as its answer.
 
-**I refused the synonym the program would guess.** "Looks after" means `keeps` to any reader, and the program does not read it until a lexicon line says so. Chapter 2 showed that refusal. The meaning of a word in an organisation is the organisation's decision.
+**I refused the meaning that the program would guess.** Any reader understands "looks after" as "keeps". The program does not, until a line of the lexicon says so. Chapter 2 showed that refusal. What a word means in an organisation is decided by the organisation.
 
-**I refused to rewrite a passage.** A rule of the organisation quoted in other words is another rule. The passage is given as written, with its line.
+**I refused to rewrite a passage.** A rule that is quoted in other words is another rule. The passage is given as it was written, with its line.
 
-**I refused a word with two meanings.** One line gives a word one target, and a word that two lines read as two different things refuses the folder, with both lines named. If "keeps" should mean two things at one market, the owner has two words to find.
+**I refused a word with two meanings.** One line gives a word one meaning. If two lines read the same word as two different things, the folder is refused, and both lines are named. If "keeps" must mean two things at one market, the owner has to find two words.
 
 ## The tests behind this chapter
 
-Two of the market's golden questions hold the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two hold the texts. Each is compared letter by letter at every compilation.
+A golden question is a question that the owner wrote in advance, with the exact answer that it must get. Four golden questions of the market test this chapter. Two use the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two use the texts. Each time the folder is checked, every answer is compared with the written one, letter by letter.
 
-The deliberate faults break the layer: the words people use are not read, a text is shown even when a fact answers, a word is read as something the knowledge does not hold, a word is read as two things by two lines. Each was noticed.
+These tests are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a test notices. Here are four of them.
 
-The plates of this page were run against the program at commit {{n:pin.short}}.
+1. The words that people use are not read.
+2. A text is shown even when a fact answers.
+3. A word is read as something that the knowledge does not contain.
+4. A word is read as two things, by two lines.
+
+A test noticed each one.
 
 ## Where the usual way is better
 
-The AI industry is ahead in the first day. Retrieval gives answers from a thousand documents the afternoon they are loaded. The folder gives answers when its knowledge is written.
+Retrieval does three things better.
 
-The AI industry is ahead in paraphrase. A vector finds a paragraph that says the thing in words nobody listed. The lexicon reads the words its owner wrote.
+| | Retrieval, then an AI model | Aicha |
+|---|---|---|
+| The first day | It answers from a thousand documents on the afternoon when they are loaded. | It answers when its knowledge is written. |
+| Other words | It finds a paragraph that says the thing in words that nobody listed. | The lexicon reads the words that its owner wrote. |
+| Long documents | A model reads a contract of forty pages and answers about one clause. | It quotes a passage that shares words with the question. |
 
-The AI industry is ahead in long documents. A model reads a contract of forty pages and answers on a clause. The program quotes a passage that shares words with the question.
+And here is where Aicha does more.
 
-Aicha is ahead in what a word means, which is written. It is ahead in the correction: one line, by the owner, with the same result ever after. And it is ahead in what remains when the agent is switched off: a folder in which an organisation has said what it knows and what its words mean.
+| | Aicha |
+|---|---|
+| What a word means | It is written, in one line. |
+| A correction | The owner changes one line, and the result is the same from then on. |
+| What remains | When the agent is switched off, the organisation still has a folder in which it said what it knows and what its words mean. |
 
 ## What is built, what is designed
 
-The folder fixes the meaning of names, relations and people's words, and compiles each against the others. A report of the words that people asked and the folder did not read is designed: the transcripts hold them already.
+The folder decides the meaning of names, of relations and of people's words, and the program checks each of them against the others.
+
+One thing is designed, which means that its plan is written and that it is not built. Aicha keeps a record of every exchange. From that record, it would give the owner a list of the words that people used and that the folder did not read.
 
 ## Try it yourself
 
-Here is an answer of the program that I am not satisfied with. The market closes on Friday, and the knowledge says so. A person asks when it is shut.
+Here is an answer that does not say what was asked. The market closes on Friday, and the knowledge says so. A person asks when it is shut. What do you expect?
 
-::: plate For you: an answer beside the question
+::: plate For you: an answer that does not say what was asked
 ```aicha
 > aicha ask samples/market "When is the market shut?"
 Kadi · market
@@ -163,10 +194,12 @@ exit: 0
 In words: The agent is asked when the market is shut. It quotes a passage of the rules about stalls that stay shut, and does not give the day the market closes.
 :::
 
-A true sentence of the organisation, quoted with its place, and it is not the answer. The fact was one word away. Look at the lexicon above: it reads "shut on" and "closed on" as `closes-on`. The person said "shut", alone. No relation was read, so the program went to the texts, and a passage with the words "market" and "shut" was there.
+The agent quoted a true sentence of the organisation, with its place. But it is not the answer: the person wanted the day.
 
-The repair is one word. Add `shut` to that line of the lexicon, and the same question is answered: the market closes on Friday. It was run so, on a copy of the folder. The layer was corrected where it was wrong, by one edit that a person can read, and the correction holds for every later question.
+Why did this happen? Look at the four lines of the lexicon again. One of them reads "shut on" and "closed on" as the relation `closes-on`. The person said "shut", without "on". So the program read no relation. It went to the texts, and it found a passage with the words "market" and "shut".
 
-The unfinished part is the rule behind the plate. Should a passage be given when the question names something the knowledge holds and one word was left over? The program gave it, and marked the step as `text` so that nobody takes it for a fact. A stricter rule would have refused and offered the passage as a second choice. I have not ruled on it.
+The repair is one word. Add `shut` to that line of the lexicon, and the same question is answered with the fact: the market closes on Friday. The meaning was corrected where it was wrong, by one change that a person can read, and the correction holds for every later question.
+
+One question remains, and it is for you. The program read no relation in the question, and it still quoted a passage. It marked the answer with `step: text`, so that nobody takes it for a fact. A stricter agent would refuse, and offer the passage as a second choice. Which would you want for your organisation?
 
 The next chapter turns from facts to the organisation's documents: how a passage is found, and why it is quoted whole or not at all.

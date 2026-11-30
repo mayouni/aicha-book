@@ -201,7 +201,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 2. The last line says "accepted" for a refused folder.
 3. A question is answered from a refused folder.
 
-A guard noticed each one. In all, Aicha has {{n:guards.count}} guards, which verify {{n:guards.assertions}} things. The examples of this chapter were given to Aicha in its version numbered {{n:pin.short}}.
+A guard noticed each one. In all, Aicha has {{n:guards.count}} guards, which verify {{n:guards.assertions}} things.
 
 ## Where the usual way is better
 

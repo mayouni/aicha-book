@@ -5,30 +5,38 @@ number: 6
 title: Three laws on relations
 subject: laws on relations
 stage:
-  built: "the three laws, transitive, symmetric and unique, each applied by a walk on the graph; a derived answer printed with its chain; a contradiction of the unique law refused with both lines; the runs of this page"
-  designed: "a fourth law, the unique law read from the object's side: one keeper for each stall"
-  next: "the laws that an organisation at work asks for, taken from its refusals"
+  built: "the three laws, transitive, symmetric and unique; an answer computed with a law is shown with the facts that were followed; two values for a unique relation are refused, with both lines; every example of this chapter"
+  designed: "a fourth law: the unique law seen from the other end of a fact, to say that a stall has one keeper"
+  next: "the laws that a working organisation asks for, found in the refusals that it receives"
 status: draft
 research: research/ch6.md
 ---
 
-The laws on relations are the whole logic of a knowledge file: three words, transitive, symmetric and unique, each written once beside a relation. In this chapter I take them one at a time. For each I show the line that declares it, a question whose answer depends on it, and what the program does where the law stops. I end on a fourth law that the file has no word for.
+The laws on relations are the whole logic of a knowledge file in Aicha, the AI agent of this book. Logic is the way of drawing a conclusion from what is known. A law is a rule about one relation. For example: what is part of a part is part of the whole. There are three laws: transitive, symmetric and unique. Each one is a single word, written once beside a relation. In this chapter I take them one at a time. For each law I show the line that gives it, a question whose answer depends on it, and what the law does not let the program conclude. I end with a fourth law that the file cannot express today.
+
+Two words first, from chapter 5. A fact is a sentence of three parts: `fatouma | runs | the spice stall`. The relation is the middle part: `runs`.
 
 ## What is usually done
 
-The logics that knowledge engineering uses are rich. They state that a relation is the inverse of another, that it holds between exactly two classes, that a thing has at most one or at least two of something, that two relations chained give a third. A program called a reasoner draws what follows, and for the richest of these logics research has shown that some questions take a time that grows beyond use, or have no procedure that always ends. So each standard is a chosen trade between what can be said and what can be decided.
+Knowledge engineering is the discipline that writes down what people know, so that a computer can reason with it. It has special languages, made for logic, in which one can say a great deal about a relation. Take the market. Such a language can say that "is run by" is the reverse of "runs". It can say that every stall has exactly one keeper. It can say that what is next to a part of the market is in the market too.
+
+A program called a reasoner then computes everything that follows from what was written.
+
+This power has a cost. With the richest of these languages, some questions take so long that the answer never arrives. So every such language is a choice between two things: how much you can say, and how surely the program reaches an answer.
 
 ## The principle of this chapter
 
-**A relation bears one of three laws, transitive, symmetric or unique, or none; each law is applied by following the facts one after another, and every derived answer shows the facts it followed.**
+**A relation has one of three laws, transitive, symmetric or unique, or none; the program applies a law by following the facts one after another, and every answer shows the facts that it followed.**
 
-The library's architecture of intelligence, in its third law of July 2026, asks it of every verdict: "Every verdict explains itself".
+Aicha makes the choice in one direction: say little, and always reach an answer. Three laws are few. But every answer can be checked by a person, with the file open.
 
 ## Transitive: a chain is followed
 
-`is-part-of | transitive`. One line in the ontology, and every fact of that relation can now be chained. The first chapter asked whether the bakery is part of the village, and the program went up: bakery, market, village. Here I ask the question from the other end.
+In the market's file, the ontology has this line: `is-part-of | transitive`. The ontology is the first section of a knowledge file, where laws are written. This one line means that the facts of `is-part-of` can be followed one after another.
 
-::: plate A transitive relation, followed downward
+In chapter 1, I asked whether the bakery is part of the village. The program went from the part to the whole: from the bakery to the market, from the market to the village. Now I ask from the whole.
+
+::: plate A transitive relation, from the whole to its parts
 ```aicha
 > aicha ask samples/market "What is part of Zindara Village?"
 Kadi · market
@@ -45,15 +53,17 @@ exit: 0
 In words: The agent is asked what is part of the village. It gives the market, then the three stalls that are part of the market, each with its fact.
 :::
 
-Four facts for one question. One of them names the village. The three others name the market, and the program reached them because the market is itself part of the village. It did not say "the bakery is part of zindara village" as a sentence of its own: no line of the file says so. It said the two things that are written, in the order that makes the conclusion.
+Four facts answer one question. Only the first one names the village. The three others name the market. The program reached them because the market is itself part of the village.
 
-That choice is deliberate. A derived sentence printed like a fact would look like one, and the owner would search the file for a line that is not there. The chain is the answer.
+Notice what the agent did not say. It did not say "The bakery is part of zindara village" as a sentence of its own. No line of the file says so. It said the two things that are written, in the order that leads to the conclusion.
 
-Remove the law from the ontology and the same question gets one fact: the market. The stalls are no longer reached. One word in one line carries that difference.
+I chose this on purpose. If the program printed a computed sentence as if it were a fact, the owner would look for it in the file, and would not find it. So the answer is the chain of facts.
 
-## Symmetric: read from either side
+What happens without the law? Remove the line from the ontology, and the same question gets one fact: the market. The three stalls are not reached. One word makes that difference.
 
-`is-next-to | symmetric`. The file says that the spice stall is next to the bakery. It does not say that the bakery is next to the spice stall.
+## Symmetric: true in both directions
+
+The ontology also has this line: `is-next-to | symmetric`. The file says that the spice stall is next to the bakery. It does not say that the bakery is next to the spice stall.
 
 ::: plate A symmetric relation, read from its other side
 ```aicha
@@ -69,11 +79,11 @@ exit: 0
 In words: The agent is asked whether the bakery is next to the spice stall. It says yes, and shows the fact, which is written from the spice stall's side.
 :::
 
-Yes, from a fact written the other way round. The answer keeps the fact's own order: the spice stall is next to the bakery. The person sees which sentence the organisation wrote, and reads the law in the gap between the question and the answer.
+The agent says yes, from a fact that is written the other way round. Look at the answer: it keeps the order of the fact, "The spice stall is next to the bakery". So the person sees the sentence that the organisation really wrote.
 
-A symmetric law halves the writing. Without it, an owner writes every neighbour twice and one day forgets one side. With it, the forgotten side cannot exist.
+This law saves writing. Without it, an owner must write every pair of neighbours twice, and one day forgets one of the two lines. With it, one line is enough.
 
-A plain relation is also read from both ends, in a different sense. `fatouma | runs | the spice stall` answers "Who runs the spice stall?" and it answers this too.
+Do not confuse this with something that every relation allows. Take a relation with no law: `fatouma | runs | the spice stall`. It answers "Who runs the spice stall?". It also answers the question from the other end.
 
 ::: plate A plain relation, asked from its subject
 ```aicha
@@ -89,16 +99,22 @@ exit: 0
 In words: The agent is asked what Fatouma runs. It answers from the same fact that says who runs the spice stall.
 :::
 
-The fact is one edge with two ends, and a question may hold either end. That is true of every relation and needs no law. Symmetry says more: that the relation itself holds in both directions, so that the bakery is next to whatever is next to it.
+A fact has two ends, and a question may start from either end. That is true for every relation, and it needs no law.
 
-## Unique: one, or a refusal
+The symmetric law says more. It says that the relation itself is true in both directions. Fatouma runs the stall, and the reverse is false. But if the stall is next to the bakery, the bakery is next to the stall.
 
-`costs | unique`. A product has one price, the market has one opening hour. The unique law does not help to answer. It forbids. Here are two lines of a shop's file, written to be refused.
+## Unique: one value, or a refusal
+
+Two lines of the ontology use the third law: `costs | unique` and `opens-at | unique`. A product has one price. The market has one opening hour. The price and the hour are values: a value is the third part of such a fact.
+
+This law does not help the program to answer. It forbids something. Here are two lines from the file of a shop, which I wrote to show the refusal.
 
 ```file lessons/unsound/knowledge/shop.zknw 11-12
 ```
 
-::: plate A unique relation borne twice
+Tea has two prices. I ask the program to check the folder, with the command `check`. A command is a line that you type for the program.
+
+::: plate A unique relation with two values
 ```aicha
 > aicha check lessons/unsound
 Aicha folder: lessons/unsound
@@ -111,15 +127,17 @@ exit: 2
 In words: The program checks a shop's folder in which tea has two prices. It refuses the second price, names the line of the first, and refuses the folder.
 :::
 
-Refused, with both lines named. The program does not keep the newer price, or the higher, or the first. Which of the two is true is a fact about the shop, and the program has no way to know it. It stops, and the owner opens the file at line 11 and line 12.
+The folder is refused. The two lines marked `…` stand for lines of the answer that I left out. Read the refusal. Between the brackets are a short code for this refusal, then the file and the line: line 12. After the brackets, the sentence says what is wrong. In it, "bears" means "has": tea already has a price, at line 11. The last line, `exit: 2`, is the number that means a refused folder.
 
-A folder with a contradiction answers no question at all. The whole folder is refused, and that is the point of the law: an agent that held two prices for tea would give one of them to a customer.
+Which price did the program keep? Neither. It does not keep the newer one, or the higher one, or the first one. Which price is true is a fact about the shop, and the program cannot know it. It stops, and the owner opens the file at those two lines.
 
-The unique law reads from the subject. `costs | unique` says that tea has one price. It does not say that one price belongs to one product: coffee may cost 500 francs too.
+A folder that contradicts itself answers no question at all. That is the purpose of the law. An agent that kept two prices for tea would give one of them to a customer, and it might be the wrong one.
 
-## Where a law stops
+One detail about the direction of this law. `costs | unique` says that tea has one price. It does not say that a price belongs to one product: coffee may cost 500 francs too.
 
-The laws are applied one relation at a time, and the program never joins two of them into a conclusion. The first chapter showed it: the spice stall is next to the bakery, the bakery is next to the well, and the program did not say that the spice stall is next to the well. Here is the same border between two relations.
+## What a law cannot conclude
+
+The program applies a law to one relation at a time. It never joins two different relations to reach a conclusion.
 
 ::: plate Two relations that the program does not join
 ```aicha
@@ -135,43 +153,58 @@ exit: 0
 In words: The agent is asked whether the well is part of the market. It says that no fact says so, and gives what it knows of the market under that relation.
 :::
 
-A person at the market would say yes: the well is next to the bakery, and the bakery is in the market. The program has no law that turns "next to a part" into "a part". Nobody wrote one, so it gives what it holds under `is-part-of` and stops. If the well is part of the market, the owner writes it: one line.
+A person at the market would say yes. The well is next to the bakery, and the bakery is in the market. But that reasoning joins two relations: `is-next-to` and `is-part-of`. No law of the file says that what is next to a part is itself a part.
 
-This is the trade of the chapter. With three laws, each on one relation, every question is decided by a short walk and every answer can be checked by hand. The price is that the owner writes down some things a richer logic would have derived.
+So the program gives what it has under `is-part-of`, and it stops. The word after `step:` is `partial`: a part of what was asked. If the well really is part of the market, the owner writes it. It takes one line.
+
+This chapter gives something up, and gains something. With three laws, each on one relation, every question is decided quickly, and every answer can be checked by hand. In return, the owner writes down some things that a richer logic would have computed.
 
 ## What I chose not to do
 
-**I refused to settle a contradiction.** Two prices for one product are refused with both lines. A program that picked the later one would be deciding a fact of the organisation.
+**I refused to settle a contradiction.** Two prices for one product are refused, with both lines. A program that kept the later one would be deciding a fact of the organisation.
 
-**I refused to infer a law from the facts.** If every neighbour in a file happens to be written from both sides, the relation is still plain until the ontology says symmetric. A law is a decision of the owner, and the facts of one morning do not make it.
+**I refused to guess a law from the facts.** Suppose that every pair of neighbours in a file is written in both directions. The relation still has no law until the ontology says `symmetric`. A law is a decision of the owner.
 
-**I refused the derived fact printed as a fact.** A conclusion is shown as its chain. The file stays the only place where a fact is written.
+**I refused to print a computed sentence as if it were a fact.** A conclusion is shown as the chain of facts that leads to it. The file remains the only place where a fact is written.
 
-**I refused a law that applies to nothing, in silence.** A relation's name typed with one letter wrong in the ontology would switch its law off, and no answer would say so. The check gives a notice for a law that no fact bears and no act writes. Chapter 7 shows it on the word `is-part-off`.
+**I refused a law that silently applies to nothing.** Suppose that the name of a relation is typed with one wrong letter in the ontology. Its law would be switched off, and no answer would say so. The check reports a law that no fact uses. Chapter 7 shows it, with the word `is-part-off`.
 
 ## The tests behind this chapter
 
-The laws are held by the guards of the answering step and of the graph. They ask a transitive question upward and downward, a symmetric question from the unwritten side, and they plant a second edge of a unique relation before and after the first.
+A guard is a small program that tests Aicha. The guards of this chapter ask three questions.
 
-The deliberate faults then switch each law off in turn: a symmetric relation is no longer read from its other side, a transitive relation is no longer followed, the unique law is not checked, a second edge is accepted when it comes after the first. Each was noticed, on {{n:measures.day}}.
+1. A transitive question, from the part to the whole, and from the whole to its parts.
+2. A symmetric question, from the side that is not written.
+3. A check on a folder where a unique relation has two values.
 
-The plates of this page were run against the program at commit {{n:pin.short}}.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here each law is switched off in turn: the symmetric relation is no longer read from its other side, the transitive relation is no longer followed, the unique law is no longer checked. On {{n:measures.day}}, a guard noticed each one.
 
 ## Where the usual way is better
 
-Knowledge engineering is ahead in what a logic can say. A relation chained with another, a count of how many, a class that excludes another: its standards state them and its reasoners draw the consequences. The well of this chapter would have been inside the market.
+Knowledge engineering, with its languages of logic, does two things better.
 
-Knowledge engineering is ahead in rules. A rule engine holds "if this and this, then that" and fires it when the facts change. The drought rule of chapter 5 is kept here as a fact and applied by nobody.
+| | Knowledge engineering | Aicha |
+|---|---|---|
+| What a logic can say | It can join two relations, count how many keepers a stall has, and say that a keeper is never a product. With it, the well of this chapter would be inside the market. | It has three laws, each on one relation. |
+| Rules | It keeps rules of the form "if this and this, then that", and applies them when the facts change. | The drought rule of chapter 5 is kept as a fact, and nobody applies it. |
 
-Aicha is ahead in the walk. Each law is decided along the facts in a time I measure in chapter 8, on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. It is ahead in the proof, which is the chain, printed. And it is ahead in the owner: three words, each understood after one example.
+And here is where Aicha does more.
+
+| | Aicha |
+|---|---|
+| Speed | Each law is applied by following facts, in a time that chapter 8 measures on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. |
+| Proof | The proof of an answer is the chain of facts, printed. |
+| The owner | Three words, each understood after one example. |
 
 ## What is built, what is designed
 
-The three laws are applied, and a contradiction of the unique law refuses the folder. The unique law read from the object's side is designed: one keeper for each stall.
+The three laws are built. So is the refusal of a folder in which a unique relation has two values.
+
+One thing is designed, which means that its plan is written and that it is not built: the unique law seen from the other end of a fact, to say that a stall has one keeper. The exercise below shows why it is needed.
 
 ## Try it yourself
 
-The market's file gives a law to four relations and leaves four plain. Go through the plain ones, `runs`, `sells`, `is-a`, `closes-on`, and decide for each whether it should bear a law. Then read what the program holds.
+The market's file gives a law to four relations, and leaves four without one: `runs`, `sells`, `is-a` and `closes-on`. For each of the four, decide whether it should have a law, and which one. Then read what the program holds. The command `graph` prints the relations of a folder.
 
 ::: plate For you: the relations and their laws
 ```aicha
@@ -190,8 +223,16 @@ exit: 0
 In words: The program prints the market's relations, each with the number of its facts and its law where it has one.
 :::
 
-`sells` stays plain: a stall sells several things. `is-a` could be transitive if the organisation had kinds of kinds, and here it has none. `closes-on` is the interesting one. Should it be unique? A market that closes on Friday and on a feast day would then be refused. The law is a statement about the organisation, and only its owner can make it.
+Read the first line. "Compiles into a graph" means: is checked, then turned into a graph. A graph is the form in which the program keeps the knowledge. In it, a node is a name, and an edge is a fact: the market has sixteen names and eighteen facts. "4 laws" means that four relations have a law. Chapter 8 explains the graph. Each following line gives one relation, the number of its facts, and its law if it has one.
 
-Now `runs`. You want to say that a stall has one keeper. Write `runs | unique` and read the law again: it says that Fatouma runs one stall, which is another promise. The promise you wanted reads from the object's side, and the file has no word for it. It is the first candidate for a fourth law, and it is unfinished: I have not decided its name.
+Now compare with your answers.
 
-The next chapter compiles the file: what is checked before the first question, and what each refusal says.
+`sells` has no law, and that is right: a stall sells several things.
+
+`is-a` could be transitive if the organisation had categories inside categories: if ginger were a spice, and a spice were a product. Here it has none.
+
+`closes-on` is the interesting one. Should it be unique? Then a market that closes on Friday and also on a feast day would be refused. A law is a statement about the organisation, and only its owner can make it.
+
+Now `runs`. You want to say that a stall has one keeper. You write `runs | unique`. Read the law again: it says that Fatouma runs one stall. That is a different law. The law that you wanted starts from the other end of the fact, from the stall, and the file has no word for it today. This is the fourth law, the one that is designed.
+
+The next chapter checks the file as a whole: what the program verifies before the first question, and what each refusal says.
