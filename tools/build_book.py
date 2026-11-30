@@ -474,6 +474,9 @@ body.vm-list .overview-contents{margin-top:24px;}
 .contents-listing .ce-say{font-family:var(--serif);line-height:1.45;color:var(--ink);margin:-4px 0 10px 46px;max-width:40em;}
 body.spine-only .ce-say:not(.is-spine){display:none;}
 .contents-listing .ce-row a.ce-title:hover{text-decoration:underline;}
+.contents-listing a.ce-part{display:block;color:var(--ink);text-decoration:none;}
+.contents-listing a.ce-part:hover{text-decoration:underline;}
+.contents-listing .ce-part.ce-intro{margin-top:22px;}
 .contents-listing .ce-spine{font-family:var(--sans);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--paper);background:var(--ink);border-radius:3px;padding:1px 6px;margin-left:8px;}
 
 /* The last line (the Zayn design system's rule B and its check K11 BALANCE; the author, 30 November 2026, on a subtitle
@@ -1136,8 +1139,9 @@ def render_reader(st, pages, runs, stale_keys):
         ilabel = f'{ui["preface"]} · {html.escape(intro["title"], quote=False)}'
         side.append(f'<a class="sidebar-link is-spine" href="#{intro["slug"]}"><span class="sl-text" data-t="{ilabel}">'
                     f'<span class="sl-spine"></span>{ilabel}</span><span class="sl-leader"></span></a>')
-        rows.append(f'<div class="ce-row is-spine"><span class="ce-num"></span><a class="ce-title" href="#{intro["slug"]}">{ilabel}</a></div>'
-                    f'<p class="ce-say">{inline(intro["says"])}</p>')
+        # the introduction stands at the level of the parts: its title and its sentence begin at the left edge, as theirs do
+        rows.append(f'<a class="ce-part ce-intro" href="#{intro["slug"]}">{ilabel}</a>'
+                    f'<p class="ce-says">{inline(intro["says"])}</p>')
     for part in st["parts"]:
         ptitle = f'{ui["part"]} {ROMAN[part["number"]]} · {part["title"]}'
         side.append(f'<div class="sb-part">{html.escape(ptitle)}</div>')

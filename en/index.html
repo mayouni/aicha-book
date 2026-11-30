@@ -1121,6 +1121,9 @@ body.vm-list .overview-contents{margin-top:24px;}
 .contents-listing .ce-say{font-family:var(--serif);line-height:1.45;color:var(--ink);margin:-4px 0 10px 46px;max-width:40em;}
 body.spine-only .ce-say:not(.is-spine){display:none;}
 .contents-listing .ce-row a.ce-title:hover{text-decoration:underline;}
+.contents-listing a.ce-part{display:block;color:var(--ink);text-decoration:none;}
+.contents-listing a.ce-part:hover{text-decoration:underline;}
+.contents-listing .ce-part.ce-intro{margin-top:22px;}
 .contents-listing .ce-spine{font-family:var(--sans);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--paper);background:var(--ink);border-radius:3px;padding:1px 6px;margin-left:8px;}
 
 /* The last line (the Zayn design system's rule B and its check K11 BALANCE; the author, 30 November 2026, on a subtitle
@@ -1447,7 +1450,7 @@ h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.
 <section class="overview-contents">
 <h2>Contents</h2>
 <div class="contents-listing">
-<div class="ce-row is-spine"><span class="ce-num"></span><a class="ce-title" href="#introduction">Introduction · An AI agent you can check</a></div><p class="ce-say">This book shows how an organisation builds an AI agent that it can check and be responsible for, because every answer shows where it comes from; its introduction explains the words, shows one example, says whom the book is for and gives the map of the nine parts.</p>
+<a class="ce-part ce-intro" href="#introduction">Introduction · An AI agent you can check</a><p class="ce-says">This book shows how an organisation builds an AI agent that it can check and be responsible for, because every answer shows where it comes from; its introduction explains the words, shows one example, says whom the book is for and gives the map of the nine parts.</p>
 <div class="ce-part">Part I · The Idea</div>
 <p class="ce-says">Programmatic Intelligence computes an answer from what the people of an organisation wrote down, and Aicha is the agent that works this way, with one program and one folder.</p>
 <div class="ce-row is-spine"><span class="ce-num">1</span><a class="ce-title" href="#ch1-what-programmatic-intelligence-is">What Programmatic Intelligence is</a><span class="ce-spine">Spine</span></div><p class="ce-say is-spine">Intelligence is computed from knowledge that a person wrote and a program checked; a model, where there is one, proposes and never decides.</p>
