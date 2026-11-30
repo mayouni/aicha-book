@@ -53,6 +53,7 @@ const probe = `(async () => {
     if (seen.has(el) || !el.getClientRects().length || el.closest("pre, .plate-body, .lightbox")) return;
     seen.add(el);
     const lines = new Map();
+    const cut = [];
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     for (let n = walker.nextNode(); n; n = walker.nextNode()) {
       if (n.parentElement.closest("pre")) continue;
@@ -61,6 +62,21 @@ const probe = `(async () => {
         r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
         const b = r.getClientRects()[0];
         if (!b || !b.width) continue;
+        // a word that the browser cut in two lines between two letters (a file's name in a narrow cell); a break after
+        // a hyphen or a mark is an ordinary line break and is not counted
+        const parts = [...r.getClientRects()].filter(x => x.width);
+        if (parts.length > 1 && Math.abs(parts[parts.length - 1].top - parts[0].top) > b.height * .6) {
+          let before = null, inside = false;
+          for (let i = 0; i < m[0].length; i++) {
+            const c = document.createRange();
+            c.setStart(n, m.index + i); c.setEnd(n, m.index + i + 1);
+            const at = c.getClientRects()[0];
+            if (!at) continue;
+            if (before !== null && Math.abs(at.top - before) > b.height * .6 && /[\\p{L}\\p{N}]/u.test(m[0][i]) && /[\\p{L}\\p{N}]/u.test(m[0][i - 1])) inside = true;
+            before = at.top;
+          }
+          if (inside) cut.push(m[0]);
+        }
         const key = [...lines.keys()].find(k => Math.abs(k - b.top) < b.height * .6);
         const line = lines.get(key ?? b.top) || { left: b.left, right: b.right, words: [] };
         line.left = Math.min(line.left, b.left); line.right = Math.max(line.right, b.right); line.words.push(m[0]);
@@ -68,6 +84,8 @@ const probe = `(async () => {
       }
     }
     const rows = [...lines.entries()].sort((a, b) => a[0] - b[0]).map(e => e[1]);
+    if (cut.length) found.push({ kind: 'cut', tag: el.tagName.toLowerCase() + (el.className ? '.' + String(el.className).split(' ')[0] : ''), lines: rows.length,
+      last: cut[0], text: el.textContent.trim().replace(/\\s+/g, ' ').slice(0, 70) });
     if (rows.length < 2) return;
     const last = rows[rows.length - 1], widest = Math.max(...rows.map(r => r.right - r.left));
     const lone = last.words.length === 1, short = (last.right - last.left) < widest / 3;
@@ -92,7 +110,7 @@ for (const width of widths) {
   await send("Emulation.setDeviceMetricsOverride", { width, height: 900, deviceScaleFactor: 1, mobile: width < 700 });
   await send("Page.navigate", { url });
   await sleep(1500);
-  let count = 0, blocks = 0, cells = 0;
+  let count = 0, blocks = 0, cells = 0, cuts = 0;
   const once = new Set();
   const views = [["the contents, as a list", "document.body.classList.add('vm-list'); location.hash = ''"],
                  ["the contents, as cards", "document.body.classList.remove('vm-list'); location.hash = ''"],
@@ -106,16 +124,17 @@ for (const width of widths) {
       if (once.has(key)) continue;
       once.add(key);
       const line = `  ${width}  ${name}: <${f.tag}> "${f.text}" ends on "${f.last}" (${f.lines} lines${f.short ? ", a short line" : ""}${f.crossed ? ", a line crosses two sentences" : ""})`;
-      if (f.kind === 'title') { count++; console.log(line); }
+      if (f.kind === 'cut') { cuts++; console.log(`  ${width}  ${name}: <${f.tag}> "${f.text}": the word "${f.last}" is cut in two lines`); }
+      else if (f.kind === 'title') { count++; console.log(line); }
       else if (f.kind === 'cell') { cells++; if (process.env.BALANCE_ALL) console.log(line); }
       else { blocks++; if (process.env.BALANCE_ALL) console.log(line); }
     }
   }
-  if (width >= 820) titles += count;
-  others[width] = [count, blocks, cells];
-  console.log(`${width}: titles that end on one word or a short line: ${count}; paragraphs that end on one word: ${blocks}; table cells that end on one short word: ${cells}`);
+  if (width >= 820) titles += count + cuts;
+  others[width] = [count, blocks, cells, cuts];
+  console.log(`${width}: titles that end on one word or a short line: ${count}; paragraphs that end on one word: ${blocks}; table cells that end on one short word: ${cells}; words cut in two lines: ${cuts}`);
 }
-console.log("titles, paragraphs and table cells at each width:", JSON.stringify(others));
+console.log("titles, paragraphs, table cells and cut words at each width:", JSON.stringify(others));
 // The reading-size buttons (the author, 30 November 2026: "the font sizing buttons no longer work"): pressed once, the
 // larger one must enlarge every kind of text of the reader, on the opening view and inside a chapter.
 const sizes = `(() => {

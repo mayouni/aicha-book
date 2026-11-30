@@ -1045,9 +1045,9 @@ pre.numbered .cl.cited{background:var(--code-cited);border-left-color:var(--code
 .chapter-page .sketch p.sk-caption{font-family:var(--sans);line-height:1.45;margin:12px 0 0;color:var(--ink-soft);}
 .book-table.families td:first-child{white-space:nowrap;}
 .book-table.diag td:first-child{white-space:normal;word-break:normal;overflow-wrap:normal;}
-.book-table td code{overflow-wrap:anywhere;}
+.book-table td code{overflow-wrap:break-word;}
 .book-table.grid td:not(:first-child),.book-table.grid th:not(:first-child){text-align:center;}
-@media (max-width:640px){.book-table th,.book-table td{padding:6px 7px;}.book-table td{overflow-wrap:anywhere;}.book-table th{overflow-wrap:normal;word-break:normal;hyphens:manual;}.book-table.families td:first-child{white-space:normal;}}
+@media (max-width:640px){.book-table th,.book-table td{padding:6px 7px;}.book-table td,.book-table td code{overflow-wrap:anywhere;}.book-table th{overflow-wrap:normal;word-break:normal;hyphens:manual;}.book-table.families td:first-child{white-space:normal;}}
 .book-table.sources td{word-break:break-word;}
 .book-table.families code{background:none;padding:0;font-family:ui-monospace,'Cascadia Code',Consolas,monospace;font-size:0.92em;}
 .chapter-page p.table-src{font-family:var(--sans);color:var(--soft);margin:-1.1em 0 1.6em;text-indent:0;text-align:left;}
@@ -1338,16 +1338,16 @@ h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.
 <div class="card-meta"><h3 class="card-title">Texts quoted whole</h3><p class="card-words">Part II · Chapter 10 · 1822 words</p></div>
 </a>
 <a class="chapter-card is-spine" href="#ch11-a-language-of-the-domain">
-<span class="card-bookmark"></span><div class="card-preview"><p>A language of the domain is what a folder becomes once it compiles: a closed set of names, relations and words, in which every sentence the agent reads has one meaning. I call it the Domain Language Model of the organisation. In this chapter I say…</p></div>
-<div class="card-meta"><h3 class="card-title">A language of the domain</h3><p class="card-words">Part III · Chapter 11 · 1789 words</p></div>
+<span class="card-bookmark"></span><div class="card-preview"><p>A language of the domain is the small language in which one organisation speaks about its own work: its names, its relations, and the words that its people use. A domain is the subject that an agent knows. Aicha, the AI agent of this book, answers…</p></div>
+<div class="card-meta"><h3 class="card-title">A language of the domain</h3><p class="card-words">Part III · Chapter 11 · 3233 words</p></div>
 </a>
 <a class="chapter-card" href="#ch12-the-words-people-use">
-<span class="card-bookmark"></span><div class="card-preview"><p>The words people use are never quite the words an organisation wrote, and this chapter reads how the program gets from the first to the second. I show the rules, one at a time: the small words it sets aside, the forms of a name, the forms of a verb,…</p></div>
-<div class="card-meta"><h3 class="card-title">The words people use</h3><p class="card-words">Part III · Chapter 12 · 1624 words</p></div>
+<span class="card-bookmark"></span><div class="card-preview"><p>The words people use are seldom the exact words that an organisation wrote in its folder. A person says "bakery" where the folder says "the bakery", or "does she run" where the folder says runs. The folder is the set of text files in which an…</p></div>
+<div class="card-meta"><h3 class="card-title">The words people use</h3><p class="card-words">Part III · Chapter 12 · 3204 words</p></div>
 </a>
 <a class="chapter-card" href="#ch13-a-language-is-data">
-<span class="card-bookmark"></span><div class="card-preview"><p>A language, for this program, is data: two files in the folder, one for the words the agent reads and one for the sentences it says. In this chapter I show a market that speaks French, a pharmacy that speaks Spanish and a bakery that speaks Arabic,…</p></div>
-<div class="card-meta"><h3 class="card-title">A language is data</h3><p class="card-words">Part III · Chapter 13 · 1761 words</p></div>
+<span class="card-bookmark"></span><div class="card-preview"><p>A language is data for Aicha, the AI agent of this book: the words of French, of Spanish or of Arabic are written in two files of the folder, and no part of the program contains them. Data is information kept in a file, apart from the program that…</p></div>
+<div class="card-meta"><h3 class="card-title">A language is data</h3><p class="card-words">Part III · Chapter 13 · 3253 words</p></div>
 </a>
 <a class="chapter-card" href="#ch14-algorithms-before-models">
 <span class="card-bookmark"></span><div class="card-preview"><p>Algorithms, the classic ones that a student meets in a first course, have done almost all the work of this book so far. In this chapter I name them. They are the engines of this agent. For each I say what the agent uses it for, which chapter shows…</p></div>
@@ -1467,9 +1467,9 @@ h1,h2,h3,h4,.hero-subtitle,.hero-tagline,.hero-series,.hero-author,.ch-eyebrow,.
 <div class="ce-row"><span class="ce-num">10</span><a class="ce-title" href="#ch10-texts-quoted-whole">Texts quoted whole</a></div><p class="ce-say">A passage of the organisation's texts is given whole, with its document and its line, when no fact answers; it is never rewritten, shortened or joined to another.</p>
 <div class="ce-part">Part III · The Language</div>
 <p class="ce-says">The agent speaks the language of one organisation, its names, its relations and the words its people use, written as data: this is the Domain Language Model.</p>
-<div class="ce-row is-spine"><span class="ce-num">11</span><a class="ce-title" href="#ch11-a-language-of-the-domain">A language of the domain</a><span class="ce-spine">Spine</span></div><p class="ce-say is-spine">The language model of an organisation is its own language written down, its names, its relations, its words, its sentences and its questions: nothing in it was learned by training, and outside its language it refuses.</p>
-<div class="ce-row"><span class="ce-num">12</span><a class="ce-title" href="#ch12-the-words-people-use">The words people use</a></div><p class="ce-say">A question is read by rules that a person can list: whole words only, nothing guessed, and every word left over is printed.</p>
-<div class="ce-row"><span class="ce-num">13</span><a class="ce-title" href="#ch13-a-language-is-data">A language is data</a></div><p class="ce-say">The program holds the rules of reading and no language; the words read and the sentences said are two files that the owner writes.</p>
+<div class="ce-row is-spine"><span class="ce-num">11</span><a class="ce-title" href="#ch11-a-language-of-the-domain">A language of the domain</a><span class="ce-spine">Spine</span></div><p class="ce-say is-spine">The Domain Language Model of an organisation is its own language, written down: its names, its relations, the words that its people use, the sentences that the agent says and the questions that test it; the organisation has it without any training, and the agent refuses a question outside it.</p>
+<div class="ce-row"><span class="ce-num">12</span><a class="ce-title" href="#ch12-the-words-people-use">The words people use</a></div><p class="ce-say">The program reads a question by rules that a person can list: it reads whole words only, it guesses nothing, and it prints every word that it did not read.</p>
+<div class="ce-row"><span class="ce-num">13</span><a class="ce-title" href="#ch13-a-language-is-data">A language is data</a></div><p class="ce-say">The program contains the rules of reading, and a language is two files of the folder that the owner writes: the words that the agent reads, and the sentences that it says.</p>
 <div class="ce-part">Part IV · The Engines</div>
 <p class="ce-says">An answer is computed by engines: exact methods, the kind a first course teaches, do almost all the work; a small AI model is asked last, one closed question, once a test, which the program calls a court, has admitted it; and among several folders a count chooses who answers.</p>
 <div class="ce-row"><span class="ce-num">14</span><a class="ce-title" href="#ch14-algorithms-before-models">Algorithms before models</a></div><p class="ce-say">The engines of this agent are exact methods: where one exists for a step, the agent uses it, and a model is kept for the steps where none does.</p>
@@ -3162,26 +3162,19 @@ step: text</code></pre>
 <div class="ch-eyebrow">Part III · Chapter 11<span class="spine-badge" title="One of the spine chapters: they carry the whole argument and can be read alone">Spine</span></div>
 <h1 class="ch-title">A language of the domain</h1>
 <div class="status-banner st-draft" title="Written, its conversations run and compared, read by fresh readers; awaiting the author&#x27;s review">Draft</div>
-<p class="proof"><strong>Run on 30 November 2026 by the Aicha program at commit a89b647: it answered as printed in 4 of 4 runs.</strong></p><p class="proof-engine">Each command line on this page was given by the build to the Aicha program at the commit named above, in a fresh copy of its folders, under the Haro runtime. Every line printed under a command is a line the program printed, in that order, and the build fails when one is missing. A run that names a model, an ear or the library uses the one on the build&#x27;s machine.</p>
+<p class="proof"><strong>Run on 30 November 2026 by the Aicha program at commit a89b647: it answered as printed in 5 of 5 runs.</strong></p><p class="proof-engine">Each command line on this page was given by the build to the Aicha program at the commit named above, in a fresh copy of its folders, under the Haro runtime. Every line printed under a command is a line the program printed, in that order, and the build fails when one is missing. A run that names a model, an ear or the library uses the one on the build&#x27;s machine.</p>
 <div class="ch-rule"></div>
-<p>A language of the domain is what a folder becomes once it compiles: a closed set of names, relations and words, in which every sentence the agent reads has one meaning. I call it the Domain Language Model of the organisation. In this chapter I say why a folder of text deserves the name of a model, and what it has that a model trained on text has not. I show its border, its test set, and its two rungs. I end on a count for you to make.</p>
+<p>A language of the domain is the small language in which one organisation speaks about its own work: its names, its relations, and the words that its people use. A domain is the subject that an agent knows. Aicha, the AI agent of this book, answers in that language and in no other. Part II showed how an organisation writes what it knows in a folder of text files. In this chapter I show that the same folder describes a language, and I call that description the Domain Language Model of the organisation. I show where the language ends, why I use the word model, how the language is tested, and its two levels. I end with a count for you to make.</p>
 <h3 class="subsection-h">What is usually done</h3>
-<p>A language model, in the AI industry, is a program that has learned from a great body of text how words follow each other. A large one covers every subject. A small one, of a few billion learned numbers or fewer, runs on one machine. To make a model speak of one organisation, the AI industry tunes it: the model is trained further on the organisation's documents, and it then writes more like them.</p>
-<p>Tuning needs data, a machine with a graphics card, and a way to tell whether the tuned model is better. What comes out is still a model of how words follow each other. It is more likely to say the organisation's things, and it has no list of them.</p>
+<p>The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. What it learned is kept inside it as millions of numbers, which no person can read. The most common kind is called a language model. From its texts, it learned which word is likely to follow the words before it, and it writes an answer in that way, one word after another.</p>
+<p>A large language model can write about every subject. To make it speak about one organisation, the usual practice is called fine-tuning. The model receives the documents of the organisation, and it learns again from them, for hours or for days, on a powerful computer. This learning is called training. Afterwards, the model writes more like the organisation.</p>
+<p>What comes out is still a model of likely words. It is more likely to say what the organisation says. But it contains no list of what the organisation knows, and nobody can open it to read one.</p>
 <h3 class="subsection-h">The principle of this chapter</h3>
-<p><strong>The language model of an organisation is its own language written down, its names, its relations, its words, its sentences and its questions: nothing in it was learned by training, and outside its language it refuses.</strong></p>
-<p>My ruling of 13 July 2026, in the library's architecture of intelligence, named it and made a promise: "Any Softanza project that supplies a knowledgebase can ship its DLM FREE to the users of its knowledge-based domain -- the domain gains its own governed voice at zero cost." DLM stands for Domain Language Model.</p>
-<h3 class="subsection-h">Why call it a model</h3>
-<p>A language model answers two questions about a sentence. Does it belong to the language? And what does it mean, so that something can be said in return?</p>
-<p>A model trained on text answers both by likelihood, for every sentence of every language. It never says "this is no sentence of mine".</p>
-<p>A folder answers both exactly, for one small language. A question belongs to the market's language when the program reads in it a name of the knowledge, a relation, or a word the lexicon gives a meaning to. Its meaning is a lookup on the graph. And what is said in return is a sentence made from an edge, or one of the agent's own sentences. Every other question is outside, and the agent says so.</p>
-<p>That is a model in the full sense: a thing that decides membership and meaning. It is deterministic, which here means that the same question always gets the same reading. The same document of July 2026 describes this first rung in its own words: "A usable, governed domain language model with ZERO training, ZERO cost".</p>
-<h3 class="subsection-h">The parts of the model</h3>
-<p>The library's ruling lists what a Domain Language Model is made of: a grammar of the domain, a lexicon, templates, and golden sets. A folder holds each as a file that a person reads.</p>
-<table class="book-table"><thead><tr><th>Part of the model</th><th>In the folder</th><th>Who writes it</th></tr></thead><tbody><tr><td>the vocabulary: what can be named</td><td>the names and the relations of <code>knowledge/</code></td><td>the owner</td></tr><tr><td>the grammar: how a question is read</td><td>the reading rules of the program, and <code>lexicon/reading.txt</code> for a language other than English</td><td>the program, and the owner</td></tr><tr><td>the lexicon: people's words</td><td><code>lexicon/says.txt</code></td><td>the owner</td></tr><tr><td>the templates: what the agent says</td><td>the facts themselves, and <code>persona/sentences.txt</code></td><td>the owner</td></tr><tr><td>the golden set: what must be answered</td><td><code>goldens/</code></td><td>the owner</td></tr></tbody></table>
-<p>Nothing in that table is a number learned from data. Each line is a text, and the last four chapters compiled three of them.</p>
-<h3 class="subsection-h">The border, said aloud</h3>
-<p>A model of a language must know where the language ends. The agent says it in figures.</p>
+<p><strong>The Domain Language Model of an organisation is its own language, written down: its names, its relations, the words that its people use, the sentences that the agent says and the questions that test it; the organisation has it without any training, and the agent refuses a question outside it.</strong></p>
+<p>Read the three words of the name. The domain is the subject: for the agent of our market, it is the market. The language is what can be asked and said about that subject. And the word model has here one of its everyday senses, as in chapter 1: a description of a thing, as a plan describes a building. It is not an AI model.</p>
+<p>An organisation that writes its folder has its Domain Language Model on the same day. It pays nothing more for it, because nothing is trained.</p>
+<h3 class="subsection-h">Where the language ends</h3>
+<p>A description of a language must say where the language ends. I ask the agent of the market a question that is not about the market.</p>
 <figure class="plate" id="plate-11-1"><figcaption class="plate-h"><span class="plate-n">Plate 11.1</span><span class="plate-t">The size of the language, in the refusal itself</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3194,8 +3187,12 @@ step: outside</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Sixteen names and eight relations: that is the vocabulary. The sentence is the model describing itself. A person who meets it knows that this agent speaks of a small world and nothing else.</p>
-<p>Inside the border, the reading does not depend on how the question is dressed.</p>
+<p>Read it line by line.</p>
+<p>The first line, after the sign <span class="nb"><code>&gt;</code>,</span> is what I typed: the name of the program, <span class="nb"><code>aicha</code>,</span> then the command <span class="nb"><code>ask</code>,</span> which asks one question, then the place of the market's folder, and my question between quotation marks. The second line gives the name of the agent, Kadi, and its domain, the market. The line <code>Q:</code> repeats the question, and the line <code>A:</code> is the answer.</p>
+<p>The agent refuses, and it gives two numbers: 16 names and 8 relations. A name is a thing, a place or a person that the knowledge speaks of: the bakery, ginger, Fatouma. A relation is the word that links two names in a fact: <span class="nb"><code>runs</code>,</span> <span class="nb"><code>sells</code>,</span> <span class="nb"><code>costs</code>.</span> These two lists are everything that can be spoken about at this market. The question about the weather contains no name and no relation of the lists, so it is outside the language.</p>
+<p>The line <code>step:</code> says how the answer was found, and here the word is <span class="nb"><code>outside</code>.</span> The last line, <span class="nb"><code>exit: 1</code>,</span> is a number for a program that uses Aicha, such as the website of an organisation: 1 means that the agent refused, and 0 that it answered.</p>
+<p>A person who receives this refusal learns two things: this agent speaks about one small subject, and the subject has sixteen names. The language describes itself in its own refusal.</p>
+<p>Now a question inside the language. I type it carelessly, with three words in capitals and no question mark.</p>
 <figure class="plate" id="plate-11-2"><figcaption class="plate-h"><span class="plate-n">Plate 11.2</span><span class="plate-t">A question with no capital where one belongs, and no question mark</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3210,9 +3207,24 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The same answer as the first plate of this book, letter by letter. The sentence belongs to the language whatever its capitals, and its meaning is the same edge.</p>
-<h3 class="subsection-h">The test set</h3>
-<p>A model is judged on a test set. The Domain Language Model of a folder carries its own: the golden questions. Chapter 7 asked the market's nine. Here are those of a bakery whose language is Arabic.</p>
+<p>The answer is the one that the first question of this book received: the same sentence, from the same fact. The lines under <code>why:</code> give the reason for the answer, which is that fact, with its file and its line. The word <code>knowledge</code> after <code>step:</code> means that the answer was found in the facts, and <code>exit: 0</code> means that the agent answered.</p>
+<p>I use the word "reading" for what the program understood of a question: the name and the relation that it found in it. The program reads a question without its capitals and without its marks of punctuation. So the way in which a question is typed does not change its reading.</p>
+<h3 class="subsection-h">Why I call it a model</h3>
+<p>In the name Domain Language Model, the word model means a description. Why do I keep a word that the AI industry uses for its own programs? Because a language model does two things with a sentence: it takes the sentence, and it says something in return. The description in the folder is exact enough for the program to do these two things, for one small language. You have just seen it do them twice.</p>
+<p>Two questions describe that work. Does the sentence belong to the language? And what does it mean, so that something can be said in return? Here is how the folder of the market answered them.</p>
+<table class="book-table"><thead><tr><th></th><th>The question about the weather</th><th>The question about the spice stall</th></tr></thead><tbody><tr><td>Does it belong to the language?</td><td>No. It contains no name and no relation of the market.</td><td>Yes. It contains the name "the spice stall" and the relation <span class="nb"><code>runs</code>.</span></td></tr><tr><td class="one">What does it mean?</td><td>Nothing, in this language.</td><td>One fact, at line 15 of the knowledge file.</td></tr><tr><td>What is said in return?</td><td>A refusal, which is one of the agent's own sentences.</td><td>The fact, said as a sentence.</td></tr></tbody></table>
+<p>A language model of the AI industry answers the same two questions in another way. In the table below, and in the rest of the chapter, the owner is the person of the organisation who writes the folder.</p>
+<table class="book-table"><thead><tr><th></th><th>A language model of the AI industry</th><th>The folder of an organisation</th></tr></thead><tbody><tr><td>Does the sentence belong to the language?</td><td>It takes every sentence, in every language. Nothing in it marks where its knowledge ends.</td><td>A question belongs when the program finds in it a name, a relation, or a word that the owner listed. Every other question is outside.</td></tr><tr><td>What does the sentence mean?</td><td>It computes the words that are likely to follow.</td><td>It finds a fact in the graph. The graph is the form in which the program keeps the facts, and chapter 8 opened it.</td></tr><tr><td>What is said in return?</td><td>A text, written one word after another.</td><td>The fact, said as a sentence, or one of the agent's own sentences.</td></tr><tr><td>And when the same question is asked twice?</td><td>The text can change.</td><td>The reading and the answer are the same.</td></tr></tbody></table>
+<p>So the description in the folder is exact enough to tell which sentences belong to the language, and what each one means. That is why I keep the word model. And it is not an AI model, because none of it was learned from examples.</p>
+<h3 class="subsection-h">The five parts of the model</h3>
+<p>The principle of this chapter named five parts. The folder holds each one as text that a person can read. Two words of the table below come from earlier chapters. The lexicon is the part of the folder where the owner lists the words that people use, with what each one means. The persona is the part that says how the agent presents itself.</p>
+<table class="book-table"><thead><tr><th>The part</th><th>Where it is</th><th>Who writes it</th></tr></thead><tbody><tr><td>1. The names: what can be spoken about</td><td>The knowledge files, in <code>knowledge/</code></td><td>The owner</td></tr><tr><td>2. The relations: what can be said about a name</td><td>The same files</td><td>The owner</td></tr><tr><td>3. The words that people use</td><td>The file <code>lexicon/says.txt</code></td><td>The owner</td></tr><tr><td>4. The sentences that the agent says</td><td>A fact is said as it is written. For English, the other sentences, such as a refusal, are inside the program itself. For another language, the owner writes them in the file <span class="nb"><code>persona/sentences.txt</code>.</span></td><td>The owner, and the program for English</td></tr><tr><td>5. The golden questions: the test of the language</td><td>The files of <code>goldens/</code></td><td>The owner</td></tr></tbody></table>
+<p>The program adds one thing to these five parts: its reading rules, by which it finds names and relations in a question. For English, these rules are inside the program itself. Chapter 12 lists them, and chapter 13 shows how a folder gives them the words of another language.</p>
+<p>No row of this table is a number learned from examples. Each row is a text, and its owner can correct it with one line.</p>
+<h3 class="subsection-h">The test of the language</h3>
+<p>An AI model is judged on a test set: a list of questions with the answers that are expected, kept apart for that purpose. The Domain Language Model has one too, and you know it already. It is the golden questions. A golden question is a question that the owner wrote in advance, with the exact answer that it must get.</p>
+<p>Chapter 7 showed the command that checks a whole folder before it is used. That command asks every golden question, and one different answer is enough for the check to fail. Another command, <span class="nb"><code>goldens</code>,</span> asks the golden questions alone.</p>
+<p>Chapter 7 asked the nine golden questions of the market. Here are those of another folder: a village bakery whose language is Arabic. Its folder is at the place <span class="nb"><code>campaign/makhbaza</code>.</span></p>
 <figure class="plate" id="plate-11-3"><figcaption class="plate-h"><span class="plate-n">Plate 11.3</span><span class="plate-t">The golden questions of a folder in Arabic</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3228,36 +3240,44 @@ Golden questions: 6, as written: 6, different: 0</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Six of six. The folders of this book hold 49 golden questions in four languages, and on 29 November 2026 all 49 were answered as written.</p>
-<p>Read what that figure is. A trained model scores a percentage on its test set, and a score of ninety leaves one answer in ten unknown. Here the comparison is letter by letter, and anything under the whole is a folder that does not compile. The golden set does not measure the model. It is a part of it.</p>
-<h3 class="subsection-h">Two rungs</h3>
-<p>The library's design gives a Domain Language Model two rungs, and says which is which: "Rung 1 is EVERY DLM's floor; rung 2 is optional fluency."</p>
-<p>The first rung is this chapter. It has no neural network. It reads what its vocabulary allows, answers from the graph, and refuses the rest.</p>
-<p>The second rung is a small neural model for the same domain, taught from sentences that the first rung has checked one by one. It would write more freely. The design holds it to one rule, stated in the same document: "generations are proposals, the graph and its rules decide admission." A fluent sentence that says something the graph does not hold is refused like any other.</p>
-<p>In Aicha the first rung is built and is the whole of what answers. Where a folder admits a small model today, it is a general one, used for a single task under a court, and Part IV reads it. A model taught from the folder itself is designed.</p>
+<p>Each line begins with <span class="nb"><code>[AS WRITTEN]</code>.</span> It means that the program asked the question, and that the answer was the written one, letter by letter. The six questions ask who runs the bakery, what the bakery sells, what bread costs, whether the bakery is part of the village, what bread is, and when the bakery opens.</p>
+<p>The line before the last one counts: six questions, six answered as written, none answered differently. And <code>exit: 0</code> means that the test is passed. Chapter 13 shows how a folder gives its agent a language such as Arabic.</p>
+<p>The folders of this book contain 49 golden questions, in four languages. On 29 November 2026, all 49 were answered as written.</p>
+<p>Compare this result with the result of a usual test.</p>
+<table class="book-table"><thead><tr><th></th><th>A test set in the AI industry</th><th>The golden questions of a folder</th></tr></thead><tbody><tr><td class="one">The result</td><td>A score, such as 90 per cent</td><td>Every question is answered as written, or the check of the folder fails</td></tr><tr><td>What the result leaves unknown</td><td>With 90 per cent, one answer in ten is wrong, and the score does not say which one</td><td>Nothing: a question that gets another answer is named, with its file and its line</td></tr><tr><td class="one">Its place</td><td>Outside the model, which it measures</td><td>Inside the folder: it is one of the five parts of the model</td></tr></tbody></table>
+<h3 class="subsection-h">Two levels</h3>
+<p>The Domain Language Model has two levels.</p>
+<p>The first level is the one of this chapter. Nothing in it is trained, and it uses no AI model. It reads the questions that its names, its relations and its listed words allow. It answers from the graph, it refuses the rest, and it says a fact plainly, in the words of the knowledge file.</p>
+<p>The second level would add a small AI model for the same domain, and it would train that model. It is the one place where training would come in, and it would come after the folder, never in its place. The first level would produce the sentences from which the model learns. Each of them would be made from a fact of the folder, so each one would be true. Such a model would write more freely than the first level does: it would say the same fact in other words.</p>
+<p>One rule would bind it. A sentence that the model writes is a proposal. The program compares it with the facts of the graph, and accepts it only when it says a fact that the graph contains. Here is what that rule would give for one fact of the market.</p>
+<table class="book-table"><thead><tr><th></th><th>The sentence</th><th>What the program decides</th></tr></thead><tbody><tr><td class="one">The first level</td><td>"Fatouma runs the spice stall."</td><td>It is the fact itself.</td></tr><tr><td>A proposal of the second level</td><td>"The spice stall? Fatouma is the person who runs it."</td><td>Accepted: it says the same fact in other words.</td></tr><tr><td class="one">Another proposal</td><td>"Fatouma has run the spice stall for many years."</td><td>Refused: no fact of the market speaks of years.</td></tr></tbody></table>
+<p>The last sentence of the table is well written, and it is refused all the same, because the graph does not contain what it says.</p>
+<p>In Aicha, the first level is built, and every answer of this book comes from it. The second level is designed, which means that its plan is written and that it is not built.</p>
+<p>Part IV presents another use of a small AI model, which exists today. When the program cannot read the words of a person, it asks a small model to choose among a few readings, and only after the model has passed a test. The model never gives a fact, and this use is not the second level.</p>
 <section class="decision"><div class="decision-tag">Decisions on the record</div>
 <h3 class="subsection-h">What I chose not to do</h3>
-<p><strong>I refused to train.</strong> An organisation that writes its knowledge has its model the same day, on any machine, with nothing to buy. Nothing drifts, because nothing was learned: the model changes when a file changes, and the change is a line that can be read.</p>
-<p><strong>I refused a model as the place of the knowledge.</strong> In a tuned model, what the organisation knows is spread over numbers that nobody can open. Here it is a folder, and the model is what the program makes of the folder at each start.</p>
-<p><strong>I refused fluency as the first goal.</strong> The first rung speaks in the organisation's sentences, plainly. An organisation that needs a warmer voice writes warmer sentences in its persona. Fluency that could say an untrue thing waits behind the gate.</p>
-<p><strong>I refused the score.</strong> A golden question is answered as written or the folder does not compile. There is no ninety per cent.</p>
+<p><strong>I refused to begin with training.</strong> An organisation that writes its knowledge has its model on the same day, on any computer, with nothing to buy. The model changes only when a file changes, and that change is a line that a person can read. Training, at the second level, would come afterwards, and only for the manner of writing.</p>
+<p><strong>I refused to keep the knowledge inside an AI model.</strong> In a fine-tuned model, what the organisation knows is spread over millions of numbers, and no person can read them. Here the knowledge is a folder of text, and the program reads the folder again each time it starts.</p>
+<p><strong>I refused to put free writing first.</strong> The first level says a fact plainly. An organisation that wants a more courteous manner writes more courteous sentences in its persona. Free writing, which could say an untrue thing, comes second, and only after the check of the graph.</p>
+<p><strong>I refused the score.</strong> A golden question is answered as written, or the check of the folder fails. No folder passes with ninety per cent.</p>
 </section>
 <h3 class="subsection-h">The tests behind this chapter</h3>
-<p>The golden questions are the court of this chapter, and they are run at every compilation of every folder. The guards hold the border: a question outside the domain gets the sentence with its two counts and the exit code 1. The deliberate faults break both: a question outside the domain is marked answered, a golden question answered differently is passed as written. Each was noticed.</p>
-<p>The plates of this page were run against the program at commit a89b647.</p>
+<p>A guard is a small program that tests Aicha. The guards of this chapter test the place where the language ends: a question outside the domain must get the refusal with its two numbers, and the number 1 after <span class="nb"><code>exit:</code>.</span> The golden questions are asked each time a folder is checked.</p>
+<p>The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are two of them, each in its own broken copy.</p>
+<ol><li>In the first copy, a question outside the domain is refused, but the line <code>step:</code> says <span class="nb"><code>knowledge</code>.</span></li><li>In the second copy, every golden question is counted as answered as written, whatever its answer.</li></ol>
+<p>A guard noticed each one.</p>
 <h3 class="subsection-h">Where the usual way is better</h3>
-<p>The AI industry is ahead in fluency. A tuned model writes a paragraph in the organisation's tone, and rephrases on request. The first rung says the fact.</p>
-<p>The AI industry is ahead in what was never written. A model answers a question nobody foresaw, from what it absorbed. The folder answers what its language holds.</p>
-<p>The AI industry is ahead in reading. A model understands a long, tangled sentence. The program reads names, relations and listed words, and prints what is left over.</p>
-<p>Aicha is ahead in the cost, which is the writing of the folder and nothing else. It is ahead in ownership: the model is a set of files, and the organisation can read, correct and carry every one. And it is ahead in the border, which the model itself states in figures.</p>
+<p>A language model of the AI industry does three things better.</p>
+<table class="book-table"><thead><tr><th></th><th>A language model of the AI industry</th><th>Aicha</th></tr></thead><tbody><tr><td class="one">Free writing</td><td>A fine-tuned model writes a paragraph in the manner of the organisation, and says it again in other words when it is asked to.</td><td>The first level says the fact, in one plain sentence.</td></tr><tr><td class="one">What nobody wrote</td><td>A model answers a question that nobody prepared, from the texts that it learned from.</td><td>The folder answers what its language contains.</td></tr><tr><td class="one">Reading</td><td>A model understands a long sentence with many parts.</td><td>The program reads names, relations and listed words, and it prints the words that it did not read.</td></tr></tbody></table>
+<p>And here is where Aicha does more.</p>
+<table class="book-table"><thead><tr><th></th><th>Aicha</th></tr></thead><tbody><tr><td class="one">Cost</td><td>The cost is the writing of the folder, and nothing else.</td></tr><tr><td class="one">Ownership</td><td>The model is a set of text files. The organisation can read, correct and copy each one.</td></tr><tr><td>The end of the language</td><td>The agent itself says where its language ends, with two numbers.</td></tr></tbody></table>
 <h3 class="subsection-h">What is built, what is designed</h3>
-<p class="stage-legend">Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.</p><ul class="stage-list"><li><span class="stage s-built">built</span><span>the Domain Language Model of a folder at its first rung: a closed vocabulary of names and relations, the words people use, the sentences the agent says, the golden questions that test it; every sentence it reads has one meaning, and every other is refused</span></li><li><span class="stage s-designed">designed</span><span>the second rung: a small neural model taught from the folder's own sentences, each one valid by construction, for fluency only</span></li><li><span class="stage s-next">next</span><span>the Domain Language Model of one organisation, used by its people for a season and judged by them</span></li></ul>
-<p>The first rung is built: a folder that compiles is a Domain Language Model, tested by its golden set at every compilation. The second rung, a small model taught from the folder's own checked sentences, is designed.</p>
+<p class="stage-legend">Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.</p><ul class="stage-list"><li><span class="stage s-built">built</span><span>the language of one organisation, described by its folder: the names and the relations that can be spoken about, the words that people use, the sentences that the agent says, and the questions that test it; every question that the program reads has one meaning, and it refuses every other question</span></li><li><span class="stage s-designed">designed</span><span>a small AI model that learns from sentences made out of the folder's own facts, and that is used only to write more freely</span></li><li><span class="stage s-next">next</span><span>the language of one organisation, used by its people for several months and judged by them</span></li></ul>
+<p>The first level is built. A folder that passes the check is a Domain Language Model, and its golden questions test it each time the folder is checked.</p>
+<p>One thing is designed, which means that its plan is written and that it is not built: the second level, a small AI model taught from the folder's own checked sentences.</p>
 <h3 class="subsection-h">Try it yourself</h3>
-<p>Measure the market's language yourself. It has sixteen names and eight relations, and its lexicon adds nine ways of saying. How many different questions can it answer with a fact?</p>
-<p>Do not multiply sixteen by eight. Most pairs of a name and a relation have no edge: the well sells nothing. Count from the file of chapter 5 instead: each of the eighteen facts answers a question from its subject and another from its object. Then add what the laws derive, and the questions that begin with "is".</p>
-<p>Now the unfinished part. The program prints the graph. Printing the language is the step after: the list of the questions it would answer with a fact, and those it would answer with a refusal. An owner would read that list in five minutes and see what is missing. It would be the truest description of the model, and it is designed.</p>
-<p>Here is one line of that list, to check your reading of the border.</p>
+<p>How large is the language of the market? The refusal gave two numbers: sixteen names and eight relations. One could think that they give 16 times 8, which is 128 questions. They do not, because most pairs of a name and a relation have no fact. The well, which stands next to the bakery, sells nothing, and ginger runs no stall. The questions that receive a fact are those that reach one of the eighteen facts of the knowledge file.</p>
+<p>So count by name. The words "tell me about" ask the agent for everything that it knows about one name.</p>
 <figure class="plate" id="plate-11-4"><figcaption class="plate-h"><span class="plate-n">Plate 11.4</span><span class="plate-t">For you: everything the language says of one name</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3272,23 +3292,49 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>One fact. That is the whole of Fatouma in this language. Whether she is a product seller, a person, or the owner of anything else, the model does not say, because the file does not.</p>
-<p>The next chapter reads how a question's words reach those names and relations: the small words, the forms of a name, and the words the program leaves unread.</p>
+<p>One fact. Fatouma stands in one line of the knowledge file, line 15, and that line is everything that this language can say about her. Does she sell the spices herself? Does she keep another stall? The language does not say, because the file does not.</p>
+<p>Now it is your turn. Open the knowledge file of the market, which chapter 5 printed. Count the facts in which the spice stall stands, either as the first part of the fact or as the last. Write your number, then read the answer.</p>
+<figure class="plate" id="plate-11-5"><figcaption class="plate-h"><span class="plate-n">Plate 11.5</span><span class="plate-t">For you: everything the language says of the spice stall</span></figcaption>
+<div class="code-cell shell-cell">
+<div class="cell-label">Aicha</div>
+<pre class="ran-out shell"><code><span class="sh-cmd">&gt; aicha ask samples/market "Tell me about the spice stall"</span>
+Kadi · market
+Q: Tell me about the spice stall
+A: The spice stall is part of the market. Fatouma runs the spice stall. The spice stall sells ginger. The spice stall sells dried pepper. The spice stall is next to the bakery.
+why:
+  - the spice stall | is-part-of | the market   (knowledge/market.zknw, line 12)
+  - fatouma | runs | the spice stall   (knowledge/market.zknw, line 15)
+  - the spice stall | sells | ginger   (knowledge/market.zknw, line 17)
+  - the spice stall | sells | dried pepper   (knowledge/market.zknw, line 18)
+  - the spice stall | is-next-to | the bakery   (knowledge/market.zknw, line 25)
+step: knowledge</code></pre>
+<p class="in-words"><span class="iw-label">In words:</span> The agent is asked about the spice stall. It gives the five facts in which the stall stands, each with its line.</p>
+<p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
+</div>
+</figure>
+<p>Five facts, at lines 12, 15, 17, 18 and 25. If you counted four, look at line 15 again: there the stall is the last part of the fact, after <span class="nb"><code>runs</code>.</span></p>
+<p>You can go on with each of the sixteen names. Every fact will appear twice, once under the name that begins it and once under the name that ends it: eighteen facts, thirty-six appearances. That list is the language of the market written in full, and it fits on one page.</p>
+<p>The next chapter shows how the words of a question reach those names and relations: the small words that the program sets aside, the forms of a name, and the words that it leaves unread.</p>
 </article>
 <article class="chapter-page" id="page-ch12-the-words-people-use" data-slug="ch12-the-words-people-use" data-title="The words people use" data-prev="ch11-a-language-of-the-domain" data-next="ch13-a-language-is-data">
 <div class="ch-eyebrow">Part III · Chapter 12</div>
 <h1 class="ch-title">The words people use</h1>
 <div class="status-banner st-draft" title="Written, its conversations run and compared, read by fresh readers; awaiting the author&#x27;s review">Draft</div>
-<p class="proof"><strong>Run on 30 November 2026 by the Aicha program at commit a89b647: it answered as printed in 8 of 8 runs.</strong></p><p class="proof-engine">Each command line on this page was given by the build to the Aicha program at the commit named above, in a fresh copy of its folders, under the Haro runtime. Every line printed under a command is a line the program printed, in that order, and the build fails when one is missing. A run that names a model, an ear or the library uses the one on the build&#x27;s machine.</p>
+<p class="proof"><strong>Run on 30 November 2026 by the Aicha program at commit a89b647: it answered as printed in 9 of 9 runs.</strong></p><p class="proof-engine">Each command line on this page was given by the build to the Aicha program at the commit named above, in a fresh copy of its folders, under the Haro runtime. Every line printed under a command is a line the program printed, in that order, and the build fails when one is missing. A run that names a model, an ear or the library uses the one on the build&#x27;s machine.</p>
 <div class="ch-rule"></div>
-<p>The words people use are never quite the words an organisation wrote, and this chapter reads how the program gets from the first to the second. I show the rules, one at a time: the small words it sets aside, the forms of a name, the forms of a verb, the questions that want a yes. I show where the rules stop, and what the program says there. I end on a plural it does not read.</p>
+<p>The words people use are seldom the exact words that an organisation wrote in its folder. A person says "bakery" where the folder says "the bakery", or "does she run" where the folder says <span class="nb"><code>runs</code>.</span> The folder is the set of text files in which an organisation writes what it knows, as facts of three parts such as <span class="nb"><code>fatouma | runs | the spice stall</code>.</span> In this chapter I show how Aicha, the AI agent of this book, goes from the words of a question to the words of the folder. It follows six rules, and I show them one at a time, each with a question that I ask. I show where the rules stop, and what the program says there. I end with a plural that it does not read.</p>
 <h3 class="subsection-h">What is usually done</h3>
-<p>A program can read a sentence in one of two ways. The older one is rules: lists of words, patterns, grammars written by hand, exact and narrow. The newer one is learning: a model that has seen so much text that it reads any phrasing, with no rule anyone could point to. The agents the AI industry builds today take the second way, and the first survives where an answer must be explained: a form, a command, a query.</p>
+<p>A program can read a sentence in two ways.</p>
+<p>The older way is rules. A person writes lists of words and of forms, and the program reads what the lists contain. It is exact, and it is narrow: a wording that nobody listed is not read.</p>
+<p>The newer way is an AI model: a program that learned its behaviour from a very large amount of text. Such a model reads almost any wording. But it follows no rule that a person could show, so nobody can say why it read a sentence in one way and not in another.</p>
+<p>The AI industry is made of the companies and laboratories that build AI models and AI agents. Its agents read in the second way. The first way remains where a program must be able to say what it read, for example a form on a website that accepts only certain words.</p>
 <h3 class="subsection-h">The principle of this chapter</h3>
-<p><strong>A question is read by rules that a person can list: whole words only, nothing guessed, and every word left over is printed.</strong></p>
-<p>The library's third law, quoted in the first chapter, covers reading as much as answering: "every ambiguity refuses rather than guesses".</p>
-<h3 class="subsection-h">Small words</h3>
-<p>Some words carry no name and no relation: "please", "tell", "me", "the", "does". The program holds a list of them and sets them aside. They are not read as anything, and they are not counted as unread.</p>
+<p><strong>The program reads a question by rules that a person can list: it reads whole words only, it guesses nothing, and it prints every word that it did not read.</strong></p>
+<p>Here are the six rules, with an example of each at the market.</p>
+<table class="book-table"><thead><tr><th>The rule</th><th>An example</th></tr></thead><tbody><tr><td>1. Small words are set aside.</td><td>"please", "tell", "me"</td></tr><tr><td>2. A name is found in four kinds of form.</td><td>"the spice stall", "spice stall", "the spice stalls"</td></tr><tr><td>3. A relation is found in a few forms of its verb.</td><td><span class="nb"><code>runs</code>,</span> in "run"</td></tr><tr><td>4. A question that begins with a word such as "does" or "is" wants a yes or a no.</td><td>"Does Fatouma run the spice stall?"</td></tr><tr><td>5. A word that the owner listed is read as the owner said.</td><td>"owns", read as <code>runs</code></td></tr><tr><td>6. Every other word is printed.</td><td><code>not read: 'running'</code></td></tr></tbody></table>
+<p>Four words of this table need a line each. A name is a thing, a place or a person that the knowledge speaks of: the bakery, ginger, Fatouma. A relation is the word that links two names in a fact: <span class="nb"><code>runs</code>,</span> <span class="nb"><code>sells</code>,</span> <span class="nb"><code>costs</code>.</span> A verb is a word that says what someone does, such as "runs" or "sells". And the owner is the person of the organisation who writes the folder.</p>
+<h3 class="subsection-h">Rule 1: small words</h3>
+<p>Some words of a question carry no name and no relation: "please", "tell", "me", "the", "does". I call them small words. The program keeps a list of about eighty of them for English. It sets them aside when it looks for names and relations. It still notes the word that begins the question, and rule 4 uses it. The program looks for names first: a small word that is part of a name, such as "the" in "the bakery", stays in the name.</p>
 <figure class="plate" id="plate-12-1"><figcaption class="plate-h"><span class="plate-n">Plate 12.1</span><span class="plate-t">A question wrapped in small words</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3303,9 +3349,15 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>No line of unread words is printed: everything outside the name and the relation was a small word. The list for English is in the program. For another language it is a line of the folder, and the next chapter shows it.</p>
-<h3 class="subsection-h">The forms of a name</h3>
-<p>A name is found as the organisation wrote it, and in three other forms: without its article, with a final s, and by any word the lexicon gives it.</p>
+<p>Read it line by line.</p>
+<p>The first line, after the sign <span class="nb"><code>&gt;</code>,</span> is what I typed: the name of the program, <span class="nb"><code>aicha</code>,</span> then the command <span class="nb"><code>ask</code>,</span> which asks one question, then the place of the market's folder, and my question between quotation marks. The second line gives the name of the agent, Kadi, and its subject, the market. The program is Aicha, and Kadi is the name that the owner of the market gave to its agent.</p>
+<p>The line <code>Q:</code> repeats the question, and the line <code>A:</code> is the answer. The lines under <code>why:</code> give the fact from which the answer comes, with its file and its line. The word <code>knowledge</code> after <code>step:</code> means that the answer was found in the facts. The last line, <span class="nb"><code>exit: 0</code>,</span> is a number for a program that uses Aicha, such as the website of an organisation: 0 means that the agent answered, and 1 that it refused.</p>
+<p>Now look at what the answer does not contain. When the program fails to read a word, it prints a line that begins with <span class="nb"><code>not read:</code>.</span> Here no such line is printed. The question had four words outside the name and the relation, "please", "tell", "me" and "who", and all four are small words.</p>
+<p>The list for English is inside the program. For another language, the list is one line of a file of the folder, and the next chapter shows it.</p>
+<h3 class="subsection-h">Rule 2: the forms of a name</h3>
+<p>A name is found in four kinds of form.</p>
+<table class="book-table"><thead><tr><th>The kind of form</th><th>For the name "the spice stall"</th></tr></thead><tbody><tr><td>As the organisation wrote it</td><td>"the spice stall"</td></tr><tr><td class="one">Without its article</td><td>"spice stall"</td></tr><tr><td>With a final s, with or without its article</td><td>"the spice stalls", "spice stalls"</td></tr><tr><td>By a wording that the owner listed</td><td>None for this name. For the bakery, the owner listed two: "the baker's" and "the bread stall".</td></tr></tbody></table>
+<p>An article is a small word that stands before a name: "the", "a" or "an". Here are two of these kinds at work.</p>
 <figure class="plate" id="plate-12-2"><figcaption class="plate-h"><span class="plate-n">Plate 12.2</span><span class="plate-t">A name without its article</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3334,11 +3386,12 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Both found, and the answer says the name as the organisation wrote it. These forms are not tried one after the other against the question. When the graph is built, each form of each name is put into the index of chapter 8, and the words of the question are looked up there.</p>
-<p>A name is a whole word, or whole words. "Stall" inside "stalls" was found because the final s is a listed form. "Pit" would not be found inside "pitch".</p>
-<h3 class="subsection-h">The forms of a verb</h3>
-<p>A relation is a verb, most often, and a question bends it. The file says <span class="nb"><code>runs</code>.</span> People ask "who runs", "does she run".</p>
-<figure class="plate" id="plate-12-4"><figcaption class="plate-h"><span class="plate-n">Plate 12.4</span><span class="plate-t">A question that wants a yes, with the verb bent</span></figcaption>
+<p>Both names were found. And each answer says the name as the organisation wrote it: "the bakery", with its article, and "the spice stall", in the singular. The person asked in their own form, and they were answered in the form of the folder.</p>
+<p>How does the program find a form quickly? When it starts, it prepares its index: a list in which it looks up a word, as you do at the end of a book. Chapter 8 presented it. The program puts every form of every name into that index. Then it looks up the words of the question there, and it does not try the names one after the other.</p>
+<p>A name is always a whole word, or several whole words. The word "stalls" was read because the final s is one of the four kinds of form. But suppose that the market had a name "the pit". The program would not find it inside the word "pitch", because "pitch" is another word.</p>
+<h3 class="subsection-h">Rule 3: the forms of a verb</h3>
+<p>A relation is most often a verb, such as <code>runs</code> or <span class="nb"><code>sells</code>.</span> A question changes the form of the verb. The file says <span class="nb"><code>runs</code>,</span> and a person asks "does she run".</p>
+<figure class="plate" id="plate-12-4"><figcaption class="plate-h"><span class="plate-n">Plate 12.4</span><span class="plate-t">A question that wants a yes, with the verb in another form</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
 <pre class="ran-out shell"><code><span class="sh-cmd">&gt; aicha ask samples/market "Does Fatouma run the spice stall?"</span>
@@ -3352,9 +3405,13 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Two rules worked here. The relation <code>runs</code> was read in "run": a verb is found with or without its final s. And the question began with "does", one of the words that open a question wanting a yes or a no. The program then looks for the edge between the two names under the relation, finds it, and says yes with the fact.</p>
-<p>A relation of several words has more forms. <code>is-part-of</code> is read in "is part of" and in "part of". <code>opens-at</code> is read in "opens at", "open at", and in the verb alone, "opens" or "open": that is how "When does the market open?" found its fact. A verb written in the past, <span class="nb"><code>delivered</code>,</span> is read in "deliver" too.</p>
-<p>Those are all the forms. Here is one that is not among them.</p>
+<p>Two rules worked in this question: rule 3 and rule 4.</p>
+<p>First, the relation <code>runs</code> was read in the word "run". A verb is found with its final s, and without it.</p>
+<p>Second, the question began with "does". The program has a short list of words that begin a question when a person wants a yes or a no: "is", "are", "does", "can", "has" and a few others. For such a question, it looks for a fact that links the two names, Fatouma and the spice stall, with the relation. It found one, so it said yes, and it gave the fact.</p>
+<p>A relation of several words is written with hyphens in the file, such as <span class="nb"><code>is-part-of</code>,</span> and it has a few more forms.</p>
+<table class="book-table"><thead><tr><th>The relation in the file</th><th>It is also read in</th></tr></thead><tbody><tr><td class="one"><code>runs</code></td><td>"run"</td></tr><tr><td class="one"><code>is-part-of</code></td><td>"is part of", "part of"</td></tr><tr><td class="one"><code>opens-at</code></td><td>"opens at", "open at", "opens", "open"</td></tr><tr><td>A verb in the past, such as <code>delivered</code> in another folder</td><td>"deliver"</td></tr></tbody></table>
+<p>That is how the question "When does the market open?" finds the fact <span class="nb"><code>the market | opens-at | 7 in the morning</code>:</span> the verb alone, "open", is one of the forms.</p>
+<p>These are all the forms. Here is a form of the verb that is not among them.</p>
 <figure class="plate" id="plate-12-5"><figcaption class="plate-h"><span class="plate-n">Plate 12.5</span><span class="plate-t">A form of the verb that the rules do not hold</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3368,9 +3425,10 @@ step: no-fact</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Not read, and the program says which word. The repair is the owner's, in one line of the lexicon: <span class="nb"><code>running = runs</code>.</span> I have kept the list of forms short on purpose. Each added form is a chance to read a word as a relation it is not, and a form that is missing costs one printed word and one line.</p>
-<h3 class="subsection-h">A yes is never guessed</h3>
-<p>The question above wanted a yes and got one. Now ask it of the wrong person.</p>
+<p>Read this answer line by line. The agent says that it knows the spice stall: the name was found. Then it says that it has no fact that answers. The line <code>not read:</code> shows why: the program did not read the word "running", so it found no relation in the question. The word after <code>step:</code> is <span class="nb"><code>no-fact</code>,</span> and the number is <span class="nb"><code>exit: 1</code>,</span> which means that the agent gave no fact. This is the first part of rule 6: the word that was not read is printed.</p>
+<p>The program did not guess that "running" is close to <span class="nb"><code>runs</code>.</span> It printed the word, and the repair belongs to the owner. One line in the lexicon is enough: <span class="nb"><code>running = runs</code>.</span> The lexicon is the file where the owner lists the words that people use, with what each one means, and chapter 9 presented it.</p>
+<h3 class="subsection-h">Rule 4: a yes comes from a fact</h3>
+<p>The question above wanted a yes, and it received one. I ask the same question about another person.</p>
 <figure class="plate" id="plate-12-6"><figcaption class="plate-h"><span class="plate-n">Plate 12.6</span><span class="plate-t">A question whose yes the knowledge does not hold</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3386,10 +3444,12 @@ step: partial</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The program does not say no. Nothing in the file says that a stall has one keeper, or that a person runs one stall. Amina could run two. So it says what is true: no fact says so. And it gives the two facts a person needs to conclude.</p>
-<p>This matters more than it looks. An agent that turns "I have no such fact" into "no" has invented a fact about the organisation. In a register of accounts or of medicines, that invented no is an error with consequences. The program keeps the absence of a fact apart from a no, on every question.</p>
-<h3 class="subsection-h">The lexicon, again</h3>
-<p>The last source of forms is the owner. Chapter 9 read the lexicon as the place where meaning is fixed. For the reading, it is one more list of forms.</p>
+<p>The agent does not say no. Why? Because no line of the knowledge file says that a stall has one keeper only, or that a person runs one stall only. Amina could run two stalls. So the agent says what is true: it has no fact that says so. Then it gives the two facts that a person needs to conclude: what Amina runs, and who runs the spice stall.</p>
+<p>The word after <code>step:</code> is <span class="nb"><code>partial</code>:</span> the agent gave a part of what was asked. The number is <span class="nb"><code>exit: 0</code>,</span> because the agent gave facts.</p>
+<p>This difference is important. An agent that turns "I have no such fact" into "no" has invented a fact about the organisation. In a list of accounts or of medicines, a no that was invented is an error that can harm someone. The program keeps the absence of a fact apart from a no, for every question.</p>
+<p>One more detail on these questions. A sentence that ends with a question mark, and that contains no word such as "who", "what" or "when", also wants a yes or a no. So "The bakery is part of the market?" is read as "Is the bakery part of the market?".</p>
+<h3 class="subsection-h">Rule 5: the words that the owner lists</h3>
+<p>The last forms come from the owner. Chapter 9 showed the lexicon as the place where an organisation decides what its words mean. For the reading of a question, the lexicon is one more list of forms.</p>
 <figure class="plate" id="plate-12-7"><figcaption class="plate-h"><span class="plate-n">Plate 12.7</span><span class="plate-t">A word the owner gave to a relation</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3404,28 +3464,53 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The market's owner decided that "owns" means <code>runs</code> at this market. Another market would not: a stall may be owned by one family and run by another. The rule for English verbs is the program's. What "owns" means is the organisation's.</p>
+<p>One line of the market's lexicon is <span class="nb"><code>keeps | owner of | owns = runs</code>.</span> In this file, a bar separates two wordings, and it means "or". So the line reads: when a person says "keeps", "owner of" or "owns", understand the relation <span class="nb"><code>runs</code>.</span> The question was read in that way, and the answer came from the fact of line 16.</p>
+<p>The owner of this market decided that "owns" means <span class="nb"><code>runs</code>.</span> Another market would decide otherwise, because a stall can be owned by one family and run by another. The rules for the forms of an English verb belong to the program. What "owns" means belongs to the organisation.</p>
+<h3 class="subsection-h">Rule 6: a word that is not read is printed</h3>
+<p>Rule 6 has two parts. The program prints each word that it did not read: you saw it with "running". And it offers the names that contain that word. Here is the second part.</p>
+<p>What does the program do with a word that is only a part of a name? Two names of the knowledge file contain the word "stall": the spice stall and the cloth stall. I ask about "the stall", without saying which one.</p>
+<figure class="plate" id="plate-12-8"><figcaption class="plate-h"><span class="plate-n">Plate 12.8</span><span class="plate-t">A word that two names share</span></figcaption>
+<div class="code-cell shell-cell">
+<div class="cell-label">Aicha</div>
+<pre class="ran-out shell"><code><span class="sh-cmd">&gt; aicha ask samples/market "Who runs the stall?"</span>
+Kadi · market
+Q: Who runs the stall?
+A: I have no fact that answers this. Close to your words, I also know 'the spice stall' and 'the cloth stall'.
+not read: 'stall'
+step: no-fact</code></pre>
+<p class="in-words"><span class="iw-label">In words:</span> The agent is asked who runs "the stall". It does not read the word as a name, says that it has no fact for the answer, and offers the two names that contain the word.</p>
+<p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
+</div>
+</figure>
+<p>The agent first says that it has no fact. Then it adds the names that are close to the words of the question. The number is <span class="nb"><code>exit: 1</code>,</span> because the agent gave no fact.</p>
+<p>The word "stall" alone is no name of the market, so the line <code>not read:</code> shows it. But the program looked in its index for the names that contain this word, and it found two. It offers both, and it chooses neither. The person reads the two names, and asks again with the right one.</p>
+<p>The program looks among the names of the knowledge file only. That is why it does not offer "the bread stall", which is a wording of the owner for the bakery.</p>
+<p>Rule 6 is the one that protects the person. The program never leaves a word unread without printing it. And when a name of the knowledge contains that word, the program offers the name.</p>
 <section class="decision"><div class="decision-tag">Decisions on the record</div>
 <h3 class="subsection-h">What I chose not to do</h3>
-<p><strong>I refused to read a word in part.</strong> A name or a verb is found as a whole word. A match inside a longer word is how a reader of text finds "cat" in "category".</p>
-<p><strong>I refused the stem.</strong> Many programs that read text cut words to a root, so that "running", "runner" and "runs" become one. I list the forms instead: the final s, the past in "ed", the verb alone. A runner is no relation of this market.</p>
-<p><strong>I refused the silent no.</strong> A question that wants a yes gets one from a fact, or the sentence "I have no fact that says so" with what is known.</p>
-<p><strong>I refused to hide what was not read.</strong> Every word that is neither small, nor a name, nor a relation is printed under the answer. The owner reads the transcripts and sees, word by word, what people say that the folder does not hold.</p>
+<p><strong>I refused to read a part of a word.</strong> A name or a verb is found as a whole word. A program that accepts a part of a word finds "cat" inside "category".</p>
+<p><strong>I refused to cut words down to a root.</strong> Many programs that read text cut each word down to its root, so that "running", "runner" and "runs" become one word. I list a few forms: the final s, the past in "ed", the verb alone. Each form that is added is one more chance to read a word wrongly. With a root, "runner" would be read as <span class="nb"><code>runs</code>,</span> which the person did not mean. A form that is missing costs one printed word, and one line of the lexicon.</p>
+<p><strong>I refused the no that no fact supports.</strong> A question that wants a yes gets it from a fact. Without that fact, it gets the sentence "I have no fact that says so", with what is known.</p>
+<p><strong>I refused to hide what was not read.</strong> Every word that is not a small word, a name or a relation is printed under the answer. Aicha keeps a record of every question with its answer. The owner reads that record and sees, word by word, what people say that the folder does not contain.</p>
 </section>
 <h3 class="subsection-h">The tests behind this chapter</h3>
-<p>The reading is held by the guards of the answering step: a name without its article, a name in the plural, a verb bent, a question that wants a yes, each with the answer it must get. The deliberate faults break the rules one by one: a name without its article is not read, a plural name is not read, a yes is given when a word was not read, the words left unread are not counted. Each was noticed.</p>
-<p>The plates of this page were run against the program at commit a89b647.</p>
+<p>A guard is a small program that tests Aicha. The guards of this chapter ask a question for each rule: a name without its article, a name in the plural, a verb in another form, a question that wants a yes. Each must get the exact answer that the guard expects.</p>
+<p>The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are four of them, each in its own broken copy.</p>
+<ol><li>In the first copy, a name without its article is no longer read.</li><li>In the second copy, a name in the plural is no longer read.</li><li>In the third copy, a yes is given although a word of the question was not read.</li><li>In the fourth copy, the program acts as if it had read every word of the question.</li></ol>
+<p>A guard noticed each one.</p>
 <h3 class="subsection-h">Where the usual way is better</h3>
-<p>The AI industry is ahead in everything this chapter does. A language model reads "who's in charge of the spices?", "the spice lady, what's her name?", and a sentence with three subordinate clauses. The rules read names, verbs in a few forms, and listed words.</p>
-<p>The AI industry is ahead in languages. A large model reads a hundred of them with no file written. The program reads English by itself and another language through two files of the folder.</p>
-<p>The AI industry is ahead in mistakes of typing. A model reads through them. The program offers a near name and leaves the question open.</p>
-<p>Aicha is ahead in knowing what it read. The rules either found a name and a relation or they did not, and the answer says which. It is ahead in the list: every form is written somewhere a person can look. And it is ahead in the yes, which is given from a fact or not at all.</p>
+<p>An AI model does three things better.</p>
+<table class="book-table"><thead><tr><th></th><th>An AI model</th><th>Aicha</th></tr></thead><tbody><tr><td class="one">Any wording</td><td>It reads "who's in charge of the spices?", "the spice lady, what's her name?", and a long sentence with many parts.</td><td>It reads names, verbs in a few forms, and the words that the owner listed.</td></tr><tr><td class="one">Languages</td><td>A large model reads a hundred languages, and no file has to be written.</td><td>It reads English with its own list of words, and another language with the words that a file of the folder gives.</td></tr><tr><td class="one">Mistakes of typing</td><td>It reads the word despite the mistake.</td><td>It prints the word that it did not read, and the person types the question again.</td></tr></tbody></table>
+<p>And here is where Aicha does more.</p>
+<table class="book-table"><thead><tr><th></th><th>Aicha</th></tr></thead><tbody><tr><td>It knows what it read</td><td>The rules found a name and a relation, or they did not, and the answer says which.</td></tr><tr><td>Every form is written</td><td>A person can look up each form: in this chapter, or in a file of the folder.</td></tr><tr><td class="one">The yes</td><td>A yes is given from a fact, or it is not given.</td></tr></tbody></table>
 <h3 class="subsection-h">What is built, what is designed</h3>
-<p class="stage-legend">Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.</p><ul class="stage-list"><li><span class="stage s-built">built</span><span>the reading of a question by rules: small words set aside, a name found in each of its forms, a relation found in the forms of its verb, the lexicon's words, the questions that want a yes; the line that prints what was left unread; a near name offered</span></li><li><span class="stage s-designed">designed</span><span>a report, from the transcripts, of the words people used and the folder did not read</span></li><li><span class="stage s-next">next</span><span>the reading rules of a third and a fourth language written by people who speak them</span></li></ul>
-<p>The reading rules are built, and their forms are those of this chapter. A report of the words people used and the folder did not read is designed. Reading in free words is the work of a small model under a court, in Part IV.</p>
+<p class="stage-legend">Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.</p><ul class="stage-list"><li><span class="stage s-built">built</span><span>the reading of a question by rules: small words set aside, a name found in each of its forms, a relation found in the forms of its verb, the words that the owner listed, the questions that want a yes or a no; the line that prints the words that were not read; a close name offered</span></li><li><span class="stage s-designed">designed</span><span>a report, made from the record of the questions and answers, of the words that people used and that the folder did not read</span></li><li><span class="stage s-next">next</span><span>the reading rules of more languages, each written by people who speak it</span></li></ul>
+<p>The six rules are built, with the forms that this chapter lists.</p>
+<p>One thing is designed, which means that its plan is written and that it is not built: a report, made from the record of the questions and answers, of the words that people used and that the folder did not read.</p>
+<p>For a question in a wording that the rules do not read, a folder can let a small AI model propose a reading, once the model has passed a test. Part IV presents it.</p>
 <h3 class="subsection-h">Try it yourself</h3>
-<p>Here is a plural that the final s does not make.</p>
-<figure class="plate" id="plate-12-8"><figcaption class="plate-h"><span class="plate-n">Plate 12.8</span><span class="plate-t">For you: a plural the rules do not read</span></figcaption>
+<p>The plural of "bakery" is "bakeries". Before you read the answer below, apply the four kinds of form to the name "the bakery", and write down the wordings that they give. Is "the bakeries" one of them?</p>
+<figure class="plate" id="plate-12-9"><figcaption class="plate-h"><span class="plate-n">Plate 12.9</span><span class="plate-t">For you: a plural the rules do not read</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
 <pre class="ran-out shell"><code><span class="sh-cmd">&gt; aicha ask samples/market "Who runs the bakeries?"</span>
@@ -3438,9 +3523,12 @@ step: no-fact</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>"Bakery" with a final s is "bakerys", and nobody writes that. You have two repairs. The owner's: one line in the lexicon, <span class="nb"><code>the bakeries = the bakery</code>.</span> The program's: a rule that a name ending in y takes "ies". Which would you choose?</p>
-<p>The second repairs every folder at once, and it is English only: in French the plural of "journal" is "journaux", and in Arabic a plural can change the inside of the word. The first is one line for one name, in any language, written by someone who knows the word. I have added no plural rule since the final s. The unfinished question is where the line falls between what a program should know of a language and what an organisation should say of its own words.</p>
-<p>The next chapter takes the same reading to French, Spanish and Arabic, where the program knows nothing by itself and the folder says everything.</p>
+<p>It is not one of them. The four kinds of form give six wordings: "the bakery" and "bakery", the same two with a final s, and the two wordings that the owner listed, "the baker's" and "the bread stall". With a final s, "bakery" becomes "bakerys", which no person writes. So the word "bakeries" was not read, and the program printed it.</p>
+<p>There are two ways to repair this. Which one would you choose?</p>
+<table class="book-table"><thead><tr><th></th><th>The repair</th><th>What it reaches</th></tr></thead><tbody><tr><td class="one">The owner's repair</td><td>One line in the lexicon: <code>the bakeries = the bakery</code></td><td>It repairs one name. An owner can write such a line in any language.</td></tr><tr><td class="one">The program's repair</td><td>A new rule: a name that ends in "y" takes "ies" in the plural</td><td>It repairs every folder at once, but in English only.</td></tr></tbody></table>
+<p>I chose the first. A rule for plurals is true in one language. In French, the plural of "journal" is "journaux". In Arabic, a plural can change the letters inside the word. So the program knows the final s and no other plural, and the organisation writes the rest in its lexicon.</p>
+<p>A question stays open behind this choice, and it is for you. What should a program know about a language, and what should an organisation say about its own words?</p>
+<p>The next chapter takes the same six rules to French, Spanish and Arabic. There the program knows no word of the language, and the folder gives every one.</p>
 </article>
 <article class="chapter-page" id="page-ch13-a-language-is-data" data-slug="ch13-a-language-is-data" data-title="A language is data" data-prev="ch12-the-words-people-use" data-next="ch14-algorithms-before-models">
 <div class="ch-eyebrow">Part III · Chapter 13</div>
@@ -3448,32 +3536,31 @@ step: no-fact</code></pre>
 <div class="status-banner st-draft" title="Written, its conversations run and compared, read by fresh readers; awaiting the author&#x27;s review">Draft</div>
 <p class="proof"><strong>Run on 30 November 2026 by the Aicha program at commit a89b647: it answered as printed in 5 of 5 runs.</strong></p><p class="proof-engine">Each command line on this page was given by the build to the Aicha program at the commit named above, in a fresh copy of its folders, under the Haro runtime. Every line printed under a command is a line the program printed, in that order, and the build fails when one is missing. A run that names a model, an ear or the library uses the one on the build&#x27;s machine.</p>
 <div class="ch-rule"></div>
-<p>A language, for this program, is data: two files in the folder, one for the words the agent reads and one for the sentences it says. In this chapter I show a market that speaks French, a pharmacy that speaks Spanish and a bakery that speaks Arabic, all run by the same program, which knows none of the three. I open the two files. I show what the folder must give and what the check refuses. I end on a French sentence that is correct in its facts and wrong in its grammar.</p>
+<p>A language is data for Aicha, the AI agent of this book: the words of French, of Spanish or of Arabic are written in two files of the folder, and no part of the program contains them. Data is information kept in a file, apart from the program that uses it. In this chapter I show a market that speaks French, a pharmacy that speaks Spanish and a bakery that speaks Arabic. One program runs the three, and it knows none of the three languages. I open the two files, and I show what the program checks in them. I end with a French sentence whose facts are right and whose grammar is wrong.</p>
 <h3 class="subsection-h">What is usually done</h3>
-<p>The AI industry's large models were trained on text in many languages and answer in most of them with no preparation. Their quality follows the amount of text each language had: high for English, lower for a language with few written pages, and the AI industry calls the second kind low-resource languages. An organisation that works in one of those has little say in how the model reads and writes it.</p>
+<p>The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. The large models learned from text in many languages, and they answer in most of them with no preparation.</p>
+<p>Their quality in a language depends on the amount of text that exists in it. It is high for English. It is lower for a language that has few written pages on the internet, and many languages of Africa and of Asia are in that case. An organisation that works in such a language receives a weaker agent, and it has no way to correct how the model reads and writes its language.</p>
 <h3 class="subsection-h">The principle of this chapter</h3>
-<p><strong>The program holds the rules of reading and no language; the words read and the sentences said are two files that the owner writes.</strong></p>
+<p><strong>The program contains the rules of reading, and a language is two files of the folder that the owner writes: the words that the agent reads, and the sentences that it says.</strong></p>
+<p>English is the one exception. Its words and its sentences are inside the program, so that a first folder works with nothing more to write. Every other language comes from the folder.</p>
 <h3 class="subsection-h">One line names the language</h3>
-<p>The French market's file is the market's file of chapter 3, in French, with one line changed in kind.</p>
-<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/aicha.zpia · lines 2 to 10</span></div><pre><code>pia: 3
-name: guide-du-marche
-kind: pi
-coverage: répond aux questions sur les étals du marché de Zindara, à partir de sa base de connaissances
-reversibility: reversible
-speaks: fr
-refuses:
-  - ne vend rien et ne tient aucune caisse
-  - ne change le prix d'aucun étal</code></pre></div>
-<p><span class="nb"><code>speaks: fr</code>.</span> The program reads English by itself: its small words, its question forms and its sentences are inside it. For any other value of <span class="nb"><code>speaks</code>,</span> the folder must give the two files, and a folder that names a language and gives neither is refused, with a sentence that names both: <span class="nb"><code>lexicon/reading.txt</code>,</span> the words the agent reads, and <span class="nb"><code>persona/sentences.txt</code>,</span> what the agent says.</p>
-<p>The knowledge needs nothing special. It was always the organisation's words.</p>
+<p>The French market is the market of this book, written in French. Chapter 3 presented the file that declares an agent: its name, its subject, and what it refuses to do. In the French folder, that file has this line.</p>
+<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/aicha.zpia · line 7</span></div><pre><code>speaks: fr</code></pre></div>
+<p>The line says that the agent speaks French: <code>fr</code> is the usual short code for that language, as <code>en</code> is the code for English. When the line names another language than English, the folder must contain two more files.</p>
+<table class="book-table"><thead><tr><th>The file</th><th>What it holds</th></tr></thead><tbody><tr><td class="one"><code>lexicon/reading.txt</code></td><td>The words that the agent reads: the small words, the words such as "the" that stand before a name, the words that begin a question</td></tr><tr><td><code>persona/sentences.txt</code></td><td>The sentences that the agent says and that are not facts: a refusal, a yes, a greeting</td></tr></tbody></table>
+<p>The first file is in <span class="nb"><code>lexicon/</code>,</span> the part of the folder that holds its words. The second is in <span class="nb"><code>persona/</code>,</span> the part that says how the agent presents itself. A folder that names a language and lacks one of these files is refused, and the refusal names both files.</p>
+<p>A folder in any language also keeps the file of chapter 9, <span class="nb"><code>lexicon/says.txt</code>,</span> where the owner lists the words that people use. The owner is the person of the organisation who writes the folder. You will see that file at work three times in this chapter.</p>
+<p>The knowledge, which is the files of facts of the folder, needs nothing special, because it was always written in the words of the organisation. Here is the beginning of the facts of the French market.</p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/knowledge/marche.zknw · lines 9 to 14</span></div><pre><code>facts
     le marché | fait-partie-de | le village de Zindara
     la boulangerie | fait-partie-de | le marché
     l'étal d'épices | fait-partie-de | le marché
     Amina | tient | la boulangerie
     Fatouma | tient | l'étal d'épices</code></pre></div>
-<p>Facts of three parts, in French, with their accents and their apostrophes. The relations are French words, and the three laws keep their names: a law is a word of the format.</p>
-<h3 class="subsection-h">The words it reads</h3>
+<p>These are five facts of three parts, as in chapter 5, with the accents and the apostrophes of French. In English they say: the market is part of the village of Zindara, the bakery is part of the market, the spice stall is part of the market, Amina keeps the bakery, and Fatouma keeps the spice stall. The relations are French words: <code>fait-partie-de</code> means "is part of", and <code>tient</code> means "keeps".</p>
+<p>The word <code>facts</code> stays in English. It is a word of the format of the file, which is the same for every folder, and not a word of the organisation.</p>
+<h3 class="subsection-h">The words that the agent reads</h3>
+<p>Here are seven lines of the file <span class="nb"><code>lexicon/reading.txt</code>.</span></p>
 <div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/lexicon/reading.txt · lines 2 to 8</span></div><pre><code>small: le la les l un une des du de d à au aux en et ou est sont a ont que qu qui quoi quel quelle quels quelles où quand comment combien ce cet cette ces c je j tu il elle on nous vous ils elles me m te se s y ne n pas plus moi toi lui son sa ses mon ma mes dans sur sous pour par avec sans chez dis donne montre parle sais connais fait font peut peux est-ce s'il te plaît svp il y est-il est-elle sont-ils peut-il peut-elle a-t-il y a-t-il
 what-is: qu est ce que | qu est-ce que | c est quoi | qui est | qu est | qu est ce qu | qu est-ce qu
 about: parle moi de | parle-moi de | à propos de | parle moi d | parle-moi d | sur
@@ -3481,9 +3568,11 @@ articles: le | la | les | l | un | une | des
 ask-first: est est-ce y sont peut a ont
 yes: oui | o | d accord | ok | vas y | écris le
 no: non | n</code></pre></div>
-<p>Seven of its lines. Each begins with a key that the program knows, and gives the French words for it.</p>
-<p><code>small</code> is the list of chapter 12: the words that carry no name and no relation. <code>what-is</code> gives the ways to ask what a thing is, and <code>about</code> the ways to ask for everything on a name. <code>articles</code> lists what may stand before a name, so that "le pain" is also found as "pain". <code>ask-first</code> gives the words that open a question wanting a yes. Then come the words of a conversation: what counts as a yes, as a no.</p>
-<p>The rules of the last chapter are untouched. Small words are set aside, a name is found without its article, a question that opens on a listed word wants a yes. The rules are the program's, and their words are now the folder's.</p>
+<p>Each line begins with a key: a word that the program knows, followed by a colon. After the key come the French words for it.</p>
+<table class="book-table"><thead><tr><th>The key</th><th>What its words are</th><th>Some of the French words</th></tr></thead><tbody><tr><td class="one"><code>small</code></td><td>The small words of chapter 12, which the program sets aside</td><td>"le" (the), "de" (of), "qui" (who)</td></tr><tr><td class="one"><code>what-is</code></td><td>The ways to ask what a thing is</td><td>"qu'est-ce que" (what is), "c'est quoi" (what is it)</td></tr><tr><td class="one"><code>about</code></td><td>The ways to ask for everything about a name</td><td>"parle-moi de" (tell me about)</td></tr><tr><td class="one"><code>articles</code></td><td>The small words that can stand before a name</td><td>"le", "la" and "les", which all mean "the"</td></tr><tr><td class="one"><code>ask-first</code></td><td>The words that begin a question that wants a yes or a no</td><td>"est" (is), "est-ce" (is it)</td></tr><tr><td class="one"><code>yes</code></td><td>What counts as a yes, when the agent asks a person to confirm something</td><td>"oui" (yes), "d'accord" (agreed)</td></tr><tr><td class="one"><code>no</code></td><td>What counts as a no</td><td>"non" (no)</td></tr></tbody></table>
+<p>Two details of the file can surprise you. In two of its lines the words are separated by spaces, and in the others by bars: a bar lets a wording have several words, such as "parle-moi de". And the program reads an apostrophe as a space. So the file writes "qu est-ce que" where French writes "qu'est-ce que", and the letter "l" alone is what remains of "l'", a short form of "le".</p>
+<p>The six rules of chapter 12 do not change. Small words are set aside. A name is found without its article, so "le pain", which means the bread, is also found as "pain". A question that begins with a listed word wants a yes or a no. The rules belong to the program, and their words now belong to the folder.</p>
+<p>I ask the French agent a question.</p>
 <figure class="plate" id="plate-13-1"><figcaption class="plate-h"><span class="plate-n">Plate 13.1</span><span class="plate-t">A question in French</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3498,18 +3587,21 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>Read from the folder alone. "Qui" and "de" are small words of the first file. "S'occupe de" is a line of the French lexicon, which gives it to the relation <span class="nb"><code>tient</code>.</span> "La boulangerie" is a name of the knowledge. Even the word for "line" in the reason is French: <span class="nb"><code>ligne</code>.</span></p>
-<h3 class="subsection-h">The sentences it says</h3>
-<p>The second file holds every sentence the agent says that is not a fact.</p>
-<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/persona/sentences.txt · lines 2 to 9</span></div><pre><code>outside: Cela sort du domaine « {1} » (je connais {2} noms et {3} relations).
+<p>Read it with me. The first line is what I typed, and this time the folder is <span class="nb"><code>samples/marche</code>,</span> the French market. The second line gives the name of the agent and its domain, which is its subject. The owner of the French market gave the agent the name of the program itself, in its French spelling, where the owner of the English market chose Kadi. Any name was possible.</p>
+<p>The question means: who looks after the bakery? And the answer means: Amina keeps the bakery.</p>
+<p>Every word of the question was read from the folder. "Qui" and "de" are small words of the file <span class="nb"><code>lexicon/reading.txt</code>.</span> "La boulangerie", the bakery, is a name: a thing that the facts speak about. And "s'occupe de", which means "looks after", is a wording that the owner listed in the file <span class="nb"><code>lexicon/says.txt</code>.</span> Here is the line.</p>
+<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/lexicon/says.txt · line 2</span></div><pre><code>gère | s occupe de | patronne de = tient</code></pre></div>
+<p>It reads: when a person says "gère" (manages), "s'occupe de" (looks after) or "patronne de" (boss of), understand the relation <span class="nb"><code>tient</code>.</span></p>
+<p>The word <code>knowledge</code> after <code>step:</code> means that the answer was found in the facts, and <code>exit: 0</code> means that the agent answered.</p>
+<p>Look at the reason, under <span class="nb"><code>why:</code>.</span> Even the word for "line" is French: <span class="nb"><code>ligne</code>.</span> It comes from the file <span class="nb"><code>persona/sentences.txt</code>,</span> which the next section opens. The words <span class="nb"><code>Q:</code>,</span> <span class="nb"><code>A:</code>,</span> <span class="nb"><code>why:</code>,</span> <code>step:</code> and <code>exit:</code> stay as they are in every language. They mark the parts of the reply so that another program can find them, and they are not words of the conversation.</p>
+<h3 class="subsection-h">The sentences that the agent says</h3>
+<p>The file <code>persona/sentences.txt</code> contains every sentence that the agent says and that is not a fact. It has about forty lines, and here are the first three.</p>
+<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/persona/sentences.txt · lines 2 to 4</span></div><pre><code>outside: Cela sort du domaine « {1} » (je connais {2} noms et {3} relations).
 no-fact: Je n'ai aucun fait qui réponde à cela.
-know-no-fact: Je connais {1}, et je n'ai aucun fait qui réponde à cela.
-near: Près de vos mots, je connais {1}.
-near-also: Près de vos mots, je connais aussi {1}.
-no-link: Je n'ai aucun fait qui relie « {1} » et « {2} » par « {3} ».
-not-so: Je n'ai aucun fait qui le dise. Ce que je sais :
-yes: Oui.</code></pre></div>
-<p>Eight of its lines. Each key names one situation of the program, and each sentence is the owner's. The places <span class="nb"><code>{1}</code>,</span> <span class="nb"><code>{2}</code>,</span> <code>{3}</code> receive what the agent knows: the domain's name and its two counts, in the first line.</p>
+know-no-fact: Je connais {1}, et je n'ai aucun fait qui réponde à cela.</code></pre></div>
+<p>Each line has a key, which names one situation of the program, and a sentence, which the owner wrote. Here are the three, with their sentence in English.</p>
+<table class="book-table"><thead><tr><th>The key</th><th>The situation</th><th>The owner's sentence, in English</th></tr></thead><tbody><tr><td class="one"><code>outside</code></td><td>The question is outside the domain of the agent</td><td>"That is outside the domain '{1}' (I know {2} names and {3} relations)."</td></tr><tr><td class="one"><code>no-fact</code></td><td>No fact answers the question</td><td>"I have no fact that answers that."</td></tr><tr><td class="one"><code>know-no-fact</code></td><td>The agent knows a name of the question, and no fact answers</td><td>"I know {1}, and I have no fact that answers that."</td></tr></tbody></table>
+<p>The marks <span class="nb"><code>{1}</code>,</span> <code>{2}</code> and <code>{3}</code> are places. The program puts there what the agent knows. In the first line, they receive the name of the domain and the two numbers.</p>
 <figure class="plate" id="plate-13-2"><figcaption class="plate-h"><span class="plate-n">Plate 13.2</span><span class="plate-t">A refusal in French</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3522,11 +3614,14 @@ step: outside</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 1</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The first chapter's refusal, in the owner's French, with French quotation marks. The step and the exit code are the same in every language: a product that calls the agent reads those, and they are not words.</p>
-<p>The check holds this file to the program. A key that names none of the agent's sentences is refused. So is a sentence that has lost one of its places: an owner who translates the refusal and drops <code>{1}</code> would have an agent that says "outside the domain" of nothing. And the owner may write fewer sentences than the program has: a situation with no line keeps the English one.</p>
-<p>A persona is more than a name, then. Chapter 3 renamed the agent. This file gives it its way of speaking: curt or courteous, formal or familiar, every sentence chosen by its owner.</p>
-<h3 class="subsection-h">Three more scripts</h3>
-<p>The pharmacy's folder is in Spanish, with its opening question marks. Its six golden questions are asked in one command.</p>
+<p>The question means: what is the weather? The answer is the line <code>outside</code> of the file, with its three places filled: the domain "marché", 14 names and 8 relations. The French market has two names fewer than the English one, because its knowledge file is shorter. It is the refusal of chapter 1, in the French of the owner, with French quotation marks.</p>
+<p>Now look at the last two lines: <code>step: outside</code> and <span class="nb"><code>exit: 1</code>.</span> They are the same as for the English market. The word <code>outside</code> says that the question is outside the domain, and the number 1 says that the agent refused. A program that uses the agent, such as the website of the organisation, reads these two lines, and they do not depend on the language.</p>
+<p>The program checks this file as it checks every other part of the folder.</p>
+<table class="book-table"><thead><tr><th>What the owner wrote</th><th>What the program does</th></tr></thead><tbody><tr><td>A key that the program does not know, for example a key with a spelling mistake</td><td>It refuses the folder, and it names the line.</td></tr><tr><td>A sentence that lost one of its places</td><td>It refuses the folder, and it names the key and the place.</td></tr><tr><td>Fewer sentences than the program has</td><td>It accepts the folder. A situation with no line is said in the English of the program, until the owner writes the line.</td></tr></tbody></table>
+<p>Why refuse a sentence that lost a place? Think of an owner who translates the refusal and forgets <span class="nb"><code>{1}</code>.</span> The agent would say "outside the domain", and it would name no domain.</p>
+<p>So the persona gives the agent more than a name. Chapter 3 showed the file <span class="nb"><code>persona/persona.txt</code>,</span> which names the agent. The file <code>persona/sentences.txt</code> gives the agent its manner of speaking: short or courteous, formal or familiar. The owner chooses every sentence.</p>
+<h3 class="subsection-h">Spanish and Arabic</h3>
+<p>The folder of the pharmacy is in Spanish. A question in Spanish begins with an inverted question mark, <span class="nb"><code>¿</code>.</span> I ask the golden questions of this folder with one command. A golden question is a question that the owner wrote in advance, with the exact answer that it must get.</p>
 <figure class="plate" id="plate-13-3"><figcaption class="plate-h"><span class="plate-n">Plate 13.3</span><span class="plate-t">The golden questions of a folder in Spanish</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3542,7 +3637,9 @@ Golden questions: 6, as written: 6, different: 0</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The bakery's folder is in Arabic, written from right to left, with an article that is joined to its noun.</p>
+<p>Each line begins with <span class="nb"><code>[AS WRITTEN]</code>:</span> the program asked the question, and the answer was the written one, letter by letter. The six questions ask who serves at the counter, what the syrup costs, what the counter sells, at what time the pharmacy opens, whether the counter is part of the Olivo district, and what the weather is today. The last one is outside the domain, and its written answer is the refusal.</p>
+<p>The line before the last one counts: six questions asked, six answered exactly as written, none answered differently. And <code>exit: 0</code> means that the test is passed.</p>
+<p>The folder of the bakery is in Arabic. Arabic is written from right to left, with other letters than English.</p>
 <figure class="plate" id="plate-13-4"><figcaption class="plate-h"><span class="plate-n">Plate 13.4</span><span class="plate-t">A question in Arabic</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3557,29 +3654,35 @@ step: knowledge</code></pre>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>The same steps, the same reason, the same exit code. The agent's name is in Arabic letters, and so is the domain's. The Arabic question mark closes the question. The article <code>ال</code> is one line of the reading file, and the rule that finds a name without its article works on a prefix as it does on a separate word.</p>
-<p>The question says "يدير" and the fact says "تدير": the verb agrees with a man in one and a woman in the other. The program knows nothing of that agreement. A line of the bakery's lexicon gives the first form to the second.</p>
-<p>Nothing in the program was changed for any of these folders. That is the claim of the chapter, and the plates are its proof: three languages, two scripts, two directions of writing, and one program that was not told.</p>
+<p>The question means: who runs the bakery? The answer means: Amina runs the bakery. The first line gives the name of the agent, which is Aicha written in Arabic letters, and its domain, the bakery. The word before the number 11 means "the line". And the Arabic question mark, <span class="nb"><code>؟</code>,</span> ends the question.</p>
+<p>Look closely at the verb. The question says "يدير", and the fact says "تدير". In Arabic, a verb takes one form for a man and another for a woman. The question used the first form, and the fact uses the second, because Amina is a woman. The program knows nothing about this rule of Arabic. The owner of the bakery wrote this line in the file <span class="nb"><code>lexicon/says.txt</code>.</span></p>
+<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">campaign/makhbaza/lexicon/says.txt · line 2</span></div><pre><code>يدير | تسير | يسير = تدير</code></pre></div>
+<p>Arabic is read from the right. The line begins, on the right, with three wordings, and the first of them is the form of the question. It ends, on the left, after the equals sign, with the relation of the knowledge. So the question was read, and the answer came from the fact.</p>
+<p>The word after <span class="nb"><code>step:</code>,</span> the reason and the number after <code>exit:</code> are the same as in English. One program read the three folders, and it contains no word of their languages. That is the claim of this chapter, and the runs above support it: three languages, two kinds of letters and two directions of writing.</p>
 <section class="decision"><div class="decision-tag">Decisions on the record</div>
 <h3 class="subsection-h">What I chose not to do</h3>
-<p><strong>I refused a language inside the program, beyond the first.</strong> English is there because the program had to start somewhere. Every other language is a folder's, so that an organisation whose language has few written pages is served exactly as well as one whose language has billions.</p>
-<p><strong>I refused translation.</strong> The agent does not translate a question into English to read it, or an answer from English to say it. A French fact is read and said in French. A translated answer is a generated one.</p>
-<p><strong>I refused a sentence the owner did not write.</strong> Every refusal, every question of an act, every greeting is a line of a file. An owner who dislikes how the agent speaks changes that line.</p>
-<p><strong>I refused to let a translation lose a place.</strong> A sentence whose <code>{1}</code> was dropped is refused by the check, with the key and the place named.</p>
+<p><strong>I refused a second language inside the program.</strong> English is inside the program so that a first folder works with nothing more to write. Every other language belongs to a folder. So an organisation whose language has few written pages is served by the same program. How well it is served depends on how carefully its two files are written.</p>
+<p><strong>I refused translation.</strong> The agent does not translate a question into English to read it, and it does not translate an answer from English to say it. A French fact is read in French, and said in French. A translated sentence is a new sentence, which nobody in the organisation wrote.</p>
+<p><strong>I refused a manner of speaking that the owner cannot change.</strong> Every refusal and every greeting is a line of a file. An owner who does not like how the agent speaks changes that line.</p>
+<p><strong>I refused a sentence that lost a place.</strong> A sentence without its <code>{1}</code> is refused when the folder is checked, with the key and the place named.</p>
 </section>
 <h3 class="subsection-h">The tests behind this chapter</h3>
-<p>Each folder holds its own golden questions, and each set is asked at every compilation: eight in French, six in Spanish, six in Arabic. A guard holds the two files: a key that names no sentence, a sentence that lost its place, a language named with no file to read it by. The deliberate faults break them: a language the program does not read is accepted with nothing to read it by, a sentence may lose the place for what the agent knows, the folder's small words are not taken. Each was noticed.</p>
-<p>The plates of this page were run against the program at commit a89b647.</p>
+<p>Each folder contains its own golden questions, and they are asked each time the folder is checked: eight in French, six in Spanish, six in Arabic.</p>
+<p>A guard is a small program that tests Aicha. One guard tests the two files: a key that the program does not know, a sentence that lost a place, a language that is named with no file to read it.</p>
+<p>The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are three of them, each in its own broken copy.</p>
+<ol><li>In the first copy, a folder names a language other than English, gives neither file, and is accepted.</li><li>In the second copy, a sentence that lost a place is accepted.</li><li>In the third copy, the small words of the folder are not used.</li></ol>
+<p>A guard noticed each one.</p>
 <h3 class="subsection-h">Where the usual way is better</h3>
-<p>The AI industry is ahead in having no file to write. A large model answers in French, Spanish and Arabic the moment it is asked. Here somebody who speaks the language writes two files first, a few dozen lines together.</p>
-<p>The AI industry is ahead in grammar. A model makes its words agree. The program says a fact in the order it was written, and the last section of this chapter shows the price.</p>
-<p>The AI industry is ahead in mixing. A person who begins in French and ends in Arabic is followed by a model. A folder speaks one language.</p>
-<p>Aicha is ahead in the languages the AI industry serves least. The reading and the saying are files, and their quality is the care of the person who wrote them. It is ahead in the voice, which is the owner's sentence by sentence. And it is ahead in sameness: the step, the reason and the exit code do not depend on the language.</p>
+<p>A large AI model does three things better.</p>
+<table class="book-table"><thead><tr><th></th><th>A large AI model</th><th>Aicha</th></tr></thead><tbody><tr><td class="one">Nothing to write</td><td>It answers in French, in Spanish and in Arabic as soon as it is asked.</td><td>Someone who speaks the language first writes two files: a few dozen lines together.</td></tr><tr><td class="one">Grammar</td><td>It makes the words of a sentence agree with one another.</td><td>It says a fact in the order in which the fact is written. The exercise below shows what that costs.</td></tr><tr><td>Two languages in one question</td><td>It follows a person who begins in French and ends in Arabic.</td><td>A folder speaks one language.</td></tr></tbody></table>
+<p>And here is where Aicha does more.</p>
+<table class="book-table"><thead><tr><th></th><th>Aicha</th></tr></thead><tbody><tr><td>The languages with few written pages</td><td>The reading and the speaking are two files. Their quality is the care of the person who wrote them.</td></tr><tr><td>The manner of speaking</td><td>It belongs to the owner, sentence by sentence.</td></tr><tr><td>The same result in every language</td><td>The word after <span class="nb"><code>step:</code>,</span> the reason and the number after <code>exit:</code> do not depend on the language.</td></tr></tbody></table>
 <h3 class="subsection-h">What is built, what is designed</h3>
-<p class="stage-legend">Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.</p><ul class="stage-list"><li><span class="stage s-built">built</span><span>an agent in any language from two files of its folder: the words it reads and the sentences it says; folders in English, French, Spanish and Arabic, each with its golden questions answered as written; a folder that names a language and gives neither file is refused</span></li><li><span class="stage s-designed">designed</span><span>a way for the owner to write how a relation is said, where the plain order of a fact reads badly</span></li><li><span class="stage s-next">next</span><span>a folder in a language this desk does not read, written and judged by its own speakers</span></li></ul>
-<p>A folder speaks the language its two files give it, and four languages are held by their golden questions. A way for the owner to write how a relation is said is designed.</p>
+<p class="stage-legend">Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.</p><ul class="stage-list"><li><span class="stage s-built">built</span><span>an agent in any language from two files of its folder: the words that it reads and the sentences that it says; folders in English, French, Spanish and Arabic, each with its golden questions answered as written; a folder that names a language and gives neither file is refused</span></li><li><span class="stage s-designed">designed</span><span>a way for the owner to write how a relation is said, where the plain order of a fact reads badly</span></li><li><span class="stage s-next">next</span><span>a folder in one more language, written and judged by people who speak it</span></li></ul>
+<p>A folder speaks the language that its two files give it. Four languages are tested by their golden questions: English, French, Spanish and Arabic.</p>
+<p>One thing is designed, which means that its plan is written and that it is not built: a way for the owner to write how a relation is said. The exercise below shows why it is needed.</p>
 <h3 class="subsection-h">Try it yourself</h3>
-<p>Here is a golden question of the French market, answered as written.</p>
+<p>Here is a golden question of the French market. It means: is the bakery part of the village of Zindara? The French relation is <span class="nb"><code>fait-partie-de</code>,</span> which means "is part of". Before you read the answer below, write in English the two facts that you expect in it.</p>
 <figure class="plate" id="plate-13-5"><figcaption class="plate-h"><span class="plate-n">Plate 13.5</span><span class="plate-t">For you: a French answer made of two facts</span></figcaption>
 <div class="code-cell shell-cell">
 <div class="cell-label">Aicha</div>
@@ -3591,14 +3694,20 @@ why:
   - la boulangerie | fait-partie-de | le marché   (knowledge/marche.zknw, ligne 11)
   - le marché | fait-partie-de | le village de Zindara   (knowledge/marche.zknw, ligne 10)
 step: knowledge</code></pre>
-<p class="in-words"><span class="iw-label">In words:</span> The agent of the French market is asked whether the bakery is part of the village. It says yes and gives the two facts of the chain, each said in the order it is written.</p>
+<p class="in-words"><span class="iw-label">In words:</span> The agent of the French market is asked whether the bakery is part of the village. It says yes and gives the two facts that link them, each said in the order it is written.</p>
 <p class="ran nv-kept"><span class="exit">exit 0</span>Answered as printed.</p>
 </div>
 </figure>
-<p>A reader of French winces. "De le marché" is not French: "de" and "le" join into "du". The answer is true, the chain is right, and the sentence is wrong.</p>
-<p>It is wrong for a reason that is the design itself. The program says a fact in the order of its three parts and adds nothing. The join of "de" and "le" is grammar, and the program has none. The question was read correctly with "du", because the owner listed that form in the lexicon. Saying is the other direction.</p>
-<p>What would you do? You could write the fact differently, so that its plain order reads well. You could ask for a line in the persona that says how this relation is spoken. Or you could accept the sentence as it is, as a clerk's note that everyone understands. The second is designed and not built, and I have not chosen its form: a sentence for each relation is simple, and it is one more file to keep true.</p>
-<p>The next part names the engines that compute an answer: exact methods first, then the one place where this program lets a model speak, last and under a court.</p>
+<p>The answer is true. It says yes, "Oui", and it gives the two facts that lead from the bakery to the village: the bakery is part of the market, and the market is part of the village.</p>
+<p>But a reader of French sees a fault immediately. The answer says "de le marché", and French does not allow these two words side by side: "de" and "le" join into one word, "du". The correct sentence is "La boulangerie fait partie du marché".</p>
+<p>Why does the program make this fault? Because it says a fact in the order of its three parts, and it adds nothing. The fact is <span class="nb"><code>la boulangerie | fait-partie-de | le marché</code>,</span> so the sentence is those three parts, one after the other. Joining "de" and "le" is a rule of French grammar, and the program contains no grammar of any language.</p>
+<p>Notice that the question itself said "du", and that it was read correctly. In the file <span class="nb"><code>lexicon/says.txt</code>,</span> the owner wrote this line.</p>
+<div class="code-cell aux-cell"><div class="cell-label">File<span class="cl-file">samples/marche/lexicon/says.txt · line 7</span></div><pre><code>fait partie du | fait partie de la = fait-partie-de</code></pre></div>
+<p>It reads "fait partie du" and "fait partie de la" as the relation <span class="nb"><code>fait-partie-de</code>.</span> So the fault is in the speaking only, and not in the reading.</p>
+<p>What would you do? Here are three ways.</p>
+<table class="book-table"><thead><tr><th>The way</th><th>What it costs</th></tr></thead><tbody><tr><td>Write the fact differently, so that its three parts read well one after the other</td><td>The owner chooses words for the program, and no longer the words of the organisation</td></tr><tr><td>Add to the persona a line that says how this relation is spoken</td><td>One more line for each relation, to correct when the relation changes</td></tr><tr><td>Accept the sentence as it is, as a short note that everyone understands</td><td>The agent speaks French with a fault</td></tr></tbody></table>
+<p>The second way is the one that is designed: one sentence for each relation, written by the owner. The choice between the three belongs to each organisation, and your answer to this exercise is as good as mine.</p>
+<p>The next part, The Engines, presents the methods that compute an answer: exact methods first, and then the one place where Aicha lets an AI model work, last and after a test.</p>
 </article>
 <article class="chapter-page" id="page-ch14-algorithms-before-models" data-slug="ch14-algorithms-before-models" data-title="Algorithms before models" data-prev="ch13-a-language-is-data" data-next="ch15-the-model-comes-last">
 <div class="ch-eyebrow">Part IV · Chapter 14</div>

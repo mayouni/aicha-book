@@ -57,7 +57,7 @@ UI = {
     "stage": {"built": "built", "designed": "designed", "next": "next"},
     "stage_legend": "Built means that it runs today. Designed means that its plan is written and the work is to come. Next is what follows.",
     "plate": "Plate", "in_words": "In words:", "run_label": "Aicha", "file_label": "File",
-    "file_all": "the whole file", "file_some": "lines {a} to {b}",
+    "file_all": "the whole file", "file_some": "lines {a} to {b}", "file_one": "line {a}",
     "kept": "Answered as printed.", "differs": "The program answered otherwise: {why}", "not_run": "This run has no record.",
     "exit": "exit {n}",
     "prev": "← Previous", "next": "Next →",
@@ -398,9 +398,9 @@ pre.numbered .cl.cited{background:var(--code-cited);border-left-color:var(--code
 .chapter-page .sketch p.sk-caption{font-family:var(--sans);line-height:1.45;margin:12px 0 0;color:var(--ink-soft);}
 .book-table.families td:first-child{white-space:nowrap;}
 .book-table.diag td:first-child{white-space:normal;word-break:normal;overflow-wrap:normal;}
-.book-table td code{overflow-wrap:anywhere;}
+.book-table td code{overflow-wrap:break-word;}
 .book-table.grid td:not(:first-child),.book-table.grid th:not(:first-child){text-align:center;}
-@media (max-width:640px){.book-table th,.book-table td{padding:6px 7px;}.book-table td{overflow-wrap:anywhere;}.book-table th{overflow-wrap:normal;word-break:normal;hyphens:manual;}.book-table.families td:first-child{white-space:normal;}}
+@media (max-width:640px){.book-table th,.book-table td{padding:6px 7px;}.book-table td,.book-table td code{overflow-wrap:anywhere;}.book-table th{overflow-wrap:normal;word-break:normal;hyphens:manual;}.book-table.families td:first-child{white-space:normal;}}
 .book-table.sources td{word-break:break-word;}
 .book-table.families code{background:none;padding:0;font-family:ui-monospace,'Cascadia Code',Consolas,monospace;font-size:0.92em;}
 .chapter-page p.table-src{font-family:var(--sans);color:var(--soft);margin:-1.1em 0 1.6em;text-indent:0;text-align:left;}
@@ -697,7 +697,7 @@ def file_cell(info, snap, ui, where, errors):
         errors.append(f"{where}: the file {rel}" + (f", lines {first} to {last}," if first else "") + " is not in Aicha at the pin")
         return ""
     a, b, lines = got
-    span = ui["file_all"] if first is None else ui["file_some"].format(a=a, b=b)
+    span = ui["file_all"] if first is None else (ui["file_one"].format(a=a) if a == b else ui["file_some"].format(a=a, b=b))
     return ('<div class="code-cell aux-cell"><div class="cell-label">' + html.escape(ui["file_label"])
             + f'<span class="cl-file">{html.escape(rel)} · {html.escape(span)}</span></div>'
             + f"<pre><code>{html.escape(chr(10).join(lines), quote=False)}</code></pre></div>")
