@@ -5,32 +5,30 @@ number: 31
 title: Guards and deliberate faults
 subject: guards
 stage:
-  built: "eighteen guards that assert what the program does, word for word; a file of deliberate faults, each one small break of the program; a run that applies each fault alone to a copy and reports whether a guard noticed; the changes that the run itself forced on the program and on its guards"
-  designed: "faults written by someone who did not write the guards; the fault run started by every change of the program, with no person asking"
-  next: "the guards and the faults read by an auditor of an organisation that runs the agent"
+  built: "eighteen guards that verify what the program does, word for word; a file of deliberate faults, each one a small break of the program; a run that applies each fault alone to a copy and reports whether a guard noticed; the changes that the run itself made necessary in the program and in its guards"
+  designed: "faults written by a person who did not write the guards; the fault run started by every change of the program, with no person asking"
+  next: "the guards and the faults read by an auditor of an organisation that uses the agent"
 status: draft
 research: research/ch31.md
 ---
 
-Guards are the programs that hold this agent to what this book says of it. In this chapter I show what a guard is and what it cannot prove. Then I show the method that tests the guards themselves: deliberate faults, each a small break made in a copy of the program, to see whether any guard notices. I give the count, and four things the fault run found that no guard was looking for.
+A guard is a small program that tests Aicha, the AI agent of this book. Every chapter until now named the guards behind its claims. In this chapter I show what a guard is, beginning with the smallest one, which you can write yourself. I show what a guard cannot prove. Then I show the method that tests the guards themselves: the deliberate fault, which is a small break made on purpose in a copy of the program, to see whether a guard notices. I give the count of the faults, and four things that the faults found without looking for them.
 
 ## What is usually done
 
-Programmers test software with programs that run it and compare what it does with what is expected. For the parts of an agent that are ordinary code, the AI industry does the same. For the model at the centre, it cannot: the same input may give different outputs, and no line of code says why. So the AI industry evaluates. It scores answers on test sets, with judges that are people or other models, and reports a rate.
+Programmers test a program with other programs, which run it and compare what it does with what is expected. The AI industry is made of the companies and laboratories that build AI models and AI agents, and it tests the ordinary parts of an agent in the same way.
 
-Programmers also know a method for testing tests: change the program slightly, on purpose, and see whether a test fails. They call this mutation testing, and they use it less than they praise it.
+It cannot test the model at the centre in that way. An AI model is a program that learned its behaviour from a very large amount of text. The same question can give two different answers, and no line of a program says why. So the AI industry evaluates the model. It gives it a list of questions, people or other models judge the answers, and the result is a rate, such as 87 answers of 100 judged good.
+
+Programmers also know a method to test the tests themselves. They change the program a little, on purpose, and they look whether a test fails. The name of this method is mutation testing. Many programmers speak well of it, and few use it.
 
 ## The principle of this chapter
 
 **A guard is a test that compares what the program does with what was written: every claim about the agent has its guard, and every guard is itself tested by a deliberate fault that it must notice.**
 
-## What a guard is
+## The smallest guard
 
-A guard is a program in the same language as the agent, which calls the agent's own functions, or runs its command as a person does, or starts it as a server on the machine's own address. It asks something and compares the result with a sentence written in the guard: the whole answer, the step, the exit code, a refusal word for word.
-
-The program has {{n:guards.count}} guards. They make {{n:guards.assertions}} assertions and run in about {{n:guards.seconds}} seconds. Each belongs to one part of this book: the answering step, the check, the conversation, the page's data, the languages, the model, the ear, the routing, the graph, the campaign. Every chapter's section called "The court" named the ones that hold its claims.
-
-A golden question is the smallest guard, and the owner writes it. Here are the depot's.
+The smallest guard is a golden question, and the owner of a folder writes it: a question, with the exact answer that it must get. The command `goldens` asks every golden question of a folder. Here are those of the depot.
 
 ::: plate The golden questions of the depot
 ```aicha
@@ -45,99 +43,157 @@ exit: 0
 In words: The program asks the depot's four golden questions and finds each answered as written.
 :::
 
+Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, the command `goldens`, and the place of the depot's folder. Each of the four lines that follow is one golden question. The words `[AS WRITTEN]` mean that the agent gave exactly the answer that the owner wrote, letter by letter. The next line counts: 4 questions, 4 answered as written, and 0 answered differently. The last line, `exit: 0`, is a number for programs, where 0 means that every answer is as written.
+
+You can do the same with the download of chapter 1, whose folder is the market: type `aicha goldens market`. The market has nine golden questions.
+
+## What a guard is
+
+A guard does what a golden question does, with more means. It is a program, written in the language of Aicha. It asks the agent something, and it compares the result with a sentence that is written in the guard. One comparison of that sort is called an assertion.
+
+A guard reaches the agent in one of three ways.
+
+| The way | What the guard compares |
+|---|---|
+| It uses the pieces of the program one by one, and no command is typed. | A whole answer, the step, the facts under the answer |
+| It runs a command, as a person does in the command window. | The lines that are printed, and the number after `exit:` |
+| It starts the agent as a chat page, or as a service that waits for the questions of another program. Both use the computer's own address, which only this computer can open. | What the page receives, and each refusal, word for word |
+
+The program has {{n:guards.count}} guards. Together they make {{n:guards.assertions}} assertions, and they run in about {{n:guards.seconds}} seconds. Each guard belongs to one part of this book: the answers, the check of a folder, the conversation and its acts, the line of data, the languages, the small model, the ear, the eye, the head, the graph, the page, the service, and the campaign of the next chapter. In each chapter, the section "The tests behind this chapter" named the guards of that chapter.
+
 ## What a guard cannot prove
 
 A guard that passes shows that the program does what the guard expects. It does not show that the guard expects enough.
 
-A guard could assert that an answer is a sentence and never read the sentence. It could check the step and miss the reason. It could have been written the day a feature was built and never have met the case that breaks it. All such guards pass, and a count of passing assertions says nothing against any of them.
+Here are three weak guards. The first verifies that an answer is a sentence, and it never reads the sentence. The second verifies the step, and it does not look at the facts under the answer. The third was written on the day when a part was built, and it never met the case that breaks that part. All three pass. And a count of assertions that pass says nothing against any of them.
 
-So the question after "do the guards pass?" is "would they fail, if the program were wrong?" That question has a method.
+So one question comes after "do the guards pass?". It is this one: would the guards fail, if the program were wrong? That question has a method.
 
 ## A deliberate fault
 
-A fault is one small change to the program that makes it wrong, and I can name the wrong. They are kept in a file, three lines each.
+A deliberate fault is one small change that makes the program wrong, and the fault says what goes wrong. The faults are kept in one file, and each fault has three lines. Here is one.
 
 ```file guards/faults.txt 13-15
 ```
 
-The first line says what goes wrong: a transitive relation is not followed. The second is the text of the program to break. The third is what it becomes: the law is read as never set. With this change, the question of chapter 1 about the bakery and the village gets no chain.
+You do not need to know the language of the program to read a fault. The line that begins with `=` says what goes wrong: a transitive relation is not followed. The words "in a walk" name the way in which the program goes from one fact to the next. A relation is transitive when a part of a part is a part of the whole, as chapter 6 showed. The line that begins with `-` is a piece of the program as it is. The line that begins with `+` is what that piece becomes. Before the change, the program asks whether the relation has the law named `transitive`. After the change, the answer to that question is always false.
+
+What does a person see? In chapter 1, the agent answered that the bakery is part of the village, through two facts. With this fault, it no longer finds that answer.
 
 ```file guards/faults.txt 187-189
 ```
 
-This one is graver. At the last step of an act, a no does what a yes does: it writes. Chapter 18 rests on this line of the program.
+This fault is more serious. In these lines, the sign `\t` stands for a tab, which is a wide space at the beginning of a line, and the sign `\n` stands for the end of a line. The beginning of each line, up to the sign `> 0`, means: when the words of the person contain a no. In the line that begins with `-`, the word `EndDialogue` ends the conversation, and "nothing" is the name of the sentence "Nothing is written". In the line that begins with `+`, the word `Commit` makes the agent write. So, before the change, when the person says no at the end of an act, the conversation ends and the agent says that nothing is written. After the change, a no does what a yes does: the agent writes. The whole of chapter 18 depends on these two lines of the program.
 
 ```file guards/faults.txt 700-702
 ```
 
-And this one is quiet. The index of chapter 8 stops growing. Nothing is wrong on a small folder. On a large one, every lookup slows.
+And this fault shows nothing at first. The index is the list that says where each name is, as chapter 8 showed. Before the change, when the index is full, its size is multiplied by 4. After the change, it is multiplied by 1, so it stops growing. Nothing goes wrong with a small folder. With a large one, every search becomes slow. A guard notices this fault all the same: one guard verifies that the index grows when it receives many names.
 
-## The run
+## The run of the faults
 
-The run takes the faults one at a time. It makes a copy of the program, applies one fault to the copy, and runs the guards on it, in order, until one notices. Then it restores the copy and takes the next fault. The program itself is read and never written.
+The run of the faults is a program. It takes the faults one at a time, and it does four things with each.
 
-Each fault ends in one of three verdicts.
+1. It makes a copy of the program.
+2. It applies one fault to the copy.
+3. It runs the guards on the copy, in order, until one of them notices.
+4. It restores the copy, and it takes the next fault.
 
-Caught: a guard failed, and the run names it with the number of its failing assertions. The guard that should own the fault is the one I expect to see named.
+The program itself is only read. The run never writes in it.
 
-Not noticed: every guard passed on a broken program. That is a gap in the guards, found before any user found it, and the remedy is an assertion.
+Here are the first lines of a run, and three of the lines that follow.
 
-Not applied: the text the fault breaks is no longer in the program, because the program changed. The fault is written again.
+```
+The unbroken copy
+  every guard passes
 
-The file holds {{n:faults.count}} faults. On {{n:measures.day}} the run applied all of them, and {{n:faults.caught}} were caught.
+One fault at a time
+  [CAUGHT]      a transitive relation is not followed, in a walk   (a0_depth: 4 fail)
+  [CAUGHT]      the reason of an answer is never kept   (a0_depth: stopped)
+  [CAUGHT]      a no writes   (a2_talk: 8 fail)
+```
 
-The count is the day's, and the path to it matters more. Each part of this agent was built with its guards, and then its faults were written and run. The first run of a new part was rarely clean. A fault that was not noticed sent the work back to the guard, and the guard gained the assertion it lacked.
+Read it from the top. The run first verifies the copy that is not broken, and every guard passes. Then it takes the faults one at a time. The first line is the first fault that this chapter printed. It was caught by the guard named `a0_depth`, in which 4 assertions failed. The second line is a fault that this chapter did not print. It was caught in another way: the word `stopped` says that the broken copy stopped the guard before the end of its comparisons. The third line is the fault of the no that writes: 8 assertions of the guard `a2_talk` failed.
+
+Each fault ends with one of three verdicts.
+
+| The verdict | What happened | What follows |
+|---|---|---|
+| Caught | A guard failed on the broken copy. The run names that guard, with the count of its assertions that failed. | Nothing: the guard does its work. |
+| Not noticed | Every guard passed on a program that is wrong. | A guard lacks an assertion, and it is added. |
+| Not applied | The piece of program that the fault changes is no longer in the program, because the program changed. | The fault is written again. |
+
+An earlier run gave the third verdict, and here is its line. A skill is a file of a folder that declares an act. The program had changed, and this fault was written again.
+
+```
+  [NOT APPLIED] a skill with no name is accepted -- the text to break is no longer in the program; write this fault again in faults.txt
+```
+
+The file contains {{n:faults.count}} faults. On {{n:measures.day}}, the run applied all of them, and {{n:faults.caught}} were caught.
+
+This count is the count of one day. Each part of the agent was built with its guards, and then its faults were written. When a fault is not noticed, a guard receives the assertion that it lacked, and the run is made again.
 
 ## What the faults found
 
-Four findings of the run were not about any fault.
+The run found four things that were not faults of the file.
 
-A fault that changed nothing. One fault removed a line that reset a list, and every guard passed. I looked for the missing assertion and found a missing reason: another line already reset that list, so the line did nothing. It was removed. The fault had shown dead text in the program, which no guard could.
+| What the run found | What it was | What changed |
+|---|---|---|
+| A fault that changed nothing | One fault removed a line of the program, and every guard passed. No assertion was missing. The line did nothing: another line already did the same work. | The line was removed from the program. |
+| A guard that could wait without end | One fault made the agent start as a page, where a guard expected a refusal. A page that is started runs until something closes it, so the guard waited without end. | The guard now starts the page as a separate program. At its end, it closes that program and no other. |
+| An error window on the screen | One fault made the broken copy open a file that the program never opens. The computer then showed an error window, and it waited for a click. | The run now begins with these windows switched off, for itself and for everything that it starts. |
+| An expectation that was no longer true | After a change in one message of the program, a guard still expected the old words. | The run refuses to begin when a guard fails on the program that is not broken, and it names the guard. |
 
-A guard that could hang. One fault made the agent start its server where a guard expected it to refuse. The guard waited for a server that would never stop, and the run waited with it. The guard was rewritten to start the server apart and to end only what it had started.
-
-A box on a person's screen. A guard plants a stand-in for the engine's library, a text file that only has to be there. Unbroken, the program never opens it. One fault made the broken copy try, and the system showed an error box on my screen, in the middle of other work, and waited for a click. The run now starts with the system's error boxes switched off for itself and everything it starts, and the reason is written at the head of the file that does it.
-
-A stale expectation. After a change to how the program counts one thing, a guard still expected the old wording. The run refuses to begin when a guard fails on the unbroken program: a run of faults means nothing if the guards do not pass first. It stopped at once and said which guard.
-
-I keep these four in the chapter because they are the method working as it should. A fault run is a second reader of the program and of its guards, and it reads what I had stopped seeing.
+These four show the method at work. A run of faults reads the program and its guards a second time, and it finds mistakes that their author stopped noticing.
 
 ## What I chose not to do
 
-**I refused the count of passing tests as evidence.** A thousand assertions that pass say that a thousand sentences match. The faults say whether the thousand are the right ones.
+**I refused the count of passing tests as a proof.** A thousand assertions that pass say that a thousand sentences are as expected. The faults say whether these thousand are the right ones.
 
-**I refused the rate.** A model's evaluation reports that most answers were good. A guard reports that this answer is this sentence, or that it is not.
+**I refused the rate.** The evaluation of a model reports that most answers were good. A guard reports that this answer is this sentence, or that it is not.
 
-**I refused to count a guard that stopped as a guard that noticed, without saying so.** When a fault makes a guard crash before its total, the run counts it as caught and prints "stopped" beside it, so that the difference can be read.
+**I refused to count in silence a guard that stopped.** A broken copy can stop a guard before the end of its comparisons. The run counts such a fault as caught, and it prints the word "stopped" beside it, so that the difference can be read.
 
-**I refused to keep a fault that tests nothing.** A fault whose break changes no behaviour is removed, with its reason written in the file.
+**I refused to keep a fault that tests nothing.** When the break of a fault changes nothing in what the program does, the fault is removed, and the reason is written in the file.
 
 ## The tests behind this chapter
 
-This chapter is the check of the others, so its own check is thin, and I say so. The run is itself a program: it could be wrong. It is held by its own first step, which runs every guard on the unbroken program and refuses to go on if one fails, and by the three verdicts, each of which I have seen it give.
+This chapter is the test of the other chapters, so its own test is small. The run of the faults is a program too, and it could be wrong. Two things protect it. Its first step runs every guard on the program that is not broken, and it refuses to continue when one fails. And each of its three verdicts was given at least once. Earlier runs gave the two verdicts other than "caught", so the run is able to give them.
 
-The plate and the files of this page were read from the program at commit {{n:pin.short}}.
+The guards and the faults are other files, which the author keeps with the program. They are not in the download of chapter 1. With the download, you can run the smallest guards: the golden questions of the market, and those that you write for your own folder.
 
 ## Where the usual way is better
 
-The AI industry is ahead in what it tests. Its evaluations cover fluency, tone, helpfulness and safety across thousands of cases. The guards cover what a sentence says, letter by letter.
+The AI industry does three things better.
 
-The AI industry is ahead in independence. Its test sets and its red teams are other people. The guards and the faults of this chapter were written at the desk that wrote the program, and a fault I could not imagine is a fault I did not write.
+| | The AI industry | Aicha |
+|---|---|---|
+| What is tested | Its evaluations cover the quality of the writing, the tone, the usefulness and the safety of the answers, on thousands of cases. | The guards verify what a sentence says, letter by letter. |
+| Who tests | Its lists of questions are made by other people than the builders. So are its attacks, which are questions written to make an agent do what it must not do. | The guards and the faults of this chapter were written by the author of the program. A fault that the author cannot imagine is a fault that was not written. |
+| Whether an answer is right | People judge whether an answer is the right one. | A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 24 named the places where only a person can judge. |
 
-The AI industry is ahead in rightness. A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 24 marked the places where only a person can.
+And here is where Aicha does more.
 
-Aicha is ahead in exactness: a guard fails on one changed word. It is ahead in the second question, whether the guards would notice, with a count for the answer. And it is ahead in speed: the guards run in under a minute, after every change.
+| | Aicha |
+|---|---|
+| Exactness | A guard fails when one word changes. |
+| The second question | Would the guards notice a wrong program? The faults answer with a count. |
+| Speed | All the guards run in less than a minute, after every change of the program. |
 
 ## What is built, what is designed
 
-{{n:guards.count}} guards, {{n:guards.assertions}} assertions, {{n:faults.count}} faults, each caught. Faults written by someone who did not write the guards are designed, and so is a run started by every change of the program.
+The program has {{n:guards.count}} guards and {{n:guards.assertions}} assertions. Its file of faults has {{n:faults.count}} faults, and a guard caught each one.
+
+Two things are designed, which means that their plan is written and that they are not built: faults written by a person who did not write the guards, and a run of the faults that starts by itself at every change of the program.
 
 ## Try it yourself
 
-Write a fault. Take the rule of chapter 6 that a unique relation is borne once, and the refusal that names both lines. In words, with no code: what small break would make the agent keep the second price in silence? And which question, asked of the shop's folder of chapter 7, would show it?
+Write a fault, in words and with no code. Chapter 6 gave a law named `unique`: a thing has one price. When a file gives two prices to one thing, the check refuses the folder, and it names the two lines.
 
-The break is one condition read as always false: the check finds two prices and says nothing. The question is the price of tea, and the answer would be one of the two, with no sign of the other. A guard that plants two prices and expects a refusal catches it. Such a fault is in the file, and so is such a guard.
+Before you read on, answer two questions. Which small break would make the check accept a file with two prices for one thing, and say nothing? And which question, put to an agent, would show the break?
 
-Now the unfinished part. Think of a break that none of the chapters' checks would notice. Here is mine: a refusal sentence in which a line number is right and the file name is wrong. Most guards compare the whole sentence, so most would catch it. Would all? I do not know without writing the fault, and that is the honest state of any set of tests: its gaps are known one fault at a time.
+Here is my answer. The break is in the check. The check tests whether a thing already has a price, and in the broken copy this test always answers no. So the check never finds a second price, and it accepts the file. And what does a person see? A person who asks the price of that thing receives one price, and nothing says that the file contains another one. A guard catches this break when it prepares a folder with two prices and expects a refusal. The file of faults contains this fault, and the guards contain this guard.
 
-The next chapter takes the agent out of its own folders, into four organisations it was not built for.
+Now a question that I leave to you. Think of a break that no test of this book would notice. Here is mine: a sentence of refusal in which the number of the line is right, and the name of the file is wrong. Most guards compare the whole sentence, so most guards would catch it. Would all of them? I cannot know before I write the fault. This is true of every set of tests: its gaps are found one fault at a time.
+
+The next chapter takes the agent out of its own folders, to four organisations for which it was not built.

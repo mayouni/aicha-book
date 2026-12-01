@@ -1,7 +1,7 @@
 {
   "run": {
     "date": "1 December 2026",
-    "stamp": "2026-12-01 02:53 UTC+01:00",
+    "stamp": "2026-12-01 14:53 UTC+01:00",
     "aicha": {
       "commit": "f5497794258429b0d439a7c94babe6a17d904e4f",
       "short": "f549779"
@@ -1085,6 +1085,12 @@
           "exit": 1
         },
         {
+          "hash": "3ecfe9ae1eb8",
+          "command": "aicha ask campaign/school \"When does the school day finish?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
           "hash": "0feb57413ae9",
           "command": "aicha ask campaign/cooperative \"Lend me 5000 francs\"",
           "verdict": "kept",
@@ -1103,17 +1109,24 @@
           "exit": 0
         }
       ],
-      "runnable": 6,
-      "kept": 6,
+      "runnable": 7,
+      "kept": 7,
       "ran": "1 December 2026",
-      "stamp": "2026-12-01 00:35 UTC+01:00"
+      "stamp": "2026-12-01 14:10 UTC+01:00"
     },
     "en/33-what-the-measures-say": {
-      "blocks": [],
-      "runnable": 0,
-      "kept": 0,
+      "blocks": [
+        {
+          "hash": "07ece48b68d3",
+          "command": "aicha goldens samples/market",
+          "verdict": "kept",
+          "exit": 0
+        }
+      ],
+      "runnable": 1,
+      "kept": 1,
       "ran": "1 December 2026",
-      "stamp": "2026-12-01 00:35 UTC+01:00"
+      "stamp": "2026-12-01 03:05 UTC+01:00"
     },
     "en/a1-the-folder-contract": {
       "blocks": [],

@@ -5,129 +5,195 @@ number: 33
 title: What the measures say
 subject: measures
 stage:
-  built: "every figure of this book in one place, each with the day it was taken, the way it was taken, and the bound of what it says; a build that reads each figure from the program's own record and stops when one is missing"
-  designed: "the same figures taken by an organisation on its own machine, with its own folder and its own people; a figure for each claim of this book that today rests on a design"
-  next: "a second edition of this page, in which the column of bounds is shorter because others have measured"
+  built: "every figure of this book in one place, each with the day when it was obtained, the way it was obtained, and the limit of what it says; a program that reads each figure in the program's own record and stops when one is missing"
+  designed: "the same figures obtained by an organisation on its own computer, with its own folder and its own people; a figure for each claim of this book that rests on a design today"
+  next: "a second edition of this page, in which the column of limits is shorter because other people have measured"
 status: draft
 research: research/ch33.md
 ---
 
-The measures of this book are few, and this chapter sets every one of them on a single page. For each I give three things: the figure, how it was taken, and where it stops being true. A reader who has skipped to this chapter will find the book's whole evidence here. A reader who has come the long way will find nothing new, and that is the point: no figure was kept for the end.
+This chapter puts every measure of this book on one page. Aicha, the AI agent of this book, answers from a folder of text files, and it prints under each answer the fact and the line of the file where that fact is written. A measure owes the same: for each figure I give how it was obtained, and where it stops being true. Three words come back in every table. A guard is a small program that tests Aicha. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. And a design is a thing whose plan is written and that is not built. If you came directly to this chapter, you find here the whole evidence of the book. If you read the chapters before, you find nothing new, and this is intended: no figure was kept for the end.
 
 ## What is usually done
 
-The AI industry reports its agents in rates and in ranks: a percentage of a public test set passed, a place on a table that changes each month, a score given by a judge that is often another model. The figures are large, they are comparable between systems, and they travel well. What they say about one organisation's questions is left to that organisation to find out.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. This industry reports on its agents with rates and with ranks. A rate is a share of a public list of questions that a system answered well. A rank is a place in a table of systems, which changes every month. The judge is often another model.
+
+These figures are large, and they let a reader compare one system with another. What they say about the questions of one organisation is left to that organisation.
 
 ## The principle of this chapter
 
 **The figures of this book are of three kinds, what the program holds, what its guards and deliberate faults prove, and what one machine measured on one day; each is printed with its method and the limit of what it shows, and a claim that has no figure is printed as a design.**
 
-Every count on this page is read by the build from the program at commit {{n:pin.short}}, and every measure from the record its repository keeps of {{n:measures.day}}. A figure that the build cannot read stops the build.
+Every figure of the tables below is read from the program of Aicha, or from the record of the measures. A program counts what can be counted in the program: its lines, its guards, its faults. The measures were recorded in one file, each with its day and its computer: {{n:measures.day}}, on {{n:measures.machine}}. When a figure cannot be read, the book cannot be produced.
+
+## One figure that you can obtain yourself
+
+Before the tables, here is one figure with its run. A golden question is a question that the owner of a folder wrote in advance, with the exact answer that it must get. The command `goldens` asks every golden question of a folder, and here are those of the market, a folder of this book.
+
+::: plate The golden questions of the market
+```aicha
+> aicha goldens samples/market
+  [AS WRITTEN] Who runs the spice stall?
+  [AS WRITTEN] What does the cloth stall sell?
+  [AS WRITTEN] Is the bakery part of Zindara Village?
+  [AS WRITTEN] When does the market open?
+  [AS WRITTEN] What is the price of indigo cloth?
+  [AS WRITTEN] Who keeps the bread stall?
+  [AS WRITTEN] What happens when a weight is short?
+  [AS WRITTEN] Where does the waste go?
+  [AS WRITTEN] What is the weather today?
+Golden questions: 9, as written: 9, different: 0
+exit: 0
+```
+In words: The program asks the market's nine golden questions and finds each answered as written, the last one being a question that the market's agent must refuse.
+:::
+
+Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, the command `goldens`, and the place of the market's folder. Each of the nine lines that follow is one golden question, and the words `[AS WRITTEN]` mean that the agent gave exactly the answer that the owner wrote. The next line counts: 9 questions, 9 as written, 0 different. The last line, `exit: 0`, is a number for programs, where 0 means that every answer is as written.
+
+Look at the ninth question. The market knows nothing about the weather, so the answer that its owner wrote is a refusal. A golden question can verify a refusal as it verifies an answer.
+
+This figure, 9 of 9, has the three things that every row of this chapter has. The figure is 9 of 9. It was obtained by one command, on one folder. And it stops here: the owner who wrote the questions also wrote the facts. You can obtain it yourself with the download of chapter 1: type `aicha goldens market`. In the download, the folder of the market is beside the program, so its place is `market`.
 
 ## The program
 
-| Figure | How it was taken | Where it stops |
+A runtime is the program that runs another program: here, the one file that runs Aicha. A folder compiles when the program accepts it as a whole, as chapter 7 showed.
+
+| The figure | How it was obtained | Where it stops |
 |---|---|---|
-| {{n:program.lines}} lines, {{n:program.bytes}} bytes | counted in the program's one file | it counts text, and says nothing of its quality |
-| a runtime of {{n:runtime.megabytes}} megabytes, version {{n:runtime.version}} | the size of the one file that runs the program | the runtime is taken as built |
-| {{n:folders.count}} folders that compile, in four languages | each compiled by the build of this book | all were written at the desk that built the program |
+| The program has {{n:program.lines}} lines and {{n:program.bytes}} bytes. | They were counted in the one file of the program. | A count of lines says nothing about the quality of the program. |
+| The runtime has {{n:runtime.megabytes}} megabytes, in its version {{n:runtime.version}}. | It is the size of the one file that runs the program. | The size says nothing about what the runtime can do. |
+| {{n:folders.count}} folders compile, in four languages. | Each one is compiled when this book is produced. | The author of the program wrote all of them. |
 
 ## The guards and the faults
 
-| Figure | How it was taken | Where it stops |
+A guard is a small program that tests Aicha, and an assertion is one comparison that a guard makes. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. Chapter 31 presented both.
+
+| The figure | How it was obtained | Where it stops |
 |---|---|---|
-| {{n:guards.count}} guards, {{n:guards.assertions}} assertions, all passing | each guard run on the program, in about {{n:guards.seconds}} seconds for all | a guard proves that the program does what the guard says |
-| {{n:faults.count}} deliberate faults, {{n:faults.caught}} caught | each applied alone to a copy, the guards run on it | the faults are those their author could imagine |
-| {{n:golden.questions}} golden questions, {{n:golden.as-written}} answered as written | each asked at compilation and compared letter by letter | the questions and the folders have one author |
+| {{n:guards.count}} guards make {{n:guards.assertions}} assertions, and all pass. | Every guard was run on the program, in about {{n:guards.seconds}} seconds for all of them. | A guard proves that the program does what the guard says. It does not show that the guards expect enough: the next row tests this. |
+| Of {{n:faults.count}} deliberate faults, {{n:faults.caught}} were caught. | Each fault was applied alone to a copy, and the guards were run on that copy. | The faults are those that their author could imagine. |
+| Of {{n:golden.questions}} golden questions, {{n:golden.as-written}} are answered as written. | Each one is asked at every compilation, and its answer is compared letter by letter. | The questions and the folders have one author. |
 
 ## The graph
 
-| Figure | How it was taken | Where it stops |
-|---|---|---|
-| {{n:graph.large.facts}} facts judged and compiled in {{n:graph.large.judge.seconds}} s; one question in {{n:graph.large.question.seconds}} s | a register made by a program, timed from the start of the process to its answer | one machine, one shape of knowledge: many names, few relations |
-| the same folder before the graph: {{n:graph.large.before.judge.seconds}} s and {{n:graph.large.before.question.seconds}} s | the earlier program, same folder, same machine | given so that the first figure can be read against something |
-| {{n:graph.huge.facts}} facts: {{n:graph.huge.judge.seconds}} s and {{n:graph.huge.question.seconds}} s | the same, five times larger | an organisation's real knowledge has longer names and more laws |
-| {{n:index.insertions}} keys into the index in {{n:index.milliseconds}} ms | the index alone, timed in the program | a figure of the table, apart from any folder |
+The graph is the knowledge seen as points and lines, and the index is the list that says where each name is, as chapter 8 showed. A law is a rule on a relation, such as "a thing has one price". For these measures, a program wrote a folder of invented facts, and the time was measured from the start of the program to its answer.
 
-## The model and its court
-
-| Figure | How it was taken | Where it stops |
+| The figure | How it was obtained | Where it stops |
 |---|---|---|
-| the program alone read {{n:court.floor.right}} of {{n:court.lines}} lines of free words | the depot's lines, no model on the machine | the lines were written to be hard for the rules |
-| with {{n:court.model}}: {{n:court.model.right}} of {{n:court.lines}}; {{n:court.gained}} gained, {{n:court.lost}} lost; chance {{n:court.chance}} | the court of chapter 16 | the wording of the program's question was repaired while these lines were in view |
-| at the first sitting: {{n:court.first.right}} of {{n:court.lines}} | the same court, before that repair | kept so that the repair can be seen |
-| on {{n:court.fresh.lines}} lines written afterwards: {{n:court.fresh.right}} right; {{n:court.fresh.gained}} gained, {{n:court.fresh.lost}} lost; chance {{n:court.fresh.chance}} | written, then judged once | the same hand wrote both sets |
-| {{n:court.seconds.a.line}} s a line with the model | the court's own timing | {{n:measures.machine}} |
+| A folder of {{n:graph.large.facts}} facts is checked and built into a graph in {{n:graph.large.judge.seconds}} seconds, and one question is answered in {{n:graph.large.question.seconds}} seconds. | The folder was written by a program, and timed on one computer. | It is one computer and one form of knowledge: it has many names, and only a few relations between them. |
+| Before the graph existed, the same folder took {{n:graph.large.before.judge.seconds}} seconds to check and build, and {{n:graph.large.before.question.seconds}} seconds to answer one question. | The earlier form of the program, with the same folder, on the same computer. | It is given so that the first figure can be compared with something. |
+| A folder of {{n:graph.huge.facts}} facts takes {{n:graph.huge.judge.seconds}} seconds to check and build, and {{n:graph.huge.question.seconds}} seconds to answer one question. | The same method, with five times more facts. | The real knowledge of an organisation has longer names and more laws. |
+| The index receives {{n:index.insertions}} names in {{n:index.milliseconds}} milliseconds. | The index was timed alone, inside the program. | It is a figure of the index, with no folder around it. |
+
+## The small model and its test
+
+A folder can admit a small AI model for the sentences that people write as they wish. The command `court` tests that model on sentences of the folder, as chapter 16 showed. A sentence is read right when the model finds what it means: for example, "who looks after the paint shelf" is a question about the relation `keeps`. A sentence is gained when the model reads it right and the program alone does not. A sentence is lost when the model reads it wrong. A sentence that the program and the model both read right is neither gained nor lost, so these two counts do not add up to the sentences read. The chance is the probability that a model which reads no better than the program alone gets such a result by luck. It is given as a count of cases among all the possible cases: the smaller this share, the less the result owes to luck. The share of the second row is very small, and the share of the fourth row is larger.
+
+| The figure | How it was obtained | Where it stops |
+|---|---|---|
+| The program alone read {{n:court.floor.right}} of {{n:court.lines}} free sentences. | The test sentences of the depot, a folder of this book, with no model on the computer. | These sentences were written so that the rules by which the program reads a sentence fail on most of them. |
+| With the model {{n:court.model}}, {{n:court.model.right}} of {{n:court.lines}} were read: {{n:court.gained}} gained and {{n:court.lost}} lost, with a chance of {{n:court.chance}}. | The test of chapter 16. | The instruction that the program gives to the model was changed after these sentences were seen. So this result can be better than a result with new sentences, which the fourth row gives. |
+| At the first test, {{n:court.first.right}} of {{n:court.lines}} were read. | The same test, before that repair. | It is kept so that the repair can be seen. |
+| Of {{n:court.fresh.lines}} sentences written afterwards, {{n:court.fresh.right}} were read: {{n:court.fresh.gained}} gained and {{n:court.fresh.lost}} lost, with a chance of {{n:court.fresh.chance}}. | They were written, and then tested one time only. | The same author wrote the two lists of sentences. |
+| The model takes {{n:court.seconds.a.line}} seconds for one sentence. | The time that the test itself measures. | It is the time of {{n:measures.machine}}. |
 
 ## The head
 
-| Figure | How it was taken | Where it stops |
+The head is the part of Aicha that chooses the folder that answers, when several folders stand side by side. Chapter 17 presented it.
+
+| The figure | How it was obtained | Where it stops |
 |---|---|---|
-| {{n:head.right}} of {{n:head.questions}} questions sent to the folder they belong to, in {{n:head.milliseconds}} ms | every golden question of the six sample folders, through the head | the one miss is a tie between two folders that hold the same facts |
-| {{n:head.campaign.right}} of {{n:head.campaign.questions}} on the campaign's four folders | the same, on folders in three languages | four folders with little in common are easy to tell apart |
-| {{n:head.model}} as the head: {{n:head.model.right}} of {{n:head.questions}}, in {{n:head.model.seconds}} s | the same questions, the model shown what each folder covers | one model, one way of asking, six small folders |
+| The head sent {{n:head.right}} of {{n:head.questions}} questions to the folder that wrote them, in {{n:head.milliseconds}} milliseconds. | Every golden question of the six sample folders was put to the head. | The one other question is read equally by two folders, which contain the same facts. |
+| On the four folders of the campaign, it sent {{n:head.campaign.right}} of {{n:head.campaign.questions}}. | The same method, with folders in three languages. | Four folders that have little in common are easy to tell apart. |
+| The model {{n:head.model}}, used as the head, sent {{n:head.model.right}} of {{n:head.questions}}, in {{n:head.model.seconds}} seconds. | The same questions, with a sentence about each folder given to the model. | It is one model, one way of asking, and six small folders. |
 
 ## The ear and the door
 
-| Figure | How it was taken | Where it stops |
+The ear is the speech model that turns a recording into a sentence, as chapter 24 showed. Softanza is a set of tools for building software, and Aicha is used without it. One of these tools is a library, which is a collection of ready-made pieces of program. The door is a small program that gives the names and the examples of that library to AI agents, as chapter 25 showed.
+
+| The figure | How it was obtained | Where it stops |
 |---|---|---|
-| {{n:ear.exact}} of {{n:ear.recordings}} recordings heard word for word, about {{n:ear.seconds}} s each | recordings of questions, given to {{n:ear.model}} on the machine | the recordings were spoken by a synthetic voice, in a quiet file |
-| of {{n:door.questions}} questions on the Softanza library: {{n:door.example}} answered with an example that was run, {{n:door.definition}} with a definition and its place, {{n:door.none}} with a refusal | questions a beginner asks, through the library's own door | the door is the library's, and this figure is of one folder that uses it |
+| {{n:ear.exact}} of {{n:ear.recordings}} recordings were heard word for word, in about {{n:ear.seconds}} seconds each. | Recordings of questions were given to the model {{n:ear.model}}, on the computer. | An artificial voice spoke the recordings, with no noise around it. |
+| Of {{n:door.questions}} questions about the Softanza library, {{n:door.none}} were refused, {{n:door.example}} were answered with an example that the agent ran, and {{n:door.definition}} with a definition, which is one named piece of the library, and with the file and the line where it is written. | Questions that a beginner asks, put to the folder that uses the door. | This figure says how one folder of this book uses the door. It does not measure the door itself, which belongs to the library. |
 
 ## The campaign
 
-| Figure | How it was taken | Where it stops |
+A campaign is a series of trials with folders that the program was not built with, and a sitting is one whole conversation. Chapter 32 presented both.
+
+| The figure | How it was obtained | Where it stops |
 |---|---|---|
-| {{n:campaign.folders}} new folders, {{n:campaign.lines}} lines of conversation, {{n:campaign.findings}} findings | whole sittings, read line by line | typed at the desk that built the program |
+| {{n:campaign.folders}} new folders, {{n:campaign.lines}} lines of conversation, and {{n:campaign.findings}} findings, which are things that were wrong. | Whole sittings, read line by line. | The author of the program wrote every line, and no other person took part. |
 
 ## What the page says, taken together
 
-Read the third column from top to bottom. The same few sentences return: one machine, one author, one desk. That is the true state of this evidence, and I have printed it as many times as it applies.
+Read the third column of the tables, from the first to the last. A few sentences come back: one computer, one author, one day. This is the true state of this evidence, and I printed it each time it applies.
 
-What the first two columns say is also plain. A program of a few thousand lines answers from written knowledge, with the line of each fact. Its claims are held by guards, and the guards by faults. It reads free words with a small model that a court admitted on the organisation's own lines. It routes among folders by their own reading. And every number of that sentence can be taken again by anyone who holds the program, on their own machine, in an afternoon.
+The first two columns say something simple too. A program of a few thousand lines answers from written knowledge, and it gives the line of each fact. Guards verify its claims, and deliberate faults verify the guards. A small model reads free sentences, after a test on the sentences of the organisation itself. And a head sends each question to the folder that reads it best.
 
-That last property is the one I would ask a reader to weigh. A rate on a public table cannot be taken again by an organisation. Every figure of this page can.
+What can you obtain again yourself? With the download of chapter 1, you have the program and the market's folder. You can ask the nine golden questions of the market, as the first run of this chapter did. And you can obtain the same sorts of figure for a folder of your own, with three commands. The command `aicha check`, followed by the name of your folder, judges each file of the folder. The command `aicha goldens` asks its golden questions. And when several folders are in one folder, the command `aicha heads` counts the questions that the head sends to the right folder.
+
+The guards, the deliberate faults and the folders of the campaign are other files, which the author keeps with the program. They are not in the download. Their figures are those of the author, and a reader cannot obtain them again today.
 
 ## What I chose not to do
 
-**I refused the figure without its bound.** Each row has a third column, and no row was allowed to leave it empty.
+**I refused the figure without its limit.** Each row has a third column, and no row leaves it empty.
 
-**I refused to print a figure I could not read again.** A number typed into a chapter is a number that goes stale. Every one here is a token that the build fills from the record.
+**I refused to print a figure that cannot be read again.** A number that is typed in a chapter becomes false when the program changes. Each number of this book is read again each time the book is produced.
 
-**I refused to turn a design into a measure.** Where this book says that something is designed, no figure stands beside it. The stage line of each chapter keeps the two apart.
+**I refused to turn a design into a measure.** Where this book says that a thing is designed, no figure stands beside it.
 
-**I refused the comparison I did not make.** This book sets its agent beside what the AI industry does, in every chapter, from common knowledge. It measures no other agent, and claims no rank.
+**I refused a comparison that was never made.** In every chapter, this book puts its agent beside what the AI industry does, as that industry describes it. It measures no other agent, and it claims no rank.
 
 ## The tests behind this chapter
 
-The court of this chapter is the build. It reads each figure from the program's record and each count from the program itself, and a token that names nothing stops it. The record is one file of the program's repository, with the day and the machine of every measure.
+The figures of this chapter are read from the program and from the record, as the principle said. The run of this chapter has its tests in the program. The golden questions of a folder are kept in a text file, and here are two lines of the market's file.
+
+```file samples/market/goldens/market.txt 2-3
+```
+
+A line that begins with `Q:` is a question, and the line `A:` under it is the answer that the owner wrote. Here are three deliberate faults, each in its own broken copy.
+
+1. In the first copy, every golden question is said to be answered as written.
+2. In the second copy, a line `A:` that has no line `Q:` before it is accepted.
+3. In the third copy, any line of that file counts as an answer.
+
+A guard noticed each one.
 
 ## Where the usual way is better
 
-The AI industry is ahead in comparison. Its public tables let a reader set ten systems side by side. This page describes one.
+The AI industry does three things better.
 
-The AI industry is ahead in independence. Its figures are taken by third parties. Every figure here was taken where the program was written.
+| | The AI industry | This book |
+|---|---|---|
+| Comparison | Its public tables let a reader put ten systems side by side. | This page describes one system. |
+| Who measures | Its figures are often obtained by other people than the builders. | Every figure of this page was obtained where the program was written. |
+| The size of the evidence | Thousands of cases, many organisations, many months. | A few folders, one computer, one day. |
 
-The AI industry is ahead in scale of evidence: thousands of cases, many organisations, many months.
+And here is where Aicha does more.
 
-Aicha is ahead in repetition: every figure can be taken again, exactly, by its reader. It is ahead in the bound, printed beside each figure. And it is ahead in what is measured: an answer compared letter by letter with what an organisation wrote.
+| | Aicha |
+|---|---|
+| The same count at every run | A command that counts answers gives the same count each time: the market answers 9 of 9 on your computer as on mine. |
+| The limit | It is printed beside each figure. |
+| What is measured | An answer, compared letter by letter with what an organisation wrote. |
 
 ## What is built, what is designed
 
-The evidence of this book is one page of figures, each taken on one day at one desk, each with its method and its bound. The same page, taken by an organisation on its own folder and its own people, is the measure this book is written to make possible.
+The evidence of this book is built: one page of figures, each obtained on one day and in one place, with its method and its limit.
+
+One thing is designed, which means that its plan is written and that it is not built: the same page, obtained by an organisation with its own folder and its own people. This book was written to make that page possible.
 
 ## Try it yourself
 
-Choose the figure of this page that matters most to you, and write how you would take it again in your own organisation.
+Choose the figure of this chapter that matters most to you. Then write how you would obtain it in your own organisation. The table gives one question for each of four figures.
 
-If it is the golden questions: who writes them? The person who wrote the facts will write questions the facts answer. Ask someone who serves customers.
+| If you choose | Ask yourself | A way to do it |
+|---|---|---|
+| The golden questions | Who writes them? | The person who wrote the facts will write questions that the facts answer. Ask a person who serves the customers. |
+| The test of the model | Who writes the free sentences? | Record what people really say during one week. Take the sentences from there: half of them must ask something that the agent answers, and half must not. |
+| The ear | Who speaks? | Ten people of the organisation, in the room where the agent will be used. Each one asks the three things that they ask every day. |
+| The campaign | Who uses the agent? | A person who did not build the folder uses the agent for a month of real work, and writes down each answer that was a surprise. |
 
-If it is the court: who writes the lines of free words? Record what people really say for a week, and take the lines from there, with as many that mean nothing as that mean something.
+Each of these four is still to be done, and none of them is mine to do. The program is built, its folder is text, and its figures can be obtained again on your own folder. What an organisation knows, and how its people speak, never came from the program.
 
-If it is the ear: who speaks? Ten people of the organisation, in the room where the agent will stand, each asking the three things they ask every day.
-
-If it is the campaign: whose month is it? A person who was not at the desk, using the agent for their real work, and writing down each answer that surprised them.
-
-Every one of those is unfinished, and none of them is mine to finish. The program is built, its folder is text, and its evidence can be taken again. What an organisation knows, and how its people speak, were never the program's to supply.
-
-That is where the first chapter began: with knowledge that a person wrote down.
+This is where the first chapter began: with knowledge that a person wrote down.
