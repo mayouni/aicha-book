@@ -1,7 +1,7 @@
 {
   "run": {
     "date": "1 December 2026",
-    "stamp": "2026-12-01 00:39 UTC+01:00",
+    "stamp": "2026-12-01 01:56 UTC+01:00",
     "aicha": {
       "commit": "f5497794258429b0d439a7c94babe6a17d904e4f",
       "short": "f549779"
@@ -965,12 +965,18 @@
           "command": "aicha among samples \"note a price\"",
           "verdict": "kept",
           "exit": 0
+        },
+        {
+          "hash": "5aef5b59ea4f",
+          "command": "aicha among lessons \"Who teaches the evening class?\"",
+          "verdict": "kept",
+          "exit": 0
         }
       ],
-      "runnable": 3,
-      "kept": 3,
+      "runnable": 4,
+      "kept": 4,
       "ran": "1 December 2026",
-      "stamp": "2026-12-01 00:35 UTC+01:00"
+      "stamp": "2026-12-01 01:18 UTC+01:00"
     },
     "en/28-born-in-three-real-projects": {
       "blocks": [

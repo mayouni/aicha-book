@@ -5,67 +5,104 @@ number: 28
 title: Three real projects
 subject: projects
 stage:
-  built: "the rules that three real projects set, each held by the program: an answer that names its source, the owner's list of what the agent leaves to others, nothing written before a yes, the organisation's words as a file, a small model that comes last and only names, a refusal with a name"
+  built: "the rules that three real projects asked for, each one tested in the program: an answer that names its source, the owner's list of what the agent does not do, nothing written before a yes, the organisation's words as a file, a small AI model that comes last and only names, a refusal with a name"
   designed: "for IRIS, the rulebook and the court on a second small computer beside the robot's own; for DIKO, the assistant as an extension of its platform"
-  next: "a board on a robot that runs the rulebook and the court with the link cut; the people of an organisation asking the assistant inside their own screens"
+  next: "a small computer on a robot that runs the rulebook and the court with the link cut; the people of an organisation asking the assistant inside their own screens"
 status: draft
 research: research/ch28.md
 ---
 
-Three real projects set the constraints that the agent of this book answers. Each rule of the earlier chapters was first a demand of an organisation that could name who pays when the rule fails: a robotics company whose robot loses its radio link, a sales representative at the wheel, an organisation that accounts for every act. In this chapter I name the three. I show what each one asked, in its own diagrams and screens, and I run the program on the rule that each one left in it.
+The rules of Aicha, the AI agent of this book, come from three real projects. Each rule of the earlier chapters was first a need of an organisation that could name the person who suffers when the rule fails. The first project is a robot that can lose its radio link. The second is an application for sales representatives, who drive all day. The third is an organisation that must account for every act. In this chapter I name the three. I show what each one asked, with its own diagrams and screens. And for each, I run the program on the rule that it gave to Aicha.
 
 ## What is usually done
 
-The AI industry shows an AI agent by a demonstration: a task its builder chose, on data its builder prepared, filmed on the day it went well. A demonstration proves that a thing can be done once. The AI industry knows the distance from there to a system in use, and it has a name for what closes it: deployment, with its pilots, its incidents and its reviews.
+The AI industry is made of the companies and laboratories that build AI models and AI agents. An AI model is a program that learned its behaviour from a very large amount of text. This industry shows an AI agent by a demonstration: a task that its builder chose, on data that its builder prepared, filmed on the day when it went well. A demonstration proves that a thing can be done once.
 
-What a demonstration leaves out is the person who answers. In an organisation, someone signs for what the agent said. Someone is at the wheel while it speaks. Someone must explain, afterwards, why a machine moved.
+The AI industry knows that a system in daily use is far from a demonstration. The work that takes an agent from one to the other is called deployment. It begins with a pilot, which is a first use by a small group, and it goes on with the study of each incident.
+
+What does a demonstration leave out? The person who is responsible. In an organisation, a person signs what the agent said. A person drives while the agent speaks. A person must explain, afterwards, why a machine moved.
 
 ## The principle of this chapter
 
-**Each rule of this agent was set by a real project that needed it: it runs on the organisation's own machine because a robot's link is cut, it writes nothing before a yes because a visit was once recorded by mistake, and it names the source of every answer because someone signs for it.**
+**Each rule of this agent comes from a real project that needed it: the agent runs on the organisation's own computer because the link of a robot can be cut, it writes nothing before a yes because a visit recorded by mistake puts a false line in a report, and it names the source of every answer because a person signs it.**
 
-The three projects are of three kinds: a machine in a hard place, a person on the road, an organisation. I take them in that order, because the first shows the idea of this book at its barest. When everything else is cut off, what stays on board is what a person wrote down.
+The three projects are of three kinds: a machine in a difficult place, a person on the road, and an organisation. I take them in that order, because the first one shows the idea of this book in its simplest form. When every link is cut, a machine still has what a person wrote down for it.
 
-## IRIS: the rules stay on board
+## IRIS: the rules stay on the robot
 
-IRIS is a robotics company, and Foued El Kamel is its chief executive. Its joint work with Softanza is on a robot whose timing, safety limits and AI permissions are declared, and judged before any motion. The two diagrams below are the project's own, from its deck of first findings.
+IRIS is a robotics company, and Foued El Kamel is its chief executive. IRIS works on a robot with Softanza Labs, the company that makes Aicha and Softanza. Softanza is a set of tools for building software. The example of this chapter is a robot that makes a round of a site: it goes to a gate, looks at it, follows a person, and returns to its base.
+
+Three things are declared in text for this robot: how fast each of its parts must react, the limits that keep it safe, and what its AI models are allowed to do. That text is judged before the robot moves. The two diagrams below were drawn for IRIS. In their words, "you" and "your" mean IRIS, and "we" and "ours" mean Softanza Labs.
 
 ::: figure iris-parts.webp
 alt: A diagram of a wheeled robot with three boxes inside: the Jetson, which sees and navigates; a Raspberry Pi 4, which keeps time and judges; and the body, which moves and stops. Labels say which part is IRIS's and which is Softanza's, and a dashed line shows the emergency stop wired to the motors.
-One robot, each part in the right hands. Softanza's part is the dark box in the middle: a second small computer beside the robot's own, with the reserved loops, the gateway every command passes, the court and the record.
+The parts of the robot, and who is responsible for each one. The dark box in the middle is a second small computer, beside the robot's own. Harobanda, a tool of Softanza, describes that computer.
 :::
 
-Read the diagram from left to right. The robot's own computer sees and navigates, with the software IRIS runs today. The body moves and stops, on the firmware of its drive boards. Between the two sits a second small computer, which keeps the time and judges: every command for the body passes its gateway, and each verdict of the court goes to a record. The emergency stop stands outside all three. It goes by wire from the button to the motors, and that chain holds no software and no AI model.
+Read the diagram from left to right. The first box is the robot's own computer. It sees and it finds its way, with the software that IRIS uses today: the label names ROS 2, a set of programs that many robots use. The names in the first two boxes, Jetson and Raspberry Pi, are two small computers that are sold under these names. The third box is the body of the robot, which moves and stops. Its label says "firmware", which is the program that is built into a part of a machine.
+
+The dark box, between the two, is a second small computer. It watches the clock, so that each part of the robot reacts in time, and it judges. The label above it speaks of loops: a loop is a task that the robot repeats many times a second, such as reading what it measures, and a reserved loop has computing time that no other task can take. Every command for the body must pass through this computer, and the diagram calls that passage a gateway. Each command is judged there, by the part that the diagram calls the court, and each verdict is written in a record.
+
+The emergency stop is outside the three boxes. It is the button at the top left, and the dashed line shows its wire, which goes from the button to the motors. That line contains no software and no AI model.
 
 ::: figure iris-link.webp
 alt: Two drawings side by side. On the left the link is up: a robot holding a rulebook, a court and a small vision model is joined to a server that holds a large model. On the right the link is cut: the server is greyed, and the robot keeps its rulebook, its court and its small model.
-When the link drops, the rules stay on board. The rulebook and the court drawn inside the robot are Aicha: its knowledge base, the language of the domain, and its judges.
+The robot with its link to a server, and with the link cut. In this design, the rulebook and the court inside the robot do what this book gives to Aicha: they keep the knowledge and the words of the domain, and they check.
 :::
 
-The second diagram is this book in one picture. While the link is up, a large vision model on a server proposes from what the camera sees, and on the robot the rulebook and the court judge each proposal before any act. When the link is cut or jammed, that model is out of reach. The rulebook and the court need no link, so the robot still knows what it may do, and why. A general model sees and the agent knows the rules, and a robot in a hard place needs both.
+The second diagram is this book in one picture. A server is a larger computer, in another place, that the robot reaches by radio. The gold circles are vision models, which are AI models that read pictures: a small one on the robot, and a large one on the server. The marks 3B and 7B give their sizes. A model is measured by the count of the numbers that it learned: 3 billion for the first, and 7 billion for the second. The rulebook is the diagram's word for what the robot knows and for the words of its domain.
 
-A mission, in this project, is a text in a closed language of five verbs. Every place is a name, and every step carries its reason. The two files below are records kept with the agent's site: a worked plan of the project, whose names are examples, and what its court answered to four texts outside the language.
+Read the left half. While the link works, the large model on the server proposes, from what the camera sees. On the robot, the rulebook and the court judge each proposal before any act.
+
+Now read the right half. The link is cut or jammed, and the large model is out of reach. A radio link is jammed when another signal covers it. The small vision model is still on the robot. The rulebook and the court need no link, so the robot still knows what it may do, and why. A general AI model sees, and the agent knows the rules. A robot in a difficult place needs both.
+
+In this project, a mission is a text in a closed language of five verbs. The project calls each verb a kind, and it counts the word `MISSION` as a sixth kind. Here is a mission of the project. Its names are examples.
 
 ```file site/recorded/iris-plan.txt
 ```
 
+Read the first line. It begins with `DEFINE`, and then comes one of the five verbs: `GOTO`. The word `to_gate` is the name that the author gives to this step. Between brackets comes what the step needs: a place, and the place is a name, `gate_2`. After `RATIONALE` comes the reason for the step, as a sentence. The four lines that follow define four other steps, each with one of the four other verbs: `INSPECT`, `FOLLOW`, `STOP` and `RETURN`. The last lines define the mission itself, as the five steps in their order.
+
+The project also has a court: a program of the IRIS project that judges the text of a mission, before the robot acts. It is another program than the one of this book, and the idea is the same as in chapter 27: a plan is judged before anything is done. Here is what it answered to four texts that are not in the language.
+
 ```file site/recorded/iris-court.txt
 ```
 
-Four refusals, and each has its twin in this book. A kind that the language does not hold is the closed set of chapter 11. A coordinate where a name was asked is the knowledge of chapter 5, where everything an organisation knows has a name. A step with no reason is the reason printed under every answer. And a sentence of prose is what chapter 15 keeps a model from giving in the place of an answer.
+This record begins at its second part. Each of the four lines that follow gives three things: what was tried, the word `REFUSED` with the name of the refusal, and the sentence of the court. The words "as expected" mean that the test expected this refusal.
+
+Two words of these lines belong to programmers. To parse a text is to read it by its grammar, so a refusal named `PARSE` says that the text does not follow the grammar of the language. And a clause is one part of a line, such as `PLACE gate_2`.
+
+The record does not print the four texts, and the sentences of the court tell what they contained. The first used a kind named `SPEED`. The second gave a position in numbers where `PLACE` takes a word. The third was a `GOTO` step with no `RATIONALE`. And the fourth contained a full stop, as an ordinary sentence does. The last line counts the whole test: 26 texts were given to the court, and it answered each one as expected.
+
+Each of the four refusals resembles a rule of this book.
+
+| What the court refused | Its reason | The same rule in this book |
+|---|---|---|
+| A command of speed | The language has five verbs and the word `MISSION`, and no other kind. | Chapter 11: the words of a domain are a closed list. |
+| A position in numbers, where a place was asked | A place is a name. | Chapter 5: each thing that an organisation knows has a name. |
+| A step with no reason | Every step gives its reason. | Chapter 8: the reason is printed under every answer. |
+| An ordinary sentence | The language has no free sentence. | Chapter 15: an AI model cannot give a free sentence in the place of an answer. |
 
 ## Marbooha: a day in one conversation
 
-Marbooha is the application of a mobile sales representative, and the platform a company buys for its team on the road. A representative drives hundreds of kilometres and sees a dozen customers a day, and the report used to be written on paper each evening. In Marbooha, Aicha is the conversation.
+Marbooha is an application for sales representatives who travel, and a company buys it for its team. A representative drives hundreds of kilometres and visits a dozen customers in a day. The report of the day used to be written on paper each evening. In Marbooha, the representative talks to an assistant, which is an AI agent that helps a person in their work. This assistant is also named Aicha. It is another program than the one of this book, built into the application, and the program of this book took its rules of conversation from it.
 
 ::: figure marbooha-day.webp
 alt: Three phone screens. The first is a home screen with the day's round, the week's figures and a bar that says Ask Aicha. The second is a map with the round drawn through four numbered stops. The third is a conversation that shows the day's visits, orders and amounts, with a slider for the kilometres.
-A day in three screens: one bar to ask Aicha, by typing or by voice; the day's round on the map; and the day closed in the conversation, where the agent computes its figures from the visits and asks only for what it cannot know. The screens are the application's own demonstration, with an invented representative, an invented company and invented customers, and its French words are put into English here.
+A day in three screens of the application. They come from its own demonstration, with an invented representative, an invented company and invented customers, and its French words are put into English here.
 :::
 
-The road set its own constraints. The network comes and goes, so the rules that read a sentence are on the phone itself. One hand is on the wheel, so a visit is said in one sentence. And a visit recorded by mistake costs a customer, so the act is said back whole before it is written.
+Read the three screens from left to right. On the first, a bar says "Ask Aicha": the representative types a sentence there, or presses the microphone and speaks. The second screen is the map of the round that is planned for the day, with its four stops in order. On the third, the day is closed in a conversation. In this demonstration, one visit was made. The assistant computed the figures of the day from it, and it asks only for what it cannot know: the kilometres. The letters DT are a currency, the dinar.
 
-That last rule is the yes of chapter 18. The market's agent shows it as a representative meets it: each question comes with the names the agent accepts, the act is said back, and a no leaves everything as it was.
+The road gave this project three constraints, and each one gave a rule to Aicha.
+
+| On the road | The rule that it gave |
+|---|---|
+| The network is not always there. | The rules that read a sentence are on the phone itself. |
+| One hand is on the steering wheel. | A visit is said in one sentence. |
+| A visit recorded by mistake puts a false line in the report of the day. | The act is said back whole before it is written. |
+
+The third rule is the yes of chapter 18. I show it with the program of this book and its market's agent, because the rule is the same in both programs.
 
 ::: plate An act offered, said back, and declined
 ```aicha
@@ -86,23 +123,37 @@ exit: 0
 In words: A person asks the market's agent to note a price. The agent asks for the product and the stall, offering the names it knows, then for the price. It says the whole act back and asks whether to write it. The person says no, and nothing is written.
 :::
 
-The names in brackets came from the phone. A person at the wheel answers with a word they were just given, and a list of three is quicker than a free line. The short spoken sentence of chapter 24 came from there too. The project's record holds that its voice dialogue was spoken to and heard on a phone on 24 November 2026, and that each defect of that dialogue was found by that use.
+Read it line by line. The first line, after the sign `>`, is the command that opens a conversation with the market's agent, whose name is Kadi. After it, each line that begins with `>` is typed by the person, and each line that begins with `Kadi:` is the agent.
+
+The person asks to note a price. The agent asks three questions, one at a time. With the first two, it gives between brackets the names that it accepts. Then it says the whole act back in one sentence, and it asks: "Shall I write it?" The person answers no, and the agent says: "Nothing is written." The last line, `exit: 0`, is a number for programs, where 0 means that the conversation ended well.
+
+This way of asking, with the accepted names between brackets, comes from Marbooha. A person who drives answers with a word that was just given, and a list of three names is quicker than a free sentence.
+
+The first screen has a microphone, so the representative can also speak. The voice of Marbooha was tried by a person, who spoke to it and heard it on a phone. Each defect of that voice was found by that person's use.
 
 ## DIKO: it proposes, a person decides
 
-DIKO is an NGO from Niger. Its platform serves the organisation and the partners it supports: requests, advances, reports, each with its circuit of approval. Its people ask the same things every day: where is my request, who is it waiting for, which rule applies, what is missing from my file.
+DIKO is an NGO from Niger. An NGO is a non-governmental organisation: it works for the public good, and it is neither a company nor a part of a State. A platform is an application that many people use for their common work. The platform of DIKO serves the organisation and the partners that it supports. It carries their requests, their advances and their reports, and each one is approved by several people, in a fixed order. An advance is money that the organisation gives before an activity, and that must be justified afterwards with documents. The people of DIKO ask the same questions every day. Where is my request? Who must approve it now? Which rule applies? What is missing from my file?
+
+A study was made for DIKO, and it designs an assistant inside this platform, to answer such questions. The assistant is designed, which means that its plan is written and that it is not built.
 
 ::: figure diko-screen.webp
 alt: A designed screen in French: a question on an advance, an answer with its sources, an offer to prepare a document, and a panel listing what the assistant does not do.
-The assistant's screen, as the project's study designed it: an answer with its sources, an offer to prepare a document that the person then checks, and on the right, what the assistant does not do.
+The screen of the assistant, as the study designed it. Its words are in French, and the text below puts them into English.
 :::
 
-Look at the panel on the right of that screen. It lists what the assistant does not do: it validates nothing, pays nothing, and sees only what the person has the right to see. An organisation that answers to its funders accepts an assistant by its limits, and wants them in sight at all times.
+The screen is in French, so here is what it says. At the top, a person asks: which documents do I need to justify the advance that I received for a workshop? The assistant answers with the list of the documents, and it adds that three of the four are in the file, and which one is missing. Under the answer, a line in italics gives its sources: two documents of the organisation, with their years.
 
-Those two things, an answer with its source and a limit in the owner's words, are in the smallest folder I can show: a store's rules, the example on the first page of the agent's site.
+Then the assistant makes an offer, in the coloured frame. It can prepare one of the documents, and the person will check it before sending it. Two buttons follow: to prepare, and "no, thank you".
+
+Now look at the panel at the bottom right. Its title means "what the assistant does not do", and it has four lines. The assistant approves nothing. It pays nothing. It does not write in the accounting software. And it sees only what the person has the right to see.
+
+An organisation that must account for its money accepts an assistant when it knows the limits of that assistant, and it wants those limits visible at all times. Those two things, an answer with its source and a limit in the owner's words, are in the smallest folder that I can show: the rules of a store.
 
 ```file site/hero/knowledge/store.zknw
 ```
+
+The first line gives the name of this knowledge. Under the word `ontology` come two laws, which are rules on relations, as chapter 6 showed. Under the word `facts` come nine facts, each in three parts: a name, a relation and a name, with a bar between them. I ask a question that line 9 answers.
 
 ::: plate An answer that names its line
 ```aicha
@@ -118,6 +169,15 @@ exit: 0
 In words: The store's agent is asked who approves a refund. It answers that the manager does, and names the fact the answer rests on, with its file and its line.
 :::
 
+The first line is what I typed: the command `ask`, the place of the store's folder, and the question. The answer is after `A:`. Under `why:` comes the fact that the answer rests on, with its file and its line: line 9, as you can verify in the file above. A person who must sign an answer can open that line.
+
+The store's owner also wrote the agent's file. Here it is.
+
+```file site/hero/aicha.zpia 2-10
+```
+
+Its last three lines are the list of what the agent does not do. One line of that list says "takes no payment". I ask for a payment.
+
 ::: plate A limit, in the owner's words
 ```aicha
 > aicha ask site/hero "Can you take my payment?"
@@ -130,60 +190,81 @@ exit: 1
 In words: The store's agent is asked to take a payment. It answers that this is something it does not do, in the words of its owner's list, and the run ends with exit code 1.
 :::
 
-The person who signs can open line 9. And the sentence of the second plate was written by the store's owner, in the agent's file, as chapter 19 showed.
+The agent answers with the line of its owner, word for word. The line `step: not-mine` says that the owner excluded this. And `exit: 1` says that the agent gave no fact: the sentence after `A:` is a refusal. Chapter 19 showed this list.
 
-DIKO asked for three more things, and each is a chapter of this book. The organisation's own team maintains the knowledge, since it is text that they read and correct. The documents stay in the organisation, for they hold names, salaries and bank accounts. And the assistant is switched on by the organisation's decision, and switched off while the platform keeps running.
+DIKO asked for three more things, and this book answers each one.
 
-## What the three taught
-
-| A rule of the agent | Where it was learned |
+| What DIKO asked | Where this book answers |
 |---|---|
-| Every answer names its source | DIKO: the person who signs opens the file's log and the rule. |
-| What the agent does not do is written, and shown | DIKO: an organisation accepts an assistant by its limits. |
-| Nothing is written before the yes | Marbooha: a visit recorded by mistake. DIKO: a person decides. |
-| The organisation's own words are a file | Marbooha: trade words and customers' names. DIKO: the organisation's vocabulary. |
-| It runs on the organisation's machine | IRIS: the link is cut. Marbooha: the road. DIKO: the documents stay in. |
-| A small model comes last, and only names | IRIS: a model that can only propose. Marbooha: the last reader of a sentence. |
-| A refusal has a name | IRIS: a court between a plan and a motor. |
-| Done when a person has perceived it | Marbooha: each defect of the voice was found by a person's use. |
+| The organisation's own team maintains the knowledge. | Part II: the knowledge is text that its people read and correct. |
+| The documents stay in the organisation, because they contain names, salaries and bank accounts. | Chapter 21: the agent runs on a computer of the organisation. |
+| The organisation decides to switch the assistant on, and the platform keeps working when the assistant is switched off. | Chapter 26: the product and the agent are two separate things. |
+
+## What the three projects taught
+
+| A rule of the agent | The project that asked for it |
+|---|---|
+| Every answer names its source. | DIKO: the person who signs opens the document and the rule. |
+| What the agent does not do is written, and shown. | DIKO: an organisation accepts an assistant when it knows its limits. |
+| Nothing is written before the yes. | Marbooha: a visit recorded by mistake puts a false line in a report. DIKO: a person decides. |
+| The organisation's own words are a file. | Marbooha: the words of the trade and the names of customers. DIKO: the vocabulary of the organisation. |
+| The agent runs on the organisation's computer. | IRIS: the link is cut. Marbooha: the network is not always there. DIKO: the documents stay inside. |
+| A small AI model comes last, and it only proposes. | IRIS: the vision model proposes, and the court decides. |
+| A refusal has a name. | IRIS: a court between a plan and a motor. |
+| A voice or a screen is finished when a person has tried it. | Marbooha: each defect of the voice was found by a person's use. |
+
+The sections above gave no example for two rows of this table. The words of an organisation as a file are the subject of chapter 12. And chapter 15 showed the small AI model that comes last: it says which known relation or act a sentence means, and it writes no answer.
 
 ## What I chose not to do
 
-**I refused the demonstration as proof.** A task that I chose, on data that I prepared, proves that the program can answer once. Each rule of this book is in the program because an organisation needed it every day.
+**I refused the demonstration as a proof.** A task that I chose, on data that I prepared, proves that the program can answer once. Each of the eight rules of this chapter was asked for by a real project.
 
-**I refused to print a project's own data.** The screens of this chapter are a demonstration's, with invented people, and a study's drawing. The diagrams were drawn for a deck. Nothing of a customer's files is on these pages.
-
-**I refused to say that a design runs.** The rulebook and the court of the second diagram are a design. The project's mission language and its court run today on a desktop computer, on the runtime that runs the agent, and the diagram's own last line says so.
+**I refused to say that a design runs.** On a robot, the rulebook and the court of the second diagram are a design. Today the mission language of the project and its court run on a desktop computer, and the last line of the diagram says so.
 
 ## The tests behind this chapter
 
-Each rule of the table has its check in the chapter that built it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, the owner's list in chapter 19.
+Each rule of the table has its tests in the chapter that showed it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, and the owner's list in chapter 19.
 
-The projects have courts of their own, and I give each at its size. The worked declarations of the IRIS project were judged on a desktop computer on 27 November 2026, and the last line of the record above is the count of that sitting: every text was answered as expected. Marbooha's voice dialogue was spoken to and heard on a phone on 24 November 2026. For DIKO, a study and two prototypes are delivered, and the assistant is designed as an extension of the platform.
+The three projects have tests of their own, and here is exactly what was tried.
 
-The plates of this page were run on {{n:measures.day}}, against the program at commit {{n:pin.short}}.
+| Project | What was tried | When |
+|---|---|---|
+| IRIS | 26 texts were given to the court of the project, on a desktop computer. Each one was answered as expected. | 27 November 2026 |
+| Marbooha | A person spoke to the voice of the conversation and heard it, on a phone. | 24 November 2026 |
+| DIKO | A study and two prototypes are delivered. A prototype is a first version made to try an idea. The assistant is designed as an extension, which is a part added to the platform. | |
 
 ## Where the usual way is better
 
-The AI industry is ahead in reach. Its assistants are in daily use across every trade. This chapter has three projects.
+The AI industry does three things better.
 
-The AI industry is ahead in seeing. The large vision model of the second diagram reads a scene that no rulebook describes, and the robot needs it.
+| | The AI industry | Aicha |
+|---|---|---|
+| Reach | Its assistants are used every day, in every trade. | This chapter has three projects. |
+| Seeing | The large vision model of the second diagram reads a scene that no rulebook describes, and the robot needs it. | Aicha reads no scene. |
+| The finished product | Its applications are installed in a minute. | Each project of this chapter was built with its organisation, over weeks. |
 
-The AI industry is ahead in the finished product. Its applications are installed in a minute. Each project of this chapter was built with its organisation, over weeks.
+And here is where Aicha does more.
 
-Aicha is ahead in what an organisation can check: each rule names the project that set it, each answer names its line, and each limit is in the owner's words. And it leads where the link is cut, since what a person wrote down stays on board.
+| | Aicha |
+|---|---|
+| What an organisation can verify | Each rule names the project that asked for it, each answer names its line, and each limit is in the words of the owner. |
+| Without a network | Aicha needs no link: what a person wrote down stays on the computer of the organisation. |
 
 ## What is built, what is designed
 
-Three projects set the rules of this book, and the program holds each rule. For IRIS, the rulebook and the court on the robot are a design, and the mission language runs on a desktop computer. Marbooha runs on a phone, and its conversation was spoken to and heard there. For DIKO, a study and two prototypes are delivered, and the assistant is designed as an extension. Softanza Labs, my company, owns Aicha and the whole of Softanza.
+Three projects gave this book its rules, and the program has a test for each rule. Marbooha runs on a phone, and a person spoke to its conversation and heard it there. For IRIS, the mission language and its court run on a desktop computer.
+
+Two things are designed, which means that their plan is written and that they are not built. For IRIS, it is the rulebook and the court on the robot. For DIKO, it is the assistant as an extension of the platform: a study and two prototypes are delivered.
+
+Softanza Labs, my company, owns Aicha and the whole of Softanza.
 
 ## Try it yourself
 
-Take the organisation you chose in chapter 23, and write its three hardest constraints. For each one, name the person who pays on the day it fails: who signs, who is at the wheel, who explains afterwards.
+Take the organisation that you chose in chapter 23, and write its three hardest constraints. A constraint is a condition that the work must respect, such as a road with no network. For each one, name the person who suffers on the day when it fails: the person who signs, the person who drives, or the person who must explain afterwards.
 
-Then set your list beside the table of this chapter. Which rule of the eight answers each of your constraints? And which constraint of yours has no rule there?
+Then put your list beside the table of the eight rules. Which rule answers each of your constraints? And which of your constraints has no rule in that table?
 
-Here is a question to try on the store. Before you run it, say what the agent should answer, and by which lines of the file.
+Here is a question to try on the store. Its folder is not in the download of chapter 1, and this chapter prints the two files that make the agent: its file `aicha.zpia`, and its knowledge. The agent's file is printed from its line 2, because its line 1 is a comment, which the program does not read: begin your file at the line `pia: 3`. Type the two files in a folder named `store`, as you typed the folder `class` in chapter 23, and ask with `aicha ask store "Tell me about a refund"`. The folder of this book has one more file, which gives the agent the name Aicha. Without it, your agent answers the same, and its line of name begins with `Store-guide`. Before you read the run, say what the agent should answer, and from which lines of the file.
 
 ::: plate For you: one question, two facts
 ```aicha
@@ -200,8 +281,8 @@ exit: 0
 In words: The store's agent is asked to tell about a refund. It gives the two facts the file holds on it, that the manager approves it and that it needs a receipt, each with its line.
 :::
 
-Two facts, lines 9 and 10, and nothing beside them. A signer at DIKO, a representative on the road and the operator of a robot ask the same thing of an answer: show me what it rests on.
+The agent gives two facts, from lines 9 and 10, and nothing else: they are the two facts of the file that contain the name "a refund". A person who signs at DIKO, a representative on the road and the operator of a robot ask the same thing of an answer: show me what it rests on.
 
-The unfinished part is on a robot. The second diagram is a design, and the day a board beside a robot's computer holds the rulebook and the court, with the link cut, is the trial this chapter owes. Its verdict belongs to the people of IRIS, in their words.
+The next trial is on a robot. On the day when a small computer beside the robot's own runs the rulebook and the court with the link cut, the people of IRIS will judge it, in their own words.
 
-The next part sets this agent beside the agents the AI industry builds, part by part.
+The next part puts this agent beside the agents that the AI industry builds, part by part.
