@@ -36,6 +36,9 @@ def main():
     facts["folders.count"] = len(folders)
     facts["golden.questions"] = sum(count_lines(g, r"^Q:") for f in folders for g in f.glob("goldens/*.txt") if g.name != "intents.txt")
     facts["program.lines"] = len((snap / "aicha.haro").read_text(encoding="utf-8").split("\n"))
+    # the size of the program's file as the Windows download holds it: its text, with two characters at each line end
+    program = (snap / "aicha.haro").read_bytes().replace(b"\r\n", b"\n")
+    facts["program.bytes"] = len(program) + program.count(b"\n")
     facts["pin.short"] = PIN[:7]
     save_json("facts.json", dict(sorted(facts.items())))
     missing = [k for k, v in facts.items() if v is None]

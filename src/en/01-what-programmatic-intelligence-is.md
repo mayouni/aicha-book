@@ -179,7 +179,7 @@ How do you know that the program does what this chapter says? Three tests answer
 
 A guard is a small program that tests Aicha. There are {{n:guards.count}} guards, and together they make {{n:guards.assertions}} checks.
 
-A deliberate fault tests the guards. It is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. There are {{n:faults.count}} of them. On {{n:measures.day}}, a guard noticed every one.
+A deliberate fault tests the guards. It is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. There are {{n:faults.count}} of them. On {{n:faults.day}}, a guard noticed every one.
 
 A golden question is a question that the owner of a folder wrote in advance, with the exact answer that it must get. The example folders of this book hold {{n:golden.questions}} golden questions, and each one gets the answer that was written.
 

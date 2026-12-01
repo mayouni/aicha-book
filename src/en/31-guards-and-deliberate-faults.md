@@ -129,7 +129,7 @@ An earlier run gave the third verdict, and here is its line. A skill is a file o
   [NOT APPLIED] a skill with no name is accepted -- the text to break is no longer in the program; write this fault again in faults.txt
 ```
 
-The file contains {{n:faults.count}} faults. On {{n:measures.day}}, the run applied all of them, and {{n:faults.caught}} were caught.
+The file contains {{n:faults.count}} faults. On {{n:faults.day}}, the run applied all of them, and {{n:faults.caught}} were caught.
 
 This count is the count of one day. Each part of the agent was built with its guards, and then its faults were written. When a fault is not noticed, a guard receives the assertion that it lacked, and the run is made again.
 

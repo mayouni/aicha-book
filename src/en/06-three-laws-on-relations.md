@@ -178,7 +178,7 @@ A guard is a small program that tests Aicha. The guards of this chapter ask thre
 2. A symmetric question, from the side that is not written.
 3. A check on a folder where a unique relation has two values.
 
-The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here each law is switched off in turn: the symmetric relation is no longer read from its other side, the transitive relation is no longer followed, the unique law is no longer checked. On {{n:measures.day}}, a guard noticed each one.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here each law is switched off in turn: the symmetric relation is no longer read from its other side, the transitive relation is no longer followed, the unique law is no longer checked. On {{n:faults.day}}, a guard noticed each one.
 
 ## Where the usual way is better
 

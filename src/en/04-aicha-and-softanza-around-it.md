@@ -131,7 +131,7 @@ The left column is where everyone can start today, with one download. The right 
 
 Everything this chapter says about Aicha alone, you can repeat. The example above was run when this book was built, on a computer that had none of the other parts of Softanza: no library, no fast libraries, no AI model, no connection to a network. The program's own tests run the same way. There are {{n:guards.count}} of them. They are called guards, and each one asks the agent something and compares its answer with the expected one, letter by letter.
 
-The examples of this chapter were run on {{n:measures.day}}, with the program in its version numbered {{n:pin.short}}.
+The examples of this chapter are run again each time this book is produced, with the program in its version numbered {{n:pin.short}}.
 
 ## Where the usual way is better
 

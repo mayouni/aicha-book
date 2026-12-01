@@ -74,6 +74,8 @@ A guard is a small program that tests Aicha, and an assertion is one comparison 
 | Of {{n:faults.count}} deliberate faults, {{n:faults.caught}} were caught. | Each fault was applied alone to a copy, and the guards were run on that copy. | The faults are those that their author could imagine. |
 | Of {{n:golden.questions}} golden questions, {{n:golden.as-written}} are answered as written. | Each one is asked at every compilation, and its answer is compared letter by letter. | The questions and the folders have one author. |
 
+The guards and the faults were run again on {{n:faults.day}}, with the runtime in its version {{n:runtime.version}}, which is the one that the download holds. The other measures of this chapter were taken on {{n:measures.day}}, with the runtime in the version of that day, {{n:measures.runtime.version}}.
+
 ## The graph
 
 The graph is the knowledge seen as points and lines, and the index is the list that says where each name is, as chapter 8 showed. A law is a rule on a relation, such as "a thing has one price". For these measures, a program wrote a folder of invented facts, and the time was measured from the start of the program to its answer.

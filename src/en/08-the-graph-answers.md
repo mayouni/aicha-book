@@ -118,7 +118,7 @@ How fast is it? The measure uses a larger knowledge file: a list of products, ea
 
 The second line is the full cost of one question typed as a command: the program starts, reads the folder, builds the graph, answers, and ends. Aicha can also stay open, on a page where a person types questions in a web browser. Chapter 24 shows that page. There the graph is built once, and each question takes only the time of its searches in the index.
 
-These times were measured on {{n:measures.day}}, on {{n:measures.machine}}, with the runtime, the small program that runs Aicha, in its version {{n:runtime.version}}.
+These times were measured on {{n:measures.day}}, on {{n:measures.machine}}, with the runtime, the small program that runs Aicha, in the version of that day, {{n:measures.runtime.version}}.
 
 And the index is fast to fill: {{n:index.insertions}} keys go into it in {{n:index.milliseconds}} milliseconds.
 
