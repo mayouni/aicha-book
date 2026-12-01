@@ -47,7 +47,7 @@ Kadi: I need one of 'the bakery', 'the spice stall' and 'the cloth stall'. At wh
 > the spice stall
 Kadi: What is its price?
 > 250 francs a bag
-Kadi: I note that ginger costs 250 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that ginger costs 250 francs a bag at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > yes
 Kadi: Written: ginger | costs | 250 francs a bag (memory/told.zknw). Written: ginger | is-sold-at | the spice stall (memory/told.zknw).
 > bye
@@ -112,7 +112,7 @@ The strict half: the program checks the folder, with the command `check`. Here i
 > aicha check lessons/unsound
 Aicha folder: lessons/unsound
 …
-  [zknw-source @ knowledge/shop.zknw, line 19] a source has six parts: subject | relation | object | source | text | where the fact comes from.
+  [zknw-source @ knowledge/shop.zknw, line 19] a line of provenance has six parts: name | relation | value | source | text | where the fact comes from. The words 'source' and 'text' are written as they are.
 …
   [says-target @ lexicon/says.txt, line 1] 'cost' is neither a name nor a relation of the knowledge: words are read only as something the knowledge holds.
   [act-undeclared @ dialogues/note-a-price.txt] an act is declared before it is done: write skills/note-a-price.zpia, an agent file that names the act, says what it covers and whether it can be undone.

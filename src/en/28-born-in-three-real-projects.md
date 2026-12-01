@@ -115,7 +115,7 @@ Kadi: At which stall? ('the bakery', 'the spice stall' and 'the cloth stall')
 > the spice stall
 Kadi: What is its price?
 > 350 francs a bag
-Kadi: I note that ginger costs 350 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that ginger costs 350 francs a bag at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > no
 Kadi: Nothing is written.
 exit: 0

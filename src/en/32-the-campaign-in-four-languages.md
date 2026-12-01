@@ -103,7 +103,7 @@ Today, when the program reads a relation in a question, the question asks for a 
 > aicha ask campaign/school "When does school finish?"
 Nima · school
 Q: When does school finish?
-A: I have no fact that answers this. Close to your words, I also know 'the lower school', 'the upper school', 'baobab primary school' and 'the school day'.
+A: I have no fact that answers this. Close to your words, I know 'the lower school', 'the upper school', 'baobab primary school' and 'the school day'.
 not read: 'school'
 step: no-fact
 exit: 1
@@ -209,6 +209,29 @@ In words: The bakery's agent is asked in Arabic the price of bread. It answers w
 :::
 
 The question means: what is the price of bread? The agent answers that the price of bread is 200 millimes, which are small coins. Under `why:` comes the fact, with its line, 16, and its source: the board of the prices in the bakery. The words of the program around the answer are in Arabic too: the word for line, and the word for source.
+
+In Arabic the article is joined to the word that follows it. Arabic is written from right to left, so a word begins at its right end. In the question above, the last word is "الخبز", which is "the bread" in one word: its first two letters, "ال", are the article. A customer can also say "خبز", which is "bread" with no article. The folder says so in one line of its file of words, with a hyphen after the article.
+
+```file campaign/makhbaza/lexicon/reading.txt 5-5
+```
+
+The hyphen says that the article is joined to the word that follows. So the agent finds a name with its article and without it. Here is the same question, without the article.
+
+::: plate The same question, without the article
+```aicha
+> aicha ask campaign/makhbaza "كم ثمن خبز؟"
+عائشة · المخبزة
+Q: كم ثمن خبز؟
+A: الخبز ثمنه 200 مليم.
+why:
+  - الخبز | ثمنه | 200 مليم   (knowledge/makhbaza.zknw, السطر 16; المصدر: لوحة الأثمان في المخبزة)
+step: knowledge
+exit: 0
+```
+In words: The bakery's agent is asked the price of bread, with the word for bread written without its article. It gives the same answer, with the same fact and the same source.
+:::
+
+Compare the two questions. In the second one, the last word is two letters shorter: the article is gone. The answer is the same, and it keeps the article, because the agent answers with the name as the folder writes it.
 
 ### The five other findings
 

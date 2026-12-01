@@ -151,7 +151,7 @@ Awa: I read this as: count the stock. Which product? ('white paint', 'primer', '
 > primer
 Awa: How many are there?
 > 14
-Awa: I note that there are 14 of primer. Shall I write it? (yes, no, or change and what)
+Awa: I note that there are 14 of primer. Shall I write it? (yes, no, or change and the part to change)
 > yes
 Awa: Written: primer | has-in-stock | 14 (memory/told.zknw).
 > bye

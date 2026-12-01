@@ -49,13 +49,13 @@ The command `check` examines a folder before any question. For each fault it pri
 Aicha folder: samples/broken
 …
 Refusals: 10
-  [zpia-word @ aicha.zpia, line 6] 'mood' is not a word of an agent file. Its words: pia, name, kind, coverage, reversibility, speaks, refuses.
+  [zpia-word @ aicha.zpia, line 6] 'mood' is not a key of an agent file. Its keys: pia, name, kind, coverage, reversibility, speaks, refuses.
   [zpia-name @ name] the name 'Market Guide' must be small letters, digits and hyphens, with no space: it names files. The name people read is 'called:' in persona/persona.txt.
-  [pia-coverage @ coverage] an agent must say WHAT IT COVERS.
-  [zpia-refuses @ refuses] an agent must say WHAT IT DOES NOT DO: a line 'refuses:' and under it one line '- ...' for each thing.
-  [zknw-fact @ knowledge/market.zknw, line 9] a fact has three parts: subject | relation | object.
-  [zknw-unique @ knowledge/market.zknw, line 8] 'the market' already bears 'opens-at' (to '7 in the morning', knowledge/market.zknw, line 7); the relation is unique.
-  [persona-called @ persona/persona.txt] a persona says how the agent is called: a line 'called: <the name people read>'.
+  [pia-coverage @ coverage] this file does not say what the agent covers: add 'coverage: <one sentence on what it answers about>'.
+  [zpia-refuses @ refuses] this file does not say what the agent does not do: add a line 'refuses:' and, under it, one line '- ...' for each thing.
+  [zknw-fact @ knowledge/market.zknw, line 9] a fact has three parts: name | relation | name or value.
+  [zknw-unique @ knowledge/market.zknw, line 8] 'the market' already has a value for 'opens-at' ('7 in the morning', knowledge/market.zknw, line 7). The relation is unique, which allows one value: remove one of the two lines.
+  [persona-called @ persona/persona.txt] persona.txt has no line 'called:': add 'called: <the name that people read>'.
   [entry-kind @ texts/rules.pdf] texts/ holds files of these kinds: .txt .md. Rename this file, or move it out.
   [golden-pair @ goldens/market.txt, line 1] this question has no answer: put a line 'A: ...' under it.
   [folder-unknown @ notes.md] 'notes.md' is not an entry of an Aicha folder. Its entries: aicha.zpia, knowledge/, texts/, lexicon/, skills/, dialogues/, persona/, charter.pset, goldens/, models/, memory/, transcripts/. Move it out.
@@ -71,7 +71,7 @@ Here are the ten refusals, in the order of the run.
 | The refusals | Where the fault is | What is wrong |
 |---|---|---|
 | The first four | The agent's file | A word that this file does not know, a name with a space and capital letters, no sentence on what the agent covers, and no list of what it does not do |
-| The fifth and the sixth | The knowledge | A fact that does not have three parts, and a second hour for a relation that the law `unique` allows one time. In the sixth sentence, the words "already bears" mean "already has". |
+| The fifth and the sixth | The knowledge | A fact that does not have three parts, and a second hour for a relation that the law `unique` allows one time. |
 | The seventh | The persona | No line that gives the name that people read |
 | The eighth | The documents | A file of a sort that the entry `texts/` does not accept |
 | The ninth | The golden questions | A question with no answer under it |
@@ -89,15 +89,15 @@ In the second folder, most faults are between two files: one file names a thing 
 Aicha folder: lessons/unsound
 …
 Refusals: 7
-  [zknw-section @ knowledge/shop.zknw, line 14] 'rules' is not a section of a knowledge file: ontology, facts or provenance.
-  [zknw-source @ knowledge/shop.zknw, line 19] a source has six parts: subject | relation | object | source | text | where the fact comes from.
-  [zknw-unique @ knowledge/shop.zknw, line 12] 'tea' already bears 'costs' (to '500 francs a box', knowledge/shop.zknw, line 11); the relation is unique.
-  [zknw-source @ knowledge/shop.zknw, line 18] this source names a fact the knowledge does not hold: write the fact under 'facts', or correct the source.
+  [zknw-section @ knowledge/shop.zknw, line 14] 'rules' is not a section of a knowledge file. Its sections: 'facts', 'ontology' (the laws of the relations) and 'provenance' (where a fact comes from).
+  [zknw-source @ knowledge/shop.zknw, line 19] a line of provenance has six parts: name | relation | value | source | text | where the fact comes from. The words 'source' and 'text' are written as they are.
+  [zknw-unique @ knowledge/shop.zknw, line 12] 'tea' already has a value for 'costs' ('500 francs a box', knowledge/shop.zknw, line 11). The relation is unique, which allows one value: remove one of the two lines.
+  [zknw-source @ knowledge/shop.zknw, line 18] this line of provenance names a fact that the knowledge files do not hold: write the fact under 'facts', or correct this line.
   [says-target @ lexicon/says.txt, line 1] 'cost' is neither a name nor a relation of the knowledge: words are read only as something the knowledge holds.
   [act-undeclared @ dialogues/note-a-price.txt] an act is declared before it is done: write skills/note-a-price.zpia, an agent file that names the act, says what it covers and whether it can be undone.
-  [dialogue-known @ dialogues/note-a-price.txt, line 2] no name of the knowledge fits 'known: is-a drink': the knowledge base holds no such fact.
+  [dialogue-known @ dialogues/note-a-price.txt, line 2] no name of the knowledge files fits 'known: is-a drink': they hold no fact with this relation and this name.
 Notices: 1
-  [law-idle @ knowledge/] the law 'transitive' is set on 'is-part-off'; no fact bears that relation and no act writes it, so the law applies to nothing.
+  [law-idle @ knowledge/] the law 'transitive' is set on 'is-part-off'; no fact has that relation and no act writes it, so the law applies to nothing.
 The folder is refused.
 exit: 2
 ```

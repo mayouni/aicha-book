@@ -45,7 +45,7 @@ Kadi: At which stall? ('the bakery', 'the spice stall' and 'the cloth stall')
 > the spice stall
 Kadi: What is its price?
 > 300 francs a bag
-Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > yes
 Kadi: Written: ginger | costs | 300 francs a bag (memory/told.zknw). Written: ginger | is-sold-at | the spice stall (memory/told.zknw).
 > bye
@@ -110,7 +110,7 @@ Kadi: Good morning. Ask me about the market.
 > new price
 Kadi: Which product? ('ginger', 'dried pepper' and 'indigo cloth')
 > dried pepper at the spice stall, 200 francs
-Kadi: I note that dried pepper costs 200 francs at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that dried pepper costs 200 francs at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > no
 Kadi: Nothing is written.
 > How much is dried pepper?
@@ -143,9 +143,9 @@ Kadi: What is its price?
 > cheap
 Kadi: I need a number. What is its price?
 > 200 francs a bag
-Kadi: I note that dried pepper costs 200 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that dried pepper costs 200 francs a bag at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > maybe
-Kadi: Say yes to write it, no to leave it, or change and what to change: 'product', 'stall' and 'price'.
+Kadi: Say yes to write it, no to leave it, or change and the part to change: 'product', 'stall' and 'price'.
 > no
 Kadi: Nothing is written.
 > bye
@@ -178,7 +178,7 @@ Kadi: At which stall? ('the bakery', 'the spice stall' and 'the cloth stall')
 > the spice stall
 Kadi: What is its price?
 > 200 francs a bag
-Kadi: I note that dried pepper costs 200 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that dried pepper costs 200 francs a bag at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > yes
 Kadi: Written: dried pepper | costs | 200 francs a bag (memory/told.zknw). Written: dried pepper | is-sold-at | the spice stall (memory/told.zknw).
 > undo
@@ -213,11 +213,11 @@ Kadi: At which stall? ('the bakery', 'the spice stall' and 'the cloth stall')
 > the spice stall
 Kadi: What is its price?
 > 350 francs a bag
-Kadi: I note that ginger costs 350 francs a bag at the spice stall. This replaces what I was told: Ginger costs 300 francs a bag. I already know: Ginger is sold at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that ginger costs 350 francs a bag at the spice stall. This replaces what I was told: Ginger costs 300 francs a bag. I already know: Ginger is sold at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > change price
 Kadi: What is its price?
 > 320 francs a bag
-Kadi: I note that ginger costs 320 francs a bag at the spice stall. This replaces what I was told: Ginger costs 300 francs a bag. I already know: Ginger is sold at the spice stall. Shall I write it? (yes, no, or change and what)
+Kadi: I note that ginger costs 320 francs a bag at the spice stall. This replaces what I was told: Ginger costs 300 francs a bag. I already know: Ginger is sold at the spice stall. Shall I write it? (yes, no, or change and the part to change)
 > yes
 Kadi: Written: ginger | costs | 320 francs a bag (memory/told.zknw).
 > undo

@@ -78,8 +78,8 @@ This file has no `coverage` and no `refuses`. It has two other faults: a name wi
 Aicha folder: samples/broken
   aicha.zpia     refused   Market Guide, kind pi, refuses 0 things
 …
-  [pia-coverage @ coverage] an agent must say WHAT IT COVERS.
-  [zpia-refuses @ refuses] an agent must say WHAT IT DOES NOT DO: a line 'refuses:' and under it one line '- ...' for each thing.
+  [pia-coverage @ coverage] this file does not say what the agent covers: add 'coverage: <one sentence on what it answers about>'.
+  [zpia-refuses @ refuses] this file does not say what the agent does not do: add a line 'refuses:' and, under it, one line '- ...' for each thing.
 …
 The folder is refused.
 exit: 2
@@ -87,9 +87,9 @@ exit: 2
 In words: The program checks a folder whose agent file says neither what the agent covers nor what it does not do. It refuses the file for both reasons, and refuses the folder.
 :::
 
-The second line names the folder that is examined. The third line says that the file `aicha.zpia` is refused. Each line `…` stands for lines that I left out, because this folder has other faults. Then the program gives two reasons, with some words in capitals: an agent must say WHAT IT COVERS, and WHAT IT DOES NOT DO. Each reason begins, between square brackets, with the name of the fault and the word of the file that it concerns. The folder is refused, and `exit: 2` is the number of a refused folder.
+The second line names the folder that is examined. The third line says that the file `aicha.zpia` is refused. Each line `…` stands for lines that I left out, because this folder has other faults. Then the program gives two reasons: this file does not say what the agent covers, and it does not say what the agent does not do. Each reason ends with the line to add. Each reason begins, between square brackets, with the name of the fault and the word of the file that it concerns. The folder is refused, and `exit: 2` is the number of a refused folder.
 
-For a file with no `reversibility`, the sentence is: "an agent must say WHETHER ITS ACTS CAN BE UNDONE: reversible, compensable or irreversible."
+For a file with no `reversibility`, the sentence is: "the line 'reversibility:' must say whether the agent's acts can be undone, with one of these words: reversible (an act can be undone), compensable (another act repairs it) or irreversible."
 
 These are the three values of that word. An act is something that the agent does for the organisation. The agent of the depot can do one: the keeper of a shelf says how many items are on it, and the agent notes the count. What this act writes can be taken back, so the file says `reversible`. `compensable` means that a second act can repair the first, as a second payment in the other direction repairs a payment made by mistake. `irreversible` means that the act cannot be undone.
 
@@ -122,7 +122,7 @@ The file of the agent says what the agent does not do. What it may do is declare
 ```file samples/market/skills/note-a-price.zpia
 ```
 
-This file is called a skill: it declares one act. It has five lines, with words that you know. For a skill, the program requires three of them: the version, a name that is the name of the file, and the reversibility. A skill needs no `refuses` and no `speaks`, because it declares one act, in the language of its agent. The act has its own name, `note-a-price`. It has its own coverage: what the act does, and at whose request. And it has its own reversibility. Chapter 18 showed that what this act wrote can be taken back after a second yes, so the act says `reversible`.
+This file is called a skill: it declares one act. It has five lines, with words that you know. For a skill, the program requires four of them: the version, a name that is the name of the file, the coverage, and the reversibility. A skill needs no `refuses` and no `speaks`, because it declares one act, in the language of its agent. The act has its own name, `note-a-price`. It has its own coverage: what the act does, and at whose request. And it has its own reversibility. Chapter 18 showed that what this act wrote can be taken back after a second yes, so the act says `reversible`.
 
 So an act has two files. Chapter 18 showed the first one: the conversation, in the part of the folder named `dialogues/`, with its questions and the facts that it writes. The skill is the second. They answer two different questions, for two different readers.
 
@@ -157,7 +157,7 @@ A folder can contain one more file about the limits of the agent: `charter.pset`
 ```file samples/market/charter.pset
 ```
 
-These lines say what the agent must never become, in the owner's words. The program reads this file and keeps it with the folder. And each time the folder is checked, it prints this notice, which chapter 3 showed: "the charter is read and kept with the folder. What binds the agent is the list under 'refuses:' in aicha.zpia."
+These lines say what the agent must never become, in the owner's words. The program reads this file and keeps it with the folder. And each time the folder is checked, it prints this notice, which chapter 3 showed: "the charter is read and kept with the folder. The rules that the agent follows are the lines under 'refuses:' in aicha.zpia."
 
 What does a charter serve, then? It is written for people: the program keeps it, and does not apply it. The limits that the program applies are the lines under `refuses`. The notice exists because an owner who writes a charter could believe that the program applies it.
 
@@ -173,7 +173,7 @@ What does a charter serve, then? It is written for people: the program keeps it,
 
 ## The tests behind this chapter
 
-A guard is a small program that tests Aicha. The guard of the check prepares one folder for each word that is missing or badly written in the file of an agent, and it compares the refusal with the expected one, word for word. The guard of the conversation tests the skills: an act that no skill declares, a skill that does not say whether its act can be undone, and a skill whose name is not the name of its file.
+A guard is a small program that tests Aicha. The guard of the check prepares one folder for each word that is missing or badly written in the file of an agent, and it compares the refusal with the expected one, word for word. The guard of the conversation tests the skills: an act that no skill declares, a skill that does not say what it covers, a skill that does not say whether its act can be undone, and a skill whose name is not the name of its file.
 
 The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are three of them, each in its own broken copy.
 

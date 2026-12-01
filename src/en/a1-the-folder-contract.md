@@ -103,7 +103,7 @@ The first line says that the words "price" and "how much" both mean the relation
 | `small` | The small words that the program sets aside when it reads a question |
 | `what-is` | The ways to ask what a thing is |
 | `about` | The ways to ask for everything about a name |
-| `articles` | The small words that can stand before a name, such as "the" |
+| `articles` | The small words that can stand before a name, such as "the". An article that is joined to its noun, as in Arabic, is written with a hyphen after it. |
 | `ask-first` | The words that begin a question that wants a yes or a no |
 | `ask-open` | The words that ask who, what, where, when or how. This file does not give them. |
 | `yes` and `no` | What counts as a yes, and as a no, when the agent asks a person to confirm |

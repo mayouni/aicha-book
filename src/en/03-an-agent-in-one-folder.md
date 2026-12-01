@@ -82,7 +82,7 @@ In words: The program checks the smallest folder. It accepts the agent's file an
 
 The folder is accepted. Two entries are present, and ten are absent. Absent is allowed. An agent with one file and seventeen facts already answers questions. Every other entry is added on the day the organisation needs it. The next section says what each one is.
 
-Two entries are required. Remove the file `aicha.zpia`, and the check says: "an agent must say who it is". Remove the folder `knowledge/`, and it says: "the agent has nothing to answer from".
+Two entries are required. Remove the file `aicha.zpia`, and the check says: "create this file, which describes the agent". Remove the folder `knowledge/`, and it says: "create this folder, with one file of facts whose name ends in .zknw".
 
 ## Twelve entries
 
@@ -106,7 +106,7 @@ Aicha folder: samples/market
   transcripts/   absent
 Refusals: 0
 Notices: 1
-  [charter-kept @ charter.pset] the charter is read and kept with the folder. What binds the agent is the list under 'refuses:' in aicha.zpia.
+  [charter-kept @ charter.pset] the charter is read and kept with the folder. The rules that the agent follows are the lines under 'refuses:' in aicha.zpia.
 The folder is accepted.
 exit: 0
 ```
@@ -244,10 +244,10 @@ Aicha folder: samples/broken
   aicha.zpia     refused   Market Guide, kind pi, refuses 0 things
 …
 Refusals: 10
-  [zpia-word @ aicha.zpia, line 6] 'mood' is not a word of an agent file. Its words: pia, name, kind, coverage, reversibility, speaks, refuses.
+  [zpia-word @ aicha.zpia, line 6] 'mood' is not a key of an agent file. Its keys: pia, name, kind, coverage, reversibility, speaks, refuses.
   [zpia-name @ name] the name 'Market Guide' must be small letters, digits and hyphens, with no space: it names files. The name people read is 'called:' in persona/persona.txt.
-  [pia-coverage @ coverage] an agent must say WHAT IT COVERS.
-  [zpia-refuses @ refuses] an agent must say WHAT IT DOES NOT DO: a line 'refuses:' and under it one line '- ...' for each thing.
+  [pia-coverage @ coverage] this file does not say what the agent covers: add 'coverage: <one sentence on what it answers about>'.
+  [zpia-refuses @ refuses] this file does not say what the agent does not do: add a line 'refuses:' and, under it, one line '- ...' for each thing.
 …
   [folder-unknown @ notes.md] 'notes.md' is not an entry of an Aicha folder. Its entries: aicha.zpia, knowledge/, texts/, lexicon/, skills/, dialogues/, persona/, charter.pset, goldens/, models/, memory/, transcripts/. Move it out.
 Notices: 0

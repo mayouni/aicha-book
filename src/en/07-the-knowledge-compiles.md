@@ -71,15 +71,15 @@ Here is a shop's knowledge file of nineteen lines. Four of its lines hold a faul
 Aicha folder: lessons/unsound
 …
 Refusals: 7
-  [zknw-section @ knowledge/shop.zknw, line 14] 'rules' is not a section of a knowledge file: ontology, facts or provenance.
-  [zknw-source @ knowledge/shop.zknw, line 19] a source has six parts: subject | relation | object | source | text | where the fact comes from.
-  [zknw-unique @ knowledge/shop.zknw, line 12] 'tea' already bears 'costs' (to '500 francs a box', knowledge/shop.zknw, line 11); the relation is unique.
-  [zknw-source @ knowledge/shop.zknw, line 18] this source names a fact the knowledge does not hold: write the fact under 'facts', or correct the source.
+  [zknw-section @ knowledge/shop.zknw, line 14] 'rules' is not a section of a knowledge file. Its sections: 'facts', 'ontology' (the laws of the relations) and 'provenance' (where a fact comes from).
+  [zknw-source @ knowledge/shop.zknw, line 19] a line of provenance has six parts: name | relation | value | source | text | where the fact comes from. The words 'source' and 'text' are written as they are.
+  [zknw-unique @ knowledge/shop.zknw, line 12] 'tea' already has a value for 'costs' ('500 francs a box', knowledge/shop.zknw, line 11). The relation is unique, which allows one value: remove one of the two lines.
+  [zknw-source @ knowledge/shop.zknw, line 18] this line of provenance names a fact that the knowledge files do not hold: write the fact under 'facts', or correct this line.
   [says-target @ lexicon/says.txt, line 1] 'cost' is neither a name nor a relation of the knowledge: words are read only as something the knowledge holds.
   [act-undeclared @ dialogues/note-a-price.txt] an act is declared before it is done: write skills/note-a-price.zpia, an agent file that names the act, says what it covers and whether it can be undone.
-  [dialogue-known @ dialogues/note-a-price.txt, line 2] no name of the knowledge fits 'known: is-a drink': the knowledge base holds no such fact.
+  [dialogue-known @ dialogues/note-a-price.txt, line 2] no name of the knowledge files fits 'known: is-a drink': they hold no fact with this relation and this name.
 Notices: 1
-  [law-idle @ knowledge/] the law 'transitive' is set on 'is-part-off'; no fact bears that relation and no act writes it, so the law applies to nothing.
+  [law-idle @ knowledge/] the law 'transitive' is set on 'is-part-off'; no fact has that relation and no act writes it, so the law applies to nothing.
 The folder is refused.
 exit: 2
 ```

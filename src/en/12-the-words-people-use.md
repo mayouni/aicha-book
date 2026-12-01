@@ -230,7 +230,7 @@ What does the program do with a word that is only a part of a name? Two names of
 > aicha ask samples/market "Who runs the stall?"
 Kadi · market
 Q: Who runs the stall?
-A: I have no fact that answers this. Close to your words, I also know 'the spice stall' and 'the cloth stall'.
+A: I have no fact that answers this. Close to your words, I know 'the spice stall' and 'the cloth stall'.
 not read: 'stall'
 step: no-fact
 exit: 1

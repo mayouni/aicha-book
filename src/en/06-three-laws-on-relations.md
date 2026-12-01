@@ -120,7 +120,7 @@ Tea has two prices. I ask the program to check the folder, with the command `che
 > aicha check lessons/unsound
 Aicha folder: lessons/unsound
 …
-  [zknw-unique @ knowledge/shop.zknw, line 12] 'tea' already bears 'costs' (to '500 francs a box', knowledge/shop.zknw, line 11); the relation is unique.
+  [zknw-unique @ knowledge/shop.zknw, line 12] 'tea' already has a value for 'costs' ('500 francs a box', knowledge/shop.zknw, line 11). The relation is unique, which allows one value: remove one of the two lines.
 …
 The folder is refused.
 exit: 2
@@ -128,7 +128,7 @@ exit: 2
 In words: The program checks a shop's folder in which tea has two prices. It refuses the second price, names the line of the first, and refuses the folder.
 :::
 
-The folder is refused. The two lines marked `…` stand for lines of the answer that I left out. Read the refusal. Between the brackets are a short code for this refusal, then the file and the line: line 12. After the brackets, the sentence says what is wrong. In it, "bears" means "has": tea already has a price, at line 11. The last line, `exit: 2`, is the number that means a refused folder.
+The folder is refused. The two lines marked `…` stand for lines of the answer that I left out. Read the refusal. Between the brackets are a short code for this refusal, then the file and the line: line 12. After the brackets, the sentence says what is wrong, and what to do: tea already has a price, at line 11, and one of the two lines must go. The last line, `exit: 2`, is the number that means a refused folder.
 
 Which price did the program keep? Neither. It does not keep the newer one, or the higher one, or the first one. Which price is true is a fact about the shop, and the program cannot know it. It stops, and the owner opens the file at those two lines.
 

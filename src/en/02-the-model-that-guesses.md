@@ -91,7 +91,7 @@ A person types quickly and forgets a letter.
 > aicha ask samples/market "Who runs the spice stal?"
 Kadi · market
 Q: Who runs the spice stal?
-A: I have no fact that answers this. Close to your words, I also know 'the spice stall'.
+A: I have no fact that answers this. Close to your words, I know 'the spice stall'.
 not read: 'spice' and 'stal'
 step: no-fact
 exit: 1

@@ -180,7 +180,19 @@ So a new list of {{n:court.fresh.lines}} sentences was written afterwards, and t
 
 Where does 92 come from? On the new list, thirteen sentences differ: eleven gains and two losses. Thirteen coins can fall in 8,192 ways. In 1 of these ways, no coin is against the model. In 13 ways, one coin is against it. In 78 ways, two coins are against it. That is 1 + 13 + 78 = 92 ways.
 
-The column of the new list is the one that I trust. It has two losses, as a real model has. Its chance of luck is still smaller than one in twenty, so the model is upheld on these sentences too. And it has a limit of its own: the same person wrote the two lists.
+The folder that the court heard on that day is kept with the program. Here are its sixteen sentences, each with the meaning that its author wrote under it.
+
+```file records/second-list/goldens/intents.txt
+```
+
+And here is the verdict that the court wrote in that folder, in the form that this chapter read above.
+
+```file records/second-list/models/court.txt 2-12
+```
+
+Read this verdict with the table of gains and losses. Three of the sixteen sentences are written with the meaning `none`. The program alone is right about them, because it reads nothing in them: this is the line `floor right`. With the model, fourteen sentences get their written meaning: these three, and eleven others, which are the gains. For the two sentences that remain, the model gave a meaning that is not the written one: these are the two losses.
+
+The column of the new list is the one that I trust. It has two losses, and every model makes some errors. Its chance of luck is still smaller than one in twenty, so the model is upheld on these sentences too. And it has a limit of its own: the same person wrote the two lists, so the second list may resemble the first.
 
 The rule is for you as well. When you repair a folder after you looked at its test sentences, write new sentences before you believe the result.
 

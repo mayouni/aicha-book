@@ -92,7 +92,7 @@ What does the ear hear without the list? I removed the list from a copy of the f
 heard: When does TomBot Depot open?
 Awa · depot
 Q: When does TomBot Depot open?
-A: I have no fact that answers this. Close to your words, I also know 'tamba depot'.
+A: I have no fact that answers this. Close to your words, I know 'tamba depot'.
 not read: 'tombot' and 'depot'
 step: no-fact
 ```

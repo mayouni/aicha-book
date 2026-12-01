@@ -319,7 +319,7 @@ In words: The program checks a folder of two files. It accepts the agent's file 
 
 On your screen, the name of the folder is `class`, and the rest is the same. The two files are `accepted`. The ten other parts of a folder are `absent`: you did not write them, and the folder does not need them.
 
-If the program refuses your folder, read the refusal: it names the file and the line, and it says what to write. Here is one case. If Notepad saved your first file as `aicha.zpia.txt`, the program says: "the folder has no aicha.zpia: an agent must say who it is."
+If the program refuses your folder, read the refusal: it names the file and the line, and it says what to write. Here is one case. If Notepad saved your first file as `aicha.zpia.txt`, the program says: "the folder has no aicha.zpia: create this file, which describes the agent."
 
 **The first question.** Type `aicha ask class "Who teaches the evening class?"`.
 
