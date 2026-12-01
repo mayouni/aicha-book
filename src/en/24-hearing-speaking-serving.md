@@ -12,7 +12,7 @@ status: draft
 research: research/ch24.md
 ---
 
-Hearing is the first of four ways in which Aicha, the AI agent of this book, meets a person who does not type commands. The second way is reading a picture, the third is speaking, and the fourth is a page in a web browser. In this chapter I show a recording that becomes a question and receives its answer. The program calls ear the speech model with which the agent hears, and eye the program with which it reads a picture, and I keep these two words. I show what a folder gives to the ear, so that it hears the names of the organisation. I show a note in a picture, read in the same way. I describe the page, and what it does with a spoken sentence before anything is sent. And I say what a program can verify in all this, and what only a person can judge.
+Hearing is the first of four ways in which Aicha, the AI agent of this book, meets a person through something else than a typed question. The second way is reading a picture, the third is speaking, and the fourth is a page in a web browser. In this chapter I show a recording that becomes a question and receives its answer. The program calls ear the speech model with which the agent hears, and eye the program with which it reads a picture, and I keep these two words. I show what a folder gives to the ear, so that it hears the names of the organisation. I show a note in a picture, read in the same way. I describe the page, and what it does with a spoken sentence before anything is sent. And I say what a program can verify in all this, and what only a person can judge.
 
 ## What is usually done
 
@@ -24,11 +24,11 @@ Models that hear and speak on one ordinary computer now exist.
 
 ## The principle of this chapter
 
-**What the agent hears, or reads in a picture, is shown as text before it is answered; what it says aloud is the sentence that it would have printed; and the page that it gives on the computer's own address answers as the agent answers a typed question.**
+**What the agent hears, or reads in a picture, is shown as text before it is answered; what it says aloud is the sentence that it would have printed; and the page that it gives, at an address that only this computer opens, answers as the agent answers a typed question.**
 
 The computer's own address is an address that only this computer can open, in its web browser. Chapter 21 presented it.
 
-The ear, the eye and the voice are three more ways into the same agent, and nothing that comes through them skips a step. A sentence that was heard, or read in a picture, is read by the rules of chapter 12, which find names and relations in it. It is answered in the order of chapter 15: the facts first, and an AI model last. And an act that it begins waits for the yes of a person, as chapter 18 showed. An act is something that the agent does for the organisation, such as noting a price.
+Chapter 21 counted three ways to reach the agent: the command window, the page and the service. The ear, the eye and the voice add no way of that sort. They work inside the commands and inside the page, and nothing that comes through them skips a step. A sentence that was heard, or read in a picture, is read by the rules of chapter 12, which find names and relations in it. It is answered in the order of chapter 15: the facts first, and an AI model last. And an act that it begins waits for the yes of a person, as chapter 18 showed. An act is something that the agent does for the organisation, such as noting a price.
 
 ## An ear on the computer
 
@@ -190,17 +190,19 @@ The fourth way is the one that most people will use. The command `serve` makes t
 | What the agent does not do | A button shows the list that the owner of the folder wrote |
 | An act | Before the two buttons for yes and no, the facts that a yes will write. After a yes, the page offers to take them back. |
 
+Whose name does a yes on the page write? The name that was given with the word `as` when the page was started. With no name, the agent writes "the person at the keyboard". The page does not prove who is writing: chapter 20 lists that proof among the things that are designed.
+
 A person can speak to the page. The page records the sentence, gives it to the ear of the agent, and puts the words that were heard in the place where a sentence is typed. It does not send them. The person reads the words, corrects a name if the ear heard it wrongly, and sends. So nothing is done with what a person said before that person has read it.
 
 And a person can listen: each answer has a button that says it aloud, with the voice of the web browser, which can be another voice than the one of the command `say`.
 
-This page is the one that chapter 20 examined with Zayn, the tool that checks a page against its written description. That description says that a spoken sentence is a proposal, which begins nothing until the person accepts it.
+This page is the one that chapter 20 examined with Zayn, the tool that compares the declaration of a page with numbered rules. That declaration says that a spoken sentence is a proposal, which begins nothing until the person accepts it.
 
 ## What I chose not to do
 
 **I refused to act on a sound, or on a picture.** A sentence that was heard, or read in a picture, is shown first, in the command window and on the page. The ear and the eye propose, like the model of chapter 15. A person, or the reading rules, decide.
 
-**I refused an ear and an eye on the computers of another company.** The recording of a person's voice is among the most personal things that an organisation holds, and the photograph of a document comes close to it. The speech model is a file on the organisation's disk, and the reader is the computer's own.
+**I refused an ear and an eye on the computers of another company.** The recording of a person's voice is among the most personal things that an organisation holds, and the photograph of a document comes close to it. The speech model is a file on the organisation's disk, which the organisation holds and can move, as chapter 21 asks. The reader of pictures and the voice are different: they belong to the system of the computer itself. They stay on the organisation's computer, and they are not files that it moves with the folder.
 
 **I refused the long list of names.** Each name that is added makes every hearing slower. The check counts the bytes, and it prints the cost.
 
@@ -243,7 +245,7 @@ And here is where Aicha does more.
 
 The agent hears, reads a picture, speaks, and gives a page, on the computer of the organisation. Each of these four ways goes through every step of the earlier chapters.
 
-Programs verified what programs can verify: a recording becomes the right sentence, a picture of a note becomes the right sentence, a sentence becomes a sound file, and Zayn accepts the page against its written description. Whether a person is understood, and whether the voice is pleasant to hear, only a person can say. That judgement belongs to the people of each organisation.
+Programs verified what programs can verify: a recording becomes the right sentence, a picture of a note becomes the right sentence, a sentence becomes a sound file, and Zayn accepts the declaration of the page. Whether a person is understood, and whether the voice is pleasant to hear, only a person can say. That judgement belongs to the people of each organisation.
 
 Two things are designed, which means that their plan is written and that they are not built. The first is the words of the page in the language of the folder: today the buttons and the titles of the page are in English, even for a folder in French. The second is a voice that is chosen and judged by the people who will hear it.
 

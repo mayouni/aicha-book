@@ -12,7 +12,7 @@ status: draft
 research: research/ch33.md
 ---
 
-This chapter puts every measure of this book on one page. Aicha, the AI agent of this book, answers from a folder of text files, and it prints under each answer the fact and the line of the file where that fact is written. A measure owes the same: for each figure I give how it was obtained, and where it stops being true. Three words come back in every table. A guard is a small program that tests Aicha. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. And a design is a thing whose plan is written and that is not built. If you came directly to this chapter, you find here the whole evidence of the book. If you read the chapters before, you find nothing new, and this is intended: no figure was kept for the end.
+This chapter puts every measure of Aicha on one page. Three other measures of this book concern other programs, and they stay in their chapters: the benchmark of the Softanza library in chapter 25, the test of the four protections in chapter 27, and the test of the robot's project in chapter 28. Aicha, the AI agent of this book, answers from a folder of text files, and it prints under each answer the fact and the line of the file where that fact is written. A measure owes the same: for each figure I give how it was obtained, and where it stops being true. Three words come back in every table. A guard is a small program that tests Aicha. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. And a design is a thing whose plan is written and that is not built. If you came directly to this chapter, you find here the whole evidence of the book. If you read the chapters before, you find nothing new, and this is intended: no figure was kept for the end.
 
 ## What is usually done
 
@@ -22,7 +22,7 @@ These figures are large, and they let a reader compare one system with another. 
 
 ## The principle of this chapter
 
-**The figures of this book are of three kinds, what the program holds, what its guards and deliberate faults prove, and what one machine measured on one day; each is printed with its method and the limit of what it shows, and a claim that has no figure is printed as a design.**
+**The figures of this book are of three kinds, what the program holds, what its guards and deliberate faults prove, and what one machine measured on one day; each is printed with its method and the limit of what it shows, and a claim that has no figure is presented as a design, which is planned and not built.**
 
 Every figure of the tables below is read from the program of Aicha, or from the record of the measures. A program counts what can be counted in the program: its lines, its guards, its faults. The measures were recorded in one file, each with its day and its computer: {{n:measures.day}}, on {{n:measures.machine}}. When a figure cannot be read, the book cannot be produced.
 
@@ -56,7 +56,7 @@ This figure, 9 of 9, has the three things that every row of this chapter has. Th
 
 ## The program
 
-A runtime is the program that runs another program: here, the one file that runs Aicha. A folder compiles when the program accepts it as a whole, as chapter 7 showed.
+A runtime is the program that runs another program: here, the one file that runs Aicha. A folder compiles when the program accepts it and when each of its golden questions gets its written answer, as chapter 7 showed.
 
 | The figure | How it was obtained | Where it stops |
 |---|---|---|
@@ -83,7 +83,7 @@ The graph is the knowledge seen as points and lines, and the index is the list t
 | A folder of {{n:graph.large.facts}} facts is checked and built into a graph in {{n:graph.large.judge.seconds}} seconds, and one question is answered in {{n:graph.large.question.seconds}} seconds. | The folder was written by a program, and timed on one computer. | It is one computer and one form of knowledge: it has many names, and only a few relations between them. |
 | Before the graph existed, the same folder took {{n:graph.large.before.judge.seconds}} seconds to check and build, and {{n:graph.large.before.question.seconds}} seconds to answer one question. | The earlier form of the program, with the same folder, on the same computer. | It is given so that the first figure can be compared with something. |
 | A folder of {{n:graph.huge.facts}} facts takes {{n:graph.huge.judge.seconds}} seconds to check and build, and {{n:graph.huge.question.seconds}} seconds to answer one question. | The same method, with five times more facts. | The real knowledge of an organisation has longer names and more laws. |
-| The index receives {{n:index.insertions}} names in {{n:index.milliseconds}} milliseconds. | The index was timed alone, inside the program. | It is a figure of the index, with no folder around it. |
+| The index receives {{n:index.insertions}} keys, which are the words by which a fact is found, in {{n:index.milliseconds}} milliseconds. | The index was timed alone, inside the program. | It is a figure of the index, with no folder around it. |
 
 ## The small model and its test
 
@@ -130,7 +130,7 @@ Read the third column of the tables, from the first to the last. A few sentences
 
 The first two columns say something simple too. A program of a few thousand lines answers from written knowledge, and it gives the line of each fact. Guards verify its claims, and deliberate faults verify the guards. A small model reads free sentences, after a test on the sentences of the organisation itself. And a head sends each question to the folder that reads it best.
 
-What can you obtain again yourself? With the download of chapter 1, you have the program and the market's folder. You can ask the nine golden questions of the market, as the first run of this chapter did. And you can obtain the same sorts of figure for a folder of your own, with three commands. The command `aicha check`, followed by the name of your folder, judges each file of the folder. The command `aicha goldens` asks its golden questions. And when several folders are in one folder, the command `aicha heads` counts the questions that the head sends to the right folder.
+What can you obtain again yourself? With the download of chapter 1, you have the program and the market's folder. You can ask the nine golden questions of the market, as the first run of this chapter did. And you can obtain the same sorts of figure for a folder of your own, with three commands. The command `aicha check`, followed by the name of your folder, judges each file of the folder. The command `aicha goldens` asks its golden questions. And when several folders are in one folder, the command `aicha heads`, which chapter 17 showed, counts the questions that the head sends to the right folder.
 
 The guards, the deliberate faults and the folders of the campaign are other files, which the author keeps with the program. They are not in the download. Their figures are those of the author, and a reader cannot obtain them again today.
 

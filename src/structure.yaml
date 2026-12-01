@@ -55,7 +55,7 @@ parts:
       - [4, "Aicha, and Softanza around it"]
   - number: 2
     title: The Knowledge
-    says: "The knowledge of an organisation is written by its own people, as plain sentences; the program compiles them into a graph, answers from it with the fact, its file and its line, and quotes the organisation's texts whole: this is knowledge engineering."
+    says: "The knowledge of an organisation is written by its own people, as plain sentences; the program checks them, builds a graph from them, answers from it with the fact, its file and its line, and quotes the organisation's documents whole: this is knowledge engineering."
     chapters:
       - [5, Sentences cut in three]
       - [6, Three laws on relations]
@@ -65,14 +65,14 @@ parts:
       - [10, Texts quoted whole]
   - number: 3
     title: The Language
-    says: "The agent speaks the language of one organisation, its names, its relations and the words its people use, written as data: this is the Domain Language Model."
+    says: "The agent speaks the language of one organisation, its names, its relations and the words its people use, written as data by its own people: this is the Domain Language Model, which is a written language and not an AI model."
     chapters:
       - [11, A language of the domain]
       - [12, The words people use]
       - [13, A language is data]
   - number: 4
     title: The Engines
-    says: "An answer is computed by engines: exact methods, the kind a first course teaches, do almost all the work; a small AI model is asked last, one closed question, once a test, which the program calls a court, has admitted it; and among several folders a count chooses who answers."
+    says: "An answer is computed by exact methods, of the sort that a first course of programming teaches, and they do almost all the work; a small AI model is asked last, with one question that has fixed answers, and only when a test, which the program calls a court, admitted that model; among several folders, a count chooses the one that answers."
     chapters:
       - [14, Algorithms before models]
       - [15, The model comes last]
@@ -80,7 +80,7 @@ parts:
       - [17, Routing among folders]
   - number: 5
     title: The Governance
-    says: "Nothing is done before a governed actor, a person or someone that a person entitled, says yes; what the agent may do, the software around it and the machine under it are each written in a file that the organisation holds, and that makes the organisation sovereign over its agent."
+    says: "The agent writes nothing before a person says yes; what the agent may do, the software around it and the computer under it are each written in a file that the organisation holds, and this makes the organisation sovereign over its agent, which means that it depends on nobody else for it."
     chapters:
       - [18, Nothing before the yes]
       - [19, The agent declares itself]
@@ -88,14 +88,14 @@ parts:
       - [21, Sovereignty in six megabytes]
   - number: 6
     title: The Craft
-    says: "With every piece in place, an agent is built in a day of Wise Coding, in which the program asks and the person answers; people then reach it by typing, by voice, by a picture, or from a page in their browser."
+    says: "An agent is built in one day by Wise Coding, in which a person writes one small file at a time, and the program checks each file and asks for what is missing; people then reach the agent by typing, by voice, by a picture, or from a page in their browser."
     chapters:
       - [22, Wise Coding]
       - [23, Designing an agent in a day]
       - [24, "Hearing, reading, speaking, serving"]
   - number: 7
     title: The Adoption
-    says: "Aicha is adopted at two moments, beside the programmer on the day you build and inside the product on the day it runs, as one agent or as the entry to a fleet of agents; three real projects, a robotics company, a sales team on the road and an NGO, show where its rules come from."
+    says: "An organisation adopts Aicha at two moments, on the day when its programmers build a product and on the day when that product runs, with one agent or with several; three real projects, a robotics company, an application for sales representatives and a non-governmental organisation, show where the rules of Aicha come from."
     chapters:
       - [25, Coding with Aicha]
       - [26, Aicha inside your product]
@@ -109,7 +109,7 @@ parts:
       - [30, "The research, dated"]
   - number: 9
     title: The Evidence
-    says: "The claims of this book rest on runs, on guards that must notice a deliberate fault, on a campaign and on dated measures, and a reader can take each of them again."
+    says: "The claims of this book rest on printed runs of the program, on guards that must notice a deliberate fault, on a campaign of trials with four new folders, and on measures that carry their date; each figure is printed with its method and its limit, and a reader can repeat some of the runs on their own computer."
     chapters:
       - [31, Guards and deliberate faults]
       - [32, The campaign in four languages]

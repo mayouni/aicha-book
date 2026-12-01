@@ -26,7 +26,7 @@ This is solid engineering. It gave one model many uses, and its words are now th
 
 ## The principle of this chapter
 
-**Every part of an AI agent as it is usually built, its tools, its memory, its prompts, its loop, has an answer written in the organisation's files, and the model is one part among the others.**
+**Every part of an AI agent as it is usually built, such as its tools, its memory and its instructions, has an answer written in the organisation's files, and the model is one part among the others.**
 
 Another AYOUNI book, Refinement-Oriented Programming, gives the same rule in its ninth chapter, whose title is "The AI model comes last". The program does the work by default. An AI model is one helper among others, and it is called last.
 
@@ -61,9 +61,9 @@ Six words of the right column come from earlier chapters, and I recall each one 
 | Context | The text that the model can read at one time. It is sent again with every message, and it is cut when it is too long. | The folder is the context. A fact is found by its name, whatever the size of the knowledge. Chapter 8. |
 | Memory | Summaries that the model writes for itself. | A file of facts. Each fact is written after the yes of a person, with the name of that person and the hour, and a second yes takes it back. Chapter 18. |
 | Retrieved documents | The documents are cut into pieces of a fixed length. The pieces that resemble the question are added to the prompt. | The facts are tried first. When a document answers, a paragraph is quoted whole, with its title and its line. Chapter 10. |
-| Vectors | Each piece of text is turned into a list of numbers, named a vector, so that a program can find the pieces that resemble a question. The vectors are kept in a separate place. | A graph with an index: a name is found directly, without reading the others. The index received {{n:index.insertions}} names in {{n:index.milliseconds}} milliseconds. Chapters 8 and 14. |
+| Vectors | Each piece of text is turned into a list of numbers, named a vector, so that a program can find the pieces that resemble a question. The vectors are kept in a separate place. | A graph with an index: a name is found directly, without reading the others. The index received {{n:index.insertions}} keys, which are the words by which a fact is found, in {{n:index.milliseconds}} milliseconds, as chapters 8 and 14 showed. |
 | Tokens | A token is a piece of a word. Each question is priced by the tokens that the model reads and writes. | An answer is computed on the organisation's own computer. A small model, when a folder admits one, costs seconds of that computer. Chapter 33. |
-| Prompts | Instructions in sentences. They are adjusted by trial, and adjusted again for each new model. | A declared language: the words that people use, the sentences that the agent says and the conversation of each act, each in a file that a command checks. Chapters 11 to 13. |
+| Prompts | Instructions in sentences. They are adjusted by trial, and adjusted again for each new model. | A declared language: the words that people use, the sentences that the agent says and the conversation of each act, each in a file that a command checks. Chapters 11 to 13, and 18. |
 | The loop | The model plans, acts and observes, again and again, until it judges that the task is done. | A fixed order of steps for an answer, and the step is printed. An act is a conversation that ends in one of three ways: yes, no, or a change. Chapters 15 and 18. |
 | Guardrails | Filters before and after the model, and instructions that the model is trusted to follow. | The owner's list of what the agent does not do, the yes before any act, and a model that only chooses among known meanings. Chapters 15, 18 and 19. |
 | Security | The agent's program sends the data of the organisation over the network, to the company of the model. A secret key, which is a text that proves who is asking, protects that exchange. | One program and one folder on a computer of the organisation. The file of a model is verified before it is loaded. A program that asks the agent from outside must send a secret text that the organisation chose. Chapters 21 and 26. |
@@ -113,7 +113,7 @@ An agent built around a large model keeps all its uses. Aicha gives that agent a
 
 | The way | What happens | Where this book showed it |
 |---|---|---|
-| Aicha as a tool of another agent | An agent built around any model asks one question, and it receives one line of data, as in the first run of this chapter. A refusal comes back in the same form, with a word that says why. | Chapter 26 |
+| Another agent asks Aicha | An agent built around any model asks one question, and it receives one line of data, as in the first run of this chapter. This line is built. Offering it in the common form of tools of the AI industry is designed, as chapter 26 said. A refusal comes back in the same form, with a word that says why. | Chapter 26 |
 | Aicha as the judge of what a model writes | An agent that writes files can write a whole folder of knowledge. The commands `check`, `compile` and `goldens` check it, and the number after `exit:` says the result: 0 for accepted, 1 for a disagreement with a golden question, 2 for refused. | Chapter 25 |
 | A small model inside Aicha, called last | People often ask in free words, which are sentences that they write as they wish. For such sentences, a folder can admit a small model on its own computer. The model says which known question a sentence means, and a test on the folder's own sentences decides whether the model stays. | Chapters 15 and 16 |
 
@@ -155,7 +155,7 @@ The guards are tested too, with deliberate faults. Here are four of them, each i
 
 A guard noticed each one.
 
-The table of the thirteen parts describes, and it measures nothing. Its middle column says how AI agents are usually built, as the AI industry itself describes them. Its right column is what the program of this book does today. So the table puts a whole family of agents beside one agent, row by row. This book has one measure in which a large AI model does a task, and it is in chapter 25. There, a model wrote programs twice: once from what it remembers, and once with the door of the Softanza library, a small program that gives the names and the examples of that library.
+The table of the thirteen parts describes, and it measures nothing. Its middle column says how AI agents are usually built, as the AI industry itself describes them. Its right column is what the program of this book does today. So the table puts a whole family of agents beside one agent, row by row. This book has one measure in which a large AI model does a task, and it is in chapter 25. There, a model wrote programs four times, each time with a different help: from what it remembers, with the text of the library, and twice with the door of the Softanza library, a small program that gives the names and the examples of that library.
 
 ## Where the usual way is better
 
@@ -202,7 +202,7 @@ Before you read on, decide what you tell the customer, from the word after `step
 
 The word after `step` is `outside`: the store's agent knows nothing about the weather, and it says so in one word. The last line, `exit: 1`, says that no fact was given: for the command `data`, the number 1 has that meaning. So you do not invent an answer. You tell the customer that the store's agent does not know the weather, or you ask another agent. A model alone can write a likely answer, and that answer can be false.
 
-The store's folder is not in the download of chapter 1, and the market's folder is. So you can put the same question to the market on your own computer: type `aicha data market "What is the weather today?"`. The line that comes back has the same step, `outside`, and it names the market's agent, Kadi, with the 16 names and the 8 relations that it knows.
+The store's folder is not in the download of chapter 1. If you typed it in chapter 28, put the question to it: type `aicha data store "What is the weather today?"`. If not, put it to the market, whose folder is in the download: type `aicha data market "What is the weather today?"`. For the market, the line that comes back has the same step, `outside`, and it names the market's agent, Kadi, with the 16 names and the 8 relations that it knows.
 
 Here is a last question, about the fourth way, which is designed. If a large AI model read free words for your folder, which sentences would you give to it? And which would you keep for the rules?
 

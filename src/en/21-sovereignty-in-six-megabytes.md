@@ -114,7 +114,7 @@ Aicha changes when a file changes, and only then.
 
 | What changes | What follows |
 |---|---|
-| A fact is added to the knowledge | The answers that use this fact change. The check of chapter 7 says whether the prepared questions still receive their written answers. |
+| A fact is added to the knowledge | The answers that use this fact change. The command `compile` of chapter 7 says whether the golden questions still receive their written answers. |
 | A new version of the program arrives | It is a new file. The organisation copies it in the place of the old one on the day that it chooses, after it has asked the same prepared questions. |
 | No file changes | The agent gives the same answers every morning. |
 
@@ -182,4 +182,4 @@ Now take the third group. Beside each of its two files, write who could change i
 
 One thing must be said: the organisation cannot read the runtime as it reads the program. The two files of the third group come from outside the organisation: from the authors of Haro and of Aicha. The program is a text, and the organisation can read it from its first line to its last. The runtime is not a text that a person can read: its authors made it from their own texts, with a tool. The organisation holds it as a file that it can keep and copy. To make the runtime again from those texts is the work of the people who make Haro.
 
-The next part goes from what the agent is to how it is made: the practice that I call Wise Coding, and one day spent building an agent.
+The next part goes from what the agent is to how it is made: the practice that I call Wise Coding, and one day spent building an agent. Its last chapter gives the agent an ear, an eye, a voice and a page.

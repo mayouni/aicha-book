@@ -106,7 +106,7 @@ How did the program know that it may join the two? The file says it, once. A rel
 
 In this book, such a rule is called a law. It applies to every fact that uses the relation. Part II presents the three laws that a relation can have.
 
-This is the smallest example of my definition. Two sentences and one law went in. A third sentence came out, which nobody wrote. And the owner can check it by reading two lines of the file.
+This is the smallest example of my definition. Two sentences and one law went in. An answer came out that nobody wrote: a yes, with the two facts that prove it. And the owner can check it by reading two lines of the file.
 
 ## A refusal is an answer
 
@@ -155,11 +155,11 @@ You may have noticed line 25, in a file of eighteen facts. The file has more lin
 
 ## Three names to remember
 
-You will meet three names in every part of this book. Here is what each one means.
+You will meet three names again and again in this book. Here is what each one means.
 
 **Programmatic Intelligence** is the method. Knowledge is written down by people. A program checks it and computes the answers. An AI model can be added to help understand a question. It is used last, when the program has tried everything that it can do alone.
 
-**The Domain Language Model** is what the method produces for one organisation. Here the word model has its everyday sense: a description. It is not an AI model. The market's folder, which you just used, contains one. The Domain Language Model of a market is the language of that market, written down. It holds four things: the names, the relations between them, the words that people use, and the sentences that the agent says. Part III explains it.
+**The Domain Language Model** is what the method produces for one organisation. Here the word model has its everyday sense: a description. It is not an AI model. The market's folder, which you just used, contains one. The Domain Language Model of a market is the language of that market, written down. It holds five things: the names, the relations between them, the words that people use, the sentences that the agent says, and the questions that test it. Part III explains it.
 
 **Wise Coding** is the way a person builds such an agent. The person writes the files. The program checks them, says exactly what is missing or wrong, and accepts nothing that it cannot verify. Chapter 3 shows a first example, with a folder that the program refuses, and Part VI explains the whole practice.
 

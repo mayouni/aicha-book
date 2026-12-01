@@ -41,7 +41,7 @@ The examples of this book are six folders, kept together in one folder named `sa
 | `depot` | The depot of building materials |
 | `marche` | The market, in French |
 | `market` | The market, in English |
-| `softanza` | An agent that answers about Softanza, a collection of ready-made pieces of program that chapter 4 presented |
+| `softanza` | An agent that answers about the Softanza library, a collection of ready-made pieces of program that chapter 4 presented |
 
 I ask one question to all of them. The command is `among`, followed by the folder that contains the others.
 

@@ -8,6 +8,7 @@ stage:
   built: "several folders side by side, with one head that sends each question to the folder that reads the most of it, uses no AI model and starts no act; a record of every exchange in each folder; four protections around an agent, measured in the Softanza library; the Foundry, which delivers a group of agents and runs it under supervision"
   designed: "an Aicha folder delivered inside a pack of the Foundry; a second agent that the folder names and allows to give the yes"
   next: "an organisation whose product runs several agents behind one head, from the first question of a customer to the record that an auditor reads"
+says: "Several agents can work for one product: a count sends each question to the right one, as chapter 17 showed, and an act that any of them proposes is committed by a person, or by another agent that a person chose and allowed in writing."
 status: draft
 research: research/ch27.md
 ---
@@ -80,7 +81,7 @@ So here is your first fleet. It needs no other software than Aicha: a few folder
 
 ## What the head does not do
 
-Your product now sends every question to one place, and several agents stand behind it. What happens when a line begins an act? The market's agent can note a price, as chapter 18 showed, and the line "note a price" begins that act.
+A person, or a program that runs the command `among`, now puts every question to one place, and several agents stand behind it. What happens when a line begins an act? The market's agent can note a price, as chapter 18 showed, and the line "note a price" begins that act.
 
 ::: plate A line that opens an act, put to the head
 ```aicha
@@ -96,13 +97,15 @@ In words: The line "note a price" is put to the six folders. The market's folder
 
 The head found the right agent, which is named Kadi. The market has 6 points: 4 points because the line contains the words that begin one of its acts, and 2 points for the relation `costs`, which its owner also wrote as the word "price". Then the program stopped. It did not begin the act. It says where an act is done: in a conversation with that agent, where a person can say yes. It even gives the command that opens the conversation, `aicha talk samples/market`. The line `step: act` says that the line was recognised as the beginning of an act.
 
+This run differs from a run of chapter 26. There, the command `data` took the same line for a question, because that command reads every line as a question. The command `among` recognises the first words of an act, and it says where the act is done. In both, nothing is written.
+
 This is the rule of the whole book, and it holds for one agent as for several.
 
 | How many agents | What chooses the agent | Where the yes is said |
 |---|---|---|
 | One agent | Nothing: there is one | To that agent, in a conversation |
 | Several folders behind the head | The head, by a count of points | To the agent that will write, in a conversation |
-| A product that sends its questions with the secret key of the organisation, as in chapter 26 | The product | Nowhere: a product gets answers, and it starts no act |
+| A product that sends its questions with the secret key of the organisation, as in chapter 26 | The product: the service gives one folder | Nowhere: a product gets answers, and it starts no act |
 
 ## Four protections around an agent
 

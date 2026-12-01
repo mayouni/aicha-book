@@ -24,7 +24,7 @@ People who build software have long used a simple picture to make such a block c
 
 **Aicha is an agent that you can take alone, and Softanza is the set of tools that gives it foundations to rest on, and wings to go further than one folder on one computer.**
 
-Keep those two words for the rest of this book. The foundations are what stands under Aicha: the things it rests on. The wings are what stands around it: the things that take it further than one folder on one computer. You can take Aicha without either, and the rest of this chapter says what you gain with each.
+Keep those two words: they come back each time this book presents a tool of Softanza. The foundations are what stands under Aicha: the things it rests on. The wings are what stands around it: the things that take it further than one folder on one computer. You can take Aicha without either, and the rest of this chapter says what you gain with each.
 
 ## Five floors
 
@@ -35,9 +35,9 @@ alt: A building of five floors. Floor 5, the experience, is marked as yours. Flo
 Five floors, from the most visible to the deepest. Aicha is the three in the middle. Softanza stands under them and around them, and each of its parts is taken on the day it is needed.
 :::
 
-**Floor 5, the experience.** What a person sees, hears and touches: the screens of your application, a chat page, a voice. This floor is yours, and Part VI shows what Aicha brings to it.
+**Floor 5, the experience.** What a person sees, hears and touches: the screens of your application, a chat page, a voice. This floor is yours, and chapter 24 shows what Aicha brings to it.
 
-**Floor 4, the agent.** One file that says what the agent is: its name, what it covers, what it may do, and what it leaves to others. Chapter 19 opens that file, and Part V is about this floor.
+**Floor 4, the agent.** One file that says what the agent is: its name, what it covers, and what it does not do. Chapter 3 opens that file, chapter 19 comes back to it, and Part V is about this floor.
 
 **Floor 3, the knowledge.** What the organisation holds to be true, written by its own people: facts, texts, and the words its customers use. Parts II and III explain this floor.
 
@@ -85,7 +85,7 @@ What does Softanza put under Aicha? Three things.
 |---|---|---|
 | Haro and its runtime | The programming language that Aicha is written in, and the small program that runs it. | The agent is text that you can read, and it starts at once on an ordinary computer. |
 | The fast libraries | Ready-made pieces of program for text, speech, pictures and numbers. | The agent can hear, read a picture and speak. Chapter 24 shows it. |
-| Harobanda | An operating system, which is the basic program of a computer. In this one, everything the computer may do is written in one short file, checked at every start. | A computer on which the agent has the files, the model and the network that the file allows, and nothing more. |
+| Harobanda | The tool of Softanza for the computer itself. Everything that the computer contains and may do is written in one short file, which a checker reads. | A computer on which the agent has the files, the model and the network that the file allows, and nothing more. |
 
 The first comes in the same download as Aicha. The second is needed on the day your agent must hear, read a picture or speak. The third is for an organisation that wants to be responsible for the computer itself. Chapter 20 presents it, and says how far it is built.
 
@@ -117,7 +117,7 @@ These are two jobs. An agent that helps a programmer is judged on the programs t
 | **The day you build** | A text editor, a folder, and the commands that check it. | An agent that knows the Softanza library, and Takamba to organise the team. |
 | **The day it runs** | A folder beside your application, or several folders with one agent in front of them. | Harobanda to run them, and the Foundry to deliver many agents and watch over them. |
 
-The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes both rows: chapter 25 for the day you build, chapters 26 and 27 for the day it runs.
+The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes both rows: chapter 25 for the day you build, chapters 26 and 27 for the day it runs. Chapter 20 presents Harobanda.
 
 ## What I chose not to do
 

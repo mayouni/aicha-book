@@ -12,7 +12,7 @@ status: draft
 research: research/ch23.md
 ---
 
-Designing an agent, with Aicha, the AI agent of this book, is a day of writing: a few small text files, in an order that lets you check each one before you begin the next. In this chapter I follow that order, in seven stages. At each stage I say what is written, and what the agent can do when the stage is passed. For most stages, I run the command that checks the folder. I use two folders that you know: the bakery, which has only the first two files, and the market, which has them all. I end with two files for you to type and to run.
+Designing an agent, with Aicha, the AI agent of this book, is a day of writing: a few small text files, in an order that lets you check each one before you begin the next. It is Wise Coding, the practice of chapter 22, followed through one day. In this chapter I follow that order, in seven stages. At each stage I say what is written, and what the agent can do when the stage is passed. For most stages, I run the command that checks the folder. I use two folders that you know: the bakery, which has only the first two files, and the market, which has them all. I end with two files for you to type and to run.
 
 ## What is usually done
 
@@ -126,9 +126,9 @@ In words: The bakery's agent is asked "How much is bread?". It finds the name an
 
 The price is in the answer, with three other things. Why? The agent read the name "bread", and it read no relation. A relation is the middle part of a fact, such as `costs`. The words "how much" are not in this folder. So it gave every fact that it has about bread. It does this when a person names a thing and asks nothing that the program can read.
 
-The repair is the third file, `lexicon/says.txt`. It is the lexicon of chapter 9: the file of the words that people use. The bakery's folder has none. The market's folder has one, with this line: `price | how much = costs`. It reads: when a person says "price" or "how much", understand the relation `costs`. Here is the same kind of question at the market.
+The repair is the third file, `lexicon/says.txt`. It is the lexicon of chapter 9: the file of the words that people use. The bakery's folder has none. The market's folder has one, with this line: `price | how much = costs`. It reads: when a person says "price" or "how much", understand the relation `costs`. Here is a question of the same form at the market.
 
-::: plate The same kind of question, in a folder that has a lexicon
+::: plate A question of the same form, in a folder that has a lexicon
 ```aicha
 > aicha ask samples/market "How much is indigo cloth?"
 Kadi · market

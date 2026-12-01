@@ -22,7 +22,7 @@ For an agent built around a model, the AI industry also watches a second thing, 
 
 ## The principle of this chapter
 
-**A campaign gives the agent organisations it was not built on, here a school, a cooperative, a pharmacy in Spanish and a bakery in Arabic, after English and French; what its guards had not foreseen is sought there, recorded, and turned into guards.**
+**A campaign gives the agent organisations it was not built on, here a school and a cooperative in English, a pharmacy in Spanish and a bakery in Arabic, after the French market of chapter 13; what its guards had not foreseen is sought there, recorded, and turned into guards.**
 
 ## Four organisations
 
@@ -151,7 +151,7 @@ In words: The cooperative's agent is asked for a loan. It answers that lending m
 
 The agent of the cooperative is named Dado. It answers with the words of its owner, "lends no money", and the step is `not-mine`.
 
-The first repair of this finding was wrong, and the sitting showed it. The first rule compared any word of the list with the question. A line that asked for a price then received the answer that the agent "sets no price". The rule now compares the verb alone: to lend, in "lends no money". This is the step `not-mine` that you met in many chapters, and it comes from one line of this campaign.
+The first repair of this finding was wrong, and the sitting showed it. The first rule compared any word of the list with the question. A line that asked for a price then received the answer that the agent "sets no price". The rule now compares the verb alone: to lend, in "lends no money". The list of what an agent does not do is older: chapter 28 said which project asked for it. What comes from one line of this campaign is the use of that list in an answer, with the step `not-mine`.
 
 ### Two signs that were not read as signs
 

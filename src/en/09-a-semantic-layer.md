@@ -8,6 +8,7 @@ stage:
   built: "the meaning of an organisation's words, decided in files: the names and the relations of the knowledge, the lexicon that reads people's words as one of them, the passages of the organisation's texts quoted with their place; each line of the lexicon checked against the knowledge"
   designed: "a list of the words that people used and that the folder did not read, taken from the record of the exchanges, so that the owner can add them to the lexicon"
   next: "the lexicon of a working organisation, grown for some months from what its people really asked"
+says: "An organisation decides once, in files, what its words mean, and this is called a semantic layer; every answer is then a fact or a passage found by one of those words and given as it was written, where the usual way, called retrieval, searches for texts that resemble the question."
 status: draft
 research: research/ch9.md
 ---
@@ -28,7 +29,7 @@ In that practice, nobody decides what a word means. The model decides, at the mo
 
 **An organisation decides once, in files, what its words mean; every answer is then a fact or a passage found by one of those words, and given as it was written.**
 
-I can say it in another way. The knowledge in an Aicha folder is a semantic layer. It replaces the uncertain practice of retrieval with an organised practice, called knowledge engineering: the people who build the agent first write down what the organisation knows.
+I can say it in another way. The knowledge in an Aicha folder is a semantic layer. It replaces the uncertain practice of retrieval with an organised practice: the knowledge engineering of chapter 5, which Aicha reduces to one simple file. The people who build the agent first write down what the organisation knows.
 
 ## Three places for meaning
 
@@ -143,7 +144,7 @@ My view is that this work was always necessary. Suppose that an organisation can
 
 ## The tests behind this chapter
 
-A golden question is a question that the owner wrote in advance, with the exact answer that it must get. Four golden questions of the market test this chapter. Two use the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two use the texts. Each time the folder is checked, every answer is compared with the written one, letter by letter.
+A golden question is a question that the owner wrote in advance, with the exact answer that it must get. Four golden questions of the market test this chapter. Two use the lexicon: the price of indigo cloth, and the keeper of the bread stall. Two use the texts. Each time the folder is compiled, every answer is compared with the written one, letter by letter.
 
 These tests are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a test notices. Here are four of them.
 

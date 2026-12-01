@@ -29,7 +29,7 @@ The screens of the agent are reviewed by designers, and its texts by editors. Th
 
 ## The principle of this chapter
 
-**Each layer around the agent, the language it is written in, the machine it runs on, its screens, its texts and its lessons, is declared as data and judged by a program before it runs; what a layer does not declare, it does not have.**
+**Each layer around the agent, the programming language in which it is written, the computer on which it runs, its screens, its texts and its lessons, is declared as data and judged by a program before it runs; what a layer does not declare, it does not have.**
 
 To declare is to write in a file what a thing is and what it may do. Data is information kept in a file, apart from the program that uses it. And the last words of the principle are the important ones: a computer that does not declare a network has no network.
 
@@ -72,7 +72,7 @@ One thing must be said plainly. The checker accepted the declaration. Building t
 
 ## Five layers, five tools
 
-The computer is one of five layers. Each has a tool of the Softanza project, with a name of its own. Softanza is a library, which is a collection of ready-made pieces of program, and chapter 4 presented it with the tools that surround it.
+The computer is one of five layers. Each has a tool of the Softanza project, with a name of its own. Softanza is a set of tools for building software, and chapter 4 presented it.
 
 | The layer | The tool | What is declared | What judges it |
 |---|---|---|---|
@@ -149,9 +149,9 @@ The court read sixteen files of the site, and it found no error and no warning. 
 
 Minwel is the tool for anything that teaches. A lesson declares its readers, what it teaches, and what the learner will be able to do afterwards. A court compares the lesson with rules that come from what is known about learning. Here is one of them: each thing that a lesson promises must have an exercise in which the learner produces an answer alone.
 
-Part I of this book is declared in this way: three chapters as three lessons. The exercises at the ends of chapters 1, 2 and 3 answer this court. You met them: a chain of facts to predict, a sentence of your own about the principle, three steps to name before you read.
+The first three chapters of this book are declared in this way, as three lessons. The exercises at the ends of chapters 1, 2 and 3 answer this court. You met them: a chain of facts to predict, a sentence of your own about the principle, three steps to name before you read.
 
-Here are three lines of the court's report on Part I.
+Here are three lines of the court's report on these three chapters.
 
 ```
 > minwel check book.minwel
@@ -196,7 +196,7 @@ This chapter is tested by the four programs that it presents. Here are their ver
 | Harobanda's checker | The file of the computer | "judged, no refusal" |
 | Zayn's verifier | The chat page | "clean", with 0 violations |
 | Prosa's court | The Aicha site, and this book | No error |
-| Minwel's court | Part I of this book | 20 rules passed of 21, and one excused |
+| Minwel's court | The first three chapters of this book | 20 rules passed of 21, and one excused |
 
 The tests of the agent itself are the subject of chapter 31.
 

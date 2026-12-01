@@ -12,7 +12,7 @@ status: draft
 research: research/ch30.md
 ---
 
-The ideas of this book have dates, and a reader can verify each one. Aicha, the AI agent of this book, gives the line of every answer, and a book about such an agent must do the same for its own claims. The ideas come from the Softanza library, which is kept in a public repository. A repository is a place where the files of a program are kept with their whole history. Each change in it is called a commit, and each commit has a date. In this chapter I put the dates of that library beside the dates of the AI industry. Each date of the library is a commit that you can open.
+The ideas of this book have dates, and a reader can verify each one. Aicha, the AI agent of this book, gives the line of every answer, and a book about such an agent must do the same for its own claims. The ideas come from the Softanza library, which is kept in a public repository. A repository is a place where the files of a program are kept with their whole history. Each change in it is called a commit, and each commit has a date. This is a second use of the word: in chapter 27, to commit was to make a change that stays. In this chapter I put the dates of that library beside the dates of the AI industry. Each date of the library is a commit that you can open.
 
 ## What is usually done
 
@@ -29,7 +29,7 @@ Here is an example of the last row. A program asks whether a request must be acc
 
 ## The principle of this chapter
 
-**The ideas that Aicha gathers are in Softanza's public code from March 2022 on, knowledge and rules on the first day, the knowledge graph in 2025, the library's first domain language model in 2026; each is dated by its first code, and never by the first use of its present name.**
+**The ideas that Aicha gathers are in Softanza's public code from March 2022 on, knowledge and rules on the first day, the knowledge graph in 2025, its first domain language model in 2026; each is dated by its first code, and never by the first use of its present name.**
 
 One name of that sentence can mislead. A domain language model is not an AI model. A domain is the subject that an organisation works on, and a domain language model is the written language of one organisation: its names, its relations and its words. Part III presented the one of this book.
 
@@ -178,7 +178,7 @@ And here is where this book does more.
 
 | | What it gives |
 |---|---|
-| Aicha | An answer that is computed keeps its steps, and they are printed. |
+| Aicha | An answer that is computed keeps its facts, and they are printed under it. |
 | The Softanza library | Each of its dates is a commit that anyone can open. |
 
 ## What is built, what is designed

@@ -125,7 +125,7 @@ A question goes through the same steps, always in the same order. Each step is t
 |---|---|---|
 | 1 | The knowledge gives a fact, or several facts joined by a law, which is a rule on a relation that chapter 6 presented | `knowledge`, or `partial` when the agent gives a part of what was asked |
 | 2 | The texts give a passage of the organisation's documents, quoted whole | `text` |
-| 3 | The definitions of Softanza, a collection of ready-made pieces of program that chapter 4 presented. This step exists only in a folder about Softanza itself, and the depot does not have it. | `library` |
+| 3 | The definitions of the Softanza library, a collection of ready-made pieces of program that chapter 4 presented. This step exists only in a folder about Softanza itself, and the depot does not have it. | `library` |
 | 4 | The AI model names the relation or the act, and the program then takes the fact from the knowledge. This step exists in a folder that names a model, after a test has admitted it. | `named` |
 | 5 | The agent says that the request is one of the things that it does not do. Its owner wrote the list of them. | `not-mine` |
 | 6 | The agent refuses | `outside` when the question shares no word with the names and the relations of the folder, `no-fact` in every other case |
@@ -214,7 +214,7 @@ And here is where Aicha does more.
 
 A folder can name a small AI model. After a test has admitted the model, the agent asks it one closed question, when every step before it gave nothing.
 
-Two things are designed, which means that their plan is written and that they are not built. The first is a small model that learns from sentences made out of the folder's own facts: chapter 11 presented it. The second is a model that says an answer in other words. The program would accept its sentence only when the sentence says a fact that the graph contains.
+Two things are designed, which means that their plan is written and that they are not built. Both belong to the second level that chapter 11 presented. The first is a small model that learns from sentences made out of the folder's own facts. The second is a model that says an answer in other words. The program would accept its sentence only when the sentence says a fact that the graph contains.
 
 ## Try it yourself
 

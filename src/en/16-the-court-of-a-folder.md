@@ -77,7 +77,7 @@ Lines: 14; the reading with no model right on 2; the model right on 14; gained 1
 The model granite-4.0-1b-Q8_0.gguf is upheld. The verdict is in models/court.txt.
 exit: 0
 ```
-In words: The court gives each of the depot's fourteen sentences to the model. The model reads all fourteen as written, where the program alone read two. Twelve sentences are gained and none lost, a result with one chance in 4,096 of arising by luck, and the model is upheld.
+In words: The court tests the depot's fourteen sentences with the model. The model reads all fourteen as written, where the program alone read two. Twelve sentences are gained and none lost, a result with one chance in 4,096 of arising by luck, and the model is upheld.
 :::
 
 Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, the command `court`, and the place of the depot's folder. Then the court prints one line for each sentence. I show five of the fourteen, and each line `…` stands for lines that I left out.
@@ -94,7 +94,7 @@ The line that begins with `Lines:` is the summary, and I read its numbers one by
 | `gained 12, lost 0` | On twelve sentences, the model did better than the program alone. On none, it did harm. |
 | `chance 1 in 4096` | A result as good as this would come by luck one time in 4,096. |
 
-Why is the program alone right on two sentences? Because it reads nothing in any of the fourteen: that is why the owner put them in this file. So it is right on the two sentences whose written meaning is `none`, and on no other.
+Why is the program alone right on two sentences? Because it finds the meaning of none of the fourteen: that is why the owner put them in this file. So it is right on the two sentences whose written meaning is `none`, and on no other. With the model, one of these two is still decided by the program alone: for the story about paint, the model is not asked, as chapter 15 showed, and the result `none` is counted like the others.
 
 The line before the last gives the verdict. It names the file of the model, and it says that the model is upheld. It also says where the verdict is written: in the file `models/court.txt` of the folder. And `exit: 0` means that the command ended well.
 

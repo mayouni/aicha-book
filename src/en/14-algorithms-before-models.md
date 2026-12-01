@@ -24,7 +24,7 @@ Many of these tasks have an exact method, which a first course of computing teac
 
 **The engines of this agent are exact methods: where an exact method exists for a step, the agent uses it, and it uses an AI model only for the steps that have none.**
 
-Two words of this sentence need a line each. I call engine a method that computes a part of an answer. And a method is exact when it gives the right result every time, and that result is the same at every run. The opposite of an exact method is a learned one: no person wrote its rule, and its numbers come from examples, as in an AI model.
+Two words of this sentence need a line each. I call engine a method that computes a part of an answer. And a method is exact when a person wrote its rule, and when it gives the same result at every run. The opposite of an exact method is a learned one: no person wrote its rule, and its numbers come from examples, as in an AI model.
 
 ## One question, three methods
 
@@ -84,7 +84,7 @@ Here are all the exact methods of the program. They are its algorithms, and the 
 | What the agent does | How, in plain words | The usual name | Chapter |
 |---|---|---|---|
 | It finds a name, a fact, a law or a source | A number computed from the letters of a key gives the place where the key is kept | Hash table | 8 |
-| It reads a name in a question | It keeps the longest group of words that is a name | Longest match | 8 and 12 |
+| It reads a name in a question | It keeps the longest group of words that is a name | Longest match | 8 |
 | It applies a law | It walks from node to node along the edges, the nearest nodes first, and it remembers the nodes that it visited | Breadth-first search, which this book calls a walk | 6 and 8 |
 | It refuses a contradiction | It counts the edges that leave one node with one relation | A count | 6 |
 | It proposes a close name | When it did not read a word of the question, it looks for the names that contain this word | Shared words | 2 and 12 |
@@ -99,7 +99,7 @@ The table has nine rows, and no row contains a number learned from examples. Eac
 
 An exact method gives three things that a learned one does not give.
 
-**A proof.** The walk of row 3 keeps the list of the edges that it followed, and a count keeps the things that it counted. So every method of the table can show its work, and the agent prints it. You have seen the lines under `why:`. Chapter 17 prints the points of each folder. And chapter 16 prints, for a model, the sentences that it read better than the program alone, and those that it read worse.
+**A proof.** The walk of row 3 keeps the list of the edges that it followed, and a count keeps the things that it counted. So every method of the table can show its work, and the agent prints it. You have seen the lines under `why:`. Chapter 17 prints the points of each folder. And chapter 16 prints the test of a model: each test sentence with its result, and the count of the sentences that the model read better or worse than the program alone.
 
 **A small cost.** Here are four measures, taken on {{n:measures.day}} on {{n:measures.machine}}.
 
@@ -116,7 +116,7 @@ The last row is the one step of Aicha that is not an exact method. It takes more
 
 ## Beyond this program
 
-Aicha is one program, and it contains the nine methods of the table. Chapter 4 presented Softanza: a library, which is a collection of ready-made pieces of program. Softanza contains larger methods. Most of them are exact, like those of the table. Some search for a path. Some compute the best choice within limits, such as the size of a lorry or the hours of a day: this is called optimisation. Some build a plan. A few others learn a rule from tables of numbers: they are learned methods of a small and old kind, with no AI model that reads or writes text.
+Aicha is one program, and it contains the nine methods of the table. Chapter 4 presented the Softanza library: a collection of ready-made pieces of program. This library contains larger methods. Most of them are exact, like those of the table. Some search for a path. Some compute the best choice within limits, such as the size of a lorry or the hours of a day: this is called optimisation. Some build a plan. A few others learn a rule from tables of numbers: they are learned methods of a small and old kind, with no AI model that reads or writes text.
 
 Take the depot. It must plan its deliveries of the week: which client, on which day, with which load. No fact of its knowledge answers that question, and no AI model is needed for it either. It is a problem of optimisation, and optimisation has exact methods. Softanza has an optimiser for such problems. I do not show it at work here, because this book runs Aicha only.
 
@@ -145,7 +145,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 3. In the third copy, a walk takes an edge that reaches a node where it should take an edge that leaves it.
 4. In the fourth copy, an AI model is accepted for the sentences that it reads better, and the sentences that it reads worse are not counted.
 
-A guard noticed each one. Chapter 31 gives the whole list of the deliberate faults.
+A guard noticed each one. Chapter 31 presents the deliberate faults, and it prints three of them.
 
 ## Where the usual way is better
 

@@ -8,6 +8,7 @@ stage:
   built: "the three laws, transitive, symmetric and unique; an answer computed with a law is shown with the facts that were followed; two values for a unique relation are refused, with both lines; every example of this chapter"
   designed: "a fourth law: the unique law seen from the other end of a fact, to say that a stall has one keeper"
   next: "the laws that a working organisation asks for, found in the refusals that it receives"
+says: "A relation can have one of three laws: transitive, where a part of a part is a part of the whole; symmetric, where what is true in one direction is true in the other; or unique, where a thing has the relation one time only; the program applies a law by following the facts one after another, and every answer shows the facts that it followed."
 status: draft
 research: research/ch6.md
 ---
@@ -192,7 +193,7 @@ And here is where Aicha does more.
 
 | | Aicha |
 |---|---|
-| Speed | Each law is applied by following facts, in a time that chapter 8 measures on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. |
+| Speed | Each law is applied by following facts. Chapter 8 measures the time of a whole question on files of {{n:graph.large.facts}} and {{n:graph.huge.facts}} facts. |
 | Proof | The proof of an answer is the chain of facts, printed. |
 | The owner | Three words, each understood after one example. |
 

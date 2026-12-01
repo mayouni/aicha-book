@@ -86,7 +86,7 @@ Two entries are required. Remove the file `aicha.zpia`, and the check says: "an 
 
 ## Twelve entries
 
-The market's folder uses ten of the twelve entries.
+The market's folder uses nine of the twelve entries.
 
 ::: plate A full folder, checked
 ```aicha
@@ -110,7 +110,7 @@ Notices: 1
 The folder is accepted.
 exit: 0
 ```
-In words: The program checks the market's folder. It accepts nine entries, keeps the charter, finds two absent, gives one notice about the charter, and accepts the folder.
+In words: The program checks the market's folder. It accepts eight entries, keeps the charter, finds three absent, gives one notice about the charter, and accepts the folder.
 :::
 
 Each line gives one entry, its state, and what the program counted in it. The table below says what each entry contains and who writes it.
@@ -136,7 +136,9 @@ This separation is the first rule of this book on who decides. What the organisa
 
 I must explain two lines of this check.
 
-The line of the lexicon counts two sorts of words. Five are "words for the ear": they help the agent to recognise names when a person speaks. Nine are "words read as others": words that people use in place of the words of the knowledge. Part III explains both.
+The line of the lexicon counts two sorts of words. Five are "words for the ear": they help the agent to recognise names when a person speaks. Nine are "words read as others": words that people use in place of the words of the knowledge. Part III explains these, and chapter 24 explains the words for the ear.
+
+Two other lines can surprise you. The line of the knowledge counts `laws: 4`: four relations of this folder have a law, and chapter 6 shows that there are three sorts of law. And the entry `transcripts/` is absent, although the agent keeps a record of every exchange: this check was made on a new copy of the folder, before any question.
 
 The line of the charter says `kept`, and the check adds a notice about it. A notice refuses nothing. It tells the owner something true that could be misunderstood. Here it says that the program keeps the charter with the folder and does not apply it. What really limits the agent is the list under `refuses` in its file. Why keep a text that the program does not apply? Because people read it. It is the owner's statement about the agent.
 
@@ -266,7 +268,7 @@ Look at the fourth. An agent that does not say what it does not do is refused. A
 
 Each refusal has three parts: a short code between brackets, the place of the fault, and a sentence that says what to do.
 
-Six more refusals are behind the two lines marked `…`. They are in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry, and you choose where to begin.
+Five more refusals are behind the two lines marked `…`. They are in the knowledge, the persona, the texts and the golden questions. In which order would you repair the ten? The program lists them entry by entry, and you choose where to begin.
 
 Two more exercises end this chapter.
 
@@ -274,7 +276,7 @@ Two more exercises end this chapter.
 
 | What is needed | The entry that gives it |
 |---|---|
-| A source | `knowledge/`: each fact is kept with its file and its line |
+| A reference | `knowledge/`: each fact is kept with its file and its line |
 | A limit | `knowledge/` for what the agent knows, and `aicha.zpia` for what it does not do |
 | The same answer twice | `goldens/`: the questions, each with the answer that it must get |
 | A place where the knowledge is kept | The folder itself |

@@ -94,7 +94,7 @@ This order protects the organisation. A fact was written as knowledge. The progr
 
 ## Text files, and nothing else
 
-The entry `texts/` accepts files whose names end with `.txt` or `.md`: two usual marks of a plain text file. The refused folder of chapter 3 has a PDF there: a document with a fixed layout, made to be printed. The check says: "texts/ holds files of these kinds: .txt .md. Rename this file, or move it out."
+The entry `texts/` accepts files whose names end with `.txt` or `.md`: two usual marks of a plain text file. The folder with faults of chapter 3 has a PDF there, as the check of Appendix B shows: a document with a fixed layout, made to be printed. The check says: "texts/ holds files of these kinds: .txt .md. Rename this file, or move it out."
 
 The documents of an organisation come in many forms, and turning them into plain text is real work. I kept that work outside Aicha, for one reason. A document becomes a text of the folder when a person has read the result and agrees that it says what the document says. A page turned into text by a machine may have a damaged table or a lost heading. The agent would quote it with the same assurance as a clean one.
 
@@ -110,7 +110,7 @@ The documents of an organisation come in many forms, and turning them into plain
 
 ## The tests behind this chapter
 
-A golden question is a question that the owner wrote in advance, with the exact answer that it must get. Two golden questions of the market test the texts. So does one golden question of a second market, written in French, which chapter 13 presents. Each must be answered by the same passage, letter by letter, every time the folder is checked.
+A golden question is a question that the owner wrote in advance, with the exact answer that it must get. Two golden questions of the market test the texts. So does one golden question of a second market, written in French, which chapter 13 presents. Each must be answered by the same passage, letter by letter, every time the folder is compiled.
 
 These tests are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a test notices. Here are three of them.
 

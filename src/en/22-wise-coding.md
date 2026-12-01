@@ -57,11 +57,11 @@ exit: 0
 In words: Fatouma asks the agent to note a price "for ginger or dried pepper", then answers "stall" when asked which stall. The agent asks which product, names the three stalls it accepts, takes her clear answers, says the act back, and writes on her yes.
 :::
 
-Read three of Fatouma's lines, and what the agent did with each.
+In this run the memory of the agent is empty: ginger has no price yet, so the agent replaces nothing. Read three of Fatouma's lines, and what the agent did with each.
 
 | What Fatouma said | How many meanings the program found | What the agent did |
 |---|---|---|
-| "a price for ginger or dried pepper" | Several: she named two products | It did not choose one. It asked which product, and it gave the names that it accepts. |
+| "a price for ginger or dried pepper" | Several: she named two products | It did not choose one. It asked which product, as it does when no product is named, and it gave the names that it accepts. |
 | "stall" | None: no stall has this word alone as its name | It refused the word, gave the three names that it accepts, and asked again. |
 | "ginger", "the spice stall", "250 francs a bag" | One, each time | It took each of them. |
 
@@ -153,7 +153,7 @@ Now compare with the other way. A person asks a model for "an agent for my marke
 
 **I refused the refusal with no help.** The word "stall" is refused with the three names that are accepted. A refusal that does not say what is accepted sends the person away.
 
-**I refused the easier way.** It would be easier for an owner if the check accepted a folder with a warning. A warning would let a folder with a fault pass. The decision would wait, and it would cost the organisation more later.
+**I refused the easier way.** It would be easier for an owner if the check accepted a folder with a warning. A warning would let a folder with a fault pass. A notice of the check is another thing: it comes with a folder that has no fault, and it tells the owner something true. The decision would wait, and it would cost the organisation more later.
 
 ## The tests behind this chapter
 
@@ -197,6 +197,6 @@ Look again at the first run of chapter 18. There Fatouma says "note a price", an
 
 I read it as the second outcome, used before the person speaks. Nothing was said, so every product fits, and the agent gives all the names that it accepts.
 
-Now a question with no answer in this book. The agent gives the list of names when there are eight names at most. With more names, it asks its question with no list. A depot has two thousand products. What must an agent say then? "Which product?" with no list helps nobody, and a list of two thousand names helps less. My own answer is that the agent must first ask a question that makes the list shorter: which shelf, or which kind of product. What would you ask?
+Now a question with no answer in this book. The agent gives the list of names when there are eight names at most. With more names, it asks its question with no list. A depot has two thousand products. What must an agent say then? "Which product?" with no list helps nobody, and a list of two thousand names helps less. My own answer is that the agent must first ask a question that makes the list shorter: which shelf, or which category of product. What would you ask?
 
-The next chapter follows this practice through one day: a folder, from its first file to its first conversation.
+The next chapter follows this practice through one day: a folder, from its first file to its last stage.

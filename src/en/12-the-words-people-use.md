@@ -28,7 +28,7 @@ The AI industry is made of the companies and laboratories that build AI models a
 
 **The program reads a question by rules that a person can list: it reads whole words only, it guesses nothing, and it prints every word that it did not read.**
 
-Here are the six rules, with an example of each at the market.
+Before the rules, the program recognises two ways of asking. The words "what is", before a name, ask what a thing is. The words "tell me about", before a name, ask for every fact about that name. For every other question, here are the six rules, with an example of each at the market.
 
 | The rule | An example |
 |---|---|

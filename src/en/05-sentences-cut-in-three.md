@@ -65,7 +65,7 @@ A fact is one line under the word `facts`. Take this one: `fatouma | runs | the 
 
 The subject and the object are names, written as the people of the organisation say them. The relation is one of their words too. When it has several words, they are joined by hyphens: `is-part-of`, `opens-at`.
 
-The object is sometimes a name, and sometimes a value: `4000 francs a length`, which is the price of a length of cloth, or `7 in the morning`. The program does not distinguish them: it keeps what was written.
+The object is sometimes a name, and sometimes a value: `4000 francs a length`, which is the price of a length of cloth, or `7 in the morning`. The program does not distinguish them: it keeps what was written. So when it counts the names of a folder, it counts the values too.
 
 Now I ask a question that two facts answer.
 

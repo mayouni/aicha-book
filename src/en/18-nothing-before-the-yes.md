@@ -12,7 +12,7 @@ status: draft
 research: research/ch18.md
 ---
 
-A yes is the only thing that makes Aicha, the AI agent of this book, write anything. An act is something that the agent does for the organisation, such as noting a price. In this chapter I follow one act from its first word to the line that it writes. The agent asks for what is missing, says back what it is about to write, and waits. I show the yes, the no, the word that is neither, and the way to take back what was written. I show an act that the organisation's knowledge forbids: its knowledge is the facts that the organisation wrote in its files. And I show a place where an act cannot begin. I end with the question that the yes leaves open: who may say it.
+A yes is the only thing that makes Aicha, the AI agent of this book, write a fact. An act is something that the agent does for the organisation, such as noting a price. In this chapter I follow one act from its first word to the line that it writes. The agent asks for what is missing, says back what it is about to write, and waits. I show the yes, the no, the word that is neither, and the way to take back what was written. I show an act that the organisation's knowledge forbids: its knowledge is the facts that the organisation wrote in its files. And I show a place where an act cannot begin. I end with the question that the yes leaves open: who may say it.
 
 ## What is usually done
 
@@ -358,6 +358,6 @@ The knowledge contains what such a verification needs: the fact `fatouma | runs 
 
 How would you write that rule in the file of the act? Perhaps with one more line, such as `who: runs {stall}`: the person who speaks must run the stall that was named.
 
-Then a second question. Who tells the agent that the person who types is really Fatouma? The program takes the name that it receives when the conversation opens. Proving who is typing is the work of the organisation, and chapter 20 comes back to it.
+Then a second question. Who tells the agent that the person who types is really Fatouma? The program takes the name that it receives when the conversation opens. Proving who is typing is the work of the organisation. Chapter 20 lists a way to know it for certain among the things that are designed.
 
 The next chapter reads the file that declares an agent, and the smaller files that declare each of its acts.

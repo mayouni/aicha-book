@@ -24,7 +24,7 @@ What comes out is still a model of likely words. It is more likely to say what t
 
 ## The principle of this chapter
 
-**The Domain Language Model of an organisation is its own language, written down: its names, its relations, the words that its people use, the sentences that the agent says and the questions that test it; the organisation has it without any training, and the agent refuses a question outside it.**
+**The Domain Language Model of an organisation is its own language, written down: its names, its relations, the words that its people use, the sentences that the agent says and the questions that test it; the organisation has it without training any AI model, and the agent refuses a question outside it.**
 
 Read the three words of the name. The domain is the subject: for the agent of our market, it is the market. The language is what can be asked and said about that subject. And the word model has here one of its everyday senses, as in chapter 1: a description of a thing, as a plan describes a building. It is not an AI model.
 
@@ -52,7 +52,7 @@ The first line, after the sign `>`, is what I typed: the name of the program, `a
 
 The agent refuses, and it gives two numbers: 16 names and 8 relations. A name is a thing, a place or a person that the knowledge speaks of: the bakery, ginger, Fatouma. A relation is the word that links two names in a fact: `runs`, `sells`, `costs`. These two lists are everything that can be spoken about at this market. The question about the weather contains no name and no relation of the lists, so it is outside the language.
 
-The line `step:` says how the answer was found, and here the word is `outside`. The last line, `exit: 1`, is a number for a program that uses Aicha, such as the website of an organisation: 1 means that the agent refused, and 0 that it answered.
+The line `step:` says how the answer was found, and here the word is `outside`. The last line, `exit: 1`, is a number for a program that uses Aicha, such as the website of an organisation: for every command, 0 says that all went well, and for the command `ask`, 1 means that the agent refused.
 
 A person who receives this refusal learns two things: this agent speaks about one small subject, and the subject has sixteen names. The language describes itself in its own refusal.
 
@@ -74,7 +74,7 @@ In words: The agent is asked who runs the spice stall, in capitals and with no q
 
 The answer is the one that the first question of this book received: the same sentence, from the same fact. The lines under `why:` give the reason for the answer, which is that fact, with its file and its line. The word `knowledge` after `step:` means that the answer was found in the facts, and `exit: 0` means that the agent answered.
 
-I use the word "reading" for what the program understood of a question: the name and the relation that it found in it. The program reads a question without its capitals and without its marks of punctuation. So the way in which a question is typed does not change its reading.
+I use the word "reading" for what the program understood of a question: the name and the relation that it found in it. The program reads a question without its capitals and without its marks of punctuation. One mark is an exception: the question mark at the end, which chapter 12 explains. So the way in which a question is typed does not change its reading.
 
 ## Why I call it a model
 
@@ -92,7 +92,7 @@ A language model of the AI industry answers the same two questions in another wa
 
 | | A language model of the AI industry | The folder of an organisation |
 |---|---|---|
-| Does the sentence belong to the language? | It takes every sentence, in every language. Nothing in it marks where its knowledge ends. | A question belongs when the program finds in it a name, a relation, or a word that the owner listed. Every other question is outside. |
+| Does the sentence belong to the language? | It takes every sentence, in every language. Nothing in it marks where its knowledge ends. | A question belongs when the program finds in it a name, a relation, a word that the owner listed, or one word of a name. Every other question is outside. |
 | What does the sentence mean? | It computes the words that are likely to follow. | It finds a fact in the graph. The graph is the form in which the program keeps the facts, and chapter 8 opened it. |
 | What is said in return? | A text, written one word after another. | The fact, said as a sentence, or one of the agent's own sentences. |
 | And when the same question is asked twice? | The text can change. | The reading and the answer are the same. |

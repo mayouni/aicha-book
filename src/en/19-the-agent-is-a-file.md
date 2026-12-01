@@ -46,7 +46,7 @@ Read it line by line. The first line, after the sign `>`, is what I typed: the n
 
 The answer has two halves. "That is something I do not do" is a sentence of the program. And "promises no delivery date" is a line that the owner of the depot wrote. The owner is the person of the organisation who writes the folder. How did the program find this line? It looks in the question for the first word that carries a meaning in each of the owner's lines. Here that word is "promises", and the question says "promise".
 
-The word after `step:` is `not-mine`. It tells a program that uses Aicha that this refusal comes from the file of the agent, and not from a gap in its knowledge. And `exit: 1` means that the agent gave no fact.
+The word after `step:` is `not-mine`. It tells a program that uses Aicha that this refusal comes from the file of the agent, and not from a gap in its knowledge. And `exit: 1` means that the agent gave no answer.
 
 Where is the owner's line? In the file that declares the agent. Its name is `aicha.zpia`: a name that ends with `.zpia` marks a file that declares an agent or an act. Here it is, at the depot.
 
@@ -97,7 +97,7 @@ So an agent that states no limit does not start. And the sentence of `coverage` 
 
 The lines under `refuses` are not a text for a model to follow. They are data: words that a program compares, and that no model interprets. The first run of this chapter showed it: the second half of the answer is the last line of the depot's file.
 
-Here is the same rule in another folder, whose agent answers about Softanza. Softanza is a library, which is a collection of ready-made pieces of program, and chapter 4 presented it.
+Here is the same rule in another folder, whose agent answers about Softanza. Softanza is a set of tools for building software, and chapter 4 presented it. One of these tools is a library: a collection of ready-made pieces of program.
 
 ::: plate The same refusal, in another agent's words
 ```aicha
@@ -231,4 +231,4 @@ The repair belongs to the owner, and it is small: one thing on each line. With "
 
 One question stays open, and it is for you. The check accepts a line that contains two things. Must it refuse such a line? A line with the word "and" does not always contain two refusals. Today the check says nothing, and the rule is in this chapter: one thing on each line.
 
-The next chapter leaves the folder, and looks at what stands around an agent: the computer on which it runs, and four other declarations.
+The next chapter leaves the folder, and looks at what stands around an agent: the computer on which it runs, three other declarations, and the language of the program.

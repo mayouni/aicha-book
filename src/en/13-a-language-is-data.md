@@ -208,7 +208,7 @@ The word after `step:`, the reason and the number after `exit:` are the same as 
 
 **I refused translation.** The agent does not translate a question into English to read it, and it does not translate an answer from English to say it. A French fact is read in French, and said in French. A translated sentence is a new sentence, which nobody in the organisation wrote.
 
-**I refused a manner of speaking that the owner cannot change.** Every refusal and every greeting is a line of a file. An owner who does not like how the agent speaks changes that line.
+**I refused a manner of speaking that the owner cannot change.** In a folder of another language than English, every refusal and every greeting is a line of a file. In an English folder, the greeting is a line of the persona, and the other sentences are in the program. An owner who does not like how the agent speaks changes that line.
 
 **I refused a sentence that lost a place.** A sentence without its `{1}` is refused when the folder is checked, with the key and the place named.
 
@@ -273,7 +273,7 @@ The answer is true. It says yes, "Oui", and it gives the two facts that lead fro
 
 But a reader of French sees a fault immediately. The answer says "de le marché", and French does not allow these two words side by side: "de" and "le" join into one word, "du". The correct sentence is "La boulangerie fait partie du marché".
 
-Why does the program make this fault? Because it says a fact in the order of its three parts, and it adds nothing. The fact is `la boulangerie | fait-partie-de | le marché`, so the sentence is those three parts, one after the other. Joining "de" and "le" is a rule of French grammar, and the program contains no grammar of any language.
+Why does the program make this fault? Because it says a fact in the order of its three parts, and it adds nothing. The fact is `la boulangerie | fait-partie-de | le marché`, so the sentence is those three parts, one after the other. Joining "de" and "le" is a rule of French grammar, and the program contains no grammar that builds a sentence. Its only rules about the forms of words are the reading rules of chapter 12.
 
 Notice that the question itself said "du", and that it was read correctly. In the file `lexicon/says.txt`, the owner wrote this line.
 

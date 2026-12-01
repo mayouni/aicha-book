@@ -182,7 +182,7 @@ exit: 1
 In words: The program compiles a folder whose entries are all accepted. One golden question is answered differently from what its owner wrote, 500 francs where 450 was written, and the run ends with exit code 1.
 :::
 
-This folder is a small shop, and I made it for this demonstration. Its entries are correctly written, and the program says so: "The folder is accepted." The next line counts the graph. A graph is the knowledge seen as points and links: each name is a node, and each fact is an edge between two nodes, as chapter 7 showed.
+This folder is a small shop, and I made it for this demonstration. Its entries are correctly written, and the program says so: "The folder is accepted." The next line counts the graph. A graph is the knowledge seen as points and links: each name is a node, and each fact is an edge between two nodes, as chapter 8 showed.
 
 Then one golden question is marked `[DIFFERENT]`. Its owner wrote that tea costs 450 francs a box, and the folder now answers 500 francs. Someone changed the price of tea in the knowledge. The command shows what that change causes. One question no longer gets the answer that its owner wrote, at line 4 of the file of golden questions, and the two sentences are printed one under the other.
 

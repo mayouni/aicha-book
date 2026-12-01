@@ -47,7 +47,7 @@ A guess is a model working normally. After a question about the price of a stall
 
 So an answer written by a model lacks four things. Each one is a cost for an organisation that is responsible for what its agent says.
 
-**1. A source.** Ask an employee "who told you that?", and the employee opens a file. A sentence written by a model has no file and no line.
+**1. A reference.** Ask an employee "who told you that?", and the employee opens a file. A sentence written by a model has no file and no line.
 
 **2. A limit.** The model has words for every subject, so there is no place where it stops knowing. It writes about the weather and about your organisation's own rule with the same ease.
 
@@ -55,7 +55,7 @@ So an answer written by a model lacks four things. Each one is a cost for an org
 
 **4. A place where the knowledge is kept.** After a year of use, what the organisation knows is spread among documents, instructions, and a model that the organisation rents from another company. Nobody can read it as a whole, or correct one sentence of it.
 
-Aicha gives the four. You saw the source in chapter 1: a fact, its file, its line. This chapter shows the limit, and the same answer twice. Chapter 3 shows the place: one folder.
+Aicha gives the four. You saw the reference in chapter 1: under each answer, a fact with its file and its line. This chapter shows the limit, and the same answer twice. Chapter 3 shows the place: one folder.
 
 ## The word the agent did not read
 
@@ -123,9 +123,9 @@ exit: 1
 In words: The agent is asked to change the price of ginger. It answers that this is something it does not do, in the words its owner wrote.
 :::
 
-The second half of the sentence is the owner's own line, word for word. Chapter 19 presents the file where the owner writes those lines.
+The second half of the sentence is the owner's own line, word for word. Chapter 3 opens the file where the owner writes those lines, and chapter 19 comes back to it.
 
-You have now seen four refusals: one in chapter 1, about the weather, and three in this chapter. Here they are together.
+Chapter 1 showed two refusals, about the weather and about the price of ginger. This chapter showed three. Together they are of four sorts, and here they are.
 
 | The situation | The word after `step:` | What you do next |
 |---|---|---|
@@ -187,16 +187,16 @@ In words: The agent of the depot is asked who looks after the paint shelf. It kn
 
 The fact is in the file, and the program did not find it. A large model would understand "looks after" as "keeps" without being told. The program says honestly that it failed, and it is still a failure.
 
-How often does this happen? The depot's folder contains fourteen questions of this sort, asked in a person's own words. Alone, the program understood {{n:court.floor.right}} of them.
+How often does this happen? The depot's folder contains fourteen test sentences, written in a person's own words. Twelve of them ask or say something, and two mean nothing for the depot. Alone, the program is right about {{n:court.floor.right}} of the fourteen: the two that mean nothing.
 
 There are two ways to repair it, and the book gives one part to each.
 
-1. The owner writes the words that people use, one line for each, in a file called the lexicon. Part III explains it.
-2. A small AI model is asked to say what the question means. Before that, a test measures the model on those fourteen questions. Part IV explains it. With that model, all fourteen are understood.
+1. The owner writes the words that people use, one line for each, in a file called the lexicon. Chapters 9 and 12 explain it.
+2. A small AI model is asked to say what the question means. Before that, a test measures the model on those fourteen sentences. Part IV explains it. With that model, all fourteen are read right.
 
 A large model also has a pleasant tone. It encourages, and it can say the same thing in another way. Aicha says the fact.
 
-And here is where Aicha does more, on the four points of this chapter. Every answer has a source. Every refusal says which limit was met. The same question always gets the same answer. And the knowledge is kept in one place, which the organisation owns and can read.
+And here is where Aicha does more, on the four points of this chapter. Every answer has a reference. Every refusal says which limit was met. The same question always gets the same answer. And the knowledge is kept in one place, which the organisation owns and can read.
 
 ## What is built, what is designed
 
@@ -273,7 +273,7 @@ One last exercise, without looking back. Name the four things that an answer wri
 
 | What the model's answer lacks | Where Aicha gives it |
 |---|---|
-| A source | The line under `why:`, with its file and its line |
+| A reference | The line under `why:`, with its file and its line |
 | A limit | The refusal about the weather, which counts sixteen names and eight relations |
 | The same answer twice | Any example, typed again |
 | A place where the knowledge is kept | The file that is named under `why:` |

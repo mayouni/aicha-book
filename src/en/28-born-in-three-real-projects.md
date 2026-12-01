@@ -24,7 +24,7 @@ What does a demonstration leave out? The person who is responsible. In an organi
 
 ## The principle of this chapter
 
-**Each rule of this agent comes from a real project that needed it: the agent runs on the organisation's own computer because the link of a robot can be cut, it writes nothing before a yes because a visit recorded by mistake puts a false line in a report, and it names the source of every answer because a person signs it.**
+**Each rule of this agent comes from a real project that needed it: the agent runs on the organisation's own computer because the link of a robot can be cut, it writes nothing before a yes because a visit recorded by mistake puts a false line in a report, and it prints the fact and its line under every answer because a person signs it.**
 
 The three projects are of three kinds: a machine in a difficult place, a person on the road, and an organisation. I take them in that order, because the first one shows the idea of this book in its simplest form. When every link is cut, a machine still has what a person wrote down for it.
 
@@ -63,7 +63,7 @@ In this project, a mission is a text in a closed language of five verbs. The pro
 
 Read the first line. It begins with `DEFINE`, and then comes one of the five verbs: `GOTO`. The word `to_gate` is the name that the author gives to this step. Between brackets comes what the step needs: a place, and the place is a name, `gate_2`. After `RATIONALE` comes the reason for the step, as a sentence. The four lines that follow define four other steps, each with one of the four other verbs: `INSPECT`, `FOLLOW`, `STOP` and `RETURN`. The last lines define the mission itself, as the five steps in their order.
 
-The project also has a court: a program of the IRIS project that judges the text of a mission, before the robot acts. It is another program than the one of this book, and the idea is the same as in chapter 27: a plan is judged before anything is done. Here is what it answered to four texts that are not in the language.
+The project also has a court: a program of the IRIS project that judges the text of a mission, before the robot acts. It is a third use of the word court in this book, after the command of Aicha in chapter 16 and the part of the Softanza library in chapter 27. This court is another program than the two others, and the idea is the same as in chapter 27: a plan is judged before anything is done. Here is what it answered to four texts that are not in the language.
 
 ```file site/recorded/iris-court.txt
 ```
@@ -79,8 +79,8 @@ Each of the four refusals resembles a rule of this book.
 | What the court refused | Its reason | The same rule in this book |
 |---|---|---|
 | A command of speed | The language has five verbs and the word `MISSION`, and no other kind. | Chapter 11: the words of a domain are a closed list. |
-| A position in numbers, where a place was asked | A place is a name. | Chapter 5: each thing that an organisation knows has a name. |
-| A step with no reason | Every step gives its reason. | Chapter 8: the reason is printed under every answer. |
+| A position in numbers, where a place was asked | A place is a name. | Chapter 5: a fact speaks about names. |
+| A step with no reason | Every step gives its reason. | Chapter 1: every answer gives its fact and its line. |
 | An ordinary sentence | The language has no free sentence. | Chapter 15: an AI model cannot give a free sentence in the place of an answer. |
 
 ## Marbooha: a day in one conversation
@@ -94,7 +94,7 @@ A day in three screens of the application. They come from its own demonstration,
 
 Read the three screens from left to right. On the first, a bar says "Ask Aicha": the representative types a sentence there, or presses the microphone and speaks. The second screen is the map of the round that is planned for the day, with its four stops in order. On the third, the day is closed in a conversation. In this demonstration, one visit was made. The assistant computed the figures of the day from it, and it asks only for what it cannot know: the kilometres. The letters DT are a currency, the dinar.
 
-The road gave this project three constraints, and each one gave a rule to Aicha.
+The road gave this project three constraints, and each one gave a rule to the program of this book.
 
 | On the road | The rule that it gave |
 |---|---|
@@ -204,7 +204,7 @@ DIKO asked for three more things, and this book answers each one.
 
 | A rule of the agent | The project that asked for it |
 |---|---|
-| Every answer names its source. | DIKO: the person who signs opens the document and the rule. |
+| Every answer gives its fact and its line. | DIKO: the person who signs opens the document and the rule. |
 | What the agent does not do is written, and shown. | DIKO: an organisation accepts an assistant when it knows its limits. |
 | Nothing is written before the yes. | Marbooha: a visit recorded by mistake puts a false line in a report. DIKO: a person decides. |
 | The organisation's own words are a file. | Marbooha: the words of the trade and the names of customers. DIKO: the vocabulary of the organisation. |
@@ -213,7 +213,7 @@ DIKO asked for three more things, and this book answers each one.
 | A refusal has a name. | IRIS: a court between a plan and a motor. |
 | A voice or a screen is finished when a person has tried it. | Marbooha: each defect of the voice was found by a person's use. |
 
-The sections above gave no example for two rows of this table. The words of an organisation as a file are the subject of chapter 12. And chapter 15 showed the small AI model that comes last: it says which known relation or act a sentence means, and it writes no answer.
+The sections above gave no example for two rows of this table. The words of an organisation as a file are the subject of chapter 9. And chapter 15 showed the small AI model that comes last: it says which known relation or act a sentence means, and it writes no answer.
 
 ## What I chose not to do
 
@@ -223,7 +223,7 @@ The sections above gave no example for two rows of this table. The words of an o
 
 ## The tests behind this chapter
 
-Each rule of the table has its tests in the chapter that showed it: the reason under an answer in chapter 8, the words of an organisation in chapter 12, the model that only names in chapters 15 and 16, the yes in chapter 18, and the owner's list in chapter 19.
+Each rule of the table has its tests in the chapter that showed it: the fact under an answer in chapter 5, the words of an organisation in chapter 9, the model that only names in chapters 15 and 16, the yes in chapter 18, and the owner's list in chapter 19.
 
 The three projects have tests of their own, and here is exactly what was tried.
 
