@@ -1,7 +1,7 @@
 {
   "run": {
     "date": "1 December 2026",
-    "stamp": "2026-12-01 01:56 UTC+01:00",
+    "stamp": "2026-12-01 02:53 UTC+01:00",
     "aicha": {
       "commit": "f5497794258429b0d439a7c94babe6a17d904e4f",
       "short": "f549779"
@@ -1013,14 +1013,14 @@
     "en/29-an-agent-part-by-part": {
       "blocks": [
         {
-          "hash": "03b796e7ad13",
-          "command": "aicha graph site/hero",
+          "hash": "97597022d82d",
+          "command": "aicha data site/hero \"What does a refund need?\"",
           "verdict": "kept",
           "exit": 0
         },
         {
-          "hash": "97597022d82d",
-          "command": "aicha data site/hero \"What does a refund need?\"",
+          "hash": "03b796e7ad13",
+          "command": "aicha graph site/hero",
           "verdict": "kept",
           "exit": 0
         },
@@ -1034,7 +1034,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "1 December 2026",
-      "stamp": "2026-12-01 00:35 UTC+01:00"
+      "stamp": "2026-12-01 02:39 UTC+01:00"
     },
     "en/30-the-research-dated": {
       "blocks": [
