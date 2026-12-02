@@ -176,6 +176,28 @@ The agent answers on the screen, as it always does. The last line is new: the wo
 
 What is said is what is printed, with one difference. On the screen, an answer has its reason under it: the fact, the file and the line. Read aloud, the name of a file helps nobody. So the voice says the sentence, and it leaves the number of the line on the screen, where the person who wants it can look.
 
+The rule goes further when the agent asks a question. A page draws the names that the agent accepts as buttons, as chapter 24 showed, and a person who only hears cannot see a button. So the line of data holds a third sentence, under the label `spoken`, which is made for the ear: it says the choices when they are four at most, it ends a summary with the question of the yes, and it leaves out what stands between brackets.
+
+::: plate The sentence for the ear, beside the sentence for a screen
+```aicha
+> aicha turns samples/market as Fatouma
+> note a price
+{"who":"Kadi","step":"dialogue",…"short":"Which product?","spoken":"Which product? Ginger, dried pepper or indigo cloth.",…}
+> ginger
+…
+> the spice stall
+…
+> 350 francs a kilo
+{"who":"Kadi","step":"confirm",…"spoken":"I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it? Yes, or no?",…}
+> no
+…
+exit: 0
+```
+In words: The person asks the market's agent to note a price. For the first question, the sentence for a screen is the question alone, and the sentence for the ear names the three products. For the summary, the sentence for the ear asks for the yes, with no brackets.
+:::
+
+The command `say` says this sentence. The agent's page says it too, after a line that the person spoke, and it is silent after a line that the person typed or touched.
+
 A person judges a voice in one second, and no figure of this book replaces that second.
 
 ## A page of its own
@@ -212,6 +234,8 @@ This page is the one that chapter 20 examined with Zayn, the tool that compares 
 
 A guard is a small program that tests Aicha. One guard tests the ear on a computer with no speech model. It tries a recording that does not exist, a file that is not a sound file, and a sound file in a form that the ear cannot read. Each time, the agent must say which form it reads. A second guard uses the real speech model and the real recordings. The eye has a guard of the same kind.
 
+A third guard compares the sentence for the ear of each turn of a conversation, letter by letter, and verifies that the page stops its voice at a touch or a key.
+
 The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are five of them, each in its own broken copy.
 
 1. In the first copy, a file that is not a sound file is accepted.
@@ -245,7 +269,7 @@ And here is where Aicha does more.
 
 The agent hears, reads a picture, speaks, and gives a page, on the computer of the organisation. Each of these four ways goes through every step of the earlier chapters.
 
-Programs verified what programs can verify: a recording becomes the right sentence, a picture of a note becomes the right sentence, a sentence becomes a sound file, and Zayn accepts the declaration of the page. Whether a person is understood, and whether the voice is pleasant to hear, only a person can say. That judgement belongs to the people of each organisation.
+Programs verified what programs can verify: a recording becomes the right sentence, a picture of a note becomes the right sentence, a sentence becomes a sound file, each turn has its sentence for the ear, and Zayn accepts the declaration of the page. Whether a person is understood, and whether the voice is pleasant to hear, only a person can say. That judgement belongs to the people of each organisation.
 
 Two things are designed, which means that their plan is written and that they are not built. The first is the words of the page in the language of the folder: today the buttons and the titles of the page are in English, even for a folder in French. The second is a voice that is chosen and judged by the people who will hear it.
 

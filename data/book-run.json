@@ -1,10 +1,10 @@
 {
   "run": {
     "date": "2 December 2026",
-    "stamp": "2026-12-02 05:16 UTC+01:00",
+    "stamp": "2026-12-02 08:27 UTC+01:00",
     "aicha": {
-      "commit": "b333864bb78d7d316db73210e5810a60cf587826",
-      "short": "b333864"
+      "commit": "910f2490fb39a26d9cb51030d66796c62034aaa9",
+      "short": "910f249"
     },
     "haro": {
       "sha256": "7705d92f04d8a149"
@@ -23,7 +23,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/01-what-programmatic-intelligence-is": {
       "blocks": [
@@ -67,7 +67,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -123,7 +123,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -161,7 +161,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/04-aicha-and-softanza-around-it": {
       "blocks": [
@@ -181,7 +181,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/05-sentences-cut-in-three": {
       "blocks": [
@@ -219,7 +219,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/06-three-laws-on-relations": {
       "blocks": [
@@ -263,7 +263,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/07-the-knowledge-compiles": {
       "blocks": [
@@ -295,7 +295,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/08-the-graph-answers": {
       "blocks": [
@@ -321,7 +321,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/09-a-semantic-layer": {
       "blocks": [
@@ -353,7 +353,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/10-texts-quoted-whole": {
       "blocks": [
@@ -379,7 +379,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/11-a-language-of-the-domain": {
       "blocks": [
@@ -417,7 +417,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/12-the-words-people-use": {
       "blocks": [
@@ -479,7 +479,7 @@
       "runnable": 9,
       "kept": 9,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/13-a-language-is-data": {
       "blocks": [
@@ -517,7 +517,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/14-algorithms-before-models": {
       "blocks": [
@@ -543,7 +543,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/15-the-model-comes-last": {
       "blocks": [
@@ -587,7 +587,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/16-the-court-of-a-folder": {
       "blocks": [
@@ -601,7 +601,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/17-routing-among-folders": {
       "blocks": [
@@ -639,7 +639,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/18-nothing-before-the-yes": {
       "blocks": [
@@ -695,7 +695,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/19-the-agent-is-a-file": {
       "blocks": [
@@ -733,14 +733,14 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/20-the-declared-stack": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/21-sovereignty-in-six-megabytes": {
       "blocks": [
@@ -760,7 +760,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/22-wise-coding": {
       "blocks": [
@@ -780,7 +780,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/23-designing-an-agent-in-a-day": {
       "blocks": [
@@ -836,7 +836,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/24-the-conversation-is-the-interface": {
       "blocks": [
@@ -862,7 +862,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/25-hearing-speaking-serving": {
       "blocks": [
@@ -889,12 +889,18 @@
           "command": "aicha read samples/market guards/pictures/note-fr.png",
           "verdict": "kept",
           "exit": 2
+        },
+        {
+          "hash": "acb75d8f7ad6",
+          "command": "aicha turns samples/market as Fatouma",
+          "verdict": "kept",
+          "exit": 0
         }
       ],
-      "runnable": 4,
-      "kept": 4,
+      "runnable": 5,
+      "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/26-coding-with-aicha": {
       "blocks": [
@@ -932,7 +938,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/27-aicha-inside-your-product": {
       "blocks": [
@@ -970,7 +976,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/28-from-one-agent-to-a-fleet": {
       "blocks": [
@@ -1002,7 +1008,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/29-born-in-three-real-projects": {
       "blocks": [
@@ -1034,7 +1040,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/30-an-agent-part-by-part": {
       "blocks": [
@@ -1060,7 +1066,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/31-the-research-dated": {
       "blocks": [
@@ -1074,7 +1080,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/32-guards-and-deliberate-faults": {
       "blocks": [
@@ -1088,7 +1094,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/33-the-campaign-in-four-languages": {
       "blocks": [
@@ -1144,7 +1150,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/34-what-the-measures-say": {
       "blocks": [
@@ -1158,14 +1164,14 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/a1-the-folder-contract": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/a2-the-steps-and-the-refusals": {
       "blocks": [
@@ -1185,7 +1191,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/a3-the-commands": {
       "blocks": [
@@ -1205,14 +1211,14 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     },
     "en/a4-glossary": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 05:05 UTC+01:00"
+      "stamp": "2026-12-02 08:27 UTC+01:00"
     }
   }
 }
