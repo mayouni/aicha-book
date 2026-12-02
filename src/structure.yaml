@@ -96,7 +96,7 @@ parts:
       - [25, "Hearing, reading, speaking, serving"]
   - number: 7
     title: Programming with Aicha
-    says: "A programmer works with a coding model, an AI model that writes code, and with Aicha: the programmer decides, the model writes, and Aicha keeps the project's decisions, its plan and its golden questions (each question written with the answer it must get), shows what a change affects before the change is made, and checks the work of any coding model; in a team, Takamba keeps the record of the work."
+    says: "The agent of the earlier parts also helps to build software: a programmer works with a coding model, an AI model that writes code, and decides, while Aicha keeps the project's decisions and plan, shows what a change affects before it is made, and checks the model's work against the project's golden questions, each written with the answer it must get; in a team, a record kept in files passes the work from one person or model to the next."
     chapters:
       - [26, "The programmer, the model and Aicha"]
       - [27, "Aicha's checks for any coding model"]

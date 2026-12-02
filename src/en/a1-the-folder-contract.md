@@ -22,7 +22,7 @@ The folder of an agent can contain twelve things, and this book calls each of th
 | `models/` | The AI models that the folder admits, and the result of their test | The owner, and the test | 15, 16 and 25 |
 | `charter.pset` | What the agent must never become, in the owner's words | The owner | 3 |
 | `memory/` | What the agent was told: one fact for each yes | The agent | 18 |
-| `transcripts/` | The record of every exchange, one file for each day | The agent | 21 and 28 |
+| `transcripts/` | The record of every exchange, one file for each day | The agent | 21 and 32 |
 
 The owner is the person of the organisation who writes the folder and who is responsible for the agent. A name that ends with the sign `/` is a folder inside the folder.
 

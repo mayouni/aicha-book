@@ -4,7 +4,7 @@ part: 0
 number: 0
 title: An AI agent you can check
 subject: AI
-says: "This book shows how an organisation builds an AI agent that it can check and be responsible for, because every answer shows where it comes from; its introduction explains the words, shows one example, says whom the book is for and gives the map of the nine parts."
+says: "This book shows how an organisation builds an AI agent that it can check and be responsible for, because every answer shows where it comes from; its introduction explains the words, shows one example, says whom the book is for and gives the map of the ten parts."
 status: draft
 ---
 

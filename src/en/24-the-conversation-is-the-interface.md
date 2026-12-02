@@ -179,7 +179,7 @@ Look at the screen on the right. Under the question "What is its price?" the pag
 
 The screen on the left is Marbooha's, and it does the same thing in its own way: a card, and three buttons. The rule is the one that the program of this book took from that application, and its place is the same: before anything is written.
 
-The program's page draws what the line names: buttons, a field, a card. A slider needs a lowest and a highest value, which the line does not carry. A chart and a map are made of an application's own figures, and they belong to the application that uses the agent, as chapter 31 shows for a product that has its own screens.
+The program's page draws what the line names: buttons, a field, a card. A slider needs a lowest and a highest value, which the line does not carry. A chart and a map are made of an application's own figures, and they belong to the application that uses the agent, as chapter 31 says for a product that has its own screens.
 
 ## What I chose not to do
 

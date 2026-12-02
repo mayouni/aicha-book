@@ -8,7 +8,7 @@ stage:
   built: "the three laws, transitive, symmetric and unique; an answer computed with a law is shown with the facts that were followed; two values for a unique relation are refused, with both lines; every example of this chapter"
   designed: "another law: the unique law seen from the other end of a fact, to say that a stall has one keeper"
   next: "the laws that a working organisation asks for, found in the refusals that it receives"
-says: "A relation can have a law, and this chapter shows three: transitive, where a part of a part is a part of the whole; symmetric, where what is true in one direction is true in the other; or unique, where a thing has the relation one time only; the program applies a law by following the facts one after another, and every answer shows the facts that it followed."
+says: "A law is a rule on one relation, and this chapter shows three, transitive (a part of a part is a part of the whole), symmetric (what is true one way is true the other way) and unique (one value only), each applied by following the facts one after another, so that every answer shows the facts that it followed."
 status: draft
 research: research/ch6.md
 ---

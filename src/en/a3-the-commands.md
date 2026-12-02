@@ -18,10 +18,12 @@ In the table, a word between the signs `<` and `>` is replaced by yours: for `<f
 | `aicha graph <folder>` | It prints the relations of the graph, each with the count of its facts and its law. | 6 |
 | `aicha graph <folder> "<name>"` | It prints one name of the graph, with the facts that begin with it and the facts that end with it. | 8 |
 | `aicha ask <folder> "<question>"` | It answers one question, with the facts under the answer and the step. | 1 |
-| `aicha data <folder> "<question>"` | It answers one question as one line of data, for a program. | 27 |
+| `aicha data <folder> "<question>"` | It answers one question as one line of data, for a program. | 31 |
 | `aicha talk <folder> [as <name>]` | It opens a conversation, in which acts can be done. The words `as` and a name say who is speaking. | 18 |
 | `aicha turns <folder> [as <name>]` | It opens the same conversation, and it prints each answer as the line of data that a page receives. | 24 |
 | `aicha goldens <folder>` | It asks every golden question, and it compares each answer letter by letter. | 7 |
+| `aicha reaches <folder> <changed copy>` | It compares a folder with a changed copy of it, and it shows every golden question and every known answer that the change affects, before the change is made. | 29 |
+| `aicha serve-tools <folder>` | It offers the commands check, compile, goldens, ask and reaches to a coding model, as tools that the model calls. | 27 |
 | `aicha court <folder>` | It tests the small AI model of the folder on the test sentences of the folder, and it writes the result. | 16 |
 | `aicha among <folder of folders> "<question>"` | It sends one question to the folder that knows the most names and relations of it. | 17 |
 | `aicha heads <folder of folders>` | It counts the golden questions that the head sends to the right folder. | 17 |
