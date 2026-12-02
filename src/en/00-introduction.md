@@ -80,15 +80,15 @@ The book has three kinds of readers, and each has a way through it.
 
 | If you are | You want to know | Start with |
 |---|---|---|
-| The person who decides | Whether your organisation can be responsible for an AI agent, and what adopting one asks of it | This introduction, Part I, then Part VII |
-| The person who designs a product | Where the agent sits in your product, and what it may do there | Part I, Part V, then chapters 27 and 28 |
+| The person who decides | Whether your organisation can be responsible for an AI agent, and what adopting one asks of it | This introduction, Part I, then Part VIII |
+| The person who designs a product | Where the agent sits in your product, and what it may do there | Part I, Part V, then chapters 31 and 32 |
 | The person who writes the software | How an agent is built, and how it changes your working day | Every part, in order, with the program running beside the book |
 
 There is a fourth reader: an AI agent. More and more, programs read books to learn from them. This book is written so that an agent reads it as easily as a person does. Every claim is a full sentence, and every example was run.
 
 ## The map
 
-The book has nine parts. Read their nine lines one after the other, and you have read the book once.
+The book has ten parts. Read their ten lines one after the other, and you have read the book once.
 
 | Part | What it gives you |
 |---|---|
@@ -98,11 +98,12 @@ The book has nine parts. Read their nine lines one after the other, and you have
 | IV · The Engines | What computes an answer: exact methods first, a small AI model last. |
 | V · The Governance | Why the agent does nothing before a person says yes. |
 | VI · The Craft | How an agent is built in a day, and how people speak to it. |
-| VII · The Adoption | How to adopt it: on the day you build your software, and on the day your product runs. |
-| VIII · The Comparison | Where Aicha stands beside the AI agents that most companies build today. |
-| IX · The Evidence | What was run and measured, each with its date. |
+| VII · Programming with Aicha | How a programmer works with a coding model and with Aicha, which keeps the project and checks the work. |
+| VIII · The Adoption | How to put the agent inside your product, with one agent or with several. |
+| IX · The Comparison | Where Aicha stands beside the AI agents that most companies build today. |
+| X · The Evidence | What was run and measured, each with its date. |
 
-Parts II to VI build the agent, one piece at a time. Parts VII to IX are for the day you decide to adopt it: how to do it, how it compares with other agents, and what evidence there is.
+Parts II to VI build the agent, one piece at a time. Part VII is for the programmer who builds software with a coding model and with Aicha. Parts VIII to X are for the day you decide to adopt it: how to do it, how it compares with other agents, and what evidence there is.
 
 ## How to read it
 

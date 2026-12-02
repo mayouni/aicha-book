@@ -145,7 +145,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 3. In the third copy, a walk takes an edge that reaches a node where it should take an edge that leaves it.
 4. In the fourth copy, an AI model is accepted for the sentences that it reads better, and the sentences that it reads worse are not counted.
 
-A guard noticed each one. Chapter 32 presents the deliberate faults, and it prints three of them.
+A guard noticed each one. Chapter 36 presents the deliberate faults, and it prints three of them.
 
 ## Where the usual way is better
 

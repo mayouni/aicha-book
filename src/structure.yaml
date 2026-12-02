@@ -20,7 +20,7 @@ series: Fourth of the AYOUNI books
 cover_ground: white
 cover_subtitle_width: 560
 
-# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 15, 18, 26 and 27).
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 15, 18, 27 and 31).
 back_blurb:
   - "An enterprise that puts AI to work is asked to hand what it knows to a large AI model. The model writes the likeliest answer, and the answer has no line to point to."
   - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** An organisation writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
@@ -39,7 +39,7 @@ back_url: "https://mayouni.github.io/ayouni/books/aicha/en/"
 spine: [1, 5, 11, 15, 18, 21]
 
 # The plan (PLAN-06, on the author's reading of the contents, 30 November 2026): an introduction that sets the scene, then
-# nine parts. A part's title names what the part gives, and `says` is the one sentence that says what the part says; a
+# ten parts (the tenth, Programming with Aicha, on 2026-12-02, AICHA-BOOKPART-01). A part's title names what the part gives, and `says` is the one sentence that says what the part says; a
 # chapter's sentence is its principle, read by the build. The contents print both, so that the contents alone give a first
 # reading of the whole book (the writing framework's commitment C13).
 introduction: [0, An AI agent you can check]
@@ -95,26 +95,34 @@ parts:
       - [24, The conversation is the interface]
       - [25, "Hearing, reading, speaking, serving"]
   - number: 7
-    title: The Adoption
-    says: "An organisation adopts Aicha at two moments, on the day when its programmers build a product and on the day when that product runs, with one agent or with several; three real projects, a robotics company, an application for sales representatives and a non-governmental organisation, show where the rules of Aicha come from."
+    title: Programming with Aicha
+    says: "A programmer works with a coding model, an AI model that writes code, and with Aicha: the programmer decides, the model writes, and Aicha keeps the project's decisions, its plan and its golden questions (each question written with the answer it must get), shows what a change affects before the change is made, and checks the work of any coding model; in a team, Takamba keeps the record of the work."
     chapters:
-      - [26, Coding with Aicha]
-      - [27, Aicha inside your product]
-      - [28, From one agent to a fleet]
-      - [29, Three real projects]
+      - [26, "The programmer, the model and Aicha"]
+      - [27, "Aicha's checks for any coding model"]
+      - [28, "A project's decisions in a folder"]
+      - [29, What a change affects]
+      - [30, "In a team, with Takamba"]
   - number: 8
+    title: The Adoption
+    says: "An organisation adopts Aicha inside the products it runs, with one agent or with several; three real projects, a robotics company, an application for sales representatives and a non-governmental organisation, show where the rules of Aicha come from."
+    chapters:
+      - [31, Aicha inside your product]
+      - [32, From one agent to a fleet]
+      - [33, Three real projects]
+  - number: 9
     title: The Comparison
     says: "Most AI agents are built from one known list of parts; Aicha gives its own answer to each of them, and the research behind those answers is dated in Softanza's public code."
     chapters:
-      - [30, "An agent, part by part"]
-      - [31, "The research, dated"]
-  - number: 9
+      - [34, "An agent, part by part"]
+      - [35, "The research, dated"]
+  - number: 10
     title: The Evidence
     says: "The claims of this book rest on printed runs of the program, on guards that must notice a deliberate fault, on a campaign of trials with four new folders, and on measures that carry their date; each figure is printed with its method and its limit, and a reader can repeat some of the runs on their own computer."
     chapters:
-      - [32, Guards and deliberate faults]
-      - [33, The campaign in four languages]
-      - [34, What the measures say]
+      - [36, Guards and deliberate faults]
+      - [37, The campaign in four languages]
+      - [38, What the measures say]
 
 appendices:
   - [A, The folder contract]

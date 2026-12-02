@@ -1,7 +1,7 @@
 ---
 id: born-in-three-real-projects
-part: 7
-number: 29
+part: 8
+number: 33
 title: Three real projects
 subject: projects
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "for IRIS, the rulebook and the court on a second small computer beside the robot's own; for DIKO, the assistant as an extension of its platform"
   next: "a small computer on a robot that runs the rulebook and the court with the link cut; the people of an organisation asking the assistant inside their own screens"
 status: draft
-research: research/ch29.md
+research: research/ch33.md
 ---
 
 The rules of Aicha, the AI agent of this book, come from three real projects. Each rule of the earlier chapters was first a need of an organisation that could name the person who suffers when the rule fails. The first project is a robot that can lose its radio link. The second is an application for sales representatives, who drive all day. The third is an organisation that must account for every act. In this chapter I name the three. I show what each one asked, with its own diagrams and screens. And for each, I run the program on the rule that it gave to Aicha.
@@ -63,7 +63,7 @@ In this project, a mission is a text in a closed language of five verbs. The pro
 
 Read the first line. It begins with `DEFINE`, and then comes one of the five verbs: `GOTO`. The word `to_gate` is the name that the author gives to this step. Between brackets comes what the step needs: a place, and the place is a name, `gate_2`. After `RATIONALE` comes the reason for the step, as a sentence. The four lines that follow define four other steps, each with one of the four other verbs: `INSPECT`, `FOLLOW`, `STOP` and `RETURN`. The last lines define the mission itself, as the five steps in their order.
 
-The project also has a court: a program of the IRIS project that judges the text of a mission, before the robot acts. It is a third use of the word court in this book, after the command of Aicha in chapter 16 and the part of the Softanza library in chapter 28. This court is another program than the two others, and the idea is the same as in chapter 28: a plan is judged before anything is done. Here is what it answered to four texts that are not in the language.
+The project also has a court: a program of the IRIS project that judges the text of a mission, before the robot acts. It is a third use of the word court in this book, after the command of Aicha in chapter 16 and the part of the Softanza library in chapter 32. This court is another program than the two others, and the idea is the same as in chapter 32: a plan is judged before anything is done. Here is what it answered to four texts that are not in the language.
 
 ```file site/recorded/iris-court.txt
 ```
@@ -198,7 +198,7 @@ DIKO asked for three more things, and this book answers each one.
 |---|---|
 | The organisation's own team maintains the knowledge. | Part II: the knowledge is text that its people read and correct. |
 | The documents stay in the organisation, because they contain names, salaries and bank accounts. | Chapter 21: the agent runs on a computer of the organisation. |
-| The organisation decides to switch the assistant on, and the platform keeps working when the assistant is switched off. | Chapter 27: the product and the agent are two separate things. |
+| The organisation decides to switch the assistant on, and the platform keeps working when the assistant is switched off. | Chapter 31: the product and the agent are two separate things. |
 
 ## What the three projects taught
 

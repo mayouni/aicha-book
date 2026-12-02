@@ -292,4 +292,4 @@ Here is mine. A speech model for French already knows the words of French. "Boul
 
 Now write the list for the organisation that you chose in chapter 23, and keep it under 82 bytes, which is about 82 letters. One question will help you to choose: which of your names would a stranger write wrongly after hearing them once?
 
-The next part is about adoption: how Aicha is used on the day you build, and on the day your product runs.
+The next part is about programming with Aicha: how a programmer works with a coding model, an AI model that writes code, and how Aicha keeps the project and checks the work.

@@ -27,7 +27,7 @@ put AI into an enterprise or a critical system and answer for it.
 ## The plan of the book (PLAN-06; the framework's C13, checked by the build)
 
 - The book opens on an **introduction that sets the scene** (`src/en/00-introduction.md`, number 0), before Part I. The preface is the author's, and is written last.
-- **Nine parts, each named for what it gives**: The Idea, The Knowledge, The Language, The Engines, The Governance, The Craft, The Adoption, The Comparison, The Evidence. The first chapter of a part is the thing its title names. No part is named for what is wrong.
+- **Ten parts, each named for what it gives**: The Idea, The Knowledge, The Language, The Engines, The Governance, The Craft, Programming with Aicha (since 2026-12-02, PART-07), The Adoption, The Comparison, The Evidence. The first chapter of a part is the thing its title names. No part is named for what is wrong.
 - **Every part has one sentence that says what it says** (`says`, in `src/structure.yaml`), and every chapter has one: its principle. The contents print both, and the build fails on a part or a page with none. Read in a row, they are the book's argument: when a chapter's principle changes, read the contents again.
 - After a change of a title, a part or the order: a contents reading by a fresh reader, with the framework's `briefs/contents-reader.md`.
 

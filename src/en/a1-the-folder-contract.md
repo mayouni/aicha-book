@@ -237,4 +237,4 @@ Two entries belong to the agent, and the owner does not write them.
 
 The entry `memory/` contains one file, `told.zknw`. The agent writes one fact in it for each yes that a person gave, with the name of that person and the hour. Chapter 18 showed it.
 
-The entry `transcripts/` contains one file for each day. The agent adds every exchange to it: the hour, the question, the answer, and the facts under the answer. Chapter 28 printed the lines of such a file.
+The entry `transcripts/` contains one file for each day. The agent adds every exchange to it: the hour, the question, the answer, and the facts under the answer. Chapter 32 printed the lines of such a file.

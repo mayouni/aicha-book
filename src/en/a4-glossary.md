@@ -19,10 +19,10 @@ This glossary gives the words of the book in alphabetical order, each in one or 
 | **check** | The command that examines every entry of a folder, before any question, and that accepts or refuses the folder. | 3 |
 | **command** | A line that a person types in the command window, and that makes the program do one thing. | 1 |
 | **command window** | The window of Windows in which commands are typed. | 1 |
-| **commit** | It has two uses. In chapter 28, to commit is to make a change that stays: a price written, a payment sent. In chapter 31, a commit is one recorded change in a repository. | 28 and 31 |
+| **commit** | It has two uses. In chapter 32, to commit is to make a change that stays: a price written, a payment sent. In chapter 35, a commit is one recorded change in a repository. | 28 and 31 |
 | **compilation** | The work of the command `compile`: it examines the folder, builds the graph, and asks the golden questions. | 7 |
 | **control** | What a person touches on a screen to answer: a button, a list, a field. | 24 |
-| **court** | It has three uses. In Aicha, the command `court` tests a small AI model on the test sentences of a folder, and admits the model or not. In the Softanza library, the court is the part that judges the plan of an agent before anything is done. In the robot's project of chapter 29, the court is the program that judges the text of a mission. | 16, 28 and 29 |
+| **court** | It has three uses. In Aicha, the command `court` tests a small AI model on the test sentences of a folder, and admits the model or not. In the Softanza library, the court is the part that judges the plan of an agent before anything is done. In the robot's project of chapter 33, the court is the program that judges the text of a mission. | 16, 28 and 29 |
 | **data** | An answer given to a program as one line: the step, the sentence, each fact with its place and its source, and the words that were not read. | 27 |
 | **deliberate fault** | A small change that breaks a copy of the program on purpose, to see whether a guard notices. | 32 |
 | **dialogue** | The file that says how an act goes: the words that begin it, its questions, what the agent says back, and what it writes. The skill of the same act is another file, which declares that the act exists. | 18 |

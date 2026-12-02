@@ -32,7 +32,7 @@ In the table, a word between the signs `<` and `>` is replaced by yours: for `<f
 
 ## Four settings of the computer
 
-A command reads four settings of the computer, and nothing else. On Windows, such a setting is called an environment variable: a name and a value that the computer keeps for its programs. A person gives it its value in the settings of Windows, in the window named "Environment Variables", as chapter 27 said.
+A command reads four settings of the computer, and nothing else. On Windows, such a setting is called an environment variable: a name and a value that the computer keeps for its programs. A person gives it its value in the settings of Windows, in the window named "Environment Variables", as chapter 31 said.
 
 | The setting | What it gives |
 |---|---|

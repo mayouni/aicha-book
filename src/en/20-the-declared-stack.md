@@ -173,7 +173,7 @@ The last layer is under all the others. Haro is the programming language in whic
 | The program | One file of text, of {{n:program.lines}} lines, which a programmer can read |
 | The runtime | One file of {{n:runtime.megabytes}} megabytes, which runs the program |
 | What must be installed | Nothing else |
-| The tests of the agent | Each of them is itself a program in Haro, and chapter 32 presents them |
+| The tests of the agent | Each of them is itself a program in Haro, and chapter 36 presents them |
 
 This chapter shows no verdict for this layer, because each command printed in this book was run by the Haro runtime.
 
@@ -198,7 +198,7 @@ This chapter is tested by the four programs that it presents. Here are their ver
 | Prosa's court | The Aicha site, and this book | No error |
 | Minwel's court | The first three chapters of this book | 20 rules passed of 21, and one excused |
 
-The tests of the agent itself are the subject of chapter 32.
+The tests of the agent itself are the subject of chapter 36.
 
 ## Where the usual way is better
 

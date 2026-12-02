@@ -76,7 +76,7 @@ Two details of the file can surprise you. In two of its lines the words are sepa
 
 The six rules of chapter 12 do not change. Small words are set aside. A name is found without its article, so "le pain", which means the bread, is also found as "pain". A question that begins with a listed word wants a yes or a no. The rules belong to the program, and their words now belong to the folder.
 
-In some languages the article is joined to the word that follows it. In Arabic, "الخبز" is "the bread" in one word. Arabic is written from right to left, so the word begins at its right end: its first two letters, "ال", are the article, and the rest, "خبز", is "bread". A folder in such a language writes its article with a hyphen after it, as in `articles: ال-`. The hyphen says that the article is joined to the word that follows. A name is then found with its article and without it. Chapter 33 shows it, with a bakery whose folder is in Arabic.
+In some languages the article is joined to the word that follows it. In Arabic, "الخبز" is "the bread" in one word. Arabic is written from right to left, so the word begins at its right end: its first two letters, "ال", are the article, and the rest, "خبز", is "bread". A folder in such a language writes its article with a hyphen after it, as in `articles: ال-`. The hyphen says that the article is joined to the word that follows. A name is then found with its article and without it. Chapter 37 shows it, with a bakery whose folder is in Arabic.
 
 I ask the French agent a question.
 

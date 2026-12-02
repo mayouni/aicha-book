@@ -1,7 +1,7 @@
 ---
 id: aicha-inside-your-product
-part: 7
-number: 27
+part: 8
+number: 31
 title: Aicha inside your product
 subject: product
 stage:
@@ -9,10 +9,10 @@ stage:
   designed: "the agent's questions and its acts offered to other AI agents as tools, in the form that the AI industry uses for tools; an act asked by another agent that the folder names and allows"
   next: "a product written by another team, in another programming language, that asks the agent and acts on its data alone"
 status: draft
-research: research/ch27.md
+research: research/ch31.md
 ---
 
-A product is the application that an organisation offers to its users: a web site, an application on a phone, a program at a counter. The last chapter was about the day when a project is built. This chapter is about the day when it runs, and it puts Aicha, the AI agent of this book, inside your product. I show three ways to do it: a command, a page and a service. A service is a program that waits for the questions of other programs, and that answers them. I read what the agent gives to your program beside its sentence: the fact, its place and its source. I show what your program can ask, and the one thing that it can never start. And I answer the question that chapter 4 left open: where the data of your product is kept, and who may write in it.
+A product is the application that an organisation offers to its users: a web site, an application on a phone, a program at a counter. Part VII was about the day when a project is built. This chapter is about the day when it runs, and it puts Aicha, the AI agent of this book, inside your product. I show three ways to do it: a command, a page and a service. A service is a program that waits for the questions of other programs, and that answers them. I read what the agent gives to your program beside its sentence: the fact, its place and its source. I show what your program can ask, and the one thing that it can never start. And I answer the question that chapter 4 left open: where the data of your product is kept, and who may write in it.
 
 ## What is usually done
 
@@ -103,7 +103,7 @@ exit: 1
 In words: The agent that knows Softanza is asked, as data, to write a program. Its line has the step "not-mine" and the sentence of its owner's list, and the run ends with exit code 1.
 :::
 
-This folder is the one of chapter 26, whose agent answers questions about a library. Its owner wrote a list of what the agent does not do, and one line of that list is "writes no program for a person". The agent answers with that line.
+This folder is the one of chapter 27, whose agent answers questions about a library. Its owner wrote a list of what the agent does not do, and one line of that list is "writes no program for a person". The agent answers with that line.
 
 The two refusals end with the same number, and they have two different steps. The difference matters to a product.
 

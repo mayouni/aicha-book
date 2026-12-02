@@ -6,9 +6,9 @@ title: Three laws on relations
 subject: laws on relations
 stage:
   built: "the three laws, transitive, symmetric and unique; an answer computed with a law is shown with the facts that were followed; two values for a unique relation are refused, with both lines; every example of this chapter"
-  designed: "a fourth law: the unique law seen from the other end of a fact, to say that a stall has one keeper"
+  designed: "another law: the unique law seen from the other end of a fact, to say that a stall has one keeper"
   next: "the laws that a working organisation asks for, found in the refusals that it receives"
-says: "A relation can have one of three laws: transitive, where a part of a part is a part of the whole; symmetric, where what is true in one direction is true in the other; or unique, where a thing has the relation one time only; the program applies a law by following the facts one after another, and every answer shows the facts that it followed."
+says: "A relation can have a law, and this chapter shows three: transitive, where a part of a part is a part of the whole; symmetric, where what is true in one direction is true in the other; or unique, where a thing has the relation one time only; the program applies a law by following the facts one after another, and every answer shows the facts that it followed."
 status: draft
 research: research/ch6.md
 ---
@@ -27,7 +27,9 @@ This power has a cost. With the richest of these languages, some questions take 
 
 ## The principle of this chapter
 
-**A relation has one of three laws, transitive, symmetric or unique, or none; the program applies a law by following the facts one after another, and every answer shows the facts that it followed.**
+**A relation has a law, transitive, symmetric or unique, or none; the program applies a law by following the facts one after another, and every answer shows the facts that it followed.**
+
+This chapter shows three laws, the ones that knowledge of every kind needs. The program applies a fourth, `retires`: it says that what a fact points to no longer holds, as a decision that another decision replaces. Chapter 28 shows it, on the decisions of a software project.
 
 Aicha makes the choice in one direction: say little, and always reach an answer. Three laws are few. But every answer can be checked by a person, with the file open.
 

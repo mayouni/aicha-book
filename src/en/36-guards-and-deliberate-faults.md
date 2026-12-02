@@ -1,7 +1,7 @@
 ---
 id: guards-and-deliberate-faults
-part: 9
-number: 32
+part: 10
+number: 36
 title: Guards and deliberate faults
 subject: guards
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "faults written by a person who did not write the guards; the fault run started by every change of the program, with no person asking"
   next: "the guards and the faults read by an auditor of an organisation that uses the agent"
 status: draft
-research: research/ch32.md
+research: research/ch36.md
 ---
 
 A guard is a small program that tests Aicha, the AI agent of this book. Every chapter until now named the guards behind its claims. In this chapter I show what a guard is, beginning with the smallest one, which you can write yourself. I show what a guard cannot prove. Then I show the method that tests the guards themselves: the deliberate fault, which is a small break made on purpose in a copy of the program, to see whether a guard notices. I give the count of the faults, and four things that the faults found without looking for them.

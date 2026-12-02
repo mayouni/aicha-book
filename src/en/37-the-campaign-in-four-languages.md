@@ -1,7 +1,7 @@
 ---
 id: the-campaign-in-four-languages
-part: 9
-number: 33
+part: 10
+number: 37
 title: The campaign in four languages
 subject: campaign
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "a campaign written by people of four real organisations, in their own words"
   next: "the first organisation that uses the agent for a month, and its own list of findings"
 status: draft
-research: research/ch33.md
+research: research/ch37.md
 ---
 
 A campaign is a series of trials, made to find what the tests did not foresee. A guard is a small program that tests Aicha, the AI agent of this book, and a guard tests only what its author thought of. So four new folders were written, for a school, a cooperative of farmers, a pharmacy and a bakery, in English, in Spanish and in Arabic. Then a whole conversation was held with each one. The author of the program wrote the four folders and every line of these conversations: no outside person took part. With French, which chapter 13 showed, the folders of this book are in four languages. The campaign found eleven things that were wrong. In this chapter I show six of them, with the answer that the program gives today, and I say what each one changed.
@@ -151,7 +151,7 @@ In words: The cooperative's agent is asked for a loan. It answers that lending m
 
 The agent of the cooperative is named Dado. It answers with the words of its owner, "lends no money", and the step is `not-mine`.
 
-The first repair of this finding was wrong, and the sitting showed it. The first rule compared any word of the list with the question. A line that asked for a price then received the answer that the agent "sets no price". The rule now compares the verb alone: to lend, in "lends no money". The list of what an agent does not do is older: chapter 29 said which project asked for it. What comes from one line of this campaign is the use of that list in an answer, with the step `not-mine`.
+The first repair of this finding was wrong, and the sitting showed it. The first rule compared any word of the list with the question. A line that asked for a price then received the answer that the agent "sets no price". The rule now compares the verb alone: to lend, in "lends no money". The list of what an agent does not do is older: chapter 33 said which project asked for it. What comes from one line of this campaign is the use of that list in an answer, with the step `not-mine`.
 
 ### Two signs that were not read as signs
 
@@ -247,7 +247,7 @@ Compare the two questions. In the second one, the last word is two letters short
 
 Ten findings changed the program, and one changed the place where the lists are kept. For each change, a guard was written that verifies it. The campaign has a guard of its own: it holds the four sittings again, line by line, and it compares each answer with the answer that was read and accepted.
 
-Then deliberate faults were written for the new rules. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices, as chapter 32 showed. The run of chapter 32 contains these faults.
+Then deliberate faults were written for the new rules. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices, as chapter 36 showed. The run of chapter 36 contains these faults.
 
 So a guard verifies each of the eleven at every run.
 

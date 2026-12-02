@@ -12,7 +12,7 @@ status: draft
 research: research/ch4.md
 ---
 
-Softanza is a set of tools for building software. Aicha was first built with it, and the two are easy to take for one thing. They are two. In this chapter I draw both in one picture of five floors, and I say which floors are Aicha. I run Aicha alone, with no other part of Softanza on the machine. Then I name what Softanza puts under it and around it. I end with the two moments in the life of every project, the day you build and the day it runs. Part VII takes them one by one.
+Softanza is a set of tools for building software. Aicha was first built with it, and the two are easy to take for one thing. They are two. In this chapter I draw both in one picture of five floors, and I say which floors are Aicha. I run Aicha alone, with no other part of Softanza on the machine. Then I name what Softanza puts under it and around it. I end with the two moments in the life of every project, the day you build and the day it runs. Parts VII and VIII take them one by one.
 
 ## What is usually done
 
@@ -75,7 +75,7 @@ Now count what you needed. Did you write a line in a programming language? No. D
 
 That is Aicha alone.
 
-One detail, so that nothing is hidden. The program is written in Haro, the programming language of Softanza, and the runtime that runs it is a piece of Softanza. It comes in the same download, and you never open it. A team that builds its product in Python, in Java or in JavaScript keeps doing so. Aicha is a program beside theirs, and chapter 27 shows the three ways to connect it.
+One detail, so that nothing is hidden. The program is written in Haro, the programming language of Softanza, and the runtime that runs it is a piece of Softanza. It comes in the same download, and you never open it. A team that builds its product in Python, in Java or in JavaScript keeps doing so. Aicha is a program beside theirs, and chapter 31 shows the three ways to connect it.
 
 ## The foundations
 
@@ -117,7 +117,7 @@ These are two jobs. An agent that helps a programmer is judged on the programs t
 | **The day you build** | A text editor, a folder, and the commands that check it. | An agent that knows the Softanza library, and Takamba to organise the team. |
 | **The day it runs** | A folder beside your application, or several folders with one agent in front of them. | Harobanda to run them, and the Foundry to deliver many agents and watch over them. |
 
-The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes both rows: chapter 26 for the day you build, chapters 27 and 28 for the day it runs. Chapter 20 presents Harobanda.
+The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes the day you build, in chapters 26 to 30, and Part VIII the day it runs, in chapters 31 and 32. Chapter 20 presents Harobanda.
 
 ## What I chose not to do
 
@@ -166,6 +166,6 @@ In words: The program judges the bakery's folder. It accepts the agent's file an
 
 Two entries make the whole agent. On which floor does each of them stand?
 
-And here is a question I leave open on purpose. The picture has no floor for the bakery's cash register, where every sale is recorded. Where would you draw it? And should the agent be allowed to write in it? Keep your answer. Chapter 27 gives mine.
+And here is a question I leave open on purpose. The picture has no floor for the bakery's cash register, where every sale is recorded. Where would you draw it? And should the agent be allowed to write in it? Keep your answer. Chapter 31 gives mine.
 
 The next part goes down to floor 3, where everything starts: what your organisation knows, written as sentences.

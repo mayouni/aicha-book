@@ -29,7 +29,7 @@ A control is what a person touches on a screen to answer: a button, a list, a fi
 
 ## An application where the conversation does the work
 
-Marbooha is an application for sales representatives who travel. It has an assistant built into it, and the representative talks to this assistant to note a visit, to plan a round, and to close the day. A round is the list of the customers to visit in one day. An assistant is a program that helps a person in their work by talking with them. This one is also named Aicha, and it is a different program from the program of this book, which this book calls the agent. Chapter 29 tells what the agent took from the assistant.
+Marbooha is an application for sales representatives who travel. It has an assistant built into it, and the representative talks to this assistant to note a visit, to plan a round, and to close the day. A round is the list of the customers to visit in one day. An assistant is a program that helps a person in their work by talking with them. This one is also named Aicha, and it is a different program from the program of this book, which this book calls the agent. Chapter 33 tells what the agent took from the assistant.
 
 ::: figure marbooha-asks.webp
 alt: Three phone screens of a conversation. On the first, the person wrote Note a visit, and the assistant asks At which customer, with three customers shown as buttons. On the second, the assistant asks What amount was ordered, and shows 1,000 DT, a slider, a field and a button Confirm. On the third, a card says Visit to record, with the customer, the order and the payment, above three buttons: Record the visit, Change, Cancel.
@@ -179,7 +179,7 @@ Look at the screen on the right. Under the question "What is its price?" the pag
 
 The screen on the left is Marbooha's, and it does the same thing in its own way: a card, and three buttons. The rule is the one that the program of this book took from that application, and its place is the same: before anything is written.
 
-The program's page draws what the line names: buttons, a field, a card. A slider needs a lowest and a highest value, which the line does not carry. A chart and a map are made of an application's own figures, and they belong to the application that uses the agent, as chapter 27 shows for a product that has its own screens.
+The program's page draws what the line names: buttons, a field, a card. A slider needs a lowest and a highest value, which the line does not carry. A chart and a map are made of an application's own figures, and they belong to the application that uses the agent, as chapter 31 shows for a product that has its own screens.
 
 ## What I chose not to do
 
@@ -197,7 +197,7 @@ A deliberate fault is a small change that breaks a copy of the program on purpos
 
 Another guard asks the program for its page, and verifies that the page draws a field under a question for a number or an amount. This guard reads the text of the page. The buttons were tried in a web browser on 1 December 2026, with the market's folder: the names as buttons, a field under the question of the price, the card and the buttons under it.
 
-Marbooha's conversation is tested by its own project. A person used it on a phone on 24 November 2026, as chapter 29 tells.
+Marbooha's conversation is tested by its own project. A person used it on a phone on 24 November 2026, as chapter 33 tells.
 
 ## Where the usual way is better
 
