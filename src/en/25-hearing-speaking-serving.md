@@ -174,29 +174,35 @@ said: answer.wav (Microsoft Zira Desktop - English (United States))
 
 The agent answers on the screen, as it always does. The last line is new: the word `said:`, the name of the sound file that it wrote, and between brackets the name of the voice. It is a voice that the computer already has. The agent chooses it by the language of the folder, or by a line `voice:` of the file `models/use.txt`.
 
-What is said is what is printed, with one difference. On the screen, an answer has its reason under it: the fact, the file and the line. Read aloud, the name of a file helps nobody. So the voice says the sentence, and it leaves the number of the line on the screen, where the person who wants it can look.
+For this answer, what is said is what is printed, with one difference. On the screen, an answer has its reason under it: the fact, the file and the line. Read aloud, the name of a file helps nobody. So the voice says the sentence, and it leaves the number of the line on the screen, where the person who wants it can look.
 
-The rule goes further when the agent asks a question. A page draws the names that the agent accepts as buttons, as chapter 24 showed, and a person who only hears cannot see a button. So the line of data holds a third sentence, under the label `spoken`, which is made for the ear: it says the choices when they are four at most, it ends a summary with the question of the yes, and it leaves out what stands between brackets.
+In a conversation, the agent also asks questions, as chapter 24 showed when a price is noted, and there the sentence to be heard differs more from the sentence on the screen. The command `turns` shows it. It starts a conversation with the agent in the command window, and it goes by turns: a turn is one line that the person types and the agent's answer to it. After each line, the command prints the answer as one line of data, which is the form of the answer that a page receives. A line of data begins with the sign `{` and ends with the sign `}`. Each part of it begins with its name between quotation marks and a colon, and chapter 24 calls this name a label. Three parts give the agent's sentence, in three forms: `words`, for a place that shows text alone, such as the command window; `short`, for a page that draws the names to choose as buttons; and `spoken`, the sentence to be heard, for a person who listens.
 
-::: plate The sentence for the ear, beside the sentence for a screen
+The words `as Fatouma` say who types. Fatouma runs the spice stall, and she notes a price for her own stall.
+
+::: plate The sentence to be heard, beside the sentence for a screen
 ```aicha
 > aicha turns samples/market as Fatouma
 > note a price
-{"who":"Kadi","step":"dialogue",…"short":"Which product?","spoken":"Which product? Ginger, dried pepper or indigo cloth.",…}
+{"who":"Kadi","step":"dialogue","words":"Which product? ('ginger', 'dried pepper' and 'indigo cloth')","short":"Which product?","spoken":"Which product? Ginger, dried pepper or indigo cloth.",…}
 > ginger
-…
+{"who":"Kadi","step":"dialogue",…"short":"At which stall?",…}
 > the spice stall
-…
+{"who":"Kadi","step":"dialogue",…"short":"What is its price?",…}
 > 350 francs a kilo
-{"who":"Kadi","step":"confirm",…"spoken":"I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it? Yes, or no?",…}
+{"who":"Kadi","step":"confirm",…"short":"I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it?","spoken":"I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it? Yes, or no?",…}
 > no
-…
+{"who":"Kadi","step":"cancelled",…"short":"Nothing is written.",…}
 exit: 0
 ```
-In words: The person asks the market's agent to note a price. For the first question, the sentence for a screen is the question alone, and the sentence for the ear names the three products. For the summary, the sentence for the ear asks for the yes, with no brackets.
+In words: Fatouma asks the market's agent to note a price. The agent asks for the product, the stall and the price, says the whole act back, and Fatouma refuses it, so nothing is written.
 :::
 
-The command `say` says this sentence. The agent's page says it too, after a line that the person spoke, and it is silent after a line that the person typed or touched.
+Read the plate line by line with me. The sign `…` marks parts of a line that the plate does not print. The part `step` says what the agent does at that turn: `dialogue` when it asks for something that is missing, `confirm` when it says the act back and waits for a yes, and `cancelled` when the person refused the act, so that nothing is written.
+
+In the first line of data, the part `words` gives the question with the three products between brackets, each one in single quotation marks. The part `short` gives the question alone, because a page draws the three products as buttons under it. The part `spoken` says the three products as a list joined by "or", as a person asks for a choice aloud, because a person who only hears cannot see a button. The agent lists the choices in this way when there are four at most; with five or more, it asks the person to say a name. The next two lines ask for the stall and the price. In the line after the price, `short` and `spoken` differ only at the end: the sentence to be heard adds "Yes, or no?", where a page shows two buttons.
+
+The command `say` writes the sentence to be heard into its sound file, and the agent's page says it aloud, as the next section shows.
 
 A person judges a voice in one second, and no figure of this book replaces that second.
 
@@ -214,9 +220,9 @@ The fourth way is the one that most people will use. The command `serve` makes t
 
 Whose name does a yes on the page write? The name that was given with the word `as` when the page was started. With no name, the agent writes "the person at the keyboard". The page does not prove who is writing: chapter 20 lists that proof among the things that are designed.
 
-A person can speak to the page. The page records the sentence, gives it to the ear of the agent, and puts the words that were heard in the place where a sentence is typed. It does not send them. The person reads the words, corrects a name if the ear heard it wrongly, and sends. So nothing is done with what a person said before that person has read it.
+A person can speak to the page, by pressing its microphone button. The page records the sentence, gives it to the ear of the agent, and puts the words that were heard in the place where a sentence is typed. It does not send them. The person reads the words, corrects a name if the ear heard it wrongly, and sends. So nothing is done with what a person said before that person has read it.
 
-And a person can listen: each answer has a button that says it aloud, with the voice of the web browser, which can be another voice than the one of the command `say`.
+And a person can listen: each answer has a button that says it aloud, as the sentence to be heard, with the voice of the web browser, which can be another voice than the one of the command `say`. When the person spoke the line, the page does not wait for the button: it says the answer by itself. After a line that was typed, or a name that was pressed, it stays silent. A press anywhere on the page, the microphone button included, a key typed in the place where a sentence is typed, or a new sentence sent, stops its voice at once.
 
 This page is the one that chapter 20 examined with Zayn, the tool that compares the declaration of a page with numbered rules. That declaration says that a spoken sentence is a proposal, which begins nothing until the person accepts it.
 
@@ -234,7 +240,7 @@ This page is the one that chapter 20 examined with Zayn, the tool that compares 
 
 A guard is a small program that tests Aicha. One guard tests the ear on a computer with no speech model. It tries a recording that does not exist, a file that is not a sound file, and a sound file in a form that the ear cannot read. Each time, the agent must say which form it reads. A second guard uses the real speech model and the real recordings. The eye has a guard of the same kind.
 
-A third guard compares the sentence for the ear of each turn of a conversation, letter by letter, and verifies that the page stops its voice at a touch or a key.
+Two other guards run the conversation of the plate above. They compare each sentence to be heard with the sentence written in the guard, letter by letter. They also read the page's code, which is the text of the program that the web browser runs, and verify that it contains the instruction to say the sentence to be heard after a spoken line, and the instructions that stop its voice at a press and at a key. Whether the voice is then heard, only a person who listens can say.
 
 The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are five of them, each in its own broken copy.
 
@@ -255,7 +261,7 @@ The services of the AI industry do four things better.
 | Hearing people | Its services learned from years of human speech, in rooms and in streets, and they hear through noise. | The ear of this chapter was measured on fifteen recordings of an artificial voice, with no noise. |
 | Reading | Its services read handwriting, tables and whole pages, in a hundred kinds of writing. | The eye reads lines of printed text, in the languages that the computer's reader knows. |
 | The voice | Its speech sounds like a person. | The agent uses a voice that came with the computer. |
-| Interruptions | A person interrupts, and the assistant stops. | The page takes one sentence at a time. |
+| Interruptions | When a person starts to speak, the service's voice stops and listens. | The page's voice stops at a press anywhere on the page or at a key. If the person speaks without a press, the page goes on speaking. |
 
 And here is where Aicha does more.
 
@@ -269,7 +275,7 @@ And here is where Aicha does more.
 
 The agent hears, reads a picture, speaks, and gives a page, on the computer of the organisation. Each of these four ways goes through every step of the earlier chapters.
 
-Programs verified what programs can verify: a recording becomes the right sentence, a picture of a note becomes the right sentence, a sentence becomes a sound file, each turn has its sentence for the ear, and Zayn accepts the declaration of the page. Whether a person is understood, and whether the voice is pleasant to hear, only a person can say. That judgement belongs to the people of each organisation.
+The guards and Zayn verified what a program can verify: a recording becomes the right sentence, a picture of a note becomes the right sentence, a sentence becomes a sound file, each answer of the plate's conversation has the expected sentence to be heard, the page's code contains its instructions for the voice, and Zayn accepts the declaration of the page. Whether a person is understood, and whether the voice is pleasant to hear, only a person can say. That judgement belongs to the people of each organisation.
 
 Two things are designed, which means that their plan is written and that they are not built. The first is the words of the page in the language of the folder: today the buttons and the titles of the page are in English, even for a folder in French. The second is a voice that is chosen and judged by the people who will hear it.
 
