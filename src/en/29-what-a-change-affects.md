@@ -7,12 +7,14 @@ subject: change
 stage:
   built: "a command, `reaches`, that compares an Aicha folder with a changed copy of it and prints what the change writes, every golden question and every known answer that the change moves, a count of each, and a last line that says which repair fits; its exit code, 0, 1 or 2; nothing written by the command, not even a transcript; the same command offered to a coding model as a tool"
   designed: "a change given to the program as one small step with its description, such as 'decision 6 replaces decision 5', which the program shows through what it affects before any file is changed"
-  next: "a team that changes a project's folder with Takamba, the way of working of the next chapter, in which the program is asked before a piece of work is said done"
+  next: "a team that changes a project's folder with Takamba, which the next chapter shows: a way of working for a team of people and coding models, kept in files, in which the program is asked before a piece of work is said done"
 status: draft
 research: research/ch29.md
 ---
 
-A change, in this chapter, is an edit to the files of a folder from which Aicha, the AI agent of this book, answers: a fact added or taken out, a decision written down, a sentence of a text reworded. In this chapter I take the folder of a small software project, in which a new decision replaces an older one. The change is made in a copy of the folder, and one command shows everything that the change affects, before the copy takes the place of the folder. We read that answer together, in three parts: what the change writes, the questions that the project's owners wrote in advance, and the answers of the agent that move. One of those answers is a step of the project's plan, which the change never names. I end with what the programmer does with the answer of the command.
+A change, in this chapter, is an edit to the files of a folder from which Aicha, the AI agent of this book, answers: a fact added or taken out, a decision written down, a sentence of a text reworded. A fact is one short sentence of what the folder knows. In this chapter I take the folder of a small software project, the price board of a market, in which a new decision replaces an older one. The change is made in a copy of the folder, and one command of Aicha shows everything that the change affects. After reading that answer, the programmer puts the copy in the folder's place, or throws the copy away: that step is a move of files, done as with any other folder, and no command of Aicha does it.
+
+We read the command's answer together, in three parts. The first part is what the change writes, and the second is the golden questions that the change moves. A golden question is a question that the project's owners wrote in advance, with the exact answer that it must get. The third part is the known answers that the change moves. A known answer is what the agent says of one thing of the folder in one respect, such as how long the price board keeps its prices, and the program finds these answers itself, in the folder's facts. One of the known answers that move is a step of the project's plan, which the change never names. At the end, we see what the programmer does with the command's answer.
 
 ## What is usually done
 
@@ -26,9 +28,15 @@ The AI industry is made of the companies and laboratories that build AI models a
 
 **A change is shown through everything it affects, each golden question and each answer the agent knows, before it is written.**
 
-Three parts of this sentence need their meaning here. A golden question is a question that the owner of a folder wrote in advance, with the exact answer that it must get; the golden questions are kept in the part of the folder named `goldens/`. An answer that the agent knows is what the agent says of one name along one relation, read from either side of the relation: what the price board keeps its prices for, or what keeps its prices for one market day. And "before it is written" means before the changed copy takes the place of the folder that people ask. Until that moment, the folder answers as it always did, and the copy can still be thrown away.
+This sentence holds three terms, and we take them one at a time.
 
-Another AYOUNI book, Refinement-Oriented Programming, is about this idea for whole programs: a change is judged by everything that it causes, before it is applied. This chapter shows the idea at the size of one Aicha folder, with a command that you can run.
+The first term is the golden question. A golden question is a question that the owner of a folder wrote in advance, with the exact answer that it must get, and the golden questions are kept in the part of the folder named `goldens/`.
+
+The second term is "each answer the agent knows", which this chapter calls a known answer. Aicha keeps what a folder knows as facts, and a fact links a name, such as "the price board", to a name or a value, such as "one market day", through a relation, such as `keeps-prices-for`. A known answer is what the agent says of one name along one relation, read from either side of the relation: what the price board keeps its prices for, or what keeps its prices for one market day.
+
+The third term is "before it is written". It means before the programmer puts the changed copy in the place of the folder that people ask. Until that moment, the folder answers as it always did, and the copy can still be thrown away.
+
+Refinement-Oriented Programming is another AYOUNI book, about judging each change to a program by everything that it causes, before the change is applied. That book treats whole programs. This chapter shows the same idea at the size of one Aicha folder, with a command that you can run.
 
 ## A project and its new decision
 
@@ -93,13 +101,13 @@ exit: 1
 In words: The program compares the price board's folder with its changed copy. It lists each fact and each passage of text that the change adds or takes out, with its place, then counts what the change moves, four golden questions and twenty-three known answers, and says which repair fits.
 :::
 
-Read it from the top. The first line gives the name of the agent and its subject: the team named its agent Sana, and its subject is the price board. The next two lines name the folder and its changed copy.
+Read it from the top. The first line gives the name of the agent and its domain, which is the subject that the folder covers: the team named its agent Sana, and its domain is `priceboard`, the price board. The next two lines name the folder and its changed copy.
 
-Then comes the first list: what the change writes. A sign begins each line. The sign `+` marks what the copy adds, and the sign `-` marks what it takes out. A fact that is replaced appears twice: line 18 lost "one market day", and it gained "seven days". Each line ends with its file and its line, in the copy for what is added and in the folder for what is taken out. Six facts describe decision 6: what it is about, what it replaces, its day, the two people who took it, and its kind. Then come two passages of the new text, each shown by ten words at most. A passage is a part of a text, here one paragraph, as chapter 10 showed. A third sign, `~`, marks a passage reworded in place, and this change has none.
+Then comes the first list: what the change writes. A sign begins each line. The sign `+` marks what the copy adds, and the sign `-` marks what it takes out. A fact that is replaced appears twice: line 18 lost "one market day", and it gained "seven days". Each line ends with its file and its line, in the copy for what is added and in the folder for what is taken out. Below the two lines of line 18, six lines begin with decision 6, and each is a fact about it: what it is about, what it replaces, its day, the two people who took it, and its kind. Then come two passages of the new text, each shown by ten words at most. A passage is a part of a text, here one paragraph, as chapter 10 showed. A third sign, `~`, marks a passage reworded in place, and this change has none.
 
-The line made of the sign `…` alone stands for lines that I left out: the next two sections print them.
+The line made of the sign `…` alone marks lines left out of this page: the next two sections print them.
 
-So far, this list is a diff, and a programmer would recognise it. The last two lines say more. The change moves four golden questions out of ten, and 23 known answers out of 79. The last line says what the program cannot decide alone: four golden questions now get another answer than the one written for them, and either the change or those answers must be corrected. The number after `exit:` is the exit code of the command, a number for programs, which a later section reads.
+So far, this list is a diff, and a programmer would recognise it. The last two lines say more. The change moves four golden questions out of ten, and 23 known answers out of 79. The last line says what the program cannot decide alone: four golden questions now get another answer than the one written for them, and either the change or those answers must be corrected. The number after `exit:` is the exit code of the command. An exit code is a number that a command gives back when it ends, so that another program can read the result without reading any sentence, and a later section reads its three values.
 
 ## The golden questions it moves
 
@@ -150,13 +158,13 @@ The second asks how long the board keeps the prices: seven days, in the place of
 
 The third asks how long the phone keeps the prices. No fact gives the phone a duration, so the agent quotes the passage of a text that matches the question best, as chapter 10 showed. Before the change, the passage came from decision 5. After it, the passage comes from decision 6, because the text of a replaced decision answers only when no text in force matches the question. At the end of these three lines, the sign `…` stands for the rest of the line: the two passages, which you read above in their files.
 
-The fourth is a surprise: the weather. It is a question outside the folder's domain, which is the subject that the folder covers, and its written answer is a refusal, as chapter 7 showed for the market. But the refusal counts what the agent knows: 29 names before the change, 31 after it. Decision 6 and its day are two new names, and "seven days" took the place of "one market day". So this question moves with every change that adds a name, although its answer is still the same refusal.
+The fourth is a surprise: the weather. It is a question outside the folder's domain, the price board, so its written answer is a refusal. But the refusal counts what the agent knows: 29 names before the change, 31 after it. Two names are new, decision 6 and its day, 1 December 2026, while "seven days" took the place of "one market day" and left the count as it was: 29 and 2 make 31. This question therefore moves with every change that adds a name, although its answer is still the same refusal.
 
 Six questions did not move. One of them is "What is next?", which the copy still answers with "The closing-time cache is marked to do." No golden question sees that this step serves a decision that no longer holds.
 
 ## The known answers it moves
 
-A golden question checks what its owner thought of. The third list checks the rest. For every fact of the folder and of the copy, the program asks two questions of its own, one from each side of the fact. From the side of the name: what does the agent say of the price board, along the relation `keeps-prices-for`? From the side of the value: what does the agent say of "one market day", along the same relation? What the agent says to one of these questions is a known answer. The program asks each question once, of the folder and of the copy, and it prints those whose answer moved. Here it asked 79 of them, as the count of the first run said.
+A golden question checks what its owner thought of. The third list checks the rest. For every fact of the folder and of the copy, the program asks two questions of its own, one from each side of the fact. From the side of the name: what does the agent say of the price board, along the relation `keeps-prices-for`? From the side of the value: what does the agent say of "one market day", along the same relation? What the agent says to one of these questions is a known answer. The program asks each question once, of the folder and of the copy, even when several facts give the same question, and it prints those whose answer moved. Here it asked 79 questions, as the count of the first run said, and the count depends on the facts of the two folders compared.
 
 ::: plate The answers of the agent that the change moves
 ```aicha
@@ -187,11 +195,11 @@ exit: 1
 In words: The program lists known answers that the change moves, with the folder's answer and the copy's answer. Among them are the fact that was replaced, read from both of its sides, a fact of decision 5 that the change did not touch, the step of the plan, and a fact of the new decision.
 :::
 
-Each entry is one known answer. The program writes three dots, `...`, where the question is open: `the price board keeps prices for ...` asks what follows the relation, and `... keeps prices for one market day` asks what comes before it. Do not confuse these three dots with the sign `…` alone on a line, which stands for entries that I left out.
+Each entry is one known answer. The program writes three dots, `...`, where the question is open: `the price board keeps prices for ...` asks what follows the relation, and `... keeps prices for one market day` asks what comes before it. Do not confuse these three dots with the sign `…` alone on a line, which marks entries left out of this page.
 
 The first two entries are the fact that the change replaced, read from its two sides. From the side of the price board, the answer moves to seven days. From the side of "one market day", the agent now says nothing at all. Nothing here is new: the first list already showed this fact.
 
-The third entry is different. The change did not touch the fact "decision 5 replaces decision 3": it is at line 26 in both files, with the same words. Yet its answer moved, because the agent now adds that decision 6 replaces decision 5. The reason is the law `retires`. Decision 5 is now replaced, so whenever the agent speaks of decision 5, it says what replaced it: with its day, with the people who took it, with what it is about. Each of those answers is in the list, and I left most of them out.
+The third entry is different. The change did not touch the fact "decision 5 replaces decision 3": it is at line 26 in both files, with the same words. Yet its answer moved, because the agent now adds that decision 6 replaces decision 5. The reason is the law `retires`. Decision 5 is now replaced, so whenever the agent speaks of decision 5, it says what replaced it: with its day, with the people who took it, with what it is about. Each of those answers is in the full list, and most of them are among the entries left out of this page.
 
 The fourth entry is the step of the plan. It is not in the knowledge file: it is in the agent's memory, where an act wrote it after Moussa's yes. The change never names it. The command found it because the step points at decision 5, and decision 5 is now replaced. A team that keeps the copy will read this sentence each time it asks about the step: the step was planned for a decision that no longer holds, and it needs to be looked at again.
 
@@ -218,11 +226,11 @@ exit: 1
 In words: The program checks the changed copy by itself. Every file is accepted, six golden questions get their written answer and four do not, and the run ends with exit code 1.
 :::
 
-The command `compile` finds the same four questions, and it says that the copy does not compile. That is all it can say. It judges one folder, so it does not know what the change was. It asks the golden questions only, and no golden question asks which decision the step of the plan serves, so it cannot see that the step now serves a replaced decision. The command `reaches` judges the change itself: it sets two folders side by side, and it asks every known answer of both.
+The command `compile` finds the same four questions. Its last line says that the folder "does not compile", and in plain words this means that the command ends with 1, because at least one answer differs from the answer written for its golden question. That is all it can say. It judges one folder, so it does not know what the change was. It asks the golden questions only, and no golden question asks which decision the step of the plan serves, so it cannot see that the step now serves a replaced decision. The command `reaches` judges the change itself: it sets two folders side by side, and it asks every known answer of both.
 
 ## Three exit codes
 
-When a command ends, it gives back a number that another program can read without reading any sentence. That number is called its exit code, and this book prints it after the word `exit:`. The command `reaches` has three. The value 1 is the one above: the copy answers a golden question differently from what is written. Here is 0.
+As the first run showed, a command gives back a number when it ends, which another program can read without reading any sentence. That number is called its exit code, and this book prints it after the word `exit:`. The command `reaches` has three. The value 1 is the one above: the copy answers a golden question differently from what is written. Here is 0.
 
 ::: plate A folder compared with itself
 ```aicha
@@ -241,7 +249,9 @@ exit: 0
 In words: The program compares the price board's folder with itself. Nothing is written and nothing moves, each golden question gets its written answer, and the run ends with exit code 0.
 :::
 
-The simplest copy is the folder itself, and it shows the three lists when they are empty. The run ends with 0 because the copy answers each of its golden questions as written. A copy whose golden questions were written again with its change ends with 0 as well. And here is 2.
+The simplest copy is the folder itself, and it shows the three lists when they are empty. The count of known answers is 71 here, where the first run said 79. The program takes its questions from the facts of the two folders that it compares, and it asks each question once. The facts of the price board's folder give 71 questions. In the first run, the copy's new facts gave eight more questions that no fact of the folder gives, such as "decision 6 is about ...", so the program asked 79. Here the two folders are the same folder, and only its own 71 questions are asked.
+
+The run ends with 0 because the copy answers each of its golden questions as written. A copy whose golden questions were written again with its change ends with 0 as well. And here is 2.
 
 ::: plate A copy that was never made
 ```aicha
@@ -269,7 +279,7 @@ The command wrote nothing. It read the two folders, and it answered. Now a perso
 
 The command cannot choose between the two, because the truth is not in the folder. Haoua and Moussa took decision 6, and only they know whether seven days is what they meant.
 
-Suppose that the change is right. Two kinds of work follow. The first is the four golden questions. Each line `after:` holds a new answer, and the programmer reads it, then writes it into the copy's file of golden questions, under the question whose line the command named. The second is the step of the plan. The known answer showed a step that serves a replaced decision, so the team looks at it again. Chapter 28 showed the act "plan a step", with which the team can plan a new step for decision 6. Then the command is run again, and when it ends with 0, the copy takes the place of the folder.
+Suppose that the change is right. Two kinds of work follow. The first is the four golden questions. Each line `after:` holds a new answer, and the programmer reads it, then writes it into the copy's file of golden questions, under the question whose line the command named. The second is the step of the plan. The known answer showed a step that serves a replaced decision, so the team looks at it again. Chapter 28 showed the act "plan a step", with which the team can plan a new step for decision 6. Then the command is run again, and when it ends with 0, the programmer puts the copy in the folder's place.
 
 If the change is wrong, for example because the decision meant seven market days and not seven days, the programmer corrects the copy's knowledge and runs the command again. The golden questions stay as they are, since they still hold the answers that the team wants.
 
@@ -277,9 +287,9 @@ If the change is wrong, for example because the decision meant seven market days
 
 **I refused a change that is shown as a list of lines alone.** A diff says what a change writes. The command says it too, in its first list, and then it says what the change affects, which is what a person needs to judge it.
 
-**I refused a command that writes.** The command `reaches` reads the folder and the copy, and it writes nothing. It writes no file and no answer, and not even a transcript, the record of the questions and their answers that the command `ask` keeps in a folder. A person puts the copy in the place of the folder, or throws it away.
+**I refused a command that writes into the folders it compares.** The command `reaches` reads the folder and the copy, and it writes nothing. When a person asks a folder a question with the command `ask`, the program keeps a transcript in that folder, which is a record of the questions and their answers. The command `reaches` writes no file and no answer, and not even a transcript. A person puts the copy in the place of the folder, or throws it away.
 
-**I refused to write the new answers for the programmer.** The command prints each new answer after `after:`, and it leaves the file of golden questions as it is. A golden question is the promise of the folder's owner. A program that rewrites the promise to fit its own change has judged itself.
+**I refused to write the new answers for the programmer.** The command prints each new answer after `after:`, and it leaves the file of golden questions as it is. A golden question holds the answer that the folder's owner requires. If the program wrote the new answers there itself, it would then check its work against answers that it wrote, and that check would always pass.
 
 **I refused to let the change name what it affects.** The programmer does not list the answers that a change will move. The program finds them, through the laws and through the facts of both folders. A change that named its own effects would name only what its author thought of, and the step of the plan would be missing from that list.
 
@@ -315,7 +325,7 @@ And here is where Aicha does more.
 
 | | Aicha |
 |---|---|
-| The moment | What a change affects is shown before the copy takes the folder's place. |
+| The moment | What a change affects is shown before the programmer puts the copy in the folder's place. |
 | What is found | Answers that the change never names are found, through a law or along a transitive relation. |
 | The repair | The last line says which repair fits, and the exit code says it to a program. |
 
@@ -327,16 +337,16 @@ One thing is designed, which means that its plan is written and that it is not b
 
 ## Try it yourself
 
-You need the download of chapter 3, and the folder `market` that it contains. Open a command window in the folder of your download, as chapter 1 showed.
+You need the download of Aicha, from the Aicha site, at `https://mayouni.github.io/aicha-site/`, and the folder `market` that it contains: an invented village market, whose agent is named Kadi. The command `reaches` is new: it needs the version of the program that gave every run of this book, and the site's next download holds that version. Open a command window, the window in which you type commands, in the folder where you unpacked the download.
 
 1. Copy the folder `market`, with everything in it, and name the copy `market-change`.
-2. In the copy, open `knowledge\market.zknw` with a program for plain text, such as Notepad. On line 27, change `friday` into `sunday`, as chapter 7 asked you to do, and save the file.
+2. In the copy, open `knowledge\market.zknw` with a program for plain text, such as Notepad. Line 27 holds the fact `the market | closes-on | friday`, the day on which the market closes. Change `friday` into `sunday`, and save the file.
 3. Before you run anything, answer: which golden question will move? Then type `aicha reaches market market-change`, and read the three lists and the exit code.
 
-No golden question moves, because none of them asks the day on which the market closes; chapter 7 found that. But the known answers show it: the market now closes on Sunday. And the exit code is 0. The number counts the golden questions only, and the known answers are printed for a person to read.
+No golden question moves, because none of the market's golden questions asks the day on which the market closes. But the known answers show the change: the market now closes on Sunday. And the exit code is 0, because the exit code counts the golden questions only, and the known answers are printed for a person to read.
 
-4. Put `friday` back. Under line 10, add the line `zindara village | is-part-of | the river valley`, save, and run the command again. Your new fact names Zindara Village and the river valley. Look for the known answers that moved, whose question names neither of them: you will find the market and its three stalls. Line 4 of the file gives the reason: `is-part-of` is transitive.
+4. Put `friday` back. Under line 10, add the line `zindara village | is-part-of | the river valley`, save, and run the command again. Your new fact names Zindara Village and the river valley. Look for the known answers that moved, whose question names neither of them: you will find the market and its three stalls. Line 4 of the file gives the reason: `is-part-of` is transitive. The weather question moves too, as it did for the price board, because your fact adds a name, and this run ends with 1.
 
-Here is the unfinished part, and it is yours. Should a known answer that moves change the exit code? Every change that adds or replaces a fact moves at least the known answers of that fact, so a rule that ended all of them with 1 would tell a program nothing. Write in one sentence the rule that you would choose. Perhaps a known answer should count when the change does not name it. Then test your rule on your two runs: what does it say of the closing day, and what of the three stalls?
+This part of the program is unfinished: the exit code counts the golden questions, and not the known answers. The rule for the known answers is left to you. Should a known answer that moves change the exit code? Every change that adds or replaces a fact moves at least the known answers of that fact, so a rule that gave 1 for every known answer that moves would give 1 for almost every change, and a program would learn nothing from it. Write in one sentence the rule that you would choose. Perhaps a known answer should count when the change does not name it. Then test your rule on your two runs: what does it say of the closing day, and what of the three stalls?
 
-The next chapter puts this work in a team, where several people and several coding models change the same folders. Takamba, a way of working kept in files, keeps a record of each piece of work, and the next person or model starts from that record.
+The next chapter puts this work in a team, where several people and several coding models change the same folders. It uses Takamba, a way of working for a team of people and coding models, kept in files: Takamba keeps a record of each piece of work, and the next person or model starts from that record.
