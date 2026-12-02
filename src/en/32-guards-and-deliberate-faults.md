@@ -1,7 +1,7 @@
 ---
 id: guards-and-deliberate-faults
 part: 9
-number: 31
+number: 32
 title: Guards and deliberate faults
 subject: guards
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "faults written by a person who did not write the guards; the fault run started by every change of the program, with no person asking"
   next: "the guards and the faults read by an auditor of an organisation that uses the agent"
 status: draft
-research: research/ch31.md
+research: research/ch32.md
 ---
 
 A guard is a small program that tests Aicha, the AI agent of this book. Every chapter until now named the guards behind its claims. In this chapter I show what a guard is, beginning with the smallest one, which you can write yourself. I show what a guard cannot prove. Then I show the method that tests the guards themselves: the deliberate fault, which is a small break made on purpose in a copy of the program, to see whether a guard notices. I give the count of the faults, and four things that the faults found without looking for them.
@@ -170,7 +170,7 @@ The AI industry does three things better.
 |---|---|---|
 | What is tested | Its evaluations cover the quality of the writing, the tone, the usefulness and the safety of the answers, on thousands of cases. | The guards verify what a sentence says, letter by letter. |
 | Who tests | Its lists of questions are made by other people than the builders. So are its attacks, which are questions written to make an agent do what it must not do. | The guards and the faults of this chapter were written by the author of the program. A fault that the author cannot imagine is a fault that was not written. |
-| Whether an answer is right | People judge whether an answer is the right one. | A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 24 named the places where only a person can judge. |
+| Whether an answer is right | People judge whether an answer is the right one. | A guard proves that the program does what the guard says. A person decides whether what the guard says is right, and chapter 25 named the places where only a person can judge. |
 
 And here is where Aicha does more.
 

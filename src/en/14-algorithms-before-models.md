@@ -145,7 +145,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 3. In the third copy, a walk takes an edge that reaches a node where it should take an edge that leaves it.
 4. In the fourth copy, an AI model is accepted for the sentences that it reads better, and the sentences that it reads worse are not counted.
 
-A guard noticed each one. Chapter 31 presents the deliberate faults, and it prints three of them.
+A guard noticed each one. Chapter 32 presents the deliberate faults, and it prints three of them.
 
 ## Where the usual way is better
 
@@ -154,7 +154,7 @@ The usual way does three things better.
 | | The usual way | Aicha |
 |---|---|---|
 | Learning from data | A method that learns finds, in ten thousand records, a rule that no person wrote down. | Every method of this chapter applies what a person wrote. |
-| Tasks that have no exact method | A model reads a sentence in any wording, writes a sentence, and recognises a voice. | Aicha uses a small model for the first task and the owner's sentences for the second. Chapter 24 shows the third. |
+| Tasks that have no exact method | A model reads a sentence in any wording, writes a sentence, and recognises a voice. | Aicha uses a small model for the first task and the owner's sentences for the second. Chapter 25 shows the third. |
 | Size | Some systems are built for search or for optimisation alone, on many computers. | The methods of the table work on one computer. |
 
 And here is where Aicha does more.

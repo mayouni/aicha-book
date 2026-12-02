@@ -35,7 +35,7 @@ alt: A building of five floors. Floor 5, the experience, is marked as yours. Flo
 Five floors, from the most visible to the deepest. Aicha is the three in the middle. Softanza stands under them and around them, and each of its parts is taken on the day it is needed.
 :::
 
-**Floor 5, the experience.** What a person sees, hears and touches: the screens of your application, a chat page, a voice. This floor is yours, and chapter 24 shows what Aicha brings to it.
+**Floor 5, the experience.** What a person sees, hears and touches: the screens of your application, a chat page, a voice. This floor is yours, and chapter 25 shows what Aicha brings to it.
 
 **Floor 4, the agent.** One file that says what the agent is: its name, what it covers, and what it does not do. Chapter 3 opens that file, chapter 19 comes back to it, and Part V is about this floor.
 
@@ -75,7 +75,7 @@ Now count what you needed. Did you write a line in a programming language? No. D
 
 That is Aicha alone.
 
-One detail, so that nothing is hidden. The program is written in Haro, the programming language of Softanza, and the runtime that runs it is a piece of Softanza. It comes in the same download, and you never open it. A team that builds its product in Python, in Java or in JavaScript keeps doing so. Aicha is a program beside theirs, and chapter 26 shows the three ways to connect it.
+One detail, so that nothing is hidden. The program is written in Haro, the programming language of Softanza, and the runtime that runs it is a piece of Softanza. It comes in the same download, and you never open it. A team that builds its product in Python, in Java or in JavaScript keeps doing so. Aicha is a program beside theirs, and chapter 27 shows the three ways to connect it.
 
 ## The foundations
 
@@ -84,7 +84,7 @@ What does Softanza put under Aicha? Three things.
 | Foundation | What it is | What Aicha gains |
 |---|---|---|
 | Haro and its runtime | The programming language that Aicha is written in, and the small program that runs it. | The agent is text that you can read, and it starts at once on an ordinary computer. |
-| The fast libraries | Ready-made pieces of program for text, speech, pictures and numbers. | The agent can hear, read a picture and speak. Chapter 24 shows it. |
+| The fast libraries | Ready-made pieces of program for text, speech, pictures and numbers. | The agent can hear, read a picture and speak. Chapter 25 shows it. |
 | Harobanda | The tool of Softanza for the computer itself. Everything that the computer contains and may do is written in one short file, which a checker reads. | A computer on which the agent has the files, the model and the network that the file allows, and nothing more. |
 
 The first comes in the same download as Aicha. The second is needed on the day your agent must hear, read a picture or speak. The third is for an organisation that wants to be responsible for the computer itself. Chapter 20 presents it, and says how far it is built.
@@ -117,7 +117,7 @@ These are two jobs. An agent that helps a programmer is judged on the programs t
 | **The day you build** | A text editor, a folder, and the commands that check it. | An agent that knows the Softanza library, and Takamba to organise the team. |
 | **The day it runs** | A folder beside your application, or several folders with one agent in front of them. | Harobanda to run them, and the Foundry to deliver many agents and watch over them. |
 
-The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes both rows: chapter 25 for the day you build, chapters 26 and 27 for the day it runs. Chapter 20 presents Harobanda.
+The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes both rows: chapter 26 for the day you build, chapters 27 and 28 for the day it runs. Chapter 20 presents Harobanda.
 
 ## What I chose not to do
 
@@ -166,6 +166,6 @@ In words: The program judges the bakery's folder. It accepts the agent's file an
 
 Two entries make the whole agent. On which floor does each of them stand?
 
-And here is a question I leave open on purpose. The picture has no floor for the bakery's cash register, where every sale is recorded. Where would you draw it? And should the agent be allowed to write in it? Keep your answer. Chapter 26 gives mine.
+And here is a question I leave open on purpose. The picture has no floor for the bakery's cash register, where every sale is recorded. Where would you draw it? And should the agent be allowed to write in it? Keep your answer. Chapter 27 gives mine.
 
 The next part goes down to floor 3, where everything starts: what your organisation knows, written as sentences.

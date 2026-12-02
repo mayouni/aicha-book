@@ -1,7 +1,7 @@
 ---
 id: aicha-inside-your-product
 part: 7
-number: 26
+number: 27
 title: Aicha inside your product
 subject: product
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "the agent's questions and its acts offered to other AI agents as tools, in the form that the AI industry uses for tools; an act asked by another agent that the folder names and allows"
   next: "a product written by another team, in another programming language, that asks the agent and acts on its data alone"
 status: draft
-research: research/ch26.md
+research: research/ch27.md
 ---
 
 A product is the application that an organisation offers to its users: a web site, an application on a phone, a program at a counter. The last chapter was about the day when a project is built. This chapter is about the day when it runs, and it puts Aicha, the AI agent of this book, inside your product. I show three ways to do it: a command, a page and a service. A service is a program that waits for the questions of other programs, and that answers them. I read what the agent gives to your program beside its sentence: the fact, its place and its source. I show what your program can ask, and the one thing that it can never start. And I answer the question that chapter 4 left open: where the data of your product is kept, and who may write in it.
@@ -38,7 +38,7 @@ A product is written in the programming language that its team chose. Aicha asks
 
 Three terms of this table need an explanation. A chat page is a page on which a person and the agent write to each other. The computer's own address is an address that only this computer can open, in its web browser. And a key is a long secret text that the organisation chooses and gives to its product: a later section of this chapter presents it.
 
-In none of the three ways does your team write a line in the language of Aicha, or install the Softanza library. Chapter 24 showed the page. This chapter reads the line that the two other ways give.
+In none of the three ways does your team write a line in the language of Aicha, or install the Softanza library. Chapter 25 showed the page. This chapter reads the line that the two other ways give.
 
 ## One line of data
 
@@ -71,7 +71,7 @@ What can your program do with that? It shows the sentence to the customer, and i
 
 The name `notRead` holds nothing here: the two signs `[]` are an empty list. When it holds a word, your program knows that only a part of its question was understood.
 
-Each sign `…` in the line stands for names that I left out. They serve the chat page of chapter 24, and one of them, `written`, comes back below.
+Each sign `…` in the line stands for names that I left out. They serve the chat page of chapter 25, chapter 24 read them one by one, and one of them, `written`, comes back below.
 
 Nothing in this line was made for programs alone. The sentence, the facts and the step are the ones that a person reads in the command window. A program and a person receive the same answer.
 
@@ -103,7 +103,7 @@ exit: 1
 In words: The agent that knows Softanza is asked, as data, to write a program. Its line has the step "not-mine" and the sentence of its owner's list, and the run ends with exit code 1.
 :::
 
-This folder is the one of chapter 25, whose agent answers questions about a library. Its owner wrote a list of what the agent does not do, and one line of that list is "writes no program for a person". The agent answers with that line.
+This folder is the one of chapter 26, whose agent answers questions about a library. Its owner wrote a list of what the agent does not do, and one line of that list is "writes no program for a person". The agent answers with that line.
 
 The two refusals end with the same number, and they have two different steps. The difference matters to a product.
 
@@ -262,7 +262,7 @@ You know four things.
 3. The name `notRead` holds "900" and "francs". The agent took your sentence for a question, and it did not read the price.
 4. The name `written` is empty. No price was recorded, whatever you intended.
 
-A program that reads these four names does not tell its user "price recorded". It tells the user that recording a price is an act, and that an act needs a conversation and a yes. Today, a person holds that conversation on the chat page of the agent, which chapter 24 showed, or in the command window. No act can be asked from the screens of your own product.
+A program that reads these four names does not tell its user "price recorded". It tells the user that recording a price is an act, and that an act needs a conversation and a yes. Today, a person holds that conversation on the chat page of the agent, which chapter 25 showed, or in the command window. No act can be asked from the screens of your own product.
 
 You can try this run on your own computer. The market's folder is in the download of chapter 1, where its place is `market`: type `aicha data market "ginger is 900 francs"`.
 

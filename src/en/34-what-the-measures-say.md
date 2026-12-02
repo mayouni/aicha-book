@@ -1,7 +1,7 @@
 ---
 id: what-the-measures-say
 part: 9
-number: 33
+number: 34
 title: What the measures say
 subject: measures
 stage:
@@ -9,10 +9,10 @@ stage:
   designed: "the same figures obtained by an organisation on its own computer, with its own folder and its own people; a figure for each claim of this book that rests on a design today"
   next: "a second edition of this page, in which the column of limits is shorter because other people have measured"
 status: draft
-research: research/ch33.md
+research: research/ch34.md
 ---
 
-This chapter puts every measure of Aicha on one page. Three other measures of this book concern other programs, and they stay in their chapters: the benchmark of the Softanza library in chapter 25, the test of the four protections in chapter 27, and the test of the robot's project in chapter 28. Aicha, the AI agent of this book, answers from a folder of text files, and it prints under each answer the fact and the line of the file where that fact is written. A measure owes the same: for each figure I give how it was obtained, and where it stops being true. Three words come back in every table. A guard is a small program that tests Aicha. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. And a design is a thing whose plan is written and that is not built. If you came directly to this chapter, you find here the whole evidence of the book. If you read the chapters before, you find nothing new, and this is intended: no figure was kept for the end.
+This chapter puts every measure of Aicha on one page. Three other measures of this book concern other programs, and they stay in their chapters: the benchmark of the Softanza library in chapter 26, the test of the four protections in chapter 28, and the test of the robot's project in chapter 29. Aicha, the AI agent of this book, answers from a folder of text files, and it prints under each answer the fact and the line of the file where that fact is written. A measure owes the same: for each figure I give how it was obtained, and where it stops being true. Three words come back in every table. A guard is a small program that tests Aicha. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. And a design is a thing whose plan is written and that is not built. If you came directly to this chapter, you find here the whole evidence of the book. If you read the chapters before, you find nothing new, and this is intended: no figure was kept for the end.
 
 ## What is usually done
 
@@ -66,7 +66,7 @@ A runtime is the program that runs another program: here, the one file that runs
 
 ## The guards and the faults
 
-A guard is a small program that tests Aicha, and an assertion is one comparison that a guard makes. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. Chapter 31 presented both.
+A guard is a small program that tests Aicha, and an assertion is one comparison that a guard makes. A deliberate fault is a small change that breaks a copy of the program on purpose, to see whether a guard notices. Chapter 32 presented both.
 
 | The figure | How it was obtained | Where it stops |
 |---|---|---|
@@ -111,7 +111,7 @@ The head is the part of Aicha that chooses the folder that answers, when several
 
 ## The ear and the door
 
-The ear is the speech model that turns a recording into a sentence, as chapter 24 showed. Softanza is a set of tools for building software, and Aicha is used without it. One of these tools is a library, which is a collection of ready-made pieces of program. The door is a small program that gives the names and the examples of that library to AI agents, as chapter 25 showed.
+The ear is the speech model that turns a recording into a sentence, as chapter 25 showed. Softanza is a set of tools for building software, and Aicha is used without it. One of these tools is a library, which is a collection of ready-made pieces of program. The door is a small program that gives the names and the examples of that library to AI agents, as chapter 26 showed.
 
 | The figure | How it was obtained | Where it stops |
 |---|---|---|
@@ -120,7 +120,7 @@ The ear is the speech model that turns a recording into a sentence, as chapter 2
 
 ## The campaign
 
-A campaign is a series of trials with folders that the program was not built with, and a sitting is one whole conversation. Chapter 32 presented both.
+A campaign is a series of trials with folders that the program was not built with, and a sitting is one whole conversation. Chapter 33 presented both.
 
 | The figure | How it was obtained | Where it stops |
 |---|---|---|

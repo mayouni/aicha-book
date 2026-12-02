@@ -20,7 +20,7 @@ series: Fourth of the AYOUNI books
 cover_ground: white
 cover_subtitle_width: 560
 
-# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 15, 18, 25 and 26).
+# The back cover. The tagline opens it. The description is made of the book's own sentences (chapters 1, 2, 3, 15, 18, 26 and 27).
 back_blurb:
   - "An enterprise that puts AI to work is asked to hand what it knows to a large AI model. The model writes the likeliest answer, and the answer has no line to point to."
   - "**This book is about Programmatic Intelligence: intelligence that a program computes from knowledge a person wrote down.** An organisation writes what it knows as sentences of three parts, under three laws. The file compiles into a graph, the graph answers, and every answer names the fact it rests on, with its file and its line."
@@ -88,32 +88,33 @@ parts:
       - [21, Sovereignty in six megabytes]
   - number: 6
     title: The Craft
-    says: "An agent is built in one day by Wise Coding, in which a person writes one small file at a time, and the program checks each file and asks for what is missing; people then reach the agent by typing, by voice, by a picture, or from a page in their browser."
+    says: "An agent is built in one day by Wise Coding, in which a person writes one small file at a time, and the program checks each file and names what the folder still lacks; the people of the organisation then work with the agent in a conversation that offers, for each of its questions, a list to touch or a field, and they reach it by typing, by voice, by a picture, or from a page in their browser."
     chapters:
       - [22, Wise Coding]
       - [23, Designing an agent in a day]
-      - [24, "Hearing, reading, speaking, serving"]
+      - [24, The conversation is the interface]
+      - [25, "Hearing, reading, speaking, serving"]
   - number: 7
     title: The Adoption
     says: "An organisation adopts Aicha at two moments, on the day when its programmers build a product and on the day when that product runs, with one agent or with several; three real projects, a robotics company, an application for sales representatives and a non-governmental organisation, show where the rules of Aicha come from."
     chapters:
-      - [25, Coding with Aicha]
-      - [26, Aicha inside your product]
-      - [27, From one agent to a fleet]
-      - [28, Three real projects]
+      - [26, Coding with Aicha]
+      - [27, Aicha inside your product]
+      - [28, From one agent to a fleet]
+      - [29, Three real projects]
   - number: 8
     title: The Comparison
     says: "Most AI agents are built from one known list of parts; Aicha gives its own answer to each of them, and the research behind those answers is dated in Softanza's public code."
     chapters:
-      - [29, "An agent, part by part"]
-      - [30, "The research, dated"]
+      - [30, "An agent, part by part"]
+      - [31, "The research, dated"]
   - number: 9
     title: The Evidence
     says: "The claims of this book rest on printed runs of the program, on guards that must notice a deliberate fault, on a campaign of trials with four new folders, and on measures that carry their date; each figure is printed with its method and its limit, and a reader can repeat some of the runs on their own computer."
     chapters:
-      - [31, Guards and deliberate faults]
-      - [32, The campaign in four languages]
-      - [33, What the measures say]
+      - [32, Guards and deliberate faults]
+      - [33, The campaign in four languages]
+      - [34, What the measures say]
 
 appendices:
   - [A, The folder contract]

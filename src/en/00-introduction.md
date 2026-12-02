@@ -81,7 +81,7 @@ The book has three kinds of readers, and each has a way through it.
 | If you are | You want to know | Start with |
 |---|---|---|
 | The person who decides | Whether your organisation can be responsible for an AI agent, and what adopting one asks of it | This introduction, Part I, then Part VII |
-| The person who designs a product | Where the agent sits in your product, and what it may do there | Part I, Part V, then chapters 26 and 27 |
+| The person who designs a product | Where the agent sits in your product, and what it may do there | Part I, Part V, then chapters 27 and 28 |
 | The person who writes the software | How an agent is built, and how it changes your working day | Every part, in order, with the program running beside the book |
 
 There is a fourth reader: an AI agent. More and more, programs read books to learn from them. This book is written so that an agent reads it as easily as a person does. Every claim is a full sentence, and every example was run.

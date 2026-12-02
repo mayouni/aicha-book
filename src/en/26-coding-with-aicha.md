@@ -1,7 +1,7 @@
 ---
 id: coding-with-aicha
 part: 7
-number: 25
+number: 26
 title: Coding with Aicha
 subject: coding
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "a change given to the program as a small step with its description, and shown with what it causes before the file is changed; Aicha's own questions offered to other coding agents as tools"
   next: "a coding agent that writes a whole Aicha folder from an organisation's documents, checked by the three commands from its first file to its last"
 status: draft
-research: research/ch25.md
+research: research/ch26.md
 ---
 
 Coding means writing programs, and a programmer is a person who writes them. A project meets AI on two days: the day when it is built, and the day when it runs. This chapter is about the first day, with Aicha, the AI agent of this book. I start from the two ways in which programs are written with AI today. I show what Aicha asks of a programmer in their place, in five changes. I show an agent that answers questions about the Softanza library, and that gives a proof with each answer: the place of a definition, or the result of a run. I show three commands that check the work of any AI agent that writes files. And I end with two ways to work: alone, or in a team that uses Takamba.

@@ -116,7 +116,7 @@ How fast is it? The measure uses a larger knowledge file: a list of products, ea
 | Checking the folder and building the graph | {{n:graph.large.judge.seconds}} s | {{n:graph.huge.judge.seconds}} s |
 | One question, from the start of the program to its answer | {{n:graph.large.question.seconds}} s | {{n:graph.huge.question.seconds}} s |
 
-The second line is the full cost of one question typed as a command: the program starts, reads the folder, builds the graph, answers, and ends. Aicha can also stay open, on a page where a person types questions in a web browser. Chapter 24 shows that page. There the graph is built once, and each question takes only the time of its searches in the index.
+The second line is the full cost of one question typed as a command: the program starts, reads the folder, builds the graph, answers, and ends. Aicha can also stay open, on a page where a person types questions in a web browser. Chapter 25 shows that page. There the graph is built once, and each question takes only the time of its searches in the index.
 
 These times were measured on {{n:measures.day}}, on {{n:measures.machine}}, with the runtime, the small program that runs Aicha, in the version of that day, {{n:measures.runtime.version}}.
 

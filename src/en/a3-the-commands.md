@@ -18,20 +18,21 @@ In the table, a word between the signs `<` and `>` is replaced by yours: for `<f
 | `aicha graph <folder>` | It prints the relations of the graph, each with the count of its facts and its law. | 6 |
 | `aicha graph <folder> "<name>"` | It prints one name of the graph, with the facts that begin with it and the facts that end with it. | 8 |
 | `aicha ask <folder> "<question>"` | It answers one question, with the facts under the answer and the step. | 1 |
-| `aicha data <folder> "<question>"` | It answers one question as one line of data, for a program. | 26 |
+| `aicha data <folder> "<question>"` | It answers one question as one line of data, for a program. | 27 |
 | `aicha talk <folder> [as <name>]` | It opens a conversation, in which acts can be done. The words `as` and a name say who is speaking. | 18 |
+| `aicha turns <folder> [as <name>]` | It opens the same conversation, and it prints each answer as the line of data that a page receives. | 24 |
 | `aicha goldens <folder>` | It asks every golden question, and it compares each answer letter by letter. | 7 |
 | `aicha court <folder>` | It tests the small AI model of the folder on the test sentences of the folder, and it writes the result. | 16 |
 | `aicha among <folder of folders> "<question>"` | It sends one question to the folder that knows the most names and relations of it. | 17 |
 | `aicha heads <folder of folders>` | It counts the golden questions that the head sends to the right folder. | 17 |
-| `aicha hear <folder> <recording>` | It turns a recording into a sentence, shows the sentence, and answers it. | 24 |
-| `aicha read <folder> <picture>` | It reads the text of a picture, shows the sentence, and answers it. | 24 |
-| `aicha say <folder> "<question>" <sound file>` | It answers a question, and it says the answer into a sound file. | 24 |
-| `aicha serve <folder> [port <number>] [as <name>]` | It gives the chat page of the folder. The command prints the address of the page, which begins with `http://127.0.0.1`, and you open that address in a web browser of the same computer. | 24 |
+| `aicha hear <folder> <recording>` | It turns a recording into a sentence, shows the sentence, and answers it. | 25 |
+| `aicha read <folder> <picture>` | It reads the text of a picture, shows the sentence, and answers it. | 25 |
+| `aicha say <folder> "<question>" <sound file>` | It answers a question, and it says the answer into a sound file. | 25 |
+| `aicha serve <folder> [port <number>] [as <name>]` | It gives the chat page of the folder. The command prints the address of the page, which begins with `http://127.0.0.1`, and you open that address in a web browser of the same computer. | 25 |
 
 ## Four settings of the computer
 
-A command reads four settings of the computer, and nothing else. On Windows, such a setting is called an environment variable: a name and a value that the computer keeps for its programs. A person gives it its value in the settings of Windows, in the window named "Environment Variables", as chapter 26 said.
+A command reads four settings of the computer, and nothing else. On Windows, such a setting is called an environment variable: a name and a value that the computer keeps for its programs. A person gives it its value in the settings of Windows, in the window named "Environment Variables", as chapter 27 said.
 
 | The setting | What it gives |
 |---|---|

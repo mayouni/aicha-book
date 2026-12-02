@@ -136,7 +136,7 @@ This separation is the first rule of this book on who decides. What the organisa
 
 I must explain two lines of this check.
 
-The line of the lexicon counts two sorts of words. Five are "words for the ear": they help the agent to recognise names when a person speaks. Nine are "words read as others": words that people use in place of the words of the knowledge. Part III explains these, and chapter 24 explains the words for the ear.
+The line of the lexicon counts two sorts of words. Five are "words for the ear": they help the agent to recognise names when a person speaks. Nine are "words read as others": words that people use in place of the words of the knowledge. Part III explains these, and chapter 25 explains the words for the ear.
 
 Two other lines can surprise you. The line of the knowledge counts `laws: 4`: four relations of this folder have a law, and chapter 6 shows that there are three sorts of law. And the entry `transcripts/` is absent, although the agent keeps a record of every exchange: this check was made on a new copy of the folder, before any question.
 

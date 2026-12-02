@@ -1,7 +1,7 @@
 ---
 id: the-research-dated
 part: 8
-number: 30
+number: 31
 title: "The research, dated"
 subject: research
 stage:
@@ -9,10 +9,10 @@ stage:
   designed: "a page for each idea that puts its first code beside the AI industry's paper of the same year"
   next: "a public source, with its date, for the work that was done before the first commit"
 status: draft
-research: research/ch30.md
+research: research/ch31.md
 ---
 
-The ideas of this book have dates, and a reader can verify each one. Aicha, the AI agent of this book, gives the line of every answer, and a book about such an agent must do the same for its own claims. The ideas come from the Softanza library, which is kept in a public repository. A repository is a place where the files of a program are kept with their whole history. Each change in it is called a commit, and each commit has a date. This is a second use of the word: in chapter 27, to commit was to make a change that stays. In this chapter I put the dates of that library beside the dates of the AI industry. Each date of the library is a commit that you can open.
+The ideas of this book have dates, and a reader can verify each one. Aicha, the AI agent of this book, gives the line of every answer, and a book about such an agent must do the same for its own claims. The ideas come from the Softanza library, which is kept in a public repository. A repository is a place where the files of a program are kept with their whole history. Each change in it is called a commit, and each commit has a date. This is a second use of the word: in chapter 28, to commit was to make a change that stays. In this chapter I put the dates of that library beside the dates of the AI industry. Each date of the library is a commit that you can open.
 
 ## What is usually done
 
@@ -73,7 +73,7 @@ The words of the middle column need an explanation.
 | A machine that computes over text | A small program that finds every piece of a text that has a given form, such as every number, and that computes with what it finds. |
 | A knowledge graph | The knowledge seen as points and lines: each name is a point, and each fact joins two names, as chapter 8 showed. |
 | A function with a declared form | A function is a named piece of program. Its form is declared when what goes in and what comes out are written in advance. |
-| A governed agent with a memory | An agent that proposes an act, while a person, or a program that a person chose, performs it, as chapter 27 showed. Its memory is what it keeps from one exchange to the next. |
+| A governed agent with a memory | An agent that proposes an act, while a person, or a program that a person chose, performs it, as chapter 28 showed. Its memory is what it keeps from one exchange to the next. |
 | A domain language model | The written language of one organisation, made from its knowledge. It is not an AI model. |
 
 ## A sentence that the machine executes
@@ -88,7 +88,7 @@ Read it from left to right. The word `if` begins a condition. The sign `_(` begi
 
 A comment is a text for a person, written inside a file of program. The comment at the top of that file says that such a chain makes a condition simple to write. It names the whole "the Natural-coding framework", and it names its four parts: a chain of truth, which is this one, a chain of value, a chain of code, and natural code. This file was public eight months before a conversation with a large model became a common thing.
 
-The agent of this book keeps one thing of that idea: the program evaluates a sentence step by step, and it guesses nothing. I ask the store of chapter 28 a question that no single line of its file answers.
+The agent of this book keeps one thing of that idea: the program evaluates a sentence step by step, and it guesses nothing. I ask the store of chapter 29 a question that no single line of its file answers.
 
 ::: plate A chain, evaluated step by step
 ```aicha
@@ -140,7 +140,7 @@ Two months later, the decision model Jev was launched, and its announcement star
 
 The third row needs an explanation. A decision model said "accept" with the probability 0.9. Later, the organisation learns whether accepting was right, and it compares many such answers with what happened.
 
-The two can work together. A decision model is one more helper that a folder could admit under its test, in the fourth way that chapter 29 presented, which is designed.
+The two can work together. A decision model is one more helper that a folder could admit under its test, in the fourth way that chapter 30 presented, which is designed.
 
 ## What I chose not to do
 

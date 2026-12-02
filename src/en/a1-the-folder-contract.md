@@ -14,15 +14,15 @@ The folder of an agent can contain twelve things, and this book calls each of th
 | `aicha.zpia` | The agent's file: who the agent is, and what it does not do | The owner | 3 and 19 |
 | `knowledge/` | The facts, the laws on their relations, and their sources | The owner | 5 and 6 |
 | `texts/` | The documents of the organisation, as plain text | The owner | 10 |
-| `lexicon/` | The words that people use, and the words of the folder's language | The owner | 9, 12, 13 and 24 |
+| `lexicon/` | The words that people use, and the words of the folder's language | The owner | 9, 12, 13 and 25 |
 | `persona/` | The name that people read, the greeting, and the sentences of the agent | The owner | 3 and 13 |
 | `skills/` | One file for each act that the agent may do | The owner | 19 |
 | `dialogues/` | One file for each act: its questions, and what it writes | The owner | 18 |
 | `goldens/` | The golden questions, each with its answer | The owner | 7 and 16 |
-| `models/` | The AI models that the folder admits, and the result of their test | The owner, and the test | 15, 16 and 24 |
+| `models/` | The AI models that the folder admits, and the result of their test | The owner, and the test | 15, 16 and 25 |
 | `charter.pset` | What the agent must never become, in the owner's words | The owner | 3 |
 | `memory/` | What the agent was told: one fact for each yes | The agent | 18 |
-| `transcripts/` | The record of every exchange, one file for each day | The agent | 21 and 27 |
+| `transcripts/` | The record of every exchange, one file for each day | The agent | 21 and 28 |
 
 The owner is the person of the organisation who writes the folder and who is responsible for the agent. A name that ends with the sign `/` is a folder inside the folder.
 
@@ -237,4 +237,4 @@ Two entries belong to the agent, and the owner does not write them.
 
 The entry `memory/` contains one file, `told.zknw`. The agent writes one fact in it for each yes that a person gave, with the name of that person and the hour. Chapter 18 showed it.
 
-The entry `transcripts/` contains one file for each day. The agent adds every exchange to it: the hour, the question, the answer, and the facts under the answer. Chapter 27 printed the lines of such a file.
+The entry `transcripts/` contains one file for each day. The agent adds every exchange to it: the hour, the question, the answer, and the facts under the answer. Chapter 28 printed the lines of such a file.

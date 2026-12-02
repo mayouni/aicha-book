@@ -28,11 +28,11 @@ DATA = ROOT / "data"
 CACHE = ROOT / ".cache"
 # THE PIN: the commit of the Aicha repository this book runs against. A commit, never a branch. Moving the pin is a
 # decision with a row in DECISIONS.md, followed by a full run.
-PIN = "36ba5a1a04072d8a01581af2b4e75be0c3456132"
+PIN = "b333864bb78d7d316db73210e5810a60cf587826"
 
 FENCE = re.compile(r"(?ms)^```([^\n]*)\n(.*?)^```[ \t]*$")
 RUN_TAG = "aicha"
-VERBS = ("check", "compile", "graph", "ask", "data", "talk", "goldens", "among", "heads", "court", "hear", "read", "say")
+VERBS = ("check", "compile", "graph", "ask", "data", "talk", "turns", "goldens", "among", "heads", "court", "hear", "read", "say")
 # what a run may need of the machine, and the variable that names it; a run that names none is given none of them
 NEEDS = {"model": "STZ_MODELS_DIR", "ear": "STZ_MODELS_DIR", "door": "STZ_DOOR_DIR", "eye": "STZ_ENGINE_DIR"}
 OFF = ("STZ_MODELS_DIR", "STZ_DOOR_DIR", "STZ_ENGINE_DIR", "AICHA_SERVICE_KEY")

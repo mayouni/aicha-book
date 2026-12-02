@@ -345,4 +345,4 @@ What did you find? Here is what I expect. Your five questions needed more than f
 
 One more test, which no program can do for you. Read your facts aloud, as the agent will say them. Do they sound like your organisation? If a fact reads wrongly aloud, it is written wrongly, and the check will not tell you so.
 
-The next chapter gives the agent an ear, an eye, a voice and a page.
+The next chapter shows what a person sees and does in a conversation with an agent, and the one after it gives the agent an ear, an eye, a voice and a page.

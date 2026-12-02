@@ -88,7 +88,7 @@ Checker, verifier and court are three names for the same thing: a program that r
 
 Zayn is the tool for screens. A declaration says what a person does on a page, and what each control promises. A control is a button, or any place where the person acts. A verifier compares the declaration with numbered rules, before anything is drawn.
 
-Aicha has a chat page, which chapter 24 shows. Here is the part of its declaration that concerns an act. An act is something that the agent does for the organisation, such as noting a price. Chapter 18 showed that an act waits for the yes of a person, and that the word "undo" takes back what a yes wrote.
+Aicha has a chat page, which chapter 25 shows. Here is the part of its declaration that concerns an act. An act is something that the agent does for the organisation, such as noting a price. Chapter 18 showed that an act waits for the yes of a person, and that the word "undo" takes back what a yes wrote.
 
 ```file page/chat.zayn 46-62
 ```
@@ -173,7 +173,7 @@ The last layer is under all the others. Haro is the programming language in whic
 | The program | One file of text, of {{n:program.lines}} lines, which a programmer can read |
 | The runtime | One file of {{n:runtime.megabytes}} megabytes, which runs the program |
 | What must be installed | Nothing else |
-| The tests of the agent | Each of them is itself a program in Haro, and chapter 31 presents them |
+| The tests of the agent | Each of them is itself a program in Haro, and chapter 32 presents them |
 
 This chapter shows no verdict for this layer, because each command printed in this book was run by the Haro runtime.
 
@@ -198,7 +198,7 @@ This chapter is tested by the four programs that it presents. Here are their ver
 | Prosa's court | The Aicha site, and this book | No error |
 | Minwel's court | The first three chapters of this book | 20 rules passed of 21, and one excused |
 
-The tests of the agent itself are the subject of chapter 31.
+The tests of the agent itself are the subject of chapter 32.
 
 ## Where the usual way is better
 

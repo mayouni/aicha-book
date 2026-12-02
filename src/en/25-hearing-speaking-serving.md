@@ -1,7 +1,7 @@
 ---
 id: hearing-speaking-serving
 part: 6
-number: 24
+number: 25
 title: "Hearing, reading, speaking, serving"
 subject: hearing
 stage:
@@ -9,7 +9,7 @@ stage:
   designed: "the words of the page in the language of the folder; a voice chosen and judged by the people who will hear it"
   next: "a named person who speaks to the agent, listens to it, and says what they heard"
 status: draft
-research: research/ch24.md
+research: research/ch25.md
 ---
 
 Hearing is the first of four ways in which Aicha, the AI agent of this book, meets a person through something else than a typed question. The second way is reading a picture, the third is speaking, and the fourth is a page in a web browser. In this chapter I show a recording that becomes a question and receives its answer. The program calls ear the speech model with which the agent hears, and eye the program with which it reads a picture, and I keep these two words. I show what a folder gives to the ear, so that it hears the names of the organisation. I show a note in a picture, read in the same way. I describe the page, and what it does with a spoken sentence before anything is sent. And I say what a program can verify in all this, and what only a person can judge.
@@ -180,7 +180,7 @@ A person judges a voice in one second, and no figure of this book replaces that 
 
 ## A page of its own
 
-The fourth way is the one that most people will use. The command `serve` makes the agent give a page on the computer's own address, as chapter 21 described. The program prints one line with that address, which begins with `http://127.0.0.1`, and a web browser on the same computer opens it. The page is a conversation.
+The fourth way is the one that most people will use. The command `serve` makes the agent give a page on the computer's own address, as chapter 21 described. The program prints one line with that address, which begins with `http://127.0.0.1`, and a web browser on the same computer opens it. The page is a conversation, and chapter 24 read the line of data that tells it what to draw.
 
 | On the page | What the person sees |
 |---|---|
@@ -260,6 +260,6 @@ It has three names. The knowledge of the French market has fourteen names. Why t
 
 Here is mine. A speech model for French already knows the words of French. "Boulangerie" is in every recording from which it learned. "Zindara" is in none of them. So the list is for the names that exist only in this organisation: one village, and two people.
 
-Now write the list for the organisation that you chose in the last chapter, and keep it under 82 bytes, which is about 82 letters. One question will help you to choose: which of your names would a stranger write wrongly after hearing them once?
+Now write the list for the organisation that you chose in chapter 23, and keep it under 82 bytes, which is about 82 letters. One question will help you to choose: which of your names would a stranger write wrongly after hearing them once?
 
 The next part is about adoption: how Aicha is used on the day you build, and on the day your product runs.

@@ -1,7 +1,7 @@
 ---
 id: from-one-agent-to-a-fleet
 part: 7
-number: 27
+number: 28
 title: From one agent to a fleet
 subject: fleet
 stage:
@@ -10,7 +10,7 @@ stage:
   next: "an organisation whose product runs several agents behind one head, from the first question of a customer to the record that an auditor reads"
 says: "Several agents can work for one product: a count sends each question to the right one, as chapter 17 showed, and an act that any of them proposes is committed by a person, or by another agent that a person chose and allowed in writing."
 status: draft
-research: research/ch27.md
+research: research/ch28.md
 ---
 
 A fleet is a group of agents that work for one product, each with its own part. This chapter goes from one agent to several, with Aicha, the AI agent of this book. I start with the simplest fleet: a few folders side by side, and one part of the program that sends each question to the right folder. I show what that part does, and the one thing that it never does. Then I present the Foundry, the tool of Softanza for the day when a fleet must be delivered, watched and proved. And I say how to choose between the two.
@@ -97,7 +97,7 @@ In words: The line "note a price" is put to the six folders. The market's folder
 
 The head found the right agent, which is named Kadi. The market has 6 points: 4 points because the line contains the words that begin one of its acts, and 2 points for the relation `costs`, which its owner also wrote as the word "price". Then the program stopped. It did not begin the act. It says where an act is done: in a conversation with that agent, where a person can say yes. It even gives the command that opens the conversation, `aicha talk samples/market`. The line `step: act` says that the line was recognised as the beginning of an act.
 
-This run differs from a run of chapter 26. There, the command `data` took the same line for a question, because that command reads every line as a question. The command `among` recognises the first words of an act, and it says where the act is done. In both, nothing is written.
+This run differs from a run of chapter 27. There, the command `data` took the same line for a question, because that command reads every line as a question. The command `among` recognises the first words of an act, and it says where the act is done. In both, nothing is written.
 
 This is the rule of the whole book, and it holds for one agent as for several.
 
@@ -105,7 +105,7 @@ This is the rule of the whole book, and it holds for one agent as for several.
 |---|---|---|
 | One agent | Nothing: there is one | To that agent, in a conversation |
 | Several folders behind the head | The head, by a count of points | To the agent that will write, in a conversation |
-| A product that sends its questions with the secret key of the organisation, as in chapter 26 | The product: the service gives one folder | Nowhere: a product gets answers, and it starts no act |
+| A product that sends its questions with the secret key of the organisation, as in chapter 27 | The product: the service gives one folder | Nowhere: a product gets answers, and it starts no act |
 
 ## Four protections around an agent
 
@@ -137,7 +137,7 @@ Four protections gave this result. I give each one in plain words, with the name
 
 | | The protection | Softanza's name |
 |---|---|---|
-| 1 | The agent speaks a declared language, with a closed list of words. A sentence that is not in that language cannot be said: chapter 28 shows such a language, and four sentences that it refuses. | A grammar |
+| 1 | The agent speaks a declared language, with a closed list of words. A sentence that is not in that language cannot be said: chapter 29 shows such a language, and four sentences that it refuses. | A grammar |
 | 2 | Every change that the agent wants is first made on a copy, which has no link to the real thing. What leaves the copy is a plan that a person can read, step by step. | A workbench |
 | 3 | The plan is judged: what it touches, what it needs, and whether each step can be undone. | A court |
 | 4 | Someone commits the plan: a person, or a program that a person chose for that. An AI model never has that power. | A governed actor |
@@ -270,7 +270,7 @@ In words: A question on who teaches the evening class is put to three folders. T
 
 Before you read on, explain the 5 points of the folder `class`. Which name did it read, and which relation?
 
-It read the name "the evening class", for 3 points, and the relation "teaches", for 2 points. The folder `disagree` is the small shop of chapter 25, and it read nothing. The folder `unsound` is a folder with a fault, so the head writes `refused`.
+It read the name "the evening class", for 3 points, and the relation "teaches", for 2 points. The folder `disagree` is the small shop of chapter 26, and it read nothing. The folder `unsound` is a folder with a fault, so the head writes `refused`.
 
 Now your own computer. If you typed the folder `class` in chapter 23, you can ask the same question. Your download now contains two folders side by side, `market` and `class`. Open the command window in the folder of the download, and type `aicha among . "Who teaches the evening class?"`. The dot means "the folder where I am". Your head line names your two folders: `class 5, market 0`. Then ask "note a price", and read where the head sends it.
 
