@@ -12,7 +12,7 @@ status: draft
 research: research/ch26.md
 ---
 
-The acts of programming are the pieces of work that turn an idea into a program that runs, and this chapter says who does each of the eight. Programming is the writing of programs, and a programmer is a person who writes them. Today a programmer often works with a coding model, which is an AI model that writes code, the text of a program: an AI model is a program that learned its behaviour from a very large amount of text. In this part of the book, the programmer also works with Aicha, the AI agent of this book, which is a program that answers people and acts for them from what an organisation wrote down. Chapter 18 used the word "act" for something that the agent does after a yes, and here an act of programming is one piece of a programmer's work.
+The acts of programming are the pieces of work that turn an idea into a program that runs, and in this chapter I give each act its owner. Programming is the writing of programs, and a programmer is a person who writes them. Today a programmer often works with a coding model, which is an AI model that writes code, the text of a program: an AI model is a program that learned its behaviour from a very large amount of text. In this part of the book, the programmer also works with Aicha, the AI agent of this book. Aicha is one program and one folder: the program reads the text files of a folder, and the agent is what answers questions from those files. In this chapter the folder holds a small invented project, the price board, a page that shows the prices of a market on a phone. The team of that project gave its agent a name, Sana, in the persona of the folder, which is the file that gives the agent its name and its tone. Chapter 18 used the word "act" for something that the agent does after a yes, and here an act of programming is one piece of a programmer's work. So three take part in the work, and here is my question to you: when a coding model has changed a program, which of the three should say that the work is done? I take a small project, let a program judge it, and then read the eight acts of programming from what the runs show.
 
 ## What is usually done
 
@@ -48,27 +48,9 @@ The team writes each decision as a short text, in a file of its own, and here is
 
 The decision is about the cache. A cache is a copy of some data that a program keeps on the computer where it runs, so that it does not fetch the same data again. Here the phone keeps a copy of the list of prices. Decision 3 had said twenty-four hours, and decision 5 says until the market closes. The text gives the people who decided, the day, the reason, and what the decision means for the code.
 
-The same decisions are also written as facts, in the same folder. It is an Aicha folder, which means a folder that holds the files of one agent. They are the facts that it knows, the texts that it quotes, its golden questions, and its own file, `aicha.zpia`, which says who the agent is, what it answers and what it refuses. A golden question is a question written in advance, with the exact answer that it must get, and the next section shows those of this folder. Aicha itself is one program and one folder, and it needs nothing else to answer. A fact is a sentence of three parts, separated by bars: a name, a relation, and a name or a value, as chapter 5 showed. One of the facts of this folder is `decision 5 | replaces | decision 3`. The team named its agent Sana, and I ask Sana what the team decided about the cache.
+The same decisions are also written as facts, in the same folder. It is an Aicha folder, which means a folder that holds the files of one agent: the facts that it knows, the texts that it quotes, its golden questions, and its own file, `aicha.zpia`, which says who the agent is, what it answers and what it refuses. A golden question is a question written in advance, with the exact answer that it must get. A fact is a sentence of three parts, separated by bars: a name, a relation, and a name or a value, as chapter 5 showed. The facts are kept in the knowledge file of the folder, `knowledge/priceboard.zknw`, and the ending `.zknw` of its name marks a knowledge file. It is a text file that lists the relations, then the facts, one on each line.
 
-::: plate A decision of the project, with the facts it rests on
-```aicha
-> aicha ask lessons/priceboard "What did we decide about the cache?"
-Sana · priceboard
-Q: What did we decide about the cache?
-A: Decision 5 is about the cache. Decision 3 is about the cache, and decision 5 replaces decision 3.
-why:
-  - decision 5 | replaces | decision 3   (knowledge/priceboard.zknw, line 26)
-  - decision 3 | is-about | the cache   (knowledge/priceboard.zknw, line 23)
-  - decision 5 | is-about | the cache   (knowledge/priceboard.zknw, line 25)
-step: knowledge
-exit: 0
-```
-In words: Sana is asked what the team decided about the cache. It names decision 5 first, then decision 3 with the fact that decision 5 replaces it, and it gives the three facts that the answer rests on, each with its file and its line.
-:::
-
-Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, then the command `ask`, which is the word that says what the program must do, then the place of the folder, and my question. The line `Sana · priceboard` gives the name of the agent and the subject of its folder. The line `A:` is the answer, and it names two decisions. The decision that holds today, decision 5, comes first, and decision 3 comes second, in a sentence that says at once that decision 5 replaces it. In the fact `decision 5 | replaces | decision 3`, the middle part, `replaces`, is the relation. This relation carries a law, which is a rule that the program applies to every fact of one relation, as chapter 6 showed. Its law is named `retires`: a decision that another one replaces no longer holds, so the agent never gives it as if it still held. The agent says what replaced it each time that it names it, and it never offers it as a choice. Chapter 28 presents this law in full.
-
-Under `why:` come the three facts that the answer rests on, each with its file and its line. The file `knowledge/priceboard.zknw` is the knowledge file of the folder: a text file that lists the relations with their laws, then the facts, one on each line, and `.zknw` is the ending that Aicha gives to such a file. The words `line 26` name the line of that file where the first fact is written, and anyone can open the file and read the fact there. The line `step:` names the way in which the answer was made, and the word `knowledge` means that the answer was found in the facts. The last line, `exit: 0`, is an exit code: a number that a command gives back when it ends, so that another program can read the outcome without reading any sentence. For the command `ask`, 0 means that the agent gave an answer.
+One of these facts is `decision 5 | replaces | decision 3`, and its relation, `replaces`, carries a law. A law is a rule that the program applies to every fact of one relation, and it is written beside that relation in the knowledge file. This law is named `retires`: a decision that another one replaces no longer holds, so the agent never gives it as if it still held, and it says what replaced it each time that it names it. Chapter 28 asks Sana, the agent of this folder, what the team decided about the cache, then reads its answer line by line.
 
 Who decided that decision 5 replaces decision 3? Haoua and Moussa did, on 20 November 2026, as its text says. Sana did not, and it cannot. Here are the last lines of the agent's file, `aicha.zpia`, which list what the agent refuses to do.
 
@@ -77,9 +59,11 @@ Who decided that decision 5 replaces decision 3? Haoua and Moussa did, on 20 Nov
 
 The agent writes no code, changes no decision, and takes no decision in the place of the team. So the folder keeps what the people decided, and the agent answers from what they wrote. This is the first of the three parts, kept in files: the programmer decides.
 
-## Questions that judge the project
+## Who says the work is done
 
-The team also wrote down what its folder must answer, as golden questions. Programmers call a result golden when it was written in advance and is known to be right, so that every new result is compared with it. Here the owners of the folder are Haoua and Moussa, and the first line of their file of golden questions calls these questions the project's acceptance: what must be true before the work is accepted. The command `goldens` asks each question, and it compares the answer with the written one, letter by letter.
+The team has written five decisions, as texts and as facts. Before you read on, choose who should say that the folder is right: Moussa, a coding model that he asked, or a program that compares the folder with what the team expects.
+
+The team wrote down what its folder must answer, as golden questions. Programmers call a result golden when it was written in advance and is known to be right, so that every new result is compared with it. The first line of the team's file of golden questions calls these questions the project's acceptance: what must be true before the work is accepted. The command `goldens` asks each question, and it compares the answer with the written one, character by character; a command is the word, after the name of the program, that says what the program must do.
 
 ::: plate The project's own questions, asked by a program
 ```aicha
@@ -100,38 +84,33 @@ exit: 0
 In words: The program asks the ten golden questions of the price board. Each one gets the answer that the team wrote, and the run ends with exit code 0.
 :::
 
-Each line gives a verdict on one question. `[AS WRITTEN]` means that the folder gave the answer that the team wrote. The last line counts them: ten questions, ten as written, none different. The exit code is 0, and for this command it means that the folder gives every answer that the team expects. One question, on the weather, is outside the subject of the folder. Its written answer is the sentence that the agent gives to such a question: it says that the question is outside its subject, and it counts the names and the relations that the folder knows.
+Read it line by line. The first line, after the sign `>`, is what I typed: the name of the program, the command, and the place of the folder. Each of the next ten lines gives a verdict on one question, and `[AS WRITTEN]` means that the folder gave the answer that the team wrote. The line after them counts the verdicts: ten questions, ten as written, none different.
 
-Now the team takes a sixth decision. On 1 December 2026, Haoua and Moussa decide that the phone will keep the prices for seven days, so that a keeper who misses a market day still sees the last prices. Someone writes decision 6 into a copy of the folder, as a new text and new facts. That someone may be Moussa, or a coding model that Moussa asked. The golden questions are left as they were. Is the work done? I give the copy to the same command.
+The last line, `exit: 0`, gives the exit code: the number that a command ends with, which another program reads. It is 0 when the command did its work, 1 when an answer differs from what a golden question writes or when the agent has no answer, and 2 when the folder or the call is refused. Here 0 says that the folder gives every answer that the team expects.
 
-::: plate The same questions, after a change
-```aicha
-> aicha goldens lessons/priceboard-change
-  [DIFFERENT]  What did we decide about the cache?   (goldens/priceboard.txt, line 2)
-       written: Decision 5 is about the cache. Decision 3 is about the cache, and decision 5 replaces decision 3.
-       answered: Decision 6 is about the cache. Decision 3 is about the cache, and decision 5 replaces decision 3. Decision 5 is about the cache, and decision 6 replaces decision 5.
-…
-  [DIFFERENT]  How long does the price board keep the prices?   (goldens/priceboard.txt, line 14)
-       written: The price board keeps prices for one market day.
-       answered: The price board keeps prices for seven days.
-…
-Golden questions: 10, as written: 6, different: 4
-exit: 1
-```
-In words: The program asks the same golden questions of the copy that holds decision 6. Four of the ten now get another answer, such as seven days where one market day was written, and the run ends with exit code 1.
-:::
+One question, on the weather, is outside the subject of the folder. Its written answer is the sentence that the agent gives to such a question: it says that the question is outside its subject, and it counts the names and the relations that the folder knows.
 
-Each sign `…` stands for lines that I left out: here, the questions that still get their written answer, and two of the four that do not. Under each `[DIFFERENT]`, the line `written:` is the answer that the team wrote, and the line `answered:` is what the changed copy answers now. The first question now names decision 6 first. The second no longer says one market day: it says seven days.
+So the verdict came from a program that is not a model. It read the files, compared each answer with the one that the team wrote, and ended with a number. The price board's folder holds no AI model, so the program gives the same verdict, in the same lines, each time that it is asked.
 
-The exit code is now 1, and for this command it means that the folder no longer gives every answer that the team wrote. This 1 is not an error of the program: the program ran to its end, and 1 is its verdict, a number that another program can read and act on. Chapter 27 gives the three exit codes of Aicha's checks, and chapter 29 reads the four questions that moved, one by one.
+Now the team takes a sixth decision. On 1 December 2026, Haoua and Moussa decide that the phone will keep the prices for seven days, so that a keeper who misses a market day still sees the last prices. Someone writes decision 6, as a new text and new facts: Moussa, or a coding model that Moussa asked. The change is made in a copy, and the folder receives the change only after the verdict. The golden questions of the copy are left as they were, and the same command, given the copy, ends with 1: four of the ten questions now get another answer, such as seven days where one market day was written. Chapter 29 shows that change, and it reads the four questions one by one.
 
-Which sentence is right, one market day or seven days? The program does not know, and it does not choose. If decision 6 is what Haoua and Moussa want, they write the new answers into their golden questions, and the next run ends with 0. If it is not, the facts go back to decision 5. That choice is the programmer's.
+Which answer is right, one market day or seven days? The program does not know, and it does not choose. If decision 6 is what Haoua and Moussa want, they write the new answers into their golden questions, and the next run ends with 0. If it is not, the facts go back to decision 5. That choice is the programmer's.
 
-So the three runs of this chapter show the three parts. The people decided, and their decisions are facts with a source. Someone wrote the change, and if a coding model wrote it, it proposed it. A program that is not a model judged the change, and it would have judged it in the same way whoever had written it. The price board's folder holds no AI model, and the program computes its verdict from the files: asked again, it gives the same verdict, line for line.
+So the three parts are in place, and the one that says the work is done is the third: a program that is not a model. The people decided, and their decisions are facts with a source. Someone wrote the change, and if a coding model wrote it, the model proposed it. A program that is not a model judged the change, and it would have judged it in the same way whoever had written it.
 
-## Eight acts, and who does each
+## Eight acts, read from the runs
 
-The price board showed three acts: a decision, a change, and a check. The work of programming has eight, and here they are in the order in which a project usually meets them.
+What did the run of `goldens`, and the change after it, show of the work of programming? Read them again, and you find that each part of them belongs to one act. The table below holds the five acts that the runs showed, each with its number in the list of eight acts that follows the table. Acts 4, 7 and 8 are outside these runs, and the paragraph under the table says where this book shows each of them.
+
+| What the runs showed | The act |
+|---|---|
+| The golden questions, written in advance: what the folder must answer | 1. Say what to build |
+| Seven questions on decisions and on the design, such as the cache and who took decision 4 | 2. Design |
+| "What is next?" and "Which steps serve decision 3?" | 3. Plan |
+| The run of `goldens`, which ends with its exit code | 5. Check |
+| Decision 6, written into a copy and judged by the same command | 6. Refine |
+
+Three acts are outside these runs. The fourth, write, is the part of the coding model, and chapter 27 shows the help that a program gives it. The seventh, hand over, is the exercise at the end of this chapter. The eighth, ship and run, brings the program to the people who use it. Here are the eight acts, in the order in which a project usually meets them.
 
 1. **Say what to build**: describe the program that is wanted, and what it must answer or do.
 2. **Design**: choose how the program will work, such as where the prices are kept, and for how long.
@@ -142,15 +121,17 @@ The price board showed three acts: a decision, a change, and a check. The work o
 7. **Hand over**: pass a piece of work to the next person, or to the next coding model.
 8. **Ship and run**: deliver the program to the people who will use it, and keep it working.
 
-The table below says who does what in each act, and its fourth column names programs that are not models. Some are parts of Aicha, and the others are tools of Softanza, each said here in one line.
+In each act, a program that is not a model judges the work or keeps it. Some of these programs are parts of Aicha, and the others are tools of Softanza. Here is what each of these tools does.
 
-- The door of the Softanza library is a small program that answers an AI agent's questions about the names that the library holds, and runs the library's examples.
-- Zayn, Prosa and Minwel are three small languages. In each one, a person describes a screen, a text or a lesson in a file, with the rules that it must follow, and the checker of that language accepts it or refuses it before a person sees it.
+- The door of the Softanza library is a small program that answers an AI agent's questions about the names that the library holds, and runs the library's examples. I call it the door because it is the way in to the library for an AI agent.
+- Zayn is a small language for the screens of a program: a file says what a person does on a page, and Zayn's checker compares that file with numbered rules before the page is drawn.
+- Prosa is a small language for the texts that an organisation publishes: the organisation writes its style in a file, and Prosa's checker refuses each sentence that breaks that style.
+- Minwel is a small language for lessons: a file says who a lesson is for and what its readers will be able to do, and Minwel's checker compares the lesson with rules that come from what is known about learning.
 - Takamba is a set of rules and files that a team of people and coding models follows to work on one project, and it keeps a record of each piece of work.
 - Harobanda is the operating system of Softanza, which means the program that runs a whole computer: everything that the computer holds and may do is written in one short file, which a checker reads.
 - The Foundry is the part of Softanza that delivers a group of agents, watches over them while they work, and keeps a record of what they do.
 
-Read one row from left to right. It gives the act, what the programmer does in it, what the coding model does, the program that is not a model and that judges or keeps the work, and the chapter of this book that shows it. In row 2, for example, the programmer decides the design, the coding model proposes one, and Aicha keeps each decision as facts.
+A row of the table below gives the act, what the programmer does in it, what the coding model does, the program that is not a model and that judges or keeps the work, and the chapter of this book about it. In row 2, for example, the programmer decides the design, the coding model proposes one, and Aicha keeps each decision as facts.
 
 | The act | The programmer | The coding model | A program that is not a model | Chapter |
 |---|---|---|---|---|
@@ -159,17 +140,17 @@ Read one row from left to right. It gives the act, what the programmer does in i
 | 3. Plan | Says yes to each step | Proposes the steps | Aicha writes a step after a yes, and offers only decisions that hold today | 28 |
 | 4. Write | Reads the code | Writes the code | The door of the Softanza library gives the names that exist and runs examples | 27 |
 | 5. Check | Reads the verdict | Repairs what is refused | Aicha's checks end with an exit code; Zayn, Prosa and Minwel check screens, texts and lessons | 20 and 27 |
-| 6. Refine | Decides | Proposes the change | Aicha shows which golden answers a change moves, before it is written | 29 |
+| 6. Refine | Decides | Proposes the change | Aicha shows what a change made in a copy moves, before the folder receives the change | 29 |
 | 7. Hand over | Decides who takes the work | Starts from what was left | Aicha answers what was decided; Takamba records each piece of work | 28 and 30 |
 | 8. Ship and run | Approves | No part | A folder that fails its check answers nobody; Harobanda describes the computer; the Foundry delivers the agents | 20 and 32 |
 
-Read the table one column at a time. In the column of the programmer, each row holds a decision, or a reading that comes before one. In the column of the coding model, the verbs are to draft, to propose, to write, to repair and to start, and the last row holds no part: a program reaches the people who use it when the programmer approves. In the column of the program that is not a model, no tool judges with an AI model. And no row gives the coding model the verdict on its own work.
+In which column is the verdict on the coding model's work? Look down each column for the answer. The column of the programmer holds a decision in each row, or a reading that comes before one. The column of the coding model holds the verbs to draft, to propose, to write, to repair and to start, and its last row has no part, because a program reaches the people who use it when the programmer approves. The fourth column holds no tool that judges with an AI model. So no row gives the coding model the verdict on its own work.
 
 Aicha works without any of the tools of Softanza. Alone, it keeps a project's decisions and its plan, judges the folder against its golden questions, and shows what a change moves. Softanza adds real names and examples for a program written with its library, checkers for screens, texts and lessons, a record for a team, and a way to deliver many agents.
 
 ## Five changes in your work
 
-If you program in this way, your work changes in five ways. Each change has its chapter, before this one or after it.
+What changes for you, then, if you program in this way? Your work changes in five ways, and the table gives each one with the place where this book shows it.
 
 | | The usual work | The work with Aicha | Where this book shows it |
 |---|---|---|---|
@@ -177,15 +158,13 @@ If you program in this way, your work changes in five ways. Each change has its 
 | 2 | You write one condition after another: if this is true, do that. | You state a rule once, as a law on a relation or as a golden question. | Chapters 6 and 7 |
 | 3 | The decisions of the project are kept in messages, and in the memory of the people who took them. | Each decision has a text and a few facts, with who took it and when. | Chapter 28 |
 | 4 | The coding model says that the work is done. | A program that is not a model says it, with an exit code. | Chapter 27 |
-| 5 | You review a change as the difference between two texts. | You see what the change affects before it is written. | Chapter 29 |
+| 5 | You review a change as the difference between two texts. | The change is made in a copy, and the folder receives the change only after the verdict. | Chapter 29 |
+
+The price board showed the last three changes in this chapter. Decision 5 has a text, a day and the names of the people who took it. The word "done" was the number 0, given by a program after it asked the golden questions. And decision 6 was written into a copy, and the folder receives the change only after the verdict; chapter 29 shows everything that this change affects before the folder receives it.
 
 The first change has a name among programmers: knowledge engineering. It is the work of writing down what an organisation knows, in a form that a program can use. The price board shows it twice: its decision 2 puts every price in one file of facts, and the team writes its own decisions in the same form.
 
-The second change has two kinds of rule. A law is a rule on a relation, such as "a product has one price", and the program applies it to every fact of that relation, as chapter 6 showed. A golden question is written once, and the program asks it at every check, as the runs of this chapter did.
-
-The third and the fourth changes are the ones that the price board showed. A decision has a text, a day and the names of the people who took it, and the word "done" is a number that a program gives.
-
-The fifth change is the subject of chapter 29. A small change is easier to judge than a rewritten program, because a command can show what the change affects before it is made.
+The second change has two kinds of rule. A law, such as "a product has one price", is stated once beside its relation, and the program applies it to every fact of that relation, as chapter 6 showed. A golden question is written once, and the program asks it at every check, as the run of `goldens` did.
 
 So five things changed: what you write, how you state a rule, where a decision is written, who says "done", and how a change is seen. Your own part did not change, because you still design and you still decide.
 
@@ -195,9 +174,9 @@ So five things changed: what you write, how you state a rule, where a decision i
 
 **I refused an agent that decides in the place of the team.** Sana's file says it: the agent changes no decision and takes none. A decision carries the names of the people who took it and its day, in a text that the team wrote.
 
-**I refused to make Aicha a coding model.** Aicha writes no code. It keeps the decisions, answers from them and judges the folder, and the writing stays with the programmer or with the coding model that the programmer chose.
+**I refused to make Aicha a coding model.** Aicha writes no code. It keeps the decisions, answers from them and judges the folder, and the code is written by the programmer, or by the coding model that the programmer chose.
 
-**I refused a judge whose verdict can change from one run to the next.** The program compares each answer with the written one, letter by letter, and no AI model takes part in that comparison. The price board's folder holds no model at all, and it gets the same verdict each time that it is asked.
+**I refused a judge whose verdict can change from one run to the next.** The program compares each answer with the written one, character by character, and no AI model takes part in that comparison. The price board's folder holds no model at all, and it gets the same verdict each time that it is asked.
 
 **I refused to remove a replaced decision.** Decision 3 stays in the folder, and every answer that names it says what replaced it. A person who joins the team later can follow each decision back to the one that it replaced.
 
@@ -205,7 +184,7 @@ So five things changed: what you write, how you state a rule, where a decision i
 
 A guard is a small program that tests Aicha, and an assertion is one comparison that a guard makes. Three guards hold what this chapter shows of the program. The guard of questions asks the price board's folder, and it verifies that an answer gives the decision that holds today first, and the replaced decision with what replaced it. The guard of the commands runs `goldens` as a person does, on a folder whose answers agree with its golden questions and on one whose answers differ, and it compares the printed lines and the exit code. The guard of the conversation writes a step of the plan in a copy of the folder, and it verifies that a replaced decision is not offered. Together, the guards of the program make {{n:guards.assertions}} assertions.
 
-The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. On {{n:faults.day}}, the guards noticed {{n:faults.caught}} deliberate faults, each applied alone to its own copy of the program. Here are seven of them.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. The program has {{n:faults.count}} deliberate faults, each noticed by a guard (on {{n:faults.day}}), and here are seven of them, each applied alone to its own copy.
 
 1. In the first copy, the command `goldens` says that every golden question got its written answer.
 2. In the second copy, the command `compile` accepts a folder whose answers differ from its golden questions. This command judges each file of a folder, then asks its golden questions, and it accepts the folder only when every answer is the written one.
@@ -215,9 +194,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 6. In the sixth copy, the text of a replaced decision is quoted before the text of the decision that holds today.
 7. In the seventh copy, a replaced decision is offered as a choice when a step of the plan is written.
 
-A guard noticed each one.
-
-The golden questions of the price board are tests of the project itself: the command `compile` asks them each time that it judges the folder. And chapter 27 gives a measure of a coding model that built the same folders with Aicha's checks and without them.
+The golden questions of the price board are tests of the project itself: the command `compile` asks them each time that it judges the folder. And chapter 27 gives a measure, named M1, of coding models that built and changed Aicha folders with Aicha's checks and without them.
 
 ## Where the usual way is better
 
@@ -227,7 +204,7 @@ The usual way does three things better.
 |---|---|---|
 | The first hour | A programmer and a coding model have a program that runs before any decision is written down. | The first hour is spent writing decisions and golden questions. |
 | What is judged | A coding model writes the code, runs it and tests it, in one piece of work. | Aicha judges the folder: the decisions, the facts and the golden questions. The code of a program is judged by the tests that its programmers write for it. |
-| A change | The coding model changes the program, and the work goes on. | A change whose answers differ waits for a person, who decides which answer is right. |
+| A change | The coding model changes the program, and the work continues. | A change whose answers differ waits for a person, who decides which answer is right. |
 
 And here is where programming with Aicha does more.
 
@@ -239,13 +216,13 @@ And here is where programming with Aicha does more.
 
 ## What is built, what is designed
 
-Each act of the table has a tool that is built, in Aicha or in Softanza, and the chapter named in its row shows it. The runs of this chapter are built: a project's decisions kept as facts in an Aicha folder, an agent that answers from them and takes no decision, and golden questions that judge the folder with an exit code that another program reads.
+Each act of the table has a tool that is built, in Aicha or in Softanza. What the runs of this chapter show is built: a project's decisions kept as facts in an Aicha folder, an agent that answers from them and takes no decision, and golden questions that judge the folder with an exit code that another program reads.
 
-One thing is designed, which means that its plan is written and that it is not built. Aicha would read the record that Takamba keeps of a team's work, and answer what was handed over, when and to whom. And Takamba would ask for Aicha's checks before a piece of work is said to be done. Chapter 30 presents Takamba.
+One thing is designed, which means that its plan is written and that it is not built. Aicha would read the record that Takamba keeps of a team's work, and answer what was handed over, when and to whom. And Takamba would ask for Aicha's checks before a piece of work is said to be done. Chapter 30 is about a team of people and coding models that work with Takamba, a way of working kept in files.
 
 ## Try it yourself
 
-The seventh act, the hand-over, is a real piece of unfinished work in the price board's folder. The download of Aicha, whose address is in the introduction, holds the program and the market's folder, and the price board's folder is not in it. So this exercise needs no folder and no command: read the run below, then write your answers in a text file or on a sheet of paper.
+The price board's folder holds the decisions and the plan, and the seventh act, the hand-over, is the part that you add to it here. The download of Aicha, whose address is in the introduction, holds the program and the market's folder, and the price board's folder is not in it. So this exercise needs no folder and no command: read the run below, then write your answers in a text file or on a sheet of paper.
 
 Suppose that Moussa leaves the project tomorrow, and that a coding model takes his part of the work. The coding model asks Sana what Moussa handed over.
 
@@ -262,7 +239,7 @@ exit: 1
 In words: Sana is asked what Moussa handed over. It knows the name, holds no fact that answers, names the two words of the question that it did not read, and the run ends with exit code 1.
 :::
 
-Sana knows the name Moussa, and it has no fact that answers. The line `not read:` names the words of the question that the program could not read. The line `step: no-fact` means that the agent knows a name of the question, and that no fact answers it. For the command `ask`, the exit code 1 means that the agent gave no answer: it is a verdict, not an error. The folder holds the decisions and the steps of the plan, and nothing in it says what passed from one person to the next.
+The line `Sana · priceboard` gives the name of the agent and the subject of its folder, and the line `A:` is its answer. Sana knows the name Moussa, and it has no fact that answers. The line `not read:` names the words of the question that the program could not read. The line `step: no-fact` means that the agent knows a name of the question, and that no fact answers it. The exit code is 1, because the agent has no answer: it is a verdict, not an error. The folder holds the decisions and the steps of the plan, and nothing in it says what passed from one person to the next.
 
 A step of the plan, which is a different thing from the line `step:` of an answer, is one piece of work that the team planned. One step that Moussa planned is still to do: the closing-time cache, the work that makes the phone keep the prices until the market closes, as decision 5 asks. Chapter 28 shows this step, and here you suppose that Moussa hands it over to the coding model.
 
@@ -276,6 +253,8 @@ My own fact is `the closing-time cache | was-handed-over-by | Moussa`, with the 
 
 Two questions remain for you. My fact names who handed the step over: which fact would name who received it, and which would give the day? And when the command `compile` judges the copy, one golden question gets another answer than the written one, and it is not your new question. Before you read on, say which one it is.
 
-It is the question on the weather. Its written answer counts the relations that the folder knows, and your fact added one.
+For the first question, two more facts of the same form are enough. The fact `the closing-time cache | was-handed-over-to | the coding model` names who received the step. A fact with the relation `was-handed-over-on` gives the day, with the day in its third part, as `decision 5 | was-taken-on | 20 November 2026` gives the day of decision 5.
+
+The answer to the second question is the golden question on the weather. Its written answer counts the relations that the folder knows, and your fact added one.
 
 The next chapter gives Aicha's checks to any coding model, as tools that the model can call, so that the model asks a program that is not a model for its verdict before it says that its work is done.

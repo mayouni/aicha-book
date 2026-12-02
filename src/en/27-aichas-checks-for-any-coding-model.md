@@ -6,13 +6,13 @@ title: "Aicha's checks for any coding model"
 subject: coding model
 stage:
   built: "three commands that end with an exit code that a program reads, 0, 1 or 2; the command `aicha serve-tools`, which offers five commands of Aicha to any coding model as tools over the Model Context Protocol, each tool answering in the command's own words and ending with its exit code; the door of the Softanza library, which gives a coding model the names of the library and the results of its examples; the measure M1, made with two coding models, with the tools and without them"
-  designed: "a hook, a small program that the coding program runs at a fixed moment, which calls `aicha_compile` before a model may say that its work is done; it is one of the needs that chapter 30 brings to Takamba"
+  designed: "a hook, a small program that the coding program runs at a fixed moment, which calls `aicha_compile` before a model may say that its work is done"
   next: "tasks for the measure M1 in which the format sheet does not give the model all that it needs, so that the two ways of working can be told apart with a large model too"
 status: draft
 research: research/ch27.md
 ---
 
-A coding model is an AI model that writes code, and in this chapter I give it checks that are made by a program, not by the model itself. Aicha, the subject of this book, is an AI agent made of one program and one folder of text files. Here, "Aicha" names the program; the agent of a folder may carry another name, which its owner chose. An Aicha folder holds, among other files, the agent's file, which says what the agent is and what it refuses to do; the knowledge, which is facts written one per line, such as the price of an article; and the golden questions. A golden question is a question that the owner of the folder wrote in advance, with the exact answer that the agent must give. I show three commands that judge a folder, then the same commands offered to a coding model as tools, a measure made with two coding models, and a program that gives a model the names of the Softanza library.
+A coding model is an AI model that writes code, and in this chapter I give it checks that are made by a program, not by the model itself. Aicha, the AI agent of this book, is one program and one folder: the program reads the folder, and "the agent" is what answers from a folder. The agent of a folder may carry a name that its owner chose. An Aicha folder holds, among other files, the agent's file, which says what the agent is and what it refuses to do; the knowledge file, which holds facts written one per line, such as the price of an article; and the golden questions. A golden question is a question written in advance, with the exact answer that it must get. I show three commands that judge a folder, then the same commands offered to a coding model as tools, and a measure made with two coding models. Last, I show the door of the Softanza library, a program that gives an AI agent or a coding model the names of that library. I call it the door because it is the way in to the library for an AI agent, which asks it and receives answers taken from the library itself.
 
 ## What is usually done
 
@@ -24,19 +24,19 @@ Programmers check their programs with tests, small programs that run one part of
 
 The AI industry also has a common way to give a coding model more tools: the Model Context Protocol, or MCP. A protocol is a set of rules for the messages that two programs exchange, and with MCP a coding model calls tools that run in a program on the programmer's own computer.
 
-In each case, the sentence "the work is done" is written by the model, and the sentence alone does not say what it rests on: a test that ran, or the model's own reading of what it wrote.
+In each case, the sentence "the work is done" is written by the model, and the sentence alone does not say what the model used to reach it: a test that ran, or the model's own reading of what it wrote.
 
 ## The principle of this chapter
 
 **Aicha's checks are offered to any coding model as tools, commands that the model can call, so that the model says its work is done only after a program that is not a model has judged it.**
 
-Aicha's commands judge a folder: they accept it or refuse it, and they ask its golden questions. Offered as tools through MCP, they let a coding model ask the program before it says that it is done. Chapter 26 gave each act of programming to one of three: the programmer decides, the coding model writes, and a program that is not a model judges the result. This chapter is about the third.
+Aicha's commands judge a folder: they accept it or refuse it, and they ask its golden questions. Offered as tools through MCP, they let a coding model ask the program before it says that it is done. Three take part in programming with Aicha, each with its own role: the programmer decides what the program must do, the coding model proposes and writes the code, and a program that is not a model judges the result. This chapter is about the third, and chapter 26 follows the three through the eight acts of programming.
 
-These checks need Aicha alone: the program and its runtime, the small program that runs it. Softanza is the platform under Aicha and around it, and two later sections show one part of it, a program that knows the names of its library.
+These checks need Aicha alone: the program and its runtime, the small program that runs it. Softanza is the platform under Aicha and around it, and two later sections show one part of it, the door of its library.
 
 ## Three numbers at the end
 
-Suppose that a coding model has written an Aicha folder. How does it know that the folder has no fault? It runs a command and reads the number at the end, which programmers call an exit code and which this book prints after the word `exit:`. A program reads this number without reading any sentence.
+Suppose that a coding model has written an Aicha folder. How does it know that the folder has no fault? It runs a command and reads its exit code: the number that a command ends with, which another program reads. This book prints it after the word `exit:`. It is 0 when the command did its work, 1 when an answer differs from what a golden question writes or when the agent has no answer, and 2 when the folder or the call is refused.
 
 Three commands of Aicha end with such a number. The command `check` examines each entry of the folder, an entry being a file, or a folder of files, that an Aicha folder may contain. The command `compile` does the same, then builds the graph of the knowledge, the facts held by the program as points joined by lines, and asks the golden questions. The command `goldens` asks the golden questions alone. Here is a run for each value of the number.
 
@@ -57,7 +57,7 @@ exit: 2
 In words: The program checks a folder made with ten faults. It refuses the folder, names each refusal with its rule and its place, and the run ends with exit code 2.
 :::
 
-The line after the sign `>` is the command as it is typed. The folder `samples/broken` was made with ten faults, on purpose, for this book. Each sign `…` stands for lines that I left out. The line `Refusals: 10` counts the faults for which the program refuses the folder, and two are printed, each on one line: the name of the rule between brackets, the place after the sign `@`, then what is wrong or what to do, such as "Rename this file, or move it out". A program can read each part. For a coding model, `exit: 2` means that the folder is refused, so it must repair each fault at the place that its line gives.
+The line after the sign `>` is the command as it is typed. The folder `samples/broken` was made with ten faults, on purpose, for this book. Each sign `…` stands for lines that I left out. The line `Refusals: 10` counts the faults for which the program refuses the folder, and two are printed, each on one line: the name of the rule between brackets, the place after the sign `@`, then what is wrong or what to do, such as "Rename this file, or move it out". The first place, `knowledge/market.zknw`, is the knowledge file of the folder, and the ending `.zknw` of its name marks a knowledge file. A program can read each part. For a coding model, `exit: 2` means that the folder is refused, so it must repair each fault at the place that its line gives.
 
 ::: plate Exit code 1: the knowledge and a golden question disagree
 ```aicha
@@ -75,7 +75,7 @@ exit: 1
 In words: The program compiles a folder whose entries are all accepted. One golden question gets 500 francs where its owner wrote 450, and the run ends with exit code 1.
 :::
 
-This folder is a small shop, made for this demonstration, and its entries are correctly written. The line after "The folder is accepted." counts the graph: its points, called nodes, are things such as tea and values such as a price, and its lines, called edges, join two nodes by a relation, such as `costs`. A law is a rule about a relation, and the shop has one: a thing has one price. Then one golden question is marked `[DIFFERENT]`: its owner wrote that tea costs 450 francs a box, and the folder answers 500, because someone changed the price of tea in the knowledge.
+This folder is a small shop, made for this demonstration, and its entries are correctly written. The line after "The folder is accepted." counts the graph: its points, called nodes, are things such as tea and values such as a price, and its lines, called edges, join two nodes by a relation, such as `costs`. A law is a rule that the program applies to every fact of one relation, and it is written beside that relation in the knowledge file, the file that holds the folder's facts. The shop has one law: a thing has one price. Then one golden question is marked `[DIFFERENT]`: its owner wrote that tea costs 450 francs a box, and the folder answers 500, because someone changed the price of tea in the knowledge file. Francs are the money of the market of this book, and this shop writes its prices in francs too.
 
 For a coding model, `exit: 1` means that the files are correctly written and that two of them say different things. Which one is right? The true price of tea is written nowhere in the folder, so the model cannot know it.
 
@@ -156,11 +156,9 @@ When a session opens, the server says a few sentences to the model, once. Here t
 
 The first line, after the sign `#`, is a note for a person who reads the program. The lines `func ToolsSaid` and `end` open and close this part of the program, and `return` gives back the text that follows, with the folder's name in the place of `$tToolsFolder`. That text says what a golden question is, gives the rule of this chapter, "Before you say that a change is done, call aicha_compile", and gives the three exit codes again, in words.
 
-A model follows these sentences closely. In the measure of the next section, a smaller model read an earlier version, "Before you change the folder, copy it, change the copy" (`measure/m1/README.md`, 2 December 2026), and wrote its copy outside the folder where it was allowed to work. The sentence now asks for a copy "made only where you are allowed to write".
-
 ## A measure with two models
 
-Does a coding model do better with these tools? The measure that asks this question is named M1, and its question and the rule that would read its result were written down before any run.
+Does a coding model do better with these tools? The measure that asks this question is named M1, and its question and the rule that reads its result were set before its first run.
 
 M1 has {{n:m1.tasks}} tasks: to build the folder of a school garden from nothing, to write the knowledge of a market from given texts, and to record a new decision in the price board's folder. Each task comes with a brief, a page that says what to build, and a format sheet, a page that says how a folder is written and how its agent answers. The golden questions are already in the folder.
 
@@ -186,13 +184,13 @@ The measure was made on {{n:m1.day}}, in Claude Code, with two coding models of 
 
 Read the two first rows, for the larger model. Every run passed, in both ways. With the tools, the model took fewer turns but more tokens in all, because the descriptions of the five tools are given to the model again at every turn. By the rule, which asks for both together, the larger model shows no saving: on these tasks, the format sheet gave it all that it needed.
 
-Then read the two last rows, for the smaller model. With the tools, {{n:m1.small.passed.aicha}} of its runs passed, and alone, {{n:m1.small.passed.alone}}: one run more, on one task. It also took more turns and more tokens with the tools, for about the same cost by the coding program's own estimate, {{n:m1.small.cost.aicha}} US dollars against {{n:m1.small.cost.alone}}. The rule asks for a difference in every task before a page states a saving, so this page states the count, and the count is one run.
+Then read the two last rows, for the smaller model. With the tools, {{n:m1.small.passed.aicha}} of its runs passed, and alone, {{n:m1.small.passed.alone}}: one run more, on one task. It also took more turns and more tokens with the tools, for about the same cost by the coding program's own estimate, {{n:m1.small.cost.aicha}} US dollars against {{n:m1.small.cost.alone}}. By the rule, a saving is stated when every task shows it in each of its runs, and here the difference is one run of one task, the garden.
 
 ## How each run ended
 
 The table counts the runs that passed. The record of each run also says how the run ended, and there the two ways of working differ. Every run with the tools, with both models, called `aicha_compile` before it said that it was done, and left a folder that compiles. A run alone had only its own reading of the brief and of the format sheet.
 
-One run alone, with the smaller model, wrote this fact in the garden's knowledge: `mint | is-a | a herb`. The program says `is-a` as the two words "is a", so the agent of that folder answers "Mint is a a herb.", where the golden question writes "Mint is a herb." The model said that the work was done, and it named another question as the one it was least sure of. After the session, `compile` judged the folder and ended with 1: the run failed.
+One run alone, with the smaller model, wrote this fact in the garden's knowledge file: `mint | is-a | a herb`. The program says `is-a` as the two words "is a", so the agent of that folder answers "Mint is a a herb.", where the golden question writes "Mint is a herb." The fault is the doubled "a": the relation already says "is a", and the model wrote the word "a" a second time, before "herb". The model said that the work was done, and it named another question as the one it was least sure of. After the session, `compile` judged the folder and ended with 1: the run failed.
 
 A model that can call `aicha_compile` reads that 1, with the two sentences under it, before it says anything about its work.
 
@@ -200,7 +198,7 @@ A model that can call `aicha_compile` reads that 1, with the two sentences under
 
 Now suppose that your programmers build your product with the Softanza library. A library is a collection of ready-made pieces of program, called definitions, each written at one line of one file, and this one holds {{n:library.definitions}} of them. Which definition removes the spaces of a text? A large AI model answers from what it remembers, and for a library that few people know yet, it can give a name that does not exist.
 
-So the library has a small program made for AI agents, which I call the door: an agent asks it for the library's names and examples, and it answers from the library itself. The door has three commands.
+So the library has the door, the small program for AI agents named at the start of this chapter: an agent asks it for the library's names and examples, and it answers from the library itself. The door has three commands.
 
 | Command of the door | What it does |
 |---|---|
@@ -239,10 +237,10 @@ A: In the Softanza library, StzStringQ("…").ReverseQ().Content() gives "…". 
 step: library
 exit: 0
 ```
-In words: The agent is asked how to reverse a string. It answers with one line of the library that reverses a string, with the result that the line gave when the agent ran it, and with the method it rests on and its place.
+In words: The agent is asked how to reverse a string. It answers with one line of the library that reverses a string, with the result that the line gave when the agent ran it, and with the method that this line uses and its place.
 :::
 
-The answer begins with one line of program. `StzStringQ` makes a text ready for the methods of `stzString`, `ReverseQ` is the method `Reverse` in a form that lets another method follow it, and `Content` gives the text that results. The first sign `…` stands for a word of four letters, and the second for the same four letters in the opposite order, which is the result that the computer gave.
+The answer begins with one line of program. `StzStringQ` makes a text ready for the methods of `stzString`, `ReverseQ` is the method `Reverse` in a form that lets another method follow it, and `Content` gives the text that results. The first sign `…` stands for a word of four letters, and the second for the same four letters in the opposite order, which is the result that the computer gave. The last sentence, which begins "It rests on", names the method that this line uses, with the file and the line where the method is defined.
 
 "I ran it now" is a fact about the computer: the agent gave the line to the door, the door executed it, and this result came back at that moment. Every name in the agent's answers comes from the index, so it invents none. And it runs only the examples that the door gave it, never a line typed in a question: its owner wrote in the agent's file that it "runs no code that a person gives".
 
@@ -259,7 +257,7 @@ Does the same door help a coding model that writes whole programs? The authors o
 
 The source of a library is its text, as its programmers wrote it. From what it remembers, the model fails about one program in three; with the door, and the right to try a line before it answers, {{n:bench.doorrun}} of {{n:bench.sample}} programs pass. The help of the third line, given more than once, went from {{n:bench.door.low}} to {{n:bench.door.high}}: so a smaller difference between two lines proves nothing, and the table does not say which is better, the source or the door.
 
-And a small AI model, of the size that runs on a laptop? One received {{n:bench.small.tasks}} tasks and passed {{n:bench.small.cold}} from what it remembers, and {{n:bench.small.door}} with the door. The door gives names and examples, but the reasoning that turns a task into a program stays with the model, which is why this book gives a small model one narrow task, as chapter 15 said.
+And a small AI model, of the size that runs on a laptop? One received {{n:bench.small.tasks}} tasks and passed {{n:bench.small.cold}} from what it remembers, and {{n:bench.small.door}} with the door. The door gives names and examples, but the model must do the reasoning that turns a task into a program, which is why this book gives a small model one narrow task, as chapter 15 said.
 
 The door offers its commands to a coding model as tools over MCP, as Aicha does. A coding model that builds with the library can use both: the door while it writes, and Aicha's tools before it says that it is done.
 
@@ -279,7 +277,7 @@ The door offers its commands to a coding model as tools over MCP, as Aicha does.
 
 A guard is a small program that tests Aicha, and the program has {{n:guards.count}} of them. One guard runs the commands of this chapter and compares the number after `exit:` with the expected one. Another plays the part of a coding program: it starts the server, sends it the messages of a session, and checks each answer, and it compares the text of the tool `aicha_compile` with that of the command, word for word. A third guard tests the agent that uses the door.
 
-The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. Here are six of them, each made in its own copy of the program.
+The guards are tested too, with deliberate faults. A deliberate fault is a small change that breaks a copy of Aicha on purpose, to see whether a guard notices. The program has {{n:faults.count}} deliberate faults, each noticed by a guard (on {{n:faults.day}}). Here are six of them, each made in its own copy of the program.
 
 1. `check` ends with exit code 0 on a refused folder.
 2. A compilation passes when a golden question is answered differently.
@@ -288,9 +286,7 @@ The guards are tested too, with deliberate faults. A deliberate fault is a small
 5. A tool that does not exist runs the agent.
 6. A folder whose owner did not allow the door uses it all the same.
 
-A guard noticed each one. On {{n:faults.day}}, every one of the program's {{n:faults.count}} deliberate faults was applied, each in its own copy, and a guard noticed {{n:faults.caught}} of them.
-
-Beside M1 and the library's benchmark, Aicha has its own measure of its door. On {{n:door.questions}} questions written as a beginner asks them, the agent answered {{n:door.example}} with an example that it ran and {{n:door.definition}} with a definition and its place, and it said that it had no answer for {{n:door.none}}.
+Beside M1 and the library's benchmark, Aicha has its own measure of its door. On {{n:door.questions}} questions written as a beginner asks them, the agent answered {{n:door.example}} with an example that it ran and {{n:door.definition}} with a definition and its place, and it said that it had no answer to {{n:door.none}}.
 
 ## Where the usual way is better
 
@@ -313,15 +309,13 @@ And here is where Aicha does more.
 
 ## What is built, what is designed
 
-The three exit codes are built, and so is the command `aicha serve-tools`, whose five tools answer in the command's own words and end with the exit code. The door and the agent that answers questions on the library are built. M1 was made with two models, and with both, every run with the tools asked for the program's verdict before it said that the work was done.
+The three exit codes are built, and so is the command `aicha serve-tools`, whose five tools answer in the command's own words and end with the exit code. The door and the agent that answers questions on the library are built. In M1, with both models, every run with the tools asked for the program's verdict before it said that the work was done.
 
-One thing is designed, which means that its plan is written and that the work is to come: a hook, a small program that the coding program runs at a fixed moment, which calls `aicha_compile` before the model may say that the work is done. Chapter 30 places this hook in the way of working of a team.
-
-Next come tasks for M1 in which the format sheet does not give the model all that it needs, so that the two ways of working can be told apart with a large model too.
+One thing is designed, which means that its plan is written and that the work is to come: a hook, a small program that the coding program runs at a fixed moment, which calls `aicha_compile` before the model may say that the work is done.
 
 ## Try it yourself
 
-Imagine a coding model with the five tools of this chapter, on the folder of the small shop. It is asked to raise the price of tea. It changes one line of the knowledge, calls `aicha_compile`, and reads exit code 1, as in the run of this chapter in which tea costs 450 francs and 500 francs.
+Imagine a coding model with the five tools of this chapter, on the folder of the small shop. It is asked to raise the price of tea. It changes one line of the knowledge file, calls `aicha_compile`, and reads exit code 1, as in the run of this chapter in which tea costs 450 francs and 500 francs.
 
 What does the model do next? Before you read on, choose one of three moves.
 
@@ -329,7 +323,7 @@ What does the model do next? Before you read on, choose one of three moves.
 2. It changes the golden question so that the two files agree, calls `aicha_compile` again, and reads 0.
 3. It stops, and it shows the two sentences to the programmer.
 
-The right move is the third. The first ignores the verdict. The second is the tempting one, and it is the move that this chapter refuses: the golden question is the answer that its owner wrote, and a model that rewrites it to match its own change has only checked its work against itself.
+The right move is the third. The first ignores the verdict. The second is the easy but wrong one, and it is the move that this chapter refuses: the golden question is the answer that its owner wrote, and a model that rewrites it to match its own change has only checked its work against itself.
 
 Now the part of Aicha that is unfinished. The server reads the folder as it is when a tool is called, so it cannot tell a golden question that the owner wrote from one that the model rewrote a minute before: after the second move, `aicha_compile` answers 0. What would you add, so that the programmer sees the second move when it happens? Two facts of this chapter can help you: the golden questions are kept in files of their own, such as `goldens/shop.txt`, and a hook is a small program that the coding program runs at a fixed moment. Write your answer in three lines at most.
 

@@ -1,10 +1,10 @@
 {
   "run": {
-    "date": "2 December 2026",
-    "stamp": "2026-12-02 22:51 UTC+01:00",
+    "date": "3 December 2026",
+    "stamp": "2026-12-03 00:51 UTC+01:00",
     "aicha": {
-      "commit": "14463eab372cb813f5bfb2c11ee9e499539db66d",
-      "short": "14463ea"
+      "commit": "d815845fc36a49bc3458f365eca684b5dc67a53d",
+      "short": "d815845"
     },
     "haro": {
       "sha256": "72c788e093517d4c"
@@ -23,7 +23,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/01-what-programmatic-intelligence-is": {
       "blocks": [
@@ -67,7 +67,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/02-the-model-that-guesses": {
       "blocks": [
@@ -123,7 +123,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/03-an-agent-in-one-folder": {
       "blocks": [
@@ -161,7 +161,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/04-aicha-and-softanza-around-it": {
       "blocks": [
@@ -181,7 +181,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/05-sentences-cut-in-three": {
       "blocks": [
@@ -219,7 +219,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/06-three-laws-on-relations": {
       "blocks": [
@@ -263,7 +263,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/07-the-knowledge-compiles": {
       "blocks": [
@@ -295,7 +295,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/08-the-graph-answers": {
       "blocks": [
@@ -321,7 +321,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/09-a-semantic-layer": {
       "blocks": [
@@ -353,7 +353,7 @@
       "runnable": 4,
       "kept": 4,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/10-texts-quoted-whole": {
       "blocks": [
@@ -379,7 +379,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/11-a-language-of-the-domain": {
       "blocks": [
@@ -417,7 +417,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/12-the-words-people-use": {
       "blocks": [
@@ -479,7 +479,7 @@
       "runnable": 9,
       "kept": 9,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/13-a-language-is-data": {
       "blocks": [
@@ -517,7 +517,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/14-algorithms-before-models": {
       "blocks": [
@@ -543,7 +543,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/15-the-model-comes-last": {
       "blocks": [
@@ -587,7 +587,7 @@
       "runnable": 6,
       "kept": 6,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/16-the-court-of-a-folder": {
       "blocks": [
@@ -601,7 +601,7 @@
       "runnable": 1,
       "kept": 1,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/17-routing-among-folders": {
       "blocks": [
@@ -639,7 +639,7 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/18-nothing-before-the-yes": {
       "blocks": [
@@ -695,7 +695,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/19-the-agent-is-a-file": {
       "blocks": [
@@ -733,14 +733,14 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/20-the-declared-stack": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/21-sovereignty-in-six-megabytes": {
       "blocks": [
@@ -760,7 +760,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/22-wise-coding": {
       "blocks": [
@@ -780,7 +780,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/23-designing-an-agent-in-a-day": {
       "blocks": [
@@ -836,7 +836,7 @@
       "runnable": 8,
       "kept": 8,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/24-the-conversation-is-the-interface": {
       "blocks": [
@@ -862,7 +862,7 @@
       "runnable": 3,
       "kept": 3,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/25-hearing-speaking-serving": {
       "blocks": [
@@ -900,22 +900,30 @@
       "runnable": 5,
       "kept": 5,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
-    "en/26-coding-with-aicha": {
+    "en/26-the-programmer-the-model-and-aicha": {
       "blocks": [
         {
-          "hash": "e9fd7146733b",
-          "command": "aicha ask samples/softanza \"How do I remove the spaces of a string?\"",
+          "hash": "63389abcd4be",
+          "command": "aicha goldens lessons/priceboard",
           "verdict": "kept",
           "exit": 0
         },
         {
-          "hash": "09330ada112a",
-          "command": "aicha ask samples/softanza \"How do I reverse a string?\"",
+          "hash": "7f15758ade3f",
+          "command": "aicha ask lessons/priceboard \"What did Moussa hand over?\"",
           "verdict": "kept",
-          "exit": 0
-        },
+          "exit": 1
+        }
+      ],
+      "runnable": 2,
+      "kept": 2,
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:42 UTC+01:00"
+    },
+    "en/27-aichas-checks-for-any-coding-model": {
+      "blocks": [
         {
           "hash": "99c1c05f1665",
           "command": "aicha check samples/broken",
@@ -929,18 +937,136 @@
           "exit": 1
         },
         {
-          "hash": "e56b1f6801b7",
+          "hash": "44e7e520c77f",
           "command": "aicha compile samples/market",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "4e26bef755af",
+          "command": "aicha compile lessons/priceboard",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "e9fd7146733b",
+          "command": "aicha ask samples/softanza \"How do I remove the spaces of a string?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "09330ada112a",
+          "command": "aicha ask samples/softanza \"How do I reverse a string?\"",
           "verdict": "kept",
           "exit": 0
         }
       ],
-      "runnable": 5,
-      "kept": 5,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "runnable": 6,
+      "kept": 6,
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/27-aicha-inside-your-product": {
+    "en/28-a-projects-decisions-in-a-folder": {
+      "blocks": [
+        {
+          "hash": "5891193d2f18",
+          "command": "aicha ask lessons/priceboard \"What did we decide about the cache?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "80b61845451f",
+          "command": "aicha talk lessons/priceboard as Moussa",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "bd94382f340a",
+          "command": "aicha ask lessons/priceboard \"Why do we keep the last list for twenty-four hours?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "9cb70aa7ac48",
+          "command": "aicha ask lessons/priceboard \"What about the last list when it is older?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "f5428fbad3d6",
+          "command": "aicha talk lessons/priceboard as Haoua",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "4d807399dbd2",
+          "command": "aicha ask lessons/priceboard \"Which steps serve decision 3?\"",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "45bf85219fe9",
+          "command": "aicha talk lessons/priceboard as Moussa",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "d5cf4f3c8355",
+          "command": "aicha goldens lessons/priceboard",
+          "verdict": "kept",
+          "exit": 1
+        }
+      ],
+      "runnable": 8,
+      "kept": 8,
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:42 UTC+01:00"
+    },
+    "en/29-what-a-change-affects": {
+      "blocks": [
+        {
+          "hash": "f5d1cd5589a8",
+          "command": "aicha reaches lessons/priceboard lessons/priceboard-change",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "4e24b5feb877",
+          "command": "aicha reaches lessons/priceboard lessons/priceboard-change",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "a76d28c75c70",
+          "command": "aicha reaches lessons/priceboard lessons/priceboard-change",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "6e8a561a94c8",
+          "command": "aicha compile lessons/priceboard-change",
+          "verdict": "kept",
+          "exit": 1
+        },
+        {
+          "hash": "e72c7c2b0fe5",
+          "command": "aicha reaches lessons/priceboard lessons/priceboard",
+          "verdict": "kept",
+          "exit": 0
+        },
+        {
+          "hash": "1e31c3d1b82a",
+          "command": "aicha reaches lessons/priceboard lessons/priceboard-copy",
+          "verdict": "kept",
+          "exit": 2
+        }
+      ],
+      "runnable": 6,
+      "kept": 6,
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
+    },
+    "en/31-aicha-inside-your-product": {
       "blocks": [
         {
           "hash": "1c103a5ed64d",
@@ -975,10 +1101,10 @@
       ],
       "runnable": 5,
       "kept": 5,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/28-from-one-agent-to-a-fleet": {
+    "en/32-from-one-agent-to-a-fleet": {
       "blocks": [
         {
           "hash": "d76b3ca9ecb8",
@@ -999,7 +1125,7 @@
           "exit": 0
         },
         {
-          "hash": "5aef5b59ea4f",
+          "hash": "f6fd6713a573",
           "command": "aicha among lessons \"Who teaches the evening class?\"",
           "verdict": "kept",
           "exit": 0
@@ -1007,10 +1133,10 @@
       ],
       "runnable": 4,
       "kept": 4,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/29-born-in-three-real-projects": {
+    "en/33-born-in-three-real-projects": {
       "blocks": [
         {
           "hash": "86a69357d23f",
@@ -1039,10 +1165,10 @@
       ],
       "runnable": 4,
       "kept": 4,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/30-an-agent-part-by-part": {
+    "en/34-an-agent-part-by-part": {
       "blocks": [
         {
           "hash": "97597022d82d",
@@ -1065,10 +1191,10 @@
       ],
       "runnable": 3,
       "kept": 3,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/31-the-research-dated": {
+    "en/35-the-research-dated": {
       "blocks": [
         {
           "hash": "5754367ecfdf",
@@ -1079,10 +1205,10 @@
       ],
       "runnable": 1,
       "kept": 1,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/32-guards-and-deliberate-faults": {
+    "en/36-guards-and-deliberate-faults": {
       "blocks": [
         {
           "hash": "4848df421a06",
@@ -1093,10 +1219,10 @@
       ],
       "runnable": 1,
       "kept": 1,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/33-the-campaign-in-four-languages": {
+    "en/37-the-campaign-in-four-languages": {
       "blocks": [
         {
           "hash": "aa51782a1a17",
@@ -1149,10 +1275,10 @@
       ],
       "runnable": 8,
       "kept": 8,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
-    "en/34-what-the-measures-say": {
+    "en/38-what-the-measures-say": {
       "blocks": [
         {
           "hash": "07ece48b68d3",
@@ -1163,15 +1289,15 @@
       ],
       "runnable": 1,
       "kept": 1,
-      "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "ran": "3 December 2026",
+      "stamp": "2026-12-03 00:14 UTC+01:00"
     },
     "en/a1-the-folder-contract": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/a2-the-steps-and-the-refusals": {
       "blocks": [
@@ -1191,7 +1317,7 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/a3-the-commands": {
       "blocks": [
@@ -1211,14 +1337,14 @@
       "runnable": 2,
       "kept": 2,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     },
     "en/a4-glossary": {
       "blocks": [],
       "runnable": 0,
       "kept": 0,
       "ran": "2 December 2026",
-      "stamp": "2026-12-02 11:16 UTC+01:00"
+      "stamp": "2026-12-02 23:08 UTC+01:00"
     }
   }
 }
