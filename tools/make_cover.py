@@ -7,7 +7,8 @@ white, noir, and a colour, which is taken from the figure's own cloth.
 
 The figure (assets/cover/source/aicha.webp, 1199 x 1312, on a ground of 254 254 254, the file the author supplied) is cut out
 of its ground: the ground around it is made transparent, so that it stands on the cover's colour. Its painted pixels are
-scaled and nothing else: never redrawn, regenerated or recoloured. The white cloth at its collar is part of the figure and
+scaled and nothing else: never redrawn, regenerated or recoloured. Since 2 December 2026 the file is the one the author
+supplied that day, redrawn by ChatGPT on his request to remove the strokes above the upper lip (FIGURE-02). The white cloth at its collar is part of the figure and
 stays. The pixels of its outline that were mixed with the white ground are unmixed, so that no pale fringe shows on a dark
 ground.
 
@@ -33,7 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "assets" / "cover" / "source"
 FONTS = ROOT / "assets" / "fonts"
 OUT = ROOT / "assets" / "cover"
-FIGURE_SHA256 = "c89f1d118b6d400dac6538b00b677d3a8cfe67b981de14cf73d94006458254d9"   # the file the author supplied; set by --pin
+FIGURE_SHA256 = "18dcb1df0d21baeea2f8cfd8b2ed8ffc4e699f799494e0276104343e959e486f"   # the file the author supplied (FIGURE-02); set by --pin
 K = 2                                   # drawn at twice the logical 1097 x 1434
 LW, LH = 1097, 1434
 W, H = LW * K, LH * K
