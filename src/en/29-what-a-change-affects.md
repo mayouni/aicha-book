@@ -7,7 +7,7 @@ subject: change
 stage:
   built: "a command, `reaches`, that compares an Aicha folder with a changed copy of it and prints what the change writes, every golden question and every known answer that the change moves, a count of each, and a last line that says which repair fits; its exit code, 0, 1 or 2; nothing written by the command, not even a transcript; the same command offered to a coding model as a tool"
   designed: "a change given to the program as one small step with its description, such as 'decision 6 replaces decision 5', which the program shows through what it affects before any file is changed"
-  next: "a team of people and coding models that changes a project's folder with Takamba, a way of working kept in files, in which the program is asked before a piece of work is said done"
+  next: "a team of another organisation that runs the command before each change of its folder, and says which answer the command showed that the team had not thought of"
 status: draft
 research: research/ch29.md
 ---
@@ -343,4 +343,4 @@ No golden question moves, because none of the market's golden questions asks the
 
 This part of the program is unfinished: the exit code counts the golden questions, and not the known answers. The rule for the known answers is left to you. Should a known answer that moves change the exit code? Every change that adds or replaces a fact moves at least the known answers of that fact, so a rule that gave 1 for every known answer that moves would give 1 for almost every change, and a program would learn nothing from it. Write in one sentence the rule that you would choose. Perhaps a known answer should count when the change does not name it. Then test your rule on your two runs: what does it say of the closing day, and what of the three stalls?
 
-In this chapter one programmer read one change, and the next chapter is about a team of people and coding models that work with Takamba, a way of working kept in files.
+In this chapter one programmer read one change, and the next chapter is about a programmer and the sessions of a coding model that work together with Takamba, a way of working kept in files.

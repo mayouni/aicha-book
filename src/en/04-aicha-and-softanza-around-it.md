@@ -97,7 +97,7 @@ And around Aicha? Four things, each for a need that one folder does not have.
 |---|---|---|
 | The Softanza library | A library is a collection of ready-made pieces of program. This one has thousands, and a way in that was made for AI agents. | When your programmers build the product itself with Softanza. |
 | Zayn, Prosa and Minwel | Three small languages that check a screen, a text and a lesson before a person sees them. | When what people see and read must be checked too. |
-| Takamba | A harness, which means the rules and the files that keep several programmers and several AI agents working together on one project. | When several people and several AI agents build together. |
+| Takamba | A harness, which means the rules and the files that keep one programmer and many sessions of AI agents working together on one project, each handover written in a file. | When one person builds with many sessions of AI agents. |
 | The Foundry | The part of Softanza that delivers a group of agents, watches over them, and keeps a record of everything they do. | When your product runs many agents and someone must be responsible for all of them. |
 
 Take none of them, and Aicha answers as you just saw. Take one, and that one need is met. This is what foundations and wings mean here: Softanza carries Aicha, and Aicha is free to work without it.
@@ -114,7 +114,7 @@ These are two jobs. An agent that helps a programmer is judged on the programs t
 
 | | On its own | With the wings of Softanza |
 |---|---|---|
-| **The day you build** | A text editor, a folder, and the commands that check it. | An agent that knows the Softanza library, and Takamba to organise the team. |
+| **The day you build** | A text editor, a folder, and the commands that check it. | An agent that knows the Softanza library, and Takamba to keep each handover between sessions in files. |
 | **The day it runs** | A folder beside your application, or several folders with one agent in front of them. | Harobanda to run them, and the Foundry to deliver many agents and watch over them. |
 
 The left column is where everyone can start today, with one download. The right column is where an organisation goes when more depends on its agents. Part VII takes the day you build, in chapters 26 to 30, and Part VIII the day it runs, in chapters 31 and 32. Chapter 20 presents Harobanda.

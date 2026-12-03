@@ -28,7 +28,7 @@ DATA = ROOT / "data"
 CACHE = ROOT / ".cache"
 # THE PIN: the commit of the Aicha repository this book runs against. A commit, never a branch. Moving the pin is a
 # decision with a row in DECISIONS.md, followed by a full run.
-PIN = "d815845fc36a49bc3458f365eca684b5dc67a53d"
+PIN = "30f101ae4cff9e93c5f266915da4100c016a5a4d"
 
 FENCE = re.compile(r"(?ms)^```([^\n]*)\n(.*?)^```[ \t]*$")
 RUN_TAG = "aicha"

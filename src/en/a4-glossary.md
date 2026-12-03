@@ -43,7 +43,7 @@ This glossary gives the words of the book in alphabetical order, each in one or 
 | **governed actor** | In the Softanza library, the one who commits a plan: a person, or a program that a person chose. An AI model never has that power. | 32 |
 | **graph** | The knowledge seen as points and lines: each name is a point, and each fact joins two names. | 8 |
 | **guard** | A small program that tests Aicha: it asks the agent something, and it compares the result with what was written. | 36 |
-| **harness** | The rules and the files that hold together a team of people and AI agents who build one product. Softanza has one, named Takamba. | 26 and 30 |
+| **harness** | The rules and the files that hold together the work of one programmer and many sessions of AI agents on one product, each handover written in a file. Softanza has one, named Takamba. | 26 and 30 |
 | **head** | The part of Aicha that chooses, among several folders, the one that answers: each folder receives points for the names and the relations of the question that it knows, and the folder with the most points answers. | 17 |
 | **interface** | What a person sees and touches to use a program: its screens, its buttons, its fields. | 24 |
 | **knowledge** | What an organisation holds to be true, written as facts, with the laws on its relations and the sources of its facts. | 5 |

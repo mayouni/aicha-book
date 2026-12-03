@@ -6,7 +6,7 @@ title: "The programmer, the model and Aicha"
 subject: acts of programming
 stage:
   built: "eight acts of programming, from saying what to build to shipping and running, each with the programmer who decides, the coding model that proposes and writes, and a tool that is not a model; a project's decisions kept as facts in an Aicha folder, with an agent that answers from them and takes no decision; golden questions that judge that folder, with an exit code that another program reads"
-  designed: "Aicha reading the record that Takamba keeps of a team's work, so that it answers what was handed over, when and to whom, and Takamba asking for Aicha's checks before a piece of work is said to be done"
+  designed: "a hook inside the coding program, kept with Takamba, that asks for Aicha's checks when a session says that its work is done"
   next: "a programmer of another organisation who keeps a real project in an Aicha folder beside a coding model, and says which of the eight acts was slow"
 status: draft
 research: research/ch26.md
@@ -127,7 +127,7 @@ In each act, a program that is not a model judges the work or keeps it. Some of 
 - Zayn is a small language for the screens of a program: a file says what a person does on a page, and Zayn's checker compares that file with numbered rules before the page is drawn.
 - Prosa is a small language for the texts that an organisation publishes: the organisation writes its style in a file, and Prosa's checker refuses each sentence that breaks that style.
 - Minwel is a small language for lessons: a file says who a lesson is for and what its readers will be able to do, and Minwel's checker compares the lesson with rules that come from what is known about learning.
-- Takamba is a set of rules and files that a team of people and coding models follows to work on one project, and it keeps a record of each piece of work.
+- Takamba is a set of rules and files that one programmer and the sessions of coding models follow to work on one project, and it keeps a record of each piece of work.
 - Harobanda is the operating system of Softanza, which means the program that runs a whole computer: everything that the computer holds and may do is written in one short file, which a checker reads.
 - The Foundry is the part of Softanza that delivers a group of agents, watches over them while they work, and keeps a record of what they do.
 
@@ -218,7 +218,7 @@ And here is where programming with Aicha does more.
 
 Each act of the table has a tool that is built, in Aicha or in Softanza. What the runs of this chapter show is built: a project's decisions kept as facts in an Aicha folder, an agent that answers from them and takes no decision, and golden questions that judge the folder with an exit code that another program reads.
 
-One thing is designed, which means that its plan is written and that it is not built. Aicha would read the record that Takamba keeps of a team's work, and answer what was handed over, when and to whom. And Takamba would ask for Aicha's checks before a piece of work is said to be done. Chapter 30 is about a team of people and coding models that work with Takamba, a way of working kept in files.
+Chapter 30 shows two more tools that are built, for a programmer and the sessions of a coding model that work with Takamba, a way of working kept in files. Aicha reads the register and the memos that Takamba keeps of a team's work, and answers what was handed over, when and to whom. And a hook that git runs before each commit waits for Aicha's verdict. One thing is designed, which means that its plan is written and that it is not built: a hook inside the coding program, kept with Takamba, that asks for Aicha's checks when a session says that its work is done.
 
 ## Try it yourself
 
